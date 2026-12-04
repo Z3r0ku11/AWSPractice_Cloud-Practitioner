@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "description": "Rule-based publication authorization per source (Decision 1). Applies only to records that are structurally valid, technically not invalid and without contradiction.",
+  "sources": {
+    "original": {
+      "decision": "authorized",
+      "licenseBasis": "Repository MIT license (c) 2022 kananinirav",
+      "note": "README and _config.yml carry no adapted-content notice. The README heading 'Practice Exams (dumps)' and the undocumented question provenance are flagged for user review."
+    },
+    "cloudcertprep": {
+      "decision": "authorized",
+      "licenseBasis": "MIT (c) 2026 Alex Santonastaso, notice preserved in question-bank/licenses",
+      "note": "No declared third-party adaptation."
+    },
+    "aws-ccp-trainer": {
+      "decision": "authorized",
+      "licenseBasis": "MIT (c) 2026 Sem Aslier, notice preserved in question-bank/licenses",
+      "note": "No declared third-party adaptation."
+    },
+    "awsPractice": {
+      "decision": "quarantined",
+      "reason": "provenance-not-documented",
+      "unlessRecordHasField": "documentedSource",
+      "licenseBasis": "MIT (c) 2025 yiannis88",
+      "note": "Upstream README declares questions adapted or inspired by public resources and records carry no per-record credit."
+    },
+    "pmp-candidates": {
+      "decision": "quarantined",
+      "reason": "not-imported-sprint-01",
+      "note": "No PMP question is authorized in Sprint 01."
+    }
+  }
+}
