@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://certification-practice-hub/schema/question.schema.json",
+  "title": "Question",
+  "type": "object",
+  "required": [
+    "questionId",
+    "certificationId",
+    "domainId",
+    "taskId",
+    "enablerIds",
+    "question",
+    "options",
+    "correctAnswers",
+    "questionType",
+    "explanation",
+    "difficulty",
+    "developmentApproach",
+    "services",
+    "sourceReferences",
+    "license",
+    "sourceCommit",
+    "sourceLastVerified",
+    "validationStatus",
+    "publicationStatus",
+    "language",
+    "contentVersion"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "questionId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "certificationId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "domainId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "taskId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "enablerIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "options": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "correctAnswers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]$"
+      }
+    },
+    "questionType": {
+      "enum": [
+        "single",
+        "multiple"
+      ]
+    },
+    "explanation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "difficulty": {
+      "enum": [
+        "easy",
+        "medium",
+        "hard",
+        null
+      ]
+    },
+    "developmentApproach": {
+      "enum": [
+        "predictive",
+        "adaptive",
+        "hybrid",
+        null
+      ]
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sourceReferences": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "originalId"
+        ],
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "originalId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "file": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "spdx",
+        "holder"
+      ],
+      "properties": {
+        "spdx": {
+          "type": "string"
+        },
+        "holder": {
+          "type": "string"
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "sourceCommit": {
+      "type": "string"
+    },
+    "sourceLastVerified": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "validationStatus": {
+      "type": "object",
+      "required": [
+        "structural",
+        "technical"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "structural": {
+          "enum": [
+            "valid",
+            "invalid",
+            "pending"
+          ]
+        },
+        "technical": {
+          "enum": [
+            "verified",
+            "unverified",
+            "contradiction",
+            "invalid"
+          ]
+        }
+      }
+    },
+    "publicationStatus": {
+      "enum": [
+        "authorized",
+        "quarantined",
+        "pending"
+      ]
+    },
+    "language": {
+      "type": "string"
+    },
+    "contentVersion": {
+      "type": "string"
+    }
+  }
+}

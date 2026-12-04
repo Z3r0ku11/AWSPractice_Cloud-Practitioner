@@ -3,3 +3,14 @@ _site
 Gemfile.lock
 *.gem
 .jekyll-cache
+# Certification Practice Hub
+node_modules
+dist
+.env
+.env.*
+*.pdf
+private-docs/
+question-bank/_quarantine/
+reports/raw/
+__pycache__/
+.pytest_cache/
