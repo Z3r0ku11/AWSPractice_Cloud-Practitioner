@@ -1,0 +1,206 @@
+import { useState, type FormEvent } from 'react'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { certifications, getCertification } from '../certifications'
+import { availableCount, createSession, selectQuestions } from '../engines/quiz'
+import { useBank } from '../hooks/useData'
+import type { LoadedBank } from '../services/bankService'
+import { loadFavorites, loadProgress, loadSession, saveSession } from '../services/storage'
+import type { QuizMode, SelectionMode } from '../types/progress'
+
+const SELECTIONS: { value: SelectionMode; label: string }[] = [
+  { value: 'all', label: 'Todas las preguntas' },
+  { value: 'domain', label: 'Por dominio' },
+  { value: 'competency', label: 'Por competencia' },
+  { value: 'never-answered', label: 'Nunca respondidas' },
+  { value: 'incorrect', label: 'Incorrectas' },
+  { value: 'favorites', label: 'Favoritas' },
+  { value: 'smart-review', label: 'Repaso inteligente' },
+]
+
+const DEFAULT_COUNT = 10
+
+export default function Practica() {
+  const [params, setParams] = useSearchParams()
+  const available = certifications.filter((c) => c.bankId !== null)
+  const requested = params.get('cert')
+  const cert = available.find((c) => c.id === requested) ?? available[0]
+
+  return (
+    <div className="stack">
+      <h1>Práctica</h1>
+      <div className="field">
+        <label htmlFor="cert">Certificación</label>
+        <select id="cert" value={cert.id} onChange={(e) => setParams({ cert: e.target.value })}>
+          {available.map((c) => (
+            <option key={c.id} value={c.id}>
+              {c.code}: {c.name}
+            </option>
+          ))}
+        </select>
+      </div>
+      <SetupLoader key={cert.id} certId={cert.id} />
+    </div>
+  )
+}
+
+function SetupLoader({ certId }: { certId: string }) {
+  const cert = getCertification(certId)!
+  const bank = useBank(cert.bankId)
+  if (bank.status === 'loading') return <p role="status">Cargando preguntas…</p>
+  if (bank.status === 'error') {
+    return (
+      <p role="alert" className="notice notice-bad">
+        No se pudo cargar el banco: {bank.message}
+      </p>
+    )
+  }
+  if (bank.status !== 'ready') return null
+  return <Setup certId={certId} bank={bank.data} />
+}
+
+function Setup({ certId, bank }: { certId: string; bank: LoadedBank }) {
+  const cert = getCertification(certId)!
+  const navigate = useNavigate()
+  const [progress] = useState(() => loadProgress(certId))
+  const [favorites] = useState(() => loadFavorites(certId))
+  const [saved] = useState(() => loadSession(certId))
+  const [mode, setMode] = useState<QuizMode>('practice')
+  const [selection, setSelection] = useState<SelectionMode>('all')
+  const [domainId, setDomainId] = useState(cert.domains[0]?.id ?? '')
+  const taskIds = [...new Set(bank.questions.flatMap((q) => (q.taskId ? [q.taskId] : [])))].sort()
+  const [taskId, setTaskId] = useState('')
+  const [countText, setCountText] = useState(String(DEFAULT_COUNT))
+
+  const selectionOptions = SELECTIONS.filter((s) => s.value !== 'competency' || taskIds.length > 0)
+  const effectiveTask = taskId || taskIds[0] || ''
+  const max = availableCount(bank.questions, {
+    mode: selection,
+    domainId,
+    taskId: effectiveTask,
+    stats: progress.stats,
+    favorites,
+  })
+  const requestedCount = Number.parseInt(countText, 10)
+  const count = Number.isFinite(requestedCount) ? Math.min(Math.max(requestedCount, 1), Math.max(max, 1)) : Math.min(DEFAULT_COUNT, max)
+
+  const start = (e: FormEvent) => {
+    e.preventDefault()
+    if (max === 0) return
+    const seed = Math.floor(Math.random() * 2 ** 31)
+    const now = new Date()
+    const questions = selectQuestions(bank.questions, {
+      mode: selection,
+      domainId,
+      taskId: effectiveTask,
+      count,
+      seed,
+      stats: progress.stats,
+      favorites,
+    })
+    const timeLimitSec =
+      mode === 'mock' && cert.exam
+        ? Math.round((questions.length * cert.exam.durationMinutes * 60) / cert.exam.questionCount)
+        : null
+    const session = createSession({
+      id: `${now.getTime().toString(36)}-${seed.toString(36)}`,
+      certId,
+      mode,
+      selection,
+      questions,
+      seed,
+      now,
+      timeLimitSec,
+    })
+    saveSession(session)
+    navigate(`/quiz/${certId}`)
+  }
+
+  return (
+    <form onSubmit={start} noValidate className="card stack" aria-label="Configurar sesión">
+      {saved && (
+        <p className="notice">
+          {saved.finishedAt ? (
+            <>
+              Tienes resultados de una sesión anterior. <Link to={`/quiz/${certId}`}>Ver resultados</Link>.
+            </>
+          ) : (
+            <>
+              Tienes una sesión en curso. <Link to={`/quiz/${certId}`}>Continuar sesión</Link>. Si empiezas una nueva,
+              la sesión en curso se reemplaza.
+            </>
+          )}
+        </p>
+      )}
+
+      <fieldset className="field">
+        <legend>Modo de sesión</legend>
+        <label>
+          <input type="radio" name="mode" checked={mode === 'practice'} onChange={() => setMode('practice')} /> Práctica
+          (respuesta inmediata)
+        </label>
+        <label>
+          <input type="radio" name="mode" checked={mode === 'mock'} onChange={() => setMode('mock')} /> Simulacro
+          (respuestas al finalizar)
+        </label>
+      </fieldset>
+
+      <div className="field">
+        <label htmlFor="selection">Selección de preguntas</label>
+        <select id="selection" value={selection} onChange={(e) => setSelection(e.target.value as SelectionMode)}>
+          {selectionOptions.map((s) => (
+            <option key={s.value} value={s.value}>
+              {s.label}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      {selection === 'domain' && (
+        <div className="field">
+          <label htmlFor="domain">Dominio</label>
+          <select id="domain" value={domainId} onChange={(e) => setDomainId(e.target.value)}>
+            {cert.domains.map((d) => (
+              <option key={d.id} value={d.id}>
+                {d.id} · {d.name}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
+
+      {selection === 'competency' && (
+        <div className="field">
+          <label htmlFor="task">Competencia</label>
+          <select id="task" value={effectiveTask} onChange={(e) => setTaskId(e.target.value)}>
+            {taskIds.map((t) => (
+              <option key={t} value={t}>
+                {t}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
+
+      <div className="field">
+        <label htmlFor="count">Número de preguntas (máximo {max})</label>
+        <input
+          id="count"
+          type="number"
+          min={1}
+          max={Math.max(max, 1)}
+          value={countText}
+          onChange={(e) => setCountText(e.target.value)}
+          disabled={max === 0}
+        />
+      </div>
+
+      {max === 0 && <p className="notice">No hay preguntas disponibles con esta selección.</p>}
+      <div>
+        <button type="submit" className="btn btn-primary" disabled={max === 0}>
+          Comenzar ({max === 0 ? 0 : count} preguntas)
+        </button>
+      </div>
+    </form>
+  )
+}
+
