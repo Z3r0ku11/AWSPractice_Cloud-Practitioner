@@ -14,3 +14,5 @@ question-bank/_quarantine/
 reports/raw/
 __pycache__/
 .pytest_cache/
+playwright-report/
+test-results/
