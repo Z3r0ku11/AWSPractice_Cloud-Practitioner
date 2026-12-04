@@ -1,0 +1,49 @@
+{
+  "certifications": {
+    "clf-c02": {
+      "total": 1713,
+      "byDomain": {
+        "D1": 279,
+        "D2": 364,
+        "D3": 517,
+        "D4": 278,
+        "null": 275
+      },
+      "byType": {
+        "multiple": 327,
+        "single": 1386
+      }
+    },
+    "aif-c01": {
+      "total": 409,
+      "byDomain": {
+        "D1": 131,
+        "D2": 78,
+        "D3": 102,
+        "D4": 52,
+        "D5": 46
+      },
+      "byType": {
+        "multiple": 27,
+        "single": 382
+      }
+    },
+    "saa-c03": {
+      "total": 20,
+      "byDomain": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5
+      },
+      "byType": {
+        "single": 20
+      }
+    },
+    "pmp-2026": {
+      "total": 0,
+      "byDomain": {},
+      "byType": {}
+    }
+  }
+}

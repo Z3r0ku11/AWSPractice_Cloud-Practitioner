@@ -1,0 +1,189 @@
+{
+  "certificationId": "pmp-2026",
+  "ecoVersion": null,
+  "source": "Weights and task counts from the product brief; not verified against the ECO (document not available locally).",
+  "enablersVerified": false,
+  "totalTasks": 26,
+  "domains": [
+    {
+      "domainId": "people",
+      "name": "People",
+      "weightPercent": 33,
+      "taskCount": 8,
+      "tasks": [
+        {
+          "taskId": "people-t01",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "people-t02",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "people-t03",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "people-t04",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "people-t05",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "people-t06",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "people-t07",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "people-t08",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        }
+      ]
+    },
+    {
+      "domainId": "process",
+      "name": "Process",
+      "weightPercent": 41,
+      "taskCount": 10,
+      "tasks": [
+        {
+          "taskId": "process-t01",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t02",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t03",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t04",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t05",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t06",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t07",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t08",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t09",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "process-t10",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        }
+      ]
+    },
+    {
+      "domainId": "business-environment",
+      "name": "Business Environment",
+      "weightPercent": 26,
+      "taskCount": 8,
+      "tasks": [
+        {
+          "taskId": "business-environment-t01",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "business-environment-t02",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "business-environment-t03",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "business-environment-t04",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "business-environment-t05",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "business-environment-t06",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "business-environment-t07",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        },
+        {
+          "taskId": "business-environment-t08",
+          "title": null,
+          "enablerIds": [],
+          "enablersVerified": false
+        }
+      ]
+    }
+  ]
+}

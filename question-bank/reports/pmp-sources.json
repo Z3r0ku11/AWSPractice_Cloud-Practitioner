@@ -1,0 +1,31 @@
+{
+  "probed": 3,
+  "reachable": 3,
+  "imported": 0,
+  "candidates": [
+    {
+      "repository": "Sviless/pmp-2026-study-hub",
+      "reachable": true,
+      "licenseSpdx": "MIT",
+      "pushedAt": "2026-09-29T01:45:19Z",
+      "archived": false,
+      "defaultBranch": "main"
+    },
+    {
+      "repository": "Aristote-code/pmp-2026-practice-simulator",
+      "reachable": true,
+      "licenseSpdx": null,
+      "pushedAt": "2026-11-19T11:53:41Z",
+      "archived": false,
+      "defaultBranch": "main"
+    },
+    {
+      "repository": "Certilum/free-certification-practice-questions",
+      "reachable": true,
+      "licenseSpdx": "MIT",
+      "pushedAt": "2026-09-24T22:55:37Z",
+      "archived": false,
+      "defaultBranch": "main"
+    }
+  ]
+}
