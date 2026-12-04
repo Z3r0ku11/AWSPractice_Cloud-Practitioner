@@ -1,0 +1,23 @@
+﻿remote_theme: pages-themes/cayman@v0.2.0
+
+title: "AWS Practice - Cloud Practitioner"
+description: "Plataforma de estudio y preparación para la certificación AWS Certified Cloud Practitioner (CLF-C02)."
+
+lang: es
+show_downloads: false
+
+url: "https://z3r0ku11.github.io"
+baseurl: "/AWSPractice_Cloud-Practitioner"
+
+github:
+  repository_url: "https://github.com/Z3r0ku11/AWSPractice_Cloud-Practitioner"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/AWS-Cloud-Practitioner.png
+  - scope:
+      path: "/sections/*.md"
+    values:
+      link: true
