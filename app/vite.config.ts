@@ -5,6 +5,8 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   base: './',
+  // Local preview used by Playwright and manual review (npm run preview).
+  preview: { host: '127.0.0.1', port: 4173, strictPort: true },
   test: {
     environment: 'jsdom',
     globals: true,
@@ -12,3 +14,4 @@ export default defineConfig({
     include: ['src/**/*.test.{ts,tsx}'],
   },
 })
+
