@@ -1,0 +1,51 @@
+# Changelog
+
+## v0.2.0-stage — Certification Practice Hub
+
+Artefacto publicado en STAGE: commit `e7bbf0fa5f09cb5f49762229cb80c7ff07ca18b1` (tag `v0.2.0-stage`).
+URL STAGE: https://d30flk7k96ucdd.cloudfront.net
+
+### Añadido
+- **Catálogo multicertificación:** CLF-C02, AIF-C01, SAA-C03 (AWS) y PMP 2026 (PMI, esqueleto ECO), con dominios, configuración, historial y progreso independientes por certificación.
+- **Question Bank Engine:** pipeline de importación, validación, deduplicación y publicación basado en reglas (`scripts/`).
+- **Dashboard:** vista básica de progreso. Las métricas sin datos muestran "Sin datos".
+- **Motor de quizzes:** práctica de preguntas por certificación.
+- **Historial y persistencia:** LocalStorage con espacio de nombres `cph:v1:<certId>:<kind>`, con validación de datos de entrada.
+- **Gobernanza del banco:** estados `structural`, `technical` y `publicationStatus` separados (`authorized | quarantined | pending`). Solo los registros autorizados se publican. La cuarentena queda fuera del repositorio.
+
+### Banco publicado
+| Certificación | Preguntas |
+|---------------|-----------|
+| CLF-C02 | 1.438 |
+| AIF-C01 | 409 |
+| SAA-C03 | 20 |
+| PMP 2026 | 0 |
+| **Total autorizado** | **1.867** |
+
+Los porcentajes son "porcentaje de aciertos, no es una puntuación oficial". La plataforma no es material oficial de AWS ni de PMI.
+
+### QA
+- pytest 33, Vitest 91, Playwright 13 (137 en total).
+- `npm audit`: 0 vulnerabilidades.
+- Validación del artefacto: PASS. Smoke tests en STAGE: PASS.
+- Informe: `docs/qa-report.md`.
+
+### Infraestructura STAGE
+- Stack `awspractice-clf-c02-stage`, bucket S3 privado y distribución CloudFront `E2BHNNKBSF6E1Q`, región us-east-1.
+- Spec `stage-deployment`: 11 de 11 tareas completadas.
+
+### IAM / OIDC
+- Despliegue mediante GitHub OIDC, sin claves AWS permanentes. Sin despliegue automático a PROD.
+
+### Despliegue CloudFront
+- Publicación en STAGE verificada: `/version.json` devuelve el commit `e7bbf0fa…`.
+
+### Deuda técnica
+- Nueve deudas registradas (DT-01 a DT-09) en `docs/technical-debt.md`. Ninguna está implementada.
+
+### Línea base de recuperación
+- Tag anotado `v0.2.0-stage` sobre `e7bbf0fa5f09cb5f49762229cb80c7ff07ca18b1`, el commit efectivamente publicado en STAGE. No se mueve a commits documentales posteriores.
+- Procedimiento de rollback: `docs/stage-rollback.md` (ver también `docs/rollback.md`). Tag previo de referencia: `v0.1.0-baseline`.
+
+### Notas
+- Los commits posteriores a `e7bbf0fa` solo añaden evidencias de la Spec `stage-deployment` y una prueba e2e de STAGE (`app/e2e/stage.spec.ts`, `app/playwright.stage.config.ts`). No cambian el código de la aplicación, los scripts ni los bancos de preguntas.
