@@ -42,25 +42,25 @@
   - Acceptance: workflow lints (actionlint if available); no push/PR/PROD triggers. Requirement 9.
   - Tests: static workflow check.
 
-- [-] 8. Git integration
+- [x] 8. Git integration
   - Review diff, commit, push feature/question-bank-engine, prepare PR to develop. Never touch main.
   - Depends on: 5, 7
   - Acceptance: branch pushed; diff contains no private or quarantined content. Requirement 10.
   - Tests: git diff scan, secret scan.
 
-- [~] 9. STAGE deployment
+- [x] 9. STAGE deployment
   - Dispatch the workflow if possible; otherwise deploy with AWS CLI using the same gates (requirement 11). Assets first, HTML last, no `--delete`, invalidate CloudFront.
   - Depends on: 8
   - Acceptance: objects uploaded, invalidation ID recorded, previous version recoverable. Requirement 12.
   - Tests: S3 listing and invalidation status.
 
-- [~] 10. STAGE verification and rollback
+- [x] 10. STAGE verification and rollback
   - Run checks from requirement 13 against the STAGE URL. Roll back and re-verify on critical failure.
   - Depends on: 9
   - Acceptance: all checks pass or rollback verified. Requirements 13, 14, 15.
   - Tests: curl plus Playwright against STAGE.
 
-- [~] 11. Final report
+- [x] 11. Final report
   - Update `final-report.md`, `review.md` and this file with real evidence. Requirement 16.
   - Depends on: 10
   - Acceptance: report includes every item listed in requirement 16.
