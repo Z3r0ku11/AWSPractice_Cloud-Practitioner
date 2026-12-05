@@ -33,7 +33,10 @@ function CertDashboard({ certId }: { certId: string }) {
   if (bank.status === 'error') {
     return (
       <p role="alert" className="notice notice-bad">
-        No se pudo cargar el banco de {cert.code}: {bank.message}
+        No se pudo cargar el banco de {cert.code}: {bank.message}{' '}
+        <button type="button" className="btn" onClick={bank.retry}>
+          Reintentar
+        </button>
       </p>
     )
   }
@@ -146,3 +149,4 @@ function CertDashboard({ certId }: { certId: string }) {
     </div>
   )
 }
+

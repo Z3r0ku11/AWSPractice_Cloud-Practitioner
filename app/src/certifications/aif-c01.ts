@@ -1,8 +1,6 @@
 import type { CertificationConfig } from './types'
 
-// Valores de la guía oficial, verificar antes de publicar.
-// Domain names and weights come from the cloudcertprep source data (MIT);
-// exam duration and question count come from the public exam guide and are unverified.
+// Verified against the AWS exam guide and certification page on 2026-12-04; see docs/exam-parameters.md.
 export const aifC01: CertificationConfig = {
   id: 'aif-c01',
   code: 'AIF-C01',
@@ -18,7 +16,7 @@ export const aifC01: CertificationConfig = {
     { id: 'D4', name: 'Guidelines for Responsible AI', weightPercent: 14 },
     { id: 'D5', name: 'Security, Compliance, and Governance', weightPercent: 14 },
   ],
-  exam: { questionCount: 65, durationMinutes: 90 },
+  exam: { questionCount: 65, durationMinutes: 90, passingScore: 700 },
   availability: 'disponible',
   bankId: 'aif-c01',
 }

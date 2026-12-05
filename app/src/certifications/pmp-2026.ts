@@ -1,8 +1,8 @@
 import type { CertificationConfig } from './types'
 
-// Weights and domain ids follow question-bank/pmi/pmp-2026/eco-skeleton.json, which takes them
-// from the product brief. They are not verified against the ECO (not available locally).
-// No authorized PMP bank exists in Sprint 01 and exam timing is not verified.
+// Weights, question count and duration verified on pmi.org on 2026-12-04; see docs/exam-parameters.md.
+// PMI does not publish a passing score, so it is null. The ECO PDF is not copied into the repo.
+// No authorized PMP bank exists in Sprint 01.
 export const pmp2026: CertificationConfig = {
   id: 'pmp-2026',
   code: 'PMP 2026',
@@ -16,7 +16,7 @@ export const pmp2026: CertificationConfig = {
     { id: 'process', name: 'Process', weightPercent: 41 },
     { id: 'business-environment', name: 'Business Environment', weightPercent: 26 },
   ],
-  exam: null,
+  exam: { questionCount: 180, durationMinutes: 240, passingScore: null },
   availability: 'en-preparacion',
   bankId: null,
 }

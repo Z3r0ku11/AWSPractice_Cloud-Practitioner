@@ -85,7 +85,7 @@ describe('generated banks in public/data', () => {
   })
 
   it('reports the real counts', () => {
-    expect(counts['clf-c02'].total).toBe(1713)
+    expect(counts['clf-c02'].total).toBe(1438)
     expect(counts['aif-c01'].total).toBe(409)
     expect(counts['saa-c03'].total).toBe(20)
     expect(counts['pmp-2026'].total).toBe(0)

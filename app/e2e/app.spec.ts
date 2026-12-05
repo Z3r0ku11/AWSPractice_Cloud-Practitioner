@@ -65,7 +65,9 @@ test.describe('quiz', () => {
     await answerCurrent(page)
     await expect(page.getByRole('status')).toHaveCount(0)
     await expect(page.getByText('Correcta', { exact: true })).toHaveCount(0)
-    await expect(page.getByText(/Tiempo restante/)).toBeVisible()
+    // CLF-C02 duration is unverified (null), so no countdown: the elapsed timer is shown instead.
+    await expect(page.getByText(/Tiempo \d/)).toBeVisible()
+    await expect(page.getByText(/Tiempo restante/)).toHaveCount(0)
     await page.getByRole('button', { name: 'Finalizar' }).click()
     await page.getByRole('button', { name: 'Confirmar y finalizar' }).click()
     await expect(page.getByRole('heading', { name: /Resultados/ })).toBeVisible()

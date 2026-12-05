@@ -98,7 +98,7 @@ function Setup({ certId, bank }: { certId: string; bank: LoadedBank }) {
       favorites,
     })
     const timeLimitSec =
-      mode === 'mock' && cert.exam
+      mode === 'mock' && cert.exam && cert.exam.durationMinutes !== null && cert.exam.questionCount
         ? Math.round((questions.length * cert.exam.durationMinutes * 60) / cert.exam.questionCount)
         : null
     const session = createSession({

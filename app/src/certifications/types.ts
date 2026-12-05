@@ -7,9 +7,13 @@ export interface DomainConfig {
 
 export type Availability = 'disponible' | 'muestra-limitada' | 'en-preparacion'
 
+/** Every field is null when it could not be verified against an official source (docs/exam-parameters.md). */
 export interface ExamConfig {
-  questionCount: number
-  durationMinutes: number
+  /** Total questions delivered, including unscored ones. */
+  questionCount: number | null
+  durationMinutes: number | null
+  /** Minimum passing scaled score (AWS 100-1000). null when the vendor does not publish it. */
+  passingScore: number | null
 }
 
 export interface CertificationConfig {

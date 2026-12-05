@@ -1,8 +1,7 @@
 import type { CertificationConfig } from './types'
 
-// Valores de la guía oficial, verificar antes de publicar.
-// Domain names and weights come from the cloudcertprep source data (MIT);
-// exam duration and question count come from the public exam guide and are unverified.
+// Verified against the AWS exam guide on 2026-12-04; see docs/exam-parameters.md.
+// Duration was not found on an official page, so it stays null.
 export const clfC02: CertificationConfig = {
   id: 'clf-c02',
   code: 'CLF-C02',
@@ -17,7 +16,7 @@ export const clfC02: CertificationConfig = {
     { id: 'D3', name: 'Cloud Technology & Services', weightPercent: 34 },
     { id: 'D4', name: 'Billing, Pricing & Support', weightPercent: 12 },
   ],
-  exam: { questionCount: 65, durationMinutes: 90 },
+  exam: { questionCount: 65, durationMinutes: null, passingScore: 700 },
   availability: 'disponible',
   bankId: 'clf-c02',
 }

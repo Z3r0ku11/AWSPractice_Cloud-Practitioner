@@ -11,10 +11,15 @@ interface Props {
   /** Questions with at least one recorded attempt. */
   answered: number
   showDomains?: boolean
+  /** Message when the counts failed to load; shows an error state instead of data. */
+  error?: string | null
+  onRetry?: () => void
 }
 
-export default function CertCard({ cert, total, answered, showDomains = false }: Props) {
+export default function CertCard({ cert, total, answered, showDomains = false, error = null, onRetry }: Props) {
   const hasBank = cert.bankId !== null && total !== null && total > 0
+  // A: bank with questions, B: authorized but empty bank, C: unknown count, D: load error.
+  const emptyBank = cert.bankId !== null && total === 0 && !error
   const answeredShown = total === null ? 0 : Math.min(answered, total)
   return (
     <article className={`card ${styles.card} ${cert.accent === 'pmp' ? styles.pmp : styles.aws}`}>
@@ -26,10 +31,24 @@ export default function CertCard({ cert, total, answered, showDomains = false }:
       <p>
         <span className={availabilityClass(cert)}>{availabilityLabel(cert, total)}</span>
       </p>
+      {emptyBank && <p className="notice">Banco en preparación</p>}
+      {error && (
+        <p className="notice notice-bad">
+          No se pudo cargar el conteo de {cert.code}.
+          {onRetry && (
+            <>
+              {' '}
+              <button type="button" className="btn" onClick={onRetry}>
+                Reintentar
+              </button>
+            </>
+          )}
+        </p>
+      )}
       <dl className={styles.facts}>
         <div>
           <dt>Preguntas</dt>
-          <dd>{total === null ? NO_DATA : total}</dd>
+          <dd>{error ? NO_DATA : emptyBank ? '0 preguntas' : total === null || total === 0 ? NO_DATA : total}</dd>
         </div>
         <div>
           <dt>Progreso</dt>
@@ -49,9 +68,9 @@ export default function CertCard({ cert, total, answered, showDomains = false }:
             ))}
           </ul>
           <p className="muted">
-            {cert.exam
-              ? `Examen: ${cert.exam.questionCount} preguntas, ${cert.exam.durationMinutes} min (valores de la guía oficial, verificar antes de publicar).`
-              : 'Formato del examen: sin verificar.'}
+            {`Examen: ${cert.exam?.questionCount ?? 'Sin datos'} preguntas, ${
+              cert.exam?.durationMinutes != null ? `${cert.exam.durationMinutes} min` : 'duración sin datos'
+            } (fuente: docs/exam-parameters.md).`}
           </p>
         </>
       )}
@@ -70,3 +89,5 @@ export default function CertCard({ cert, total, answered, showDomains = false }:
     </article>
   )
 }
+
+

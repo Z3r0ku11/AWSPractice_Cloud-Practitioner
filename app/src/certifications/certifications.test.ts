@@ -27,10 +27,10 @@ describe('certification registry', () => {
     expect(w('pmp-2026')).toEqual([33, 41, 26])
   })
 
-  it('keeps PMP without bank and without unverified exam timing', () => {
+  it('keeps PMP without bank and without an unpublished passing score', () => {
     const pmp = getCertification('pmp-2026')
     expect(pmp?.bankId).toBeNull()
-    expect(pmp?.exam).toBeNull()
+    expect(pmp?.exam?.passingScore).toBeNull()
     expect(pmp?.availability).toBe('en-preparacion')
   })
 })

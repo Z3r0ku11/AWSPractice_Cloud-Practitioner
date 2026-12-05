@@ -22,9 +22,20 @@ export default function Catalog({ detailed = false }: Props) {
         {certifications.map((cert) => {
           const total = counts.status === 'ready' ? (counts.data.certifications[cert.id]?.total ?? null) : null
           const answered = Object.keys(loadProgress(cert.id).stats).length
-          return <CertCard key={cert.id} cert={cert} total={total} answered={answered} showDomains={detailed} />
+          return (
+            <CertCard
+              key={cert.id}
+              cert={cert}
+              total={total}
+              answered={answered}
+              showDomains={detailed}
+              error={counts.status === 'error' ? counts.message : null}
+              onRetry={counts.status === 'error' ? counts.retry : undefined}
+            />
+          )
         })}
       </div>
     </>
   )
 }
+
