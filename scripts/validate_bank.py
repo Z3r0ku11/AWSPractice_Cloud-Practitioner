@@ -15,6 +15,7 @@ from validators.validate_schema import schema_errors  # noqa: E402
 
 AWS_BANKS = REPO_ROOT / "question-bank" / "aws"
 PUBLIC_DIR = REPO_ROOT / "app" / "public" / "data"
+UNDOCUMENTED_SOURCES = ("awsPractice", "original")
 
 
 def check_bank(path: Path) -> list[str]:
@@ -41,8 +42,8 @@ def check_bank(path: Path) -> list[str]:
         if q.get("certificationId") != bank.get("certificationId"):
             problems.append(f"{path}: {qid}: certificationId mismatch")
         for ref in q.get("sourceReferences", []):
-            if ref.get("source") == "awsPractice" and not ref.get("documentedSource"):
-                problems.append(f"{path}: {qid}: undocumented awsPractice reference in authorized bank")
+            if ref.get("source") in UNDOCUMENTED_SOURCES and not ref.get("documentedSource"):
+                problems.append(f"{path}: {qid}: undocumented {ref.get('source')} reference in authorized bank")
     return problems
 
 

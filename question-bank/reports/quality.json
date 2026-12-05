@@ -26,7 +26,7 @@
           "structural_invalid": 0,
           "technical_invalid": 0,
           "contradiction": 6,
-          "exact_duplicates_merged": 51,
+          "exact_duplicates_merged": 365,
           "authorized": 0,
           "quarantined": 1235,
           "pending": 0,
@@ -55,38 +55,33 @@
           "structural_invalid": 0,
           "technical_invalid": 0,
           "contradiction": 16,
-          "exact_duplicates_merged": 851,
-          "authorized": 1126,
-          "quarantined": 16,
+          "exact_duplicates_merged": 154,
+          "authorized": 0,
+          "quarantined": 1142,
           "pending": 0,
           "quarantined_by_reason": {
-            "contradiction": 16
+            "contradiction": 16,
+            "provenance-not-documented": 1126
           }
         }
       },
       "cert": {
         "records_read": 3827,
-        "authorized_records": 1713,
-        "quarantined_records": 1212,
+        "authorized_records": 1438,
+        "quarantined_records": 1870,
         "pending_records": 0,
-        "exact_duplicate_groups": 772,
+        "exact_duplicate_groups": 495,
         "exact_contradiction_items": 25,
         "semantic_candidate_pairs": 250,
         "semantic_contradiction_items": 9,
-        "quarantined_exact_duplicate_of_authorized": 317,
+        "quarantined_exact_duplicate_of_authorized": 700,
         "classification_authorized": {
-          "records": 1713,
+          "records": 1438,
           "withDomainId": 1438,
           "withTaskId": 404,
           "withServices": 295,
-          "unclassified": 275,
-          "suggestedTopicsForUnclassified": {
-            "billing-pricing-support": 57,
-            "cloud-concepts": 10,
-            "no-suggestion": 49,
-            "security-compliance": 41,
-            "technology-services": 118
-          }
+          "unclassified": 0,
+          "suggestedTopicsForUnclassified": {}
         }
       }
     },

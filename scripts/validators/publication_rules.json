@@ -3,9 +3,11 @@
   "description": "Rule-based publication authorization per source (Decision 1). Applies only to records that are structurally valid, technically not invalid and without contradiction.",
   "sources": {
     "original": {
-      "decision": "authorized",
+      "decision": "quarantined",
+      "reason": "provenance-not-documented",
+      "unlessRecordHasField": "documentedSource",
       "licenseBasis": "Repository MIT license (c) 2022 kananinirav",
-      "note": "README and _config.yml carry no adapted-content notice. The README heading 'Practice Exams (dumps)' and the undocumented question provenance are flagged for user review."
+      "note": "README heading 'Practice Exams (dumps)' and undocumented question provenance. Quarantined until the owner documents the source per record (Stage deployment governance, requirement 2)."
     },
     "cloudcertprep": {
       "decision": "authorized",

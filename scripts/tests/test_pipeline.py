@@ -38,16 +38,16 @@ def test_invalid_answers_detected():
 
 
 def test_exact_duplicates_merge_and_keep_all_source_references():
-    a = rec("original", "e1", "Which service stores objects?", ("EC2.", "S3.", "VPC."))
+    a = rec("aws-ccp-trainer", "e1", "Which service stores objects?", ("EC2.", "S3.", "VPC."))
     b = rec("cloudcertprep", "q9", "which service stores objects", ("VPC", "EC2", "S3"), correct=("C",))
     out = process_cert([a, b], RULES)
     assert len(out["authorized"]) == 1
     merged = out["authorized"][0]
-    assert {r["source"] for r in merged["sourceReferences"]} == {"original", "cloudcertprep"}
+    assert {r["source"] for r in merged["sourceReferences"]} == {"aws-ccp-trainer", "cloudcertprep"}
     assert merged["sourceReferences"][0]["source"] == "cloudcertprep"  # richest source is the primary
-    assert out["stats"]["sources"]["original"]["exact_duplicates_merged"] == 1
+    assert out["stats"]["sources"]["aws-ccp-trainer"]["exact_duplicates_merged"] == 1
     assert out["stats"]["sources"]["cloudcertprep"]["exact_duplicates_merged"] == 0
-    assert out["stats"]["sources"]["original"]["authorized"] == 1
+    assert out["stats"]["sources"]["aws-ccp-trainer"]["authorized"] == 1
 
 
 def test_merge_group_does_not_mutate_inputs():
@@ -155,3 +155,18 @@ def test_questionids_are_unique_and_stable(n):
     ids = [r["questionId"] for r in one["authorized"]]
     assert len(set(ids)) == n
     assert ids == [r["questionId"] for r in two["authorized"]]
+
+
+def test_original_exams_without_documented_source_are_quarantined():
+    plain = rec("original", "e1")
+    documented = rec("original", "e2", question="Another question about IAM roles?", options=("p", "q"), correct=("A",),
+                     documented_source="AWS docs")
+    out = process_cert([plain, documented], RULES)
+    assert [e["reasons"] for e in out["quarantined"]] == [["provenance-not-documented"]]
+    assert [r["questionId"] for r in out["authorized"]] == ["clf-c02-original-e2"]
+
+
+def test_original_duplicate_of_authorized_never_adds_original_reference():
+    out = process_cert([rec("cloudcertprep", "q1"), rec("original", "e1")], RULES)
+    assert len(out["authorized"]) == 1 and len(out["quarantined"]) == 1
+    assert "original" not in {r["source"] for r in out["authorized"][0]["sourceReferences"]}

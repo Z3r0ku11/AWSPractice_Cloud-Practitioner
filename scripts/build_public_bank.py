@@ -32,8 +32,10 @@ def assert_no_quarantined_content(cert: str, public_text: str, authorized: list[
     that text is published through the authorized source. Any other quarantined record must not share a key
     with a published one, and no quarantined questionId or awsPractice reference may appear.
     """
-    if "awsPractice" in public_text:
-        raise AssertionError(f"{cert}: awsPractice reference found in public data")
+    compact = public_text.replace(" ", "")
+    for source in ("awsPractice", "original"):
+        if f'"source":"{source}"' in compact:
+            raise AssertionError(f"{cert}: undocumented {source} reference found in public data")
     qfile = quarantine_dir / cert / "quarantine.json"
     if not qfile.exists():
         raise AssertionError(f"{cert}: quarantine file missing at {qfile}; run scripts/build_bank.py first")

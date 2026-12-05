@@ -1,17 +1,16 @@
 {
   "certifications": {
     "clf-c02": {
-      "total": 1713,
+      "total": 1438,
       "byDomain": {
         "D1": 279,
         "D2": 364,
         "D3": 517,
-        "D4": 278,
-        "null": 275
+        "D4": 278
       },
       "byType": {
-        "multiple": 327,
-        "single": 1386
+        "multiple": 280,
+        "single": 1158
       }
     },
     "aif-c01": {
