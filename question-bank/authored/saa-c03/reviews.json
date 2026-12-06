@@ -1,0 +1,3007 @@
+{
+ "reviewer": "kiro-agent-technical-review-pass",
+ "reviewedAt": "2026-12-05",
+ "method": "rule-based checks plus read-through by an AI review pass, not a human review",
+ "decisions": {
+  "d1-001": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-002": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-003": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-004": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-005": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-006": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-007": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-008": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-009": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-010": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-011": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-012": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-013": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-014": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-015": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-016": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-017": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-018": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-019": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-020": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-021": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-022": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-023": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-024": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-025": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-026": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-027": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-028": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-029": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-030": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-031": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-032": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-033": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-034": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-035": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-036": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-037": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-038": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-039": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-040": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-041": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-042": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-043": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-044": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-045": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-046": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-047": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-048": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-049": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-050": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-051": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-052": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-053": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-054": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-055": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-056": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-057": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-058": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-059": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-060": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-061": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-062": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-063": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-064": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-065": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-066": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-067": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-068": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-069": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-070": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-071": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-072": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-073": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-074": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-075": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-076": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-077": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-078": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-079": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-080": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-081": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-082": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-083": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-084": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-085": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-086": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-087": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-088": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-089": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-090": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-091": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-092": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-093": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-094": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-095": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-096": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-097": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-098": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-099": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-100": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-101": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-102": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-103": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-104": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-105": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-106": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-107": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-108": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-109": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-110": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-111": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-112": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-113": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-114": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-115": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-116": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-117": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-118": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-119": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-120": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-121": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-122": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-123": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-124": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-125": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-126": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-127": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-128": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-129": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-130": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-131": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-132": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-133": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-134": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-135": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-136": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-137": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-138": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-139": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-140": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-141": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-142": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-143": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-144": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-145": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-146": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-147": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-148": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-149": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d1-150": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-001": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-002": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-003": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-004": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-005": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-006": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-007": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-008": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-009": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-010": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-011": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-012": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-013": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-014": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-015": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-016": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-017": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-018": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-019": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-020": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-021": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-022": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-023": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-024": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-025": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-026": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-027": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-028": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-029": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-030": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-031": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-032": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-033": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-034": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-035": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-036": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-037": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-038": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-039": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-040": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-041": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-042": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-043": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-044": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-045": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-046": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-047": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-048": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-049": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-050": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-051": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-052": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-053": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-054": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-055": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-056": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-057": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-058": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-059": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-060": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-061": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-062": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-063": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-064": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-065": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-066": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-067": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-068": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-069": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-070": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-071": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-072": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-073": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-074": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-075": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-076": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-077": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-078": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-079": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-080": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-081": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-082": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-083": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-084": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-085": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-086": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-087": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-088": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-089": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-090": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-091": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-092": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-093": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-094": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-095": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-096": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-097": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-098": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-099": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-100": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-101": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-102": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-103": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-104": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-105": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-106": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-107": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-108": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-109": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-110": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-111": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-112": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-113": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-114": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-115": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-116": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-117": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-118": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-119": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-120": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-121": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-122": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-123": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-124": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-125": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-126": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-127": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-128": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-129": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d2-130": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-001": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-002": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-003": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-004": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-005": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-006": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-007": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-008": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-009": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-010": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-011": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-012": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-013": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-014": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-015": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-016": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-017": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-018": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-019": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-020": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-021": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-022": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-023": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-024": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-025": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-026": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-027": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-028": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-029": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-030": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-031": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-032": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-033": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-034": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-035": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-036": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-037": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-038": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-039": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-040": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-041": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-042": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-043": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-044": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-045": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-046": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-047": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-048": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-049": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-050": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-051": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-052": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-053": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-054": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-055": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-056": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-057": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-058": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-059": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-060": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-061": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-062": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-063": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-064": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-065": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-066": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-067": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-068": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-069": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-070": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-071": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-072": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-073": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-074": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-075": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-076": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-077": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-078": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-079": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-080": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-081": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-082": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-083": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-084": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-085": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-086": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-087": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-088": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-089": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-090": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-091": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-092": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-093": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-094": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-095": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-096": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-097": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-098": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-099": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-100": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-101": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-102": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-103": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-104": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-105": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-106": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-107": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-108": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-109": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-110": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-111": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-112": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-113": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-114": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-115": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-116": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-117": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-118": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-119": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d3-120": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-001": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-002": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-003": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-004": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-005": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-006": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-007": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-008": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-009": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-010": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-011": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-012": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-013": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-014": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-015": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-016": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-017": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-018": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-019": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-020": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-021": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-022": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-023": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-024": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-025": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-026": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-027": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-028": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-029": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-030": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-031": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-032": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-033": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-034": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-035": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-036": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-037": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-038": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-039": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-040": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-041": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-042": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-043": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-044": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-045": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-046": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-047": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-048": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-049": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-050": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-051": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-052": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-053": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-054": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-055": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-056": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-057": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-058": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-059": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-060": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-061": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-062": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-063": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-064": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-065": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-066": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-067": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-068": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-069": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-070": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-071": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-072": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-073": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-074": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-075": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-076": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-077": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-078": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-079": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-080": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-081": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-082": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-083": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-084": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-085": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-086": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-087": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-088": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-089": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-090": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-091": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-092": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-093": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-094": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-095": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-096": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-097": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-098": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-099": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  },
+  "d4-100": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "structure, answer count, per-distractor explanations, references and duplicates checked"
+  }
+ }
+}

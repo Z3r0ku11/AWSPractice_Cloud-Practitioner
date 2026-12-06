@@ -46,11 +46,12 @@ Quarantine reasons (input records): `{"cloudcertprep": {"unsupported-question-ty
 ## saa-c03
 | Source | Read | Valid | Invalid | Invalid answer | Contradiction | Exact dup merged | Authorized | Quarantined | Pending |
 |---|---|---|---|---|---|---|---|---|---|
+| ai-original | 500 | 500 | 0 | 0 | 0 | 0 | 500 | 0 | 0 |
 | cloudcertprep | 20 | 20 | 0 | 0 | 0 | 0 | 20 | 0 | 0 |
 
 | Metric | Value |
 |---|---|
-| Authorized records (bank.json) | 20 |
+| Authorized records (bank.json) | 520 |
 | Quarantined records | 0 |
 | Exact duplicate groups merged | 0 |
 | Semantic candidate pairs (reported only) | 0 |
@@ -58,4 +59,4 @@ Quarantine reasons (input records): `{"cloudcertprep": {"unsupported-question-ty
 | Records quarantined for semantic contradiction candidate | 0 |
 | Rule-quarantined records that duplicate an authorized record | 0 |
 | Authorized without domainId | 0 |
-| Authorized with taskId | 0 |
+| Authorized with taskId | 500 |

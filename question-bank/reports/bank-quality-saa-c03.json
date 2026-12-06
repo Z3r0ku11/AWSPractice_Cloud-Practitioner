@@ -1,0 +1,60 @@
+{
+  "certificationId": "saa-c03",
+  "domainCoverage": {
+    "total": 520,
+    "byDomain": {
+      "D1": 155,
+      "D2": 135,
+      "D3": 125,
+      "D4": 105
+    },
+    "unassignedDomain": 0,
+    "missingDomains": null
+  },
+  "competencyCoverage": {
+    "total": 520,
+    "byTask": {
+      "1.1": 35,
+      "1.2": 60,
+      "1.3": 55,
+      "2.1": 63,
+      "2.2": 67,
+      "3.1": 24,
+      "3.2": 24,
+      "3.3": 24,
+      "3.4": 24,
+      "3.5": 24,
+      "4.1": 25,
+      "4.2": 25,
+      "4.3": 25,
+      "4.4": 25
+    },
+    "unassignedTask": 20,
+    "missingTasks": null
+  },
+  "contradictions": {
+    "exactContradictionKeys": 0,
+    "semanticContradictionPairs": 0
+  },
+  "semanticDuplicates": {
+    "records": 520,
+    "exactDuplicateExtras": 0,
+    "semanticCandidatePairs": 0
+  },
+  "sourceQuality": {
+    "ai-original": {
+      "aiGenerated": 500,
+      "publication:authorized": 500,
+      "structural:valid": 500,
+      "technical:verified": 500,
+      "total": 500
+    },
+    "cloudcertprep": {
+      "publication:authorized": 20,
+      "structural:valid": 20,
+      "technical:unverified": 20,
+      "total": 20,
+      "withoutTask": 20
+    }
+  }
+}

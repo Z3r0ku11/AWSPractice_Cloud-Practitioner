@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from deduplication import dedup  # noqa: E402
 from importers import pmp_stub  # noqa: E402
+from importers.ai_original import import_ai_original  # noqa: E402
 from importers.awspractice_yaml import import_awspractice  # noqa: E402
 from importers.cloudcertprep import import_cloudcertprep  # noqa: E402
 from importers.common import CONTENT_VERSION, QUARANTINE_ROOT, REPO_ROOT  # noqa: E402
@@ -42,7 +43,7 @@ LOADERS = {
         ("awsPractice", import_awspractice),
     ),
     "aif-c01": (("cloudcertprep", lambda: import_cloudcertprep("aif-c01")),),
-    "saa-c03": (("cloudcertprep", lambda: import_cloudcertprep("saa-c03")),),
+    "saa-c03": (("cloudcertprep", lambda: import_cloudcertprep("saa-c03")), ("ai-original", lambda: import_ai_original("saa-c03"))),
 }
 
 

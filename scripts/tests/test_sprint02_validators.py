@@ -135,7 +135,7 @@ def test_check_bank_flags_unreviewed_ai_record_and_contradictions(tmp_path):
 
 
 def test_existing_banks_keep_their_ids_and_have_no_contradictions():
-    for cert, expected in (("clf-c02", 1438), ("aif-c01", 409), ("saa-c03", 20)):
+    for cert, expected in (("clf-c02", 1438), ("aif-c01", 409), ("saa-c03", 520)):
         bank = json.loads((REPO_ROOT / "question-bank" / "aws" / cert / "bank.json").read_text(encoding="utf-8"))
         ids = [q["questionId"] for q in bank["questions"]]
         assert len(ids) == len(set(ids)) == expected

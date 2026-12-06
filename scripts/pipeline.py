@@ -33,7 +33,9 @@ def _validate(item: _Item) -> None:
     errors = schema_errors(rec)
     problems = answer_problems(rec)
     rec["validationStatus"]["structural"] = "invalid" if errors else "valid"
-    rec["validationStatus"]["technical"] = "invalid" if problems else "unverified"
+    # An approved technical review (AI-authored records) sets "verified" upstream; answer problems always win.
+    keep_verified = rec["validationStatus"]["technical"] == "verified"
+    rec["validationStatus"]["technical"] = "invalid" if problems else ("verified" if keep_verified else "unverified")
     if any(ref.get("sourceQuestionType") for ref in rec["sourceReferences"]):
         item.reasons.append("unsupported-question-type")
     if errors:

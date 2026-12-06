@@ -10,3 +10,4 @@ Counts only. No question text.
 | clf-c02 | awsPractice | 19 | 1235 |
 | aif-c01 | cloudcertprep | 5 | 419 |
 | saa-c03 | cloudcertprep | 4 | 20 |
+| saa-c03 | ai-original | 20 | 500 |

@@ -36,6 +36,12 @@ SOURCE_META = {
         "holder": "Sem Aslier",
         "notes": "https://github.com/SemAslier/aws-ccp-trainer. Extracted by static JSON parsing, no JS executed.",
     },
+    "ai-original": {
+        "commit": "authored-in-repo",
+        "spdx": "LicenseRef-CPH-original",
+        "holder": "Certification Practice Hub project",
+        "notes": "Original educational question written by an AI authoring pass from public AWS documentation. Licence for authored content is pending owner decision.",
+    },
     "awsPractice": {
         "commit": "e26870f",
         "spdx": "MIT",

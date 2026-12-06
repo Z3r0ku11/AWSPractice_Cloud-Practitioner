@@ -124,6 +124,18 @@
     },
     "saa-c03": {
       "sources": {
+        "ai-original": {
+          "read": 500,
+          "structural_valid": 500,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 0,
+          "exact_duplicates_merged": 0,
+          "authorized": 500,
+          "quarantined": 0,
+          "pending": 0,
+          "quarantined_by_reason": {}
+        },
         "cloudcertprep": {
           "read": 20,
           "structural_valid": 20,
@@ -138,8 +150,8 @@
         }
       },
       "cert": {
-        "records_read": 20,
-        "authorized_records": 20,
+        "records_read": 520,
+        "authorized_records": 520,
         "quarantined_records": 0,
         "pending_records": 0,
         "exact_duplicate_groups": 0,
@@ -148,10 +160,10 @@
         "semantic_contradiction_items": 0,
         "quarantined_exact_duplicate_of_authorized": 0,
         "classification_authorized": {
-          "records": 20,
-          "withDomainId": 20,
-          "withTaskId": 0,
-          "withServices": 0,
+          "records": 520,
+          "withDomainId": 520,
+          "withTaskId": 500,
+          "withServices": 500,
           "unclassified": 0,
           "suggestedTopicsForUnclassified": {}
         }

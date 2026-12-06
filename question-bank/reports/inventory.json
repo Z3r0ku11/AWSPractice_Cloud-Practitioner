@@ -28,6 +28,10 @@
       "cloudcertprep": {
         "files": 4,
         "records_read": 20
+      },
+      "ai-original": {
+        "files": 20,
+        "records_read": 500
       }
     }
   }

@@ -63,7 +63,7 @@ describe('loadBank / loadCatalogCounts', () => {
     }
     const bank = await loadBank('saa-c03', fetchFn)
     expect(urls[0]).toMatch(/data\/saa-c03\.json$/)
-    expect(bank.questions).toHaveLength(20)
+    expect(bank.questions).toHaveLength(520)
     expect(bank.skipped).toBe(0)
   })
 
@@ -87,7 +87,7 @@ describe('generated banks in public/data', () => {
   it('reports the real counts', () => {
     expect(counts['clf-c02'].total).toBe(1438)
     expect(counts['aif-c01'].total).toBe(409)
-    expect(counts['saa-c03'].total).toBe(20)
+    expect(counts['saa-c03'].total).toBe(520)
     expect(counts['pmp-2026'].total).toBe(0)
   })
 })
