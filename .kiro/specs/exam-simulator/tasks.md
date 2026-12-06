@@ -13,3 +13,6 @@ Status: Deferred
   - Depends on: T2
   - Acceptance: requirement 3 is verifiable by an automated test
   - Tests: unit or e2e test covering requirement 3
+
+## Sprint 02 scope
+Sprint 02 scope: timed simulator per certification using each exam configuration in docs/exam-parameters.md. Status: pending, not started.

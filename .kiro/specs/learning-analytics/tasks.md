@@ -13,3 +13,6 @@ Status: Deferred
   - Depends on: T2
   - Acceptance: requirement 3 is verifiable by an automated test
   - Tests: unit or e2e test covering requirement 3
+
+## Sprint 02 scope
+Sprint 02 scope: analytics extended to competency mastery and history per certification; formulas already validated in Sprint 01 (analytics.test.ts). Status: pending.

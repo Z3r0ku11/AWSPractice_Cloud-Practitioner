@@ -26,6 +26,12 @@
       "licenseBasis": "MIT (c) 2025 yiannis88",
       "note": "Upstream README declares questions adapted or inspired by public resources and records carry no per-record credit."
     },
+    "ai-original": {
+      "decision": "authorized",
+      "requiresTechnicalReview": true,
+      "licenseBasis": "Original educational content generated with AI for this project, grounded in public official documentation",
+      "note": "Authorized only with origin.type ai-generated, groundingReferences, validationStatus.technical verified and a technicalReview approved by a reviewer distinct from the generator. Otherwise pending."
+    },
     "pmp-candidates": {
       "decision": "quarantined",
       "reason": "not-imported-sprint-01",

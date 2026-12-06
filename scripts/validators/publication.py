@@ -15,6 +15,25 @@ def record_source(record: dict) -> str:
     return record["sourceReferences"][0]["source"]
 
 
+def ai_review_gap(record: dict) -> str | None:
+    """Reason an AI-origin record is not publishable yet, or None. Structural and technical review stay separate."""
+    origin = record.get("origin") or {}
+    if origin.get("type") != "ai-generated":
+        return "ai-origin-not-declared"
+    if not origin.get("groundingReferences"):
+        return "grounding-references-missing"
+    if record["validationStatus"]["technical"] != "verified":
+        return "technical-review-required"
+    review = record.get("technicalReview") or {}
+    if review.get("status") != "approved" or not review.get("reviewer"):
+        return "technical-review-required"
+    if review.get("reviewer") == origin.get("generator"):
+        return "reviewer-same-as-generator"
+    if not (review.get("answersChecked") and review.get("distractorsChecked")):
+        return "answers-distractors-review-missing"
+    return None
+
+
 def decide(record: dict, rules: dict) -> tuple[str, str | None]:
     """Return (publicationStatus, reason). reason is None when authorized or pending."""
     status = record["validationStatus"]
@@ -27,6 +46,10 @@ def decide(record: dict, rules: dict) -> tuple[str, str | None]:
     rule = rules["sources"].get(record_source(record))
     if rule is None:
         return "pending", None
+    if rule.get("requiresTechnicalReview") or (record.get("origin") or {}).get("type") == "ai-generated":
+        reason = ai_review_gap(record)
+        if reason:
+            return "pending", reason
     field = rule.get("unlessRecordHasField")
     if field and any(ref.get(field) for ref in record["sourceReferences"]):
         return "authorized", None

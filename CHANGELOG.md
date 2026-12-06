@@ -35,7 +35,7 @@ Los porcentajes son "porcentaje de aciertos, no es una puntuación oficial". La 
 - Spec `stage-deployment`: 11 de 11 tareas completadas.
 
 ### IAM / OIDC
-- Despliegue mediante GitHub OIDC, sin claves AWS permanentes. Sin despliegue automático a PROD.
+- El despliegue de v0.2.0-stage se realizó mediante AWS CLI directo (no mediante GitHub Actions). GitHub OIDC quedó preparado para CI/CD (rol y workflow de despacho manual), sin claves AWS permanentes y sin despliegue automático a PROD.
 
 ### Despliegue CloudFront
 - Publicación en STAGE verificada: `/version.json` devuelve el commit `e7bbf0fa…`.

@@ -65,3 +65,6 @@
   - Depends on: 10
   - Acceptance: report includes every item listed in requirement 16.
   - Tests: manual review of evidence links.
+
+## Sprint 02 scope
+Sprint 02 scope: publish the new STAGE version after local gates pass and the user authorizes publication. v0.2.0-stage tag preserved. Previous deployment used direct AWS CLI; GitHub OIDC is prepared for CI/CD.

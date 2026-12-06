@@ -17,3 +17,6 @@ Status: Partly implemented in Sprint 01 (basic dashboard)
   - Depends on: T3
   - Acceptance: requirement 4 is verifiable by an automated test
   - Tests: unit or e2e test covering requirement 4
+
+## Sprint 02 scope
+Sprint 02: dashboard per-certification KPIs with null shown as 'Sin datos' and per-domain/competency coverage; basic dashboard (Sprint 01) already verified.
