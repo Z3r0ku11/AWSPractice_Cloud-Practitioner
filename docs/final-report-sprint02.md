@@ -48,3 +48,11 @@ Resuelta: estado técnico `ai-reviewed` separado de `verified`; sonda de red PMP
 
 ## Addendum — Brecha del banco PMP
 PMP 2026 tiene ahora 500 preguntas autorizadas (antes 292). El riesgo 1 (292 de 500) queda cerrado. Los demás riesgos siguen vigentes. Detalle en \docs/final-report-pmp-bank-gap.md\.
+
+
+## Despliegue STAGE v0.3.1-stage
+- SHA publicado (version.json): 14a7c109480a5204cd2811c4dab767237944cc10. Invalidación ICURFVQPW648JGF8QWVPEV0DE8: Completed. Rollback: no.
+- Versiones previas para rollback: index.html xc4AlZeeP2bizJIGXDGnvNtzAMgGFKwY, version.json lD.J6gDLkzjTf1TyGW7cARBvAn1yvcAd (commit previo 523be66).
+- Humo: portada HTTP 200; hashes SHA-256 de 10 archivos STAGE = app/dist (0 diferencias); bancos CLF 1438, AIF 409, SAA 520, PMP 500; quarantine/, private-docs/ y data/quarantine.json devuelven 403; Playwright stage.spec 2/2 y sprint02.spec 13/13 contra STAGE.
+- Verificación previa: build desde el commit, secret_scan 0 hallazgos, check_dist 0 problemas.
+

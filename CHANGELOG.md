@@ -1,4 +1,6 @@
 # Changelog
+## v0.3.1-stage — PMP 2026 con 500 preguntas publicado en STAGE
+Publicado en STAGE: commit `14a7c109480a5204cd2811c4dab767237944cc10` (tag `v0.3.1-stage`). Invalidación CloudFront `ICURFVQPW648JGF8QWVPEV0DE8` (Completed). Bancos en STAGE: CLF-C02 1438, AIF-C01 409, SAA-C03 520, PMP 2026 500. Sin rollback. `v0.3.0-stage` y `v0.2.0-stage` no se tocan.
 ## Unreleased — Cierre de la brecha del banco PMP 2026 (sin etiqueta nueva)
 - PMP 2026 pasa de 292 a 500 preguntas autorizadas (People 165, Process 205, Business Environment 130; predictivo 200, adaptativo 163, híbrido 137). Todas elaboradas con IA, estado `ai-reviewed`, sin verificación humana.
 - Controles de distribución (posición de la respuesta y longitud de opciones) en `validate_bank.py`: obligatorios para PMP, solo informe para AWS.
