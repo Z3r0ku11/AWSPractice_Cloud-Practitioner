@@ -1,4 +1,10 @@
 # Changelog
+## Unreleased — Cierre de la brecha del banco PMP 2026 (sin etiqueta nueva)
+- PMP 2026 pasa de 292 a 500 preguntas autorizadas (People 165, Process 205, Business Environment 130; predictivo 200, adaptativo 163, híbrido 137). Todas elaboradas con IA, estado `ai-reviewed`, sin verificación humana.
+- Controles de distribución (posición de la respuesta y longitud de opciones) en `validate_bank.py`: obligatorios para PMP, solo informe para AWS.
+- Distractores reescritos en las 292 preguntas originales sin cambiar ids ni posiciones; opción correcta más larga: 28,2 % en el banco PMP (antes 97,6 % en las originales).
+- Fuentes candidatas revisadas de nuevo: sin cambios, 0 importadas.
+
 
 ## v0.2.0-stage — Certification Practice Hub
 

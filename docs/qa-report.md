@@ -44,3 +44,6 @@ Este informe contiene conteos y resultados. No incluye texto de preguntas.
 - El límite de tiempo del simulacro se calcula de forma proporcional con el tiempo y el número de preguntas de la configuración de la certificación. Esos valores vienen de la guía oficial según el registro de certificaciones y están marcados "verificar antes de publicar". El simulador oficial queda diferido.
 - La prueba E2E de práctica depende de que 40 preguntas aleatorias incluyan ambos tipos. Con la proporción real del banco CLF-C02 (280 múltiples de 1438) la probabilidad de no ver ninguna múltiple es de unas 1,7 en 10.000 (0,805^40).
 - No se ejecutó ningún comando de AWS ni despliegue. El workflow de STAGE es solo un borrador `.draft`.
+
+## Addendum — Brecha del banco PMP
+Resultados con 500 preguntas PMP: pytest 68 aprobadas; validate_bank 0 problemas; typecheck y lint sin errores; vitest 189; e2e 26 aprobadas y 2 omitidas (solo STAGE); axe sin violaciones en Inicio y Quiz; check_dist 0 problemas (2867 preguntas publicadas); secret_scan 0 hallazgos; npm audit 0 vulnerabilidades.

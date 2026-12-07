@@ -20,3 +20,6 @@ Status: Deferred
 
 ## Sprint 02 scope
 Sprint 02 scope: verify ECO 2026 task and enabler counts against the authorized ECO (the preliminary 138 is not reused), build the ECO > Domain > Task > Enabler > Competency > PMBOK 8 reference > Concept > Question > Explanation matrix. PMBOK edition, section, verified page, relation type and review status per reference. Do not invent page numbers. Cross-checks that need the private PDFs stay pending-human-review. Status: pending.
+
+## Addendum — Brecha del banco PMP
+El banco PMP (500 preguntas) llega a 26/26 tareas y 138/138 facilitadores cubiertos. La trazabilidad completa con páginas PMBOK 8 sigue pendiente de revisión humana.

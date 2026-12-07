@@ -95,3 +95,7 @@ Conteo obtenido de las casillas `- [x]` / `- [ ]` de cada `tasks.md`.
 - **Dependencias:** dentro de cada `tasks.md` las tareas se encadenan (T2 depende de T1, etc.). `stage-deployment` depende de los entregables del Sprint 01 (engine, quiz, dashboard).
 - **Discrepancia:** varias Specs del Sprint 01 indican "Implemented" pero sus casillas siguen sin marcar. Conviene reconciliarlas en el Sprint 02.
 - **Próximo sprint:** Sprint 02, no iniciado. Candidatas según el alcance diferido: simulador de examen, centro de estudio y trazabilidad PMP.
+
+## Addendum — Brecha del banco PMP
+- **DT-08 (nueva, cerrada en repositorio):** el banco PMP llegó a 500 de 500 preguntas; sesgo de longitud de la opción correcta corregido (28,2 %, límite 40 %). Mezcla por enfoque 40/33/27 % (predictivo/adaptativo/híbrido).
+- Siguen abiertas: licencia del contenido original (marcador de posición), revisión humana experta de las 500 preguntas PMP, comparación con el ECO privado. Los bancos AWS solo informan el sesgo de longitud (aif-c01 43,3 %, clf-c02 32,6 %, saa-c03 53,7 %) y no se corrigieron.

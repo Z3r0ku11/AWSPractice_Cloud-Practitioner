@@ -45,3 +45,6 @@ Resuelta: estado técnico `ai-reviewed` separado de `verified`; sonda de red PMP
 3. Comparación con el ECO privado y páginas PMBOK 8 sin revisar.
 4. Licencia del contenido original (`LicenseRef-CPH-original`) pendiente de decisión del propietario.
 5. Sin capturas de pantalla.
+
+## Addendum — Brecha del banco PMP
+PMP 2026 tiene ahora 500 preguntas autorizadas (antes 292). El riesgo 1 (292 de 500) queda cerrado. Los demás riesgos siguen vigentes. Detalle en \docs/final-report-pmp-bank-gap.md\.
