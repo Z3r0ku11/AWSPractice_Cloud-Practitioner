@@ -172,21 +172,21 @@
     "pmp-2026": {
       "sources": {
         "ai-original": {
-          "read": 292,
-          "structural_valid": 292,
+          "read": 351,
+          "structural_valid": 351,
           "structural_invalid": 0,
           "technical_invalid": 0,
           "contradiction": 0,
           "exact_duplicates_merged": 0,
-          "authorized": 292,
+          "authorized": 351,
           "quarantined": 0,
           "pending": 0,
           "quarantined_by_reason": {}
         }
       },
       "cert": {
-        "records_read": 292,
-        "authorized_records": 292,
+        "records_read": 351,
+        "authorized_records": 351,
         "quarantined_records": 0,
         "pending_records": 0,
         "exact_duplicate_groups": 0,
@@ -195,9 +195,9 @@
         "semantic_contradiction_items": 0,
         "quarantined_exact_duplicate_of_authorized": 0,
         "classification_authorized": {
-          "records": 292,
-          "withDomainId": 292,
-          "withTaskId": 292,
+          "records": 351,
+          "withDomainId": 351,
+          "withTaskId": 351,
           "withServices": 0,
           "unclassified": 0,
           "suggestedTopicsForUnclassified": {}

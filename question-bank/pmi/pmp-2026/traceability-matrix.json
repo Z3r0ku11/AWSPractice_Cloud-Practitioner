@@ -21,7 +21,7 @@
   "competencies": 44,
   "concepts": 80,
   "pmbokReferences": 29,
-  "questions": 292
+  "questions": 351
  },
  "pmbokReferences": [
   {
@@ -2010,7 +2010,11 @@
        "questionIds": [
         "pmp-2026-ai-original-people-t02-01",
         "pmp-2026-ai-original-people-t02-09",
-        "pmp-2026-ai-original-people-t02-11"
+        "pmp-2026-ai-original-people-t02-11",
+        "pmp-2026-ai-original-people-t02-13",
+        "pmp-2026-ai-original-people-t02-18",
+        "pmp-2026-ai-original-people-t02-20",
+        "pmp-2026-ai-original-people-t02-22"
        ]
       },
       {
@@ -2025,7 +2029,12 @@
         "pmp-2026-ai-original-people-t02-01",
         "pmp-2026-ai-original-people-t02-05",
         "pmp-2026-ai-original-people-t02-06",
-        "pmp-2026-ai-original-people-t02-10"
+        "pmp-2026-ai-original-people-t02-10",
+        "pmp-2026-ai-original-people-t02-13",
+        "pmp-2026-ai-original-people-t02-14",
+        "pmp-2026-ai-original-people-t02-18",
+        "pmp-2026-ai-original-people-t02-19",
+        "pmp-2026-ai-original-people-t02-22"
        ]
       },
       {
@@ -2043,7 +2052,11 @@
         "pmp-2026-ai-original-people-t02-07",
         "pmp-2026-ai-original-people-t02-09",
         "pmp-2026-ai-original-people-t02-10",
-        "pmp-2026-ai-original-people-t02-11"
+        "pmp-2026-ai-original-people-t02-11",
+        "pmp-2026-ai-original-people-t02-14",
+        "pmp-2026-ai-original-people-t02-19",
+        "pmp-2026-ai-original-people-t02-20",
+        "pmp-2026-ai-original-people-t02-22"
        ]
       },
       {
@@ -2056,7 +2069,9 @@
        ],
        "questionIds": [
         "pmp-2026-ai-original-people-t02-08",
-        "pmp-2026-ai-original-people-t02-12"
+        "pmp-2026-ai-original-people-t02-12",
+        "pmp-2026-ai-original-people-t02-15",
+        "pmp-2026-ai-original-people-t02-21"
        ]
       },
       {
@@ -2069,7 +2084,8 @@
        ],
        "questionIds": [
         "pmp-2026-ai-original-people-t02-03",
-        "pmp-2026-ai-original-people-t02-08"
+        "pmp-2026-ai-original-people-t02-08",
+        "pmp-2026-ai-original-people-t02-16"
        ]
       },
       {
@@ -2082,7 +2098,8 @@
        ],
        "questionIds": [
         "pmp-2026-ai-original-people-t02-04",
-        "pmp-2026-ai-original-people-t02-12"
+        "pmp-2026-ai-original-people-t02-12",
+        "pmp-2026-ai-original-people-t02-17"
        ]
       }
      ],
@@ -2228,7 +2245,9 @@
        ],
        "questionIds": [
         "pmp-2026-ai-original-people-t04-01",
-        "pmp-2026-ai-original-people-t04-06"
+        "pmp-2026-ai-original-people-t04-06",
+        "pmp-2026-ai-original-people-t04-12",
+        "pmp-2026-ai-original-people-t04-18"
        ]
       },
       {
@@ -2242,7 +2261,10 @@
        "questionIds": [
         "pmp-2026-ai-original-people-t04-02",
         "pmp-2026-ai-original-people-t04-06",
-        "pmp-2026-ai-original-people-t04-08"
+        "pmp-2026-ai-original-people-t04-08",
+        "pmp-2026-ai-original-people-t04-13",
+        "pmp-2026-ai-original-people-t04-14",
+        "pmp-2026-ai-original-people-t04-18"
        ]
       },
       {
@@ -2256,7 +2278,9 @@
        "questionIds": [
         "pmp-2026-ai-original-people-t04-03",
         "pmp-2026-ai-original-people-t04-07",
-        "pmp-2026-ai-original-people-t04-09"
+        "pmp-2026-ai-original-people-t04-09",
+        "pmp-2026-ai-original-people-t04-14",
+        "pmp-2026-ai-original-people-t04-20"
        ]
       },
       {
@@ -2271,7 +2295,9 @@
         "pmp-2026-ai-original-people-t04-04",
         "pmp-2026-ai-original-people-t04-08",
         "pmp-2026-ai-original-people-t04-09",
-        "pmp-2026-ai-original-people-t04-11"
+        "pmp-2026-ai-original-people-t04-11",
+        "pmp-2026-ai-original-people-t04-15",
+        "pmp-2026-ai-original-people-t04-19"
        ]
       },
       {
@@ -2288,7 +2314,9 @@
         "pmp-2026-ai-original-people-t04-05",
         "pmp-2026-ai-original-people-t04-07",
         "pmp-2026-ai-original-people-t04-10",
-        "pmp-2026-ai-original-people-t04-11"
+        "pmp-2026-ai-original-people-t04-11",
+        "pmp-2026-ai-original-people-t04-16",
+        "pmp-2026-ai-original-people-t04-19"
        ]
       },
       {
@@ -2301,7 +2329,9 @@
        ],
        "questionIds": [
         "pmp-2026-ai-original-people-t04-05",
-        "pmp-2026-ai-original-people-t04-10"
+        "pmp-2026-ai-original-people-t04-10",
+        "pmp-2026-ai-original-people-t04-17",
+        "pmp-2026-ai-original-people-t04-21"
        ]
       }
      ],
@@ -2321,7 +2351,9 @@
         "k_stakeholder_analysis"
        ],
        "questionIds": [
-        "pmp-2026-ai-original-people-t05-02"
+        "pmp-2026-ai-original-people-t05-02",
+        "pmp-2026-ai-original-people-t05-11",
+        "pmp-2026-ai-original-people-t05-19"
        ]
       },
       {
@@ -2339,7 +2371,10 @@
         "pmp-2026-ai-original-people-t05-06",
         "pmp-2026-ai-original-people-t05-07",
         "pmp-2026-ai-original-people-t05-08",
-        "pmp-2026-ai-original-people-t05-10"
+        "pmp-2026-ai-original-people-t05-10",
+        "pmp-2026-ai-original-people-t05-12",
+        "pmp-2026-ai-original-people-t05-16",
+        "pmp-2026-ai-original-people-t05-17"
        ]
       },
       {
@@ -2357,7 +2392,13 @@
         "pmp-2026-ai-original-people-t05-06",
         "pmp-2026-ai-original-people-t05-07",
         "pmp-2026-ai-original-people-t05-08",
-        "pmp-2026-ai-original-people-t05-10"
+        "pmp-2026-ai-original-people-t05-10",
+        "pmp-2026-ai-original-people-t05-13",
+        "pmp-2026-ai-original-people-t05-14",
+        "pmp-2026-ai-original-people-t05-16",
+        "pmp-2026-ai-original-people-t05-17",
+        "pmp-2026-ai-original-people-t05-19",
+        "pmp-2026-ai-original-people-t05-20"
        ]
       },
       {
@@ -2370,7 +2411,9 @@
        ],
        "questionIds": [
         "pmp-2026-ai-original-people-t05-04",
-        "pmp-2026-ai-original-people-t05-09"
+        "pmp-2026-ai-original-people-t05-09",
+        "pmp-2026-ai-original-people-t05-15",
+        "pmp-2026-ai-original-people-t05-18"
        ]
       }
      ],
@@ -2393,7 +2436,11 @@
         "pmp-2026-ai-original-people-t06-01",
         "pmp-2026-ai-original-people-t06-06",
         "pmp-2026-ai-original-people-t06-07",
-        "pmp-2026-ai-original-people-t06-08"
+        "pmp-2026-ai-original-people-t06-08",
+        "pmp-2026-ai-original-people-t06-11",
+        "pmp-2026-ai-original-people-t06-16",
+        "pmp-2026-ai-original-people-t06-17",
+        "pmp-2026-ai-original-people-t06-20"
        ]
       },
       {
@@ -2411,7 +2458,12 @@
         "pmp-2026-ai-original-people-t06-06",
         "pmp-2026-ai-original-people-t06-07",
         "pmp-2026-ai-original-people-t06-08",
-        "pmp-2026-ai-original-people-t06-10"
+        "pmp-2026-ai-original-people-t06-10",
+        "pmp-2026-ai-original-people-t06-12",
+        "pmp-2026-ai-original-people-t06-14",
+        "pmp-2026-ai-original-people-t06-16",
+        "pmp-2026-ai-original-people-t06-19",
+        "pmp-2026-ai-original-people-t06-20"
        ]
       },
       {
@@ -2426,7 +2478,12 @@
         "pmp-2026-ai-original-people-t06-03",
         "pmp-2026-ai-original-people-t06-05",
         "pmp-2026-ai-original-people-t06-09",
-        "pmp-2026-ai-original-people-t06-10"
+        "pmp-2026-ai-original-people-t06-10",
+        "pmp-2026-ai-original-people-t06-13",
+        "pmp-2026-ai-original-people-t06-15",
+        "pmp-2026-ai-original-people-t06-18",
+        "pmp-2026-ai-original-people-t06-19",
+        "pmp-2026-ai-original-people-t06-20"
        ]
       }
      ],
@@ -2448,7 +2505,11 @@
        "questionIds": [
         "pmp-2026-ai-original-people-t07-01",
         "pmp-2026-ai-original-people-t07-06",
-        "pmp-2026-ai-original-people-t07-10"
+        "pmp-2026-ai-original-people-t07-10",
+        "pmp-2026-ai-original-people-t07-11",
+        "pmp-2026-ai-original-people-t07-14",
+        "pmp-2026-ai-original-people-t07-18",
+        "pmp-2026-ai-original-people-t07-20"
        ]
       },
       {
@@ -2465,7 +2526,13 @@
         "pmp-2026-ai-original-people-t07-05",
         "pmp-2026-ai-original-people-t07-07",
         "pmp-2026-ai-original-people-t07-08",
-        "pmp-2026-ai-original-people-t07-09"
+        "pmp-2026-ai-original-people-t07-09",
+        "pmp-2026-ai-original-people-t07-12",
+        "pmp-2026-ai-original-people-t07-14",
+        "pmp-2026-ai-original-people-t07-15",
+        "pmp-2026-ai-original-people-t07-17",
+        "pmp-2026-ai-original-people-t07-18",
+        "pmp-2026-ai-original-people-t07-20"
        ]
       },
       {
@@ -2484,7 +2551,12 @@
         "pmp-2026-ai-original-people-t07-07",
         "pmp-2026-ai-original-people-t07-08",
         "pmp-2026-ai-original-people-t07-09",
-        "pmp-2026-ai-original-people-t07-10"
+        "pmp-2026-ai-original-people-t07-10",
+        "pmp-2026-ai-original-people-t07-13",
+        "pmp-2026-ai-original-people-t07-16",
+        "pmp-2026-ai-original-people-t07-17",
+        "pmp-2026-ai-original-people-t07-19",
+        "pmp-2026-ai-original-people-t07-20"
        ]
       }
      ],
@@ -2505,7 +2577,8 @@
        ],
        "questionIds": [
         "pmp-2026-ai-original-people-t08-01",
-        "pmp-2026-ai-original-people-t08-06"
+        "pmp-2026-ai-original-people-t08-06",
+        "pmp-2026-ai-original-people-t08-11"
        ]
       },
       {
@@ -2520,7 +2593,9 @@
         "pmp-2026-ai-original-people-t08-02",
         "pmp-2026-ai-original-people-t08-07",
         "pmp-2026-ai-original-people-t08-09",
-        "pmp-2026-ai-original-people-t08-10"
+        "pmp-2026-ai-original-people-t08-10",
+        "pmp-2026-ai-original-people-t08-12",
+        "pmp-2026-ai-original-people-t08-17"
        ]
       },
       {
@@ -2535,7 +2610,9 @@
         "pmp-2026-ai-original-people-t08-03",
         "pmp-2026-ai-original-people-t08-06",
         "pmp-2026-ai-original-people-t08-07",
-        "pmp-2026-ai-original-people-t08-09"
+        "pmp-2026-ai-original-people-t08-09",
+        "pmp-2026-ai-original-people-t08-13",
+        "pmp-2026-ai-original-people-t08-17"
        ]
       },
       {
@@ -2548,7 +2625,9 @@
        ],
        "questionIds": [
         "pmp-2026-ai-original-people-t08-04",
-        "pmp-2026-ai-original-people-t08-08"
+        "pmp-2026-ai-original-people-t08-08",
+        "pmp-2026-ai-original-people-t08-14",
+        "pmp-2026-ai-original-people-t08-19"
        ]
       },
       {
@@ -2563,7 +2642,9 @@
         "pmp-2026-ai-original-people-t08-02",
         "pmp-2026-ai-original-people-t08-05",
         "pmp-2026-ai-original-people-t08-08",
-        "pmp-2026-ai-original-people-t08-10"
+        "pmp-2026-ai-original-people-t08-10",
+        "pmp-2026-ai-original-people-t08-15",
+        "pmp-2026-ai-original-people-t08-18"
        ]
       },
       {
@@ -2575,7 +2656,9 @@
         "k_governance"
        ],
        "questionIds": [
-        "pmp-2026-ai-original-people-t08-08"
+        "pmp-2026-ai-original-people-t08-08",
+        "pmp-2026-ai-original-people-t08-16",
+        "pmp-2026-ai-original-people-t08-19"
        ]
       }
      ],

@@ -1,20 +1,20 @@
 {
   "certificationId": "pmp-2026",
-  "authorizedQuestions": 292,
+  "authorizedQuestions": 351,
   "target": 500,
-  "gapToTarget": 208,
+  "gapToTarget": 149,
   "tasks": {
     "total": 26,
     "withQuestions": 26,
     "questionsPerTask": {
       "people-t01": 27,
-      "people-t02": 20,
+      "people-t02": 37,
       "people-t03": 40,
-      "people-t04": 20,
-      "people-t05": 17,
-      "people-t06": 15,
-      "people-t07": 17,
-      "people-t08": 17,
+      "people-t04": 33,
+      "people-t05": 30,
+      "people-t06": 29,
+      "people-t07": 32,
+      "people-t08": 28,
       "process-t01": 40,
       "process-t02": 14,
       "process-t03": 14,
@@ -55,27 +55,27 @@
   },
   "byDomain": {
     "business-environment": 74,
-    "people": 106,
+    "people": 165,
     "process": 112
   },
   "byApproach": {
-    "adaptive": 79,
-    "hybrid": 66,
-    "predictive": 147
+    "adaptive": 104,
+    "hybrid": 85,
+    "predictive": 162
   },
   "approachPercent": {
-    "adaptive": 27.1,
-    "hybrid": 22.6,
-    "predictive": 50.3
+    "adaptive": 29.6,
+    "hybrid": 24.2,
+    "predictive": 46.2
   },
   "byDifficulty": {
-    "easy": 114,
-    "hard": 28,
-    "medium": 150
+    "easy": 126,
+    "hard": 40,
+    "medium": 185
   },
   "byQuestionType": {
-    "multiple": 29,
-    "single": 263
+    "multiple": 35,
+    "single": 316
   },
   "relationReview": {
     "pending-human-review": 156
