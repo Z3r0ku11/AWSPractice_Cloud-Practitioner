@@ -49,3 +49,6 @@ Los porcentajes son "porcentaje de aciertos, no es una puntuación oficial". La 
 
 ### Notas
 - Los commits posteriores a `e7bbf0fa` solo añaden evidencias de la Spec `stage-deployment` y una prueba e2e de STAGE (`app/e2e/stage.spec.ts`, `app/playwright.stage.config.ts`). No cambian el código de la aplicación, los scripts ni los bancos de preguntas.
+
+## v0.3.0-stage
+- Sprint 02 publicado en STAGE con AWS CLI directo (SHA 523be66, invalidación IF32F1AM8BDU8UWZTYHDH17U6M). Banco: CLF 1438, AIF 409, SAA 520, PMP 292. Informe: docs/final-report-sprint02.md.
