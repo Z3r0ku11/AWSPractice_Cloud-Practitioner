@@ -41,9 +41,21 @@
       }
     },
     "pmp-2026": {
-      "total": 0,
-      "byDomain": {},
-      "byType": {}
+      "total": 292,
+      "byDomain": {
+        "business-environment": 74,
+        "people": 106,
+        "process": 112
+      },
+      "byType": {
+        "multiple": 29,
+        "single": 263
+      },
+      "byApproach": {
+        "adaptive": 79,
+        "hybrid": 66,
+        "predictive": 147
+      }
     }
   }
 }

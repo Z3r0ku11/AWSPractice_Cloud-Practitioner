@@ -1,9 +1,22 @@
 {
   "certificationId": "pmp-2026",
-  "ecoVersion": null,
-  "source": "Weights and task counts from the product brief; not verified against the ECO (document not available locally).",
-  "enablersVerified": false,
+  "ecoVersion": "July 2026",
+  "ecoSource": {
+    "document": "PMP Examination Content Outline, July 2026 (public PMI document)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+    "verifiedOn": "2026-12-05",
+    "method": "Domain weights, task counts and enabler counts counted directly from the public document. The private reference PDFs were not found locally and were not used.",
+    "note": "The public document labels itself July 2026. The revision date 11 August 2026 from the product brief is not printed in the extracted text and is unverified.",
+    "privateCopies": "A private copy of the ECO and of the PMBOK 8 PDF exist outside the repository (user Desktop, folder CURSO PMO/SITE). They were not opened, copied or processed: their license terms for AI processing are not confirmed. The private ECO file is not byte-identical to the public July 2026 file, so it may be another revision. Confirm the counts against it manually."
+  },
+  "textPolicy": "Task titles and enabler summaries are own-wording Spanish paraphrases in the same order as the ECO. They are not ECO text.",
+  "enablersVerified": true,
   "totalTasks": 26,
+  "totalEnablers": 138,
+  "approachMix": {
+    "predictivePercent": 40,
+    "adaptiveAndHybridPercent": 60
+  },
   "domains": [
     {
       "domainId": "people",
@@ -13,51 +26,262 @@
       "tasks": [
         {
           "taskId": "people-t01",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 1,
+          "titleEs": "Desarrollar una visión común",
+          "enablerCount": 4,
+          "enablers": [
+            {
+              "enablerId": "people-t01-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Asegurar una visión compartida con los interesados clave"
+            },
+            {
+              "enablerId": "people-t01-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Promover la visión compartida"
+            },
+            {
+              "enablerId": "people-t01-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Mantener la visión vigente"
+            },
+            {
+              "enablerId": "people-t01-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Desglosar situaciones para hallar la causa raíz de un malentendido sobre la visión"
+            }
+          ]
         },
         {
           "taskId": "people-t02",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 2,
+          "titleEs": "Gestionar conflictos",
+          "enablerCount": 6,
+          "enablers": [
+            {
+              "enablerId": "people-t02-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Identificar las fuentes del conflicto"
+            },
+            {
+              "enablerId": "people-t02-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Analizar el contexto del conflicto"
+            },
+            {
+              "enablerId": "people-t02-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Aplicar una estrategia de resolución acordada"
+            },
+            {
+              "enablerId": "people-t02-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Comunicar los principios de gestión de conflictos al equipo y a externos"
+            },
+            {
+              "enablerId": "people-t02-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Crear un entorno que favorezca el cumplimiento de reglas básicas"
+            },
+            {
+              "enablerId": "people-t02-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Gestionar y corregir las violaciones de las reglas básicas"
+            }
+          ]
         },
         {
           "taskId": "people-t03",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 3,
+          "titleEs": "Liderar al equipo del proyecto",
+          "enablerCount": 7,
+          "enablers": [
+            {
+              "enablerId": "people-t03-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Establecer expectativas a nivel de equipo"
+            },
+            {
+              "enablerId": "people-t03-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Empoderar al equipo"
+            },
+            {
+              "enablerId": "people-t03-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Resolver problemas"
+            },
+            {
+              "enablerId": "people-t03-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Representar la voz del equipo"
+            },
+            {
+              "enablerId": "people-t03-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Apoyar la variedad de experiencias, habilidades y perspectivas"
+            },
+            {
+              "enablerId": "people-t03-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Determinar un estilo de liderazgo apropiado"
+            },
+            {
+              "enablerId": "people-t03-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Establecer roles y responsabilidades claros dentro del equipo"
+            }
+          ]
         },
         {
           "taskId": "people-t04",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 4,
+          "titleEs": "Involucrar a los interesados",
+          "enablerCount": 6,
+          "enablers": [
+            {
+              "enablerId": "people-t04-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Identificar a los interesados"
+            },
+            {
+              "enablerId": "people-t04-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Analizar a los interesados"
+            },
+            {
+              "enablerId": "people-t04-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Analizar y adaptar la comunicación a las necesidades de los interesados"
+            },
+            {
+              "enablerId": "people-t04-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Ejecutar el plan de involucramiento de interesados"
+            },
+            {
+              "enablerId": "people-t04-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Optimizar la alineación entre necesidades, expectativas y objetivos del proyecto"
+            },
+            {
+              "enablerId": "people-t04-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Generar confianza e influir en los interesados para lograr los objetivos"
+            }
+          ]
         },
         {
           "taskId": "people-t05",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 5,
+          "titleEs": "Alinear las expectativas de los interesados",
+          "enablerCount": 4,
+          "enablers": [
+            {
+              "enablerId": "people-t05-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Categorizar a los interesados"
+            },
+            {
+              "enablerId": "people-t05-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Identificar las expectativas de los interesados"
+            },
+            {
+              "enablerId": "people-t05-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Facilitar conversaciones para alinear expectativas"
+            },
+            {
+              "enablerId": "people-t05-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Organizar y aprovechar oportunidades de mentoría"
+            }
+          ]
         },
         {
           "taskId": "people-t06",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 6,
+          "titleEs": "Gestionar las expectativas de los interesados",
+          "enablerCount": 3,
+          "enablers": [
+            {
+              "enablerId": "people-t06-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Identificar las expectativas de clientes internos y externos"
+            },
+            {
+              "enablerId": "people-t06-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Alinear y mantener los resultados con esas expectativas"
+            },
+            {
+              "enablerId": "people-t06-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Monitorear la satisfacción y las expectativas y responder cuando haga falta"
+            }
+          ]
         },
         {
           "taskId": "people-t07",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 7,
+          "titleEs": "Asegurar la transferencia de conocimiento",
+          "enablerCount": 3,
+          "enablers": [
+            {
+              "enablerId": "people-t07-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Identificar el conocimiento crítico para el proyecto"
+            },
+            {
+              "enablerId": "people-t07-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Recopilar el conocimiento"
+            },
+            {
+              "enablerId": "people-t07-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Fomentar un entorno de transferencia de conocimiento"
+            }
+          ]
         },
         {
           "taskId": "people-t08",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 8,
+          "titleEs": "Planificar y gestionar la comunicación",
+          "enablerCount": 6,
+          "enablers": [
+            {
+              "enablerId": "people-t08-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Definir una estrategia de comunicación"
+            },
+            {
+              "enablerId": "people-t08-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Promover transparencia y colaboración"
+            },
+            {
+              "enablerId": "people-t08-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Establecer un ciclo de retroalimentación"
+            },
+            {
+              "enablerId": "people-t08-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Comprender los requisitos de reporte"
+            },
+            {
+              "enablerId": "people-t08-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Crear reportes alineados con las expectativas de patrocinadores e interesados"
+            },
+            {
+              "enablerId": "people-t08-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Apoyar los procesos de reporte y gobernanza"
+            }
+          ]
         }
       ]
     },
@@ -69,63 +293,403 @@
       "tasks": [
         {
           "taskId": "process-t01",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 1,
+          "titleEs": "Desarrollar el plan integrado de dirección y planificar la entrega",
+          "enablerCount": 9,
+          "enablers": [
+            {
+              "enablerId": "process-t01-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Evaluar necesidades, complejidad y magnitud del proyecto"
+            },
+            {
+              "enablerId": "process-t01-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Recomendar un enfoque de desarrollo (predictivo, adaptativo o híbrido)"
+            },
+            {
+              "enablerId": "process-t01-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Determinar requisitos críticos de información, por ejemplo de sostenibilidad"
+            },
+            {
+              "enablerId": "process-t01-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Recomendar una estrategia de ejecución"
+            },
+            {
+              "enablerId": "process-t01-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Crear el plan integrado de dirección del proyecto"
+            },
+            {
+              "enablerId": "process-t01-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Estimar esfuerzo y recursos necesarios"
+            },
+            {
+              "enablerId": "process-t01-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Evaluar planes consolidados en busca de dependencias, vacíos y valor de negocio vigente"
+            },
+            {
+              "enablerId": "process-t01-e08",
+              "ecoOrder": 8,
+              "summaryEs": "Mantener el plan integrado"
+            },
+            {
+              "enablerId": "process-t01-e09",
+              "ecoOrder": 9,
+              "summaryEs": "Recopilar y analizar datos para decidir con información"
+            }
+          ]
         },
         {
           "taskId": "process-t02",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 2,
+          "titleEs": "Desarrollar y gestionar el alcance del proyecto",
+          "enablerCount": 3,
+          "enablers": [
+            {
+              "enablerId": "process-t02-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Definir el alcance"
+            },
+            {
+              "enablerId": "process-t02-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Obtener el acuerdo de los interesados sobre el alcance"
+            },
+            {
+              "enablerId": "process-t02-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Descomponer el alcance"
+            }
+          ]
         },
         {
           "taskId": "process-t03",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 3,
+          "titleEs": "Asegurar una entrega basada en valor",
+          "enablerCount": 6,
+          "enablers": [
+            {
+              "enablerId": "process-t03-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Identificar con los interesados los componentes de valor"
+            },
+            {
+              "enablerId": "process-t03-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Priorizar el trabajo según valor y retroalimentación"
+            },
+            {
+              "enablerId": "process-t03-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Evaluar oportunidades de entregar valor de forma incremental"
+            },
+            {
+              "enablerId": "process-t03-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Examinar el valor de negocio durante todo el proyecto"
+            },
+            {
+              "enablerId": "process-t03-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Verificar que exista un sistema de medición de beneficios"
+            },
+            {
+              "enablerId": "process-t03-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Evaluar opciones de entrega para demostrar valor"
+            }
+          ]
         },
         {
           "taskId": "process-t04",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 4,
+          "titleEs": "Planificar y gestionar los recursos",
+          "enablerCount": 2,
+          "enablers": [
+            {
+              "enablerId": "process-t04-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Definir y planificar recursos según los requisitos"
+            },
+            {
+              "enablerId": "process-t04-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Gestionar y optimizar necesidades y disponibilidad de recursos"
+            }
+          ]
         },
         {
           "taskId": "process-t05",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 5,
+          "titleEs": "Planificar y gestionar las adquisiciones",
+          "enablerCount": 10,
+          "enablers": [
+            {
+              "enablerId": "process-t05-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Planificar las adquisiciones"
+            },
+            {
+              "enablerId": "process-t05-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Ejecutar el plan de gestión de adquisiciones"
+            },
+            {
+              "enablerId": "process-t05-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Seleccionar los tipos de contrato preferidos"
+            },
+            {
+              "enablerId": "process-t05-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Evaluar el desempeño de los proveedores"
+            },
+            {
+              "enablerId": "process-t05-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Verificar que se cumplan los objetivos del acuerdo de adquisición"
+            },
+            {
+              "enablerId": "process-t05-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Participar en las negociaciones de acuerdos"
+            },
+            {
+              "enablerId": "process-t05-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Determinar una estrategia de negociación"
+            },
+            {
+              "enablerId": "process-t05-e08",
+              "ecoOrder": 8,
+              "summaryEs": "Gestionar proveedores y contratos"
+            },
+            {
+              "enablerId": "process-t05-e09",
+              "ecoOrder": 9,
+              "summaryEs": "Planificar y gestionar la estrategia de adquisiciones"
+            },
+            {
+              "enablerId": "process-t05-e10",
+              "ecoOrder": 10,
+              "summaryEs": "Desarrollar una solución de entrega"
+            }
+          ]
         },
         {
           "taskId": "process-t06",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 6,
+          "titleEs": "Planificar y gestionar las finanzas",
+          "enablerCount": 7,
+          "enablers": [
+            {
+              "enablerId": "process-t06-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Analizar las necesidades financieras del proyecto"
+            },
+            {
+              "enablerId": "process-t06-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Cuantificar el riesgo y las asignaciones de contingencia"
+            },
+            {
+              "enablerId": "process-t06-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Planificar el seguimiento del gasto durante el ciclo de vida"
+            },
+            {
+              "enablerId": "process-t06-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Planificar el reporte financiero"
+            },
+            {
+              "enablerId": "process-t06-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Anticipar desafíos financieros futuros"
+            },
+            {
+              "enablerId": "process-t06-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Monitorear variaciones financieras y trabajar con el proceso de gobernanza"
+            },
+            {
+              "enablerId": "process-t06-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Gestionar las reservas financieras"
+            }
+          ]
         },
         {
           "taskId": "process-t07",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 7,
+          "titleEs": "Planificar y optimizar la calidad de productos y entregables",
+          "enablerCount": 7,
+          "enablers": [
+            {
+              "enablerId": "process-t07-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Reunir los requisitos de calidad de los entregables"
+            },
+            {
+              "enablerId": "process-t07-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Planificar procesos y herramientas de calidad"
+            },
+            {
+              "enablerId": "process-t07-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Ejecutar el plan de gestión de calidad"
+            },
+            {
+              "enablerId": "process-t07-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Asegurar el cumplimiento regulatorio"
+            },
+            {
+              "enablerId": "process-t07-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Gestionar el costo de la calidad y la sostenibilidad"
+            },
+            {
+              "enablerId": "process-t07-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Realizar revisiones de calidad continuas"
+            },
+            {
+              "enablerId": "process-t07-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Implementar mejora continua"
+            }
+          ]
         },
         {
           "taskId": "process-t08",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 8,
+          "titleEs": "Planificar y gestionar el cronograma",
+          "enablerCount": 8,
+          "enablers": [
+            {
+              "enablerId": "process-t08-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Preparar el cronograma según el enfoque de desarrollo elegido"
+            },
+            {
+              "enablerId": "process-t08-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Coordinar con otros proyectos y con las operaciones"
+            },
+            {
+              "enablerId": "process-t08-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Estimar tareas (hitos, dependencias, puntos de historia)"
+            },
+            {
+              "enablerId": "process-t08-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Usar referencias y datos históricos"
+            },
+            {
+              "enablerId": "process-t08-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Crear el cronograma del proyecto"
+            },
+            {
+              "enablerId": "process-t08-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Establecer la línea base del cronograma"
+            },
+            {
+              "enablerId": "process-t08-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Ejecutar el plan de gestión del cronograma"
+            },
+            {
+              "enablerId": "process-t08-e08",
+              "ecoOrder": 8,
+              "summaryEs": "Analizar las variaciones del cronograma"
+            }
+          ]
         },
         {
           "taskId": "process-t09",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 9,
+          "titleEs": "Evaluar el estado del proyecto",
+          "enablerCount": 8,
+          "enablers": [
+            {
+              "enablerId": "process-t09-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Desarrollar métricas, análisis y conciliación del proyecto"
+            },
+            {
+              "enablerId": "process-t09-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Identificar y adaptar los artefactos necesarios"
+            },
+            {
+              "enablerId": "process-t09-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Asegurar que los artefactos se creen, revisen, actualicen y documenten"
+            },
+            {
+              "enablerId": "process-t09-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Asegurar la accesibilidad de los artefactos"
+            },
+            {
+              "enablerId": "process-t09-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Evaluar el avance actual"
+            },
+            {
+              "enablerId": "process-t09-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Medir, analizar y actualizar las métricas del proyecto"
+            },
+            {
+              "enablerId": "process-t09-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Comunicar el estado del proyecto"
+            },
+            {
+              "enablerId": "process-t09-e08",
+              "ecoOrder": 8,
+              "summaryEs": "Evaluar de forma continua la eficacia de la gestión de artefactos"
+            }
+          ]
         },
         {
           "taskId": "process-t10",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 10,
+          "titleEs": "Gestionar el cierre del proyecto",
+          "enablerCount": 4,
+          "enablers": [
+            {
+              "enablerId": "process-t10-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Obtener la aprobación de los interesados sobre la finalización"
+            },
+            {
+              "enablerId": "process-t10-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Determinar los criterios para cerrar con éxito el proyecto o la fase"
+            },
+            {
+              "enablerId": "process-t10-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Validar la preparación para la transición"
+            },
+            {
+              "enablerId": "process-t10-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Concluir las actividades de cierre del proyecto o la fase"
+            }
+          ]
         }
       ]
     },
@@ -137,51 +701,242 @@
       "tasks": [
         {
           "taskId": "business-environment-t01",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 1,
+          "titleEs": "Definir y establecer la gobernanza del proyecto",
+          "enablerCount": 3,
+          "enablers": [
+            {
+              "enablerId": "business-environment-t01-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Describir y establecer estructura, reglas, procedimientos, reportes, ética y políticas con apoyo de los activos de procesos"
+            },
+            {
+              "enablerId": "business-environment-t01-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Definir las métricas de éxito"
+            },
+            {
+              "enablerId": "business-environment-t01-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Definir rutas y umbrales de escalamiento"
+            }
+          ]
         },
         {
           "taskId": "business-environment-t02",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 2,
+          "titleEs": "Planificar y gestionar el cumplimiento del proyecto",
+          "enablerCount": 7,
+          "enablers": [
+            {
+              "enablerId": "business-environment-t02-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Confirmar los requisitos de cumplimiento (seguridad, salud, sostenibilidad, regulación)"
+            },
+            {
+              "enablerId": "business-environment-t02-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Clasificar las categorías de cumplimiento"
+            },
+            {
+              "enablerId": "business-environment-t02-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Determinar amenazas potenciales al cumplimiento"
+            },
+            {
+              "enablerId": "business-environment-t02-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Usar métodos que apoyen el cumplimiento"
+            },
+            {
+              "enablerId": "business-environment-t02-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Analizar las consecuencias del incumplimiento"
+            },
+            {
+              "enablerId": "business-environment-t02-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Determinar el enfoque y las acciones para atender necesidades de cumplimiento"
+            },
+            {
+              "enablerId": "business-environment-t02-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Medir el grado de cumplimiento del proyecto"
+            }
+          ]
         },
         {
           "taskId": "business-environment-t03",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 3,
+          "titleEs": "Gestionar y controlar los cambios",
+          "enablerCount": 4,
+          "enablers": [
+            {
+              "enablerId": "business-environment-t03-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Ejecutar el proceso de control de cambios"
+            },
+            {
+              "enablerId": "business-environment-t03-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Comunicar el estado de los cambios propuestos"
+            },
+            {
+              "enablerId": "business-environment-t03-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Implementar los cambios aprobados"
+            },
+            {
+              "enablerId": "business-environment-t03-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Actualizar la documentación para reflejar los cambios"
+            }
+          ]
         },
         {
           "taskId": "business-environment-t04",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 4,
+          "titleEs": "Remover impedimentos y gestionar incidencias",
+          "enablerCount": 6,
+          "enablers": [
+            {
+              "enablerId": "business-environment-t04-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Evaluar el impacto de los impedimentos"
+            },
+            {
+              "enablerId": "business-environment-t04-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Priorizar y visibilizar los impedimentos"
+            },
+            {
+              "enablerId": "business-environment-t04-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Determinar y aplicar una estrategia de intervención para removerlos o minimizarlos"
+            },
+            {
+              "enablerId": "business-environment-t04-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Reevaluar de forma continua que obstáculos y bloqueos del equipo se atiendan"
+            },
+            {
+              "enablerId": "business-environment-t04-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Reconocer cuándo un riesgo se convierte en incidencia"
+            },
+            {
+              "enablerId": "business-environment-t04-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Colaborar con los interesados relevantes en el enfoque para resolver incidencias"
+            }
+          ]
         },
         {
           "taskId": "business-environment-t05",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 5,
+          "titleEs": "Planificar y gestionar el riesgo",
+          "enablerCount": 7,
+          "enablers": [
+            {
+              "enablerId": "business-environment-t05-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Identificar riesgos"
+            },
+            {
+              "enablerId": "business-environment-t05-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Analizar riesgos"
+            },
+            {
+              "enablerId": "business-environment-t05-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Monitorear y controlar riesgos"
+            },
+            {
+              "enablerId": "business-environment-t05-e04",
+              "ecoOrder": 4,
+              "summaryEs": "Desarrollar el plan de gestión de riesgos"
+            },
+            {
+              "enablerId": "business-environment-t05-e05",
+              "ecoOrder": 5,
+              "summaryEs": "Mantener el registro de riesgos"
+            },
+            {
+              "enablerId": "business-environment-t05-e06",
+              "ecoOrder": 6,
+              "summaryEs": "Ejecutar el plan de gestión de riesgos"
+            },
+            {
+              "enablerId": "business-environment-t05-e07",
+              "ecoOrder": 7,
+              "summaryEs": "Comunicar el estado del impacto de los riesgos en el proyecto"
+            }
+          ]
         },
         {
           "taskId": "business-environment-t06",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 6,
+          "titleEs": "Mejora continua",
+          "enablerCount": 3,
+          "enablers": [
+            {
+              "enablerId": "business-environment-t06-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Utilizar las lecciones aprendidas"
+            },
+            {
+              "enablerId": "business-environment-t06-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Asegurar que los procesos de mejora continua estén actualizados"
+            },
+            {
+              "enablerId": "business-environment-t06-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Actualizar los activos de procesos de la organización"
+            }
+          ]
         },
         {
           "taskId": "business-environment-t07",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 7,
+          "titleEs": "Apoyar el cambio organizacional",
+          "enablerCount": 2,
+          "enablers": [
+            {
+              "enablerId": "business-environment-t07-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Evaluar la cultura organizacional"
+            },
+            {
+              "enablerId": "business-environment-t07-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Evaluar el impacto del cambio organizacional en el proyecto y determinar acciones"
+            }
+          ]
         },
         {
           "taskId": "business-environment-t08",
-          "title": null,
-          "enablerIds": [],
-          "enablersVerified": false
+          "ecoTaskNumber": 8,
+          "titleEs": "Evaluar los cambios del entorno externo del negocio",
+          "enablerCount": 3,
+          "enablers": [
+            {
+              "enablerId": "business-environment-t08-e01",
+              "ecoOrder": 1,
+              "summaryEs": "Inspeccionar cambios del entorno externo (regulación, tecnología, geopolítica, mercado)"
+            },
+            {
+              "enablerId": "business-environment-t08-e02",
+              "ecoOrder": 2,
+              "summaryEs": "Evaluar y priorizar el impacto en alcance o backlog"
+            },
+            {
+              "enablerId": "business-environment-t08-e03",
+              "ecoOrder": 3,
+              "summaryEs": "Revisar continuamente el entorno externo y sus efectos en alcance o backlog"
+            }
+          ]
         }
       ]
     }

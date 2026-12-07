@@ -14,12 +14,14 @@ from importers.common import REPO_ROOT  # noqa: E402
 from validators.contradictions import contradiction_report, exact_contradiction_keys  # noqa: E402
 from validators.coverage import competency_coverage, domain_coverage  # noqa: E402
 from validators.manifest import build_manifest  # noqa: E402
+from validators.matrix_coverage import matrix_problems  # noqa: E402
 from validators.publication import ai_review_gap  # noqa: E402
 from validators.semantic_duplicates import semantic_duplicate_report  # noqa: E402
 from validators.source_quality import source_quality  # noqa: E402
 from validators.validate_schema import schema_errors  # noqa: E402
 
 AWS_BANKS = REPO_ROOT / "question-bank" / "aws"
+PMP_DIR = REPO_ROOT / "question-bank" / "pmi" / "pmp-2026"
 PUBLIC_DIR = REPO_ROOT / "app" / "public" / "data"
 REPORTS_DIR = REPO_ROOT / "question-bank" / "reports"
 UNDOCUMENTED_SOURCES = ("awsPractice", "original")
@@ -79,6 +81,8 @@ def write_reports(path: Path, questions: list[dict]) -> None:
 def main() -> int:
     write = "--report" in sys.argv[1:]
     banks = sorted(AWS_BANKS.glob("*/bank.json"))
+    if (PMP_DIR / "bank.json").exists():
+        banks.append(PMP_DIR / "bank.json")
     if not banks:
         print("no bank.json found; run scripts/build_bank.py")
         return 1
@@ -91,9 +95,17 @@ def main() -> int:
             write_reports(path, questions)
         print(f"{path.parent.name}: {n} records, {len(found)} problems")
         problems.extend(found)
-    for path in sorted(PUBLIC_DIR.glob("*-c0*.json")):
+    for path in sorted(PUBLIC_DIR.glob("*-c0*.json")) + sorted(PUBLIC_DIR.glob("pmp-2026.json")):
         found = check_bank(path)
         print(f"public/{path.name}: {len(found)} problems")
+        problems.extend(found)
+    matrix_path = PMP_DIR / "traceability-matrix.json"
+    if matrix_path.exists():
+        matrix = json.loads(matrix_path.read_text(encoding="utf-8"))
+        records = json.loads((PMP_DIR / "bank.json").read_text(encoding="utf-8"))["questions"]
+        found = matrix_problems(matrix, records)
+        counts = matrix["counts"]
+        print(f"pmp traceability matrix: {counts['tasks']} tasks, {counts['enablers']} enablers, {len(found)} problems")
         problems.extend(found)
     for p in problems[:20]:
         print("PROBLEM", p)

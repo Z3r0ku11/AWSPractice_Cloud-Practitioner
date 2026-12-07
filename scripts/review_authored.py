@@ -27,13 +27,42 @@ TASKS = {
         "D4": {"4.1", "4.2", "4.3", "4.4"},
     }
 }
+ECO_PATH = AUTHORED_ROOT.parents[1] / "question-bank" / "pmi" / "pmp-2026" / "eco-skeleton.json"
 NUMBER_WORD = {2: "TWO", 3: "THREE", 4: "FOUR"}
 BANNED = re.compile(r"all of the above|none of the above|both a and b|https?://", re.I)
+# PMP items must not claim to come from PMI or to be real exam content.
+PMP_BANNED = re.compile(r"actual exam|real exam|official pmi|pmi study hall|pmi-approved|exam dump|braindump", re.I)
+PMP_MIN_STEM_WORDS = 20
 NEAR_DUP = 0.7
 
 
 def tokens(text: str) -> set[str]:
     return set(norm_key(text).split())
+
+
+def eco_structure() -> tuple[dict[str, set[str]], dict[str, int]]:
+    """Tasks per domain and enabler count per task, read from the verified ECO skeleton."""
+    eco = json.loads(ECO_PATH.read_text(encoding="utf-8"))
+    tasks = {d["domainId"]: {t["taskId"] for t in d["tasks"]} for d in eco["domains"]}
+    counts = {t["taskId"]: t["enablerCount"] for d in eco["domains"] for t in d["tasks"]}
+    return tasks, counts
+
+
+def pmp_problems(item: dict, enabler_counts: dict[str, int]) -> list[str]:
+    """Extra checks for PMP items: situational stem, approach, enabler links, no claim of PMI or real-exam origin."""
+    bad: list[str] = []
+    if len(str(item.get("q", "")).split()) < PMP_MIN_STEM_WORDS:
+        bad.append("stem-not-situational")
+    if item.get("a") not in ("p", "a", "h"):
+        bad.append("approach-missing")
+    en = item.get("en") or []
+    limit = enabler_counts.get(item.get("t"), 0)
+    if not en or len(set(en)) != len(en) or any(not isinstance(n, int) or not 1 <= n <= limit for n in en):
+        bad.append("enabler-invalid")
+    text = " ".join([item.get("q", ""), item.get("e", ""), *(item.get("o") or []), *(item.get("w") or [])])
+    if PMP_BANNED.search(text):
+        bad.append("pmp-banned-phrase")
+    return bad
 
 
 def item_problems(item: dict, domain: str, tasks: dict, refs: dict) -> list[str]:
@@ -75,16 +104,25 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
     folder = AUTHORED_ROOT / args.cert
     refs = load_references(args.cert)
-    tasks = TASKS[args.cert]
+    is_pmp = args.cert == "pmp-2026"
+    enabler_counts: dict[str, int] = {}
+    if is_pmp:
+        tasks, enabler_counts = eco_structure()
+    else:
+        tasks = TASKS[args.cert]
     items: list[tuple[str, dict]] = []
     for path in sorted(folder.glob("d[0-9]-*.json")):
         batch = json.loads(path.read_text(encoding="utf-8"))
-        items += [(batch["domain"], q) for q in batch["questions"]]
+        items += [(batch["domain"], {**q, "t": q.get("t") or batch.get("task")}) for q in batch["questions"]]
     decisions: dict[str, dict] = {}
     ids = Counter(q["id"] for _, q in items)
     keys = {}
     for domain, q in items:
         bad = item_problems(q, domain, tasks, refs)
+        if is_pmp:
+            bad += pmp_problems(q, enabler_counts)
+            if q.get("t") and f"eco-{q['t']}" not in refs:
+                bad.append("eco-reference-missing")
         if ids[q["id"]] > 1:
             bad.append("duplicate-id")
         if not q["id"].lower().startswith(domain.lower() + "-"):
@@ -116,6 +154,15 @@ def main(argv: list[str] | None = None) -> int:
     (folder / "reviews.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     longest = sum(1 for _, q in items if len(q["o"][0]) == max(len(o) for o in q["o"][: int(q.get("m", 1))] + q["o"][int(q.get("m", 1)) :]))
     print(f"items={len(items)} approved={counts['approved']} rejected={counts['rejected']} near_duplicate_pairs={near} correct_is_longest={longest}")
+    if is_pmp:
+        approved = [q for _, q in items if not decisions[q["id"]]["bad"]]
+        by_approach = Counter(q.get("a") for q in approved)
+        by_task = Counter(q["t"] for q in approved)
+        covered = {(q["t"], n) for q in approved for n in q.get("en", [])}
+        total_enablers = sum(enabler_counts.values())
+        multi = sum(1 for q in approved if int(q.get("m", 1)) > 1)
+        print(f"approach={dict(sorted(by_approach.items()))} tasks_with_questions={len(by_task)}/{len(enabler_counts)} "
+              f"enablers_covered={len(covered)}/{total_enablers} multiple={multi}")
     for qid, d in decisions.items():
         if d["bad"]:
             print("REJECT", qid, sorted(set(d["bad"])))

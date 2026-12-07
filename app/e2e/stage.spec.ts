@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { answerCurrent, startSession } from './helpers'
+import { answerCurrent, counts, startSession } from './helpers'
 
 // Runs only against a deployed STAGE URL (STAGE_URL set). Skipped in the normal local e2e run.
 test.skip(!process.env.STAGE_URL, 'STAGE_URL not set')
@@ -14,8 +14,8 @@ test.describe('STAGE smoke', () => {
     const card = (name: string) => page.locator('article', { hasText: name })
     await expect(card('AWS Certified Cloud Practitioner').getByText('1438', { exact: true })).toBeVisible()
     await expect(card('AI Practitioner').getByText('409', { exact: true })).toBeVisible()
-    await expect(card('Solutions Architect').getByText('Muestra limitada (20)')).toBeVisible()
-    await expect(card('Project Management Professional').getByText('En preparación: sin banco autorizado')).toBeVisible()
+    await expect(card('Solutions Architect').getByText(String(counts.certifications['saa-c03'].total), { exact: true })).toBeVisible()
+    await expect(card('Project Management Professional').getByText(`Muestra limitada (${counts.certifications['pmp-2026'].total})`)).toBeVisible()
     await expect(page.getByText('Sin datos').first()).toBeVisible()
     await expect(page.getByText(/no es material oficial de AWS ni de PMI/)).toBeVisible()
     for (const name of ['Certificaciones', 'Práctica', 'Guía del examen', 'Mi progreso', 'Historial', 'Inicio']) {

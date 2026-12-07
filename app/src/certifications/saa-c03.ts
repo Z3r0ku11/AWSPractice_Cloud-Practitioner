@@ -2,7 +2,7 @@ import type { CertificationConfig } from './types'
 
 // Verified against the AWS exam guide on 2026-12-04; see docs/exam-parameters.md.
 // Duration was not found on an official page, so it stays null.
-// The upstream bank is a 20-question sample, so availability is limited.
+// Sprint 02: the authorized bank reaches 520 reviewed questions, so it is fully available.
 export const saaC03: CertificationConfig = {
   id: 'saa-c03',
   code: 'SAA-C03',
@@ -18,6 +18,6 @@ export const saaC03: CertificationConfig = {
     { id: 'D4', name: 'Design Cost-Optimized Architectures', weightPercent: 20 },
   ],
   exam: { questionCount: 65, durationMinutes: null, passingScore: 720 },
-  availability: 'muestra-limitada',
+  availability: 'disponible',
   bankId: 'saa-c03',
 }

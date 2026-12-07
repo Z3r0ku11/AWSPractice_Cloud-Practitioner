@@ -22,7 +22,7 @@ def ai_review_gap(record: dict) -> str | None:
         return "ai-origin-not-declared"
     if not origin.get("groundingReferences"):
         return "grounding-references-missing"
-    if record["validationStatus"]["technical"] != "verified":
+    if record["validationStatus"]["technical"] not in ("verified", "ai-reviewed"):
         return "technical-review-required"
     review = record.get("technicalReview") or {}
     if review.get("status") != "approved" or not review.get("reviewer"):

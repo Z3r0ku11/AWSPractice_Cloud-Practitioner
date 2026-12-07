@@ -20,7 +20,7 @@ Common record for every certification, defined in `question-bank/schema/question
 | license | {spdx,holder,notes} | |
 | sourceCommit | string | |
 | sourceLastVerified | string/null | |
-| validationStatus | {structural, technical} | structural: valid/invalid/pending; technical: verified/unverified/contradiction/invalid |
+| validationStatus | {structural, technical} | structural: valid/invalid/pending; technical: verified/ai-reviewed/unverified/contradiction/invalid |
 | publicationStatus | authorized/quarantined/pending | separate from validation |
 | language | string | |
 | contentVersion | string | |

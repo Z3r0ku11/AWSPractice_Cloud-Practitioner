@@ -1,4 +1,5 @@
 import { render, screen, within } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
@@ -159,5 +160,42 @@ describe('"Sin datos" instead of 0 (requirement 2)', () => {
     expect(tile('Rendimiento')).toBe('0 %')
     expect(tile('Correctas')).toBe('0')
     expect(tile('Incorrectas')).toBe('1')
+  })
+})
+
+describe('Reintentar tras un fallo de carga (DT-05)', () => {
+  afterEach(() => {
+    clearDataCache()
+    vi.unstubAllGlobals()
+    localStorage.clear()
+  })
+
+  it('shows the error, retries on click and renders the dashboard after a successful reload', async () => {
+    const questions = makeBank(4)
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce({ ok: false, status: 503, json: async () => ({}) })
+      .mockResolvedValue({
+        ok: true,
+        status: 200,
+        json: async () => ({ certificationId: 'clf-c02', contentVersion: '1.0.0', count: 4, questions }),
+      })
+    vi.stubGlobal('fetch', fetchMock)
+    await import('./Dashboard')
+    render(
+      <MemoryRouter initialEntries={['/certificaciones/clf-c02']}>
+        <App />
+      </MemoryRouter>,
+    )
+    const alert = await screen.findByRole('alert')
+    expect(alert).toHaveTextContent('No se pudo cargar el banco')
+    expect(alert).toHaveTextContent('HTTP 503')
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+
+    await userEvent.click(within(alert).getByRole('button', { name: 'Reintentar' }))
+
+    await screen.findByRole('heading', { name: /panel/ })
+    expect(screen.queryByRole('alert')).toBeNull()
+    expect(fetchMock).toHaveBeenCalledTimes(2)
   })
 })

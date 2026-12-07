@@ -18,8 +18,7 @@
       "Effect": "Allow",
       "Action": [
         "cloudfront:CreateInvalidation",
-        "cloudfront:GetInvalidation",
-        "cloudfront:GetDistribution"
+        "cloudfront:GetInvalidation"
       ],
       "Resource": "arn:aws:cloudfront::664858858204:distribution/E2BHNNKBSF6E1Q"
     }

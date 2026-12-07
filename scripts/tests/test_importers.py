@@ -152,14 +152,15 @@ def test_yaml_is_loaded_with_safe_load_only():
     assert "safe_load" in text and "yaml.load(" not in text
 
 
-def test_pmp_stub_skeleton_and_no_import():
-    assert pmp_stub.import_pmp() == []
+def test_pmp_stub_loads_verified_skeleton_and_only_authored_records():
     sk = pmp_stub.build_skeleton()
     assert sk["totalTasks"] == 26
     assert [d["taskCount"] for d in sk["domains"]] == [8, 10, 8]
     assert sum(d["weightPercent"] for d in sk["domains"]) == 100
-    tasks = [t for d in sk["domains"] for t in d["tasks"]]
-    assert all(t["title"] is None and t["enablerIds"] == [] and t["enablersVerified"] is False for t in tasks)
+    assert sk["enablersVerified"] is True and sk["totalEnablers"] == 138
+    records = pmp_stub.import_pmp()
+    assert all(r["sourceReferences"][0]["source"] == "ai-original" for r in records)
+    assert all(r["certificationId"] == "pmp-2026" for r in records)
 
 
 def test_ensure_unique_ids():

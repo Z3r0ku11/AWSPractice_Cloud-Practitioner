@@ -6,6 +6,10 @@ Authoring format (one JSON file per domain batch, ``{"domain": "D1", "questions"
   m    number of correct options (default 1)  w    one reason per wrong option, same order as o[m:]
   e    why the correct option(s) are right    s    service names     r    reference keys (references.json)
   df   e | m | h (easy, medium, hard)
+  a    p | a | h development approach (predictive, adaptive, hybrid), optional
+  en   ECO enabler numbers (1-based, within the task) the item addresses, optional
+A batch may set "task" once; items then inherit it. When references.json holds an "eco-<taskId>" key (PMP), it is
+added to the grounding references automatically.
 Option order is shuffled deterministically per id so answer positions are balanced.
 Review decisions live in reviews.json and are written by a pass separate from the authoring pass.
 """
@@ -21,6 +25,7 @@ SOURCE = "ai-original"
 AUTHORED_ROOT = REPO_ROOT / "question-bank" / "authored"
 GENERATOR = "kiro-agent-authoring-pass"
 DIFFICULTY = {"e": "easy", "m": "medium", "h": "hard"}
+APPROACH = {"p": "predictive", "a": "adaptive", "h": "hybrid"}
 
 
 def load_references(cert: str, root: Path = AUTHORED_ROOT) -> dict[str, str]:
@@ -74,11 +79,20 @@ def convert_item(cert: str, domain: str, item: dict, file_label: str, refs: dict
         location=None,
         last_verified=None,
     )
+    if cert == "pmp-2026":
+        rec["license"]["notes"] = ("Original educational question written by an AI authoring pass, grounded in the PMI Examination Content Outline "
+                                   "and PMBOK Guide 8th edition (concepts only, no reproduced text). Licence for authored content is pending owner decision.")
+    task_id = item.get("t")
+    keys = list(item["r"])
+    if task_id and f"eco-{task_id}" in refs and f"eco-{task_id}" not in keys:
+        keys.insert(0, f"eco-{task_id}")
+    rec["developmentApproach"] = APPROACH.get(item.get("a"))
+    rec["enablerIds"] = [f"{task_id}-e{int(n):02d}" for n in item.get("en", [])] if task_id else []
     rec["origin"] = {
         "type": "ai-generated",
         "generator": GENERATOR,
         "generatedAt": generated_at,
-        "groundingReferences": [refs[k] for k in item["r"]],
+        "groundingReferences": [refs[k] for k in keys],
     }
     if review and review.get("status") in ("approved", "rejected"):
         rec["technicalReview"] = {
@@ -90,7 +104,7 @@ def convert_item(cert: str, domain: str, item: dict, file_label: str, refs: dict
             "notes": review.get("notes"),
         }
         if review["status"] == "approved" and review.get("answersChecked") and review.get("distractorsChecked"):
-            rec["validationStatus"]["technical"] = "verified"
+            rec["validationStatus"]["technical"] = "ai-reviewed"
     else:
         rec["technicalReview"] = {"status": "pending", "reviewer": None, "reviewedAt": None,
                                   "answersChecked": None, "distractorsChecked": None, "notes": None}
@@ -109,6 +123,8 @@ def import_ai_original(cert: str, root: Path = AUTHORED_ROOT) -> list[dict]:
         batch = json.loads(path.read_text(encoding="utf-8"))
         label = f"question-bank/authored/{cert}/{path.name}"
         for item in batch["questions"]:
+            if batch.get("task") and not item.get("t"):
+                item = {**item, "t": batch["task"]}
             records.append(
                 convert_item(cert, batch["domain"], item, label, refs, decisions.get(item["id"]),
                              reviews.get("reviewer"), reviews.get("reviewedAt"), batch.get("generatedAt"))

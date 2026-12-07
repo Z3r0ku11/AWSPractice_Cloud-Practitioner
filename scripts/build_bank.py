@@ -5,7 +5,7 @@ import -> normalize -> validate -> contradictions -> publication -> dedup -> wri
 Outputs:
   question-bank/aws/<cert>/bank.json        authorized records only
   question-bank/reports/{inventory,quality}.{json,md}   counts only, no question text
-  question-bank/pmi/pmp-2026/eco-skeleton.json          ids only
+  question-bank/pmi/pmp-2026/bank.json      authorized PMP records only (the verified eco-skeleton.json is read, never rewritten)
   C:\\AWSPractice\\quarantine\\<cert>\\          quarantined records (outside the repo)
 
 Usage: python scripts/build_bank.py [--skip-probe]
@@ -34,6 +34,8 @@ from validators.publication import load_rules  # noqa: E402
 BANK_DIR = REPO_ROOT / "question-bank"
 REPORTS_DIR = BANK_DIR / "reports"
 AWS_CERTS = ("clf-c02", "aif-c01", "saa-c03")
+PMP_CERT = "pmp-2026"
+CERTS = AWS_CERTS + (PMP_CERT,)
 
 LOADERS = {
     "clf-c02": (
@@ -44,7 +46,13 @@ LOADERS = {
     ),
     "aif-c01": (("cloudcertprep", lambda: import_cloudcertprep("aif-c01")),),
     "saa-c03": (("cloudcertprep", lambda: import_cloudcertprep("saa-c03")), ("ai-original", lambda: import_ai_original("saa-c03"))),
+    PMP_CERT: (("ai-original", pmp_stub.import_pmp),),
 }
+
+
+def bank_path(cert: str) -> Path:
+    folder = BANK_DIR / "pmi" if cert == PMP_CERT else BANK_DIR / "aws"
+    return folder / cert / "bank.json"
 
 
 def write_json(path: Path, obj: object) -> None:
@@ -146,7 +154,7 @@ def main(argv: list[str] | None = None) -> int:
         "certifications": {},
     }
 
-    for cert in AWS_CERTS:
+    for cert in CERTS:
         records: list[dict] = []
         inv: dict = {}
         for source, loader in LOADERS[cert]:
@@ -161,7 +169,7 @@ def main(argv: list[str] | None = None) -> int:
         result = process_cert(records, rules)
         quality["certifications"][cert] = result["stats"]
 
-        write_bank(BANK_DIR / "aws" / cert / "bank.json", cert, result["authorized"])
+        write_bank(bank_path(cert), cert, result["authorized"])
         qdir = QUARANTINE_ROOT / cert
         write_json(qdir / "quarantine.json", result["quarantined"])
         write_json(qdir / "semantic-candidates.json", result["semantic_pairs"])
@@ -171,9 +179,7 @@ def main(argv: list[str] | None = None) -> int:
             f"semantic_pairs={len(result['semantic_pairs'])}"
         )
 
-    # PMP: skeleton (ids only) and read-only metadata probe. No PMP question is imported.
-    assert pmp_stub.import_pmp() == []
-    write_json(BANK_DIR / "pmi" / "pmp-2026" / "eco-skeleton.json", pmp_stub.build_skeleton())
+    # PMP candidate repositories: read-only metadata probe. Nothing is imported from them.
     blocker = REPORTS_DIR / "pmp-sources-blocker.md"
     probe_path = REPORTS_DIR / "pmp-sources.json"
     if args.skip_probe:
@@ -181,7 +187,13 @@ def main(argv: list[str] | None = None) -> int:
     else:
         probe = pmp_stub.probe_candidates()
         if probe["reachable"]:
-            write_json(probe_path, probe)
+            # Keep the authored evaluation (license, provenance, decision); refresh only the probed metadata.
+            current = json.loads(probe_path.read_text(encoding="utf-8")) if probe_path.exists() else {"candidates": []}
+            by_repo = {c["repository"]: c for c in current.get("candidates", [])}
+            for fresh in probe["candidates"]:
+                by_repo.setdefault(fresh["repository"], {}).update(fresh)
+            current.update({"probed": probe["probed"], "reachable": probe["reachable"], "imported": 0, "candidates": list(by_repo.values())})
+            write_json(probe_path, current)
             blocker.unlink(missing_ok=True)
         else:
             probe_path.unlink(missing_ok=True)

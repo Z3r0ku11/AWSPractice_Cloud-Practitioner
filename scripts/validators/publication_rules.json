@@ -30,12 +30,12 @@
       "decision": "authorized",
       "requiresTechnicalReview": true,
       "licenseBasis": "Original educational content generated with AI for this project, grounded in public official documentation",
-      "note": "Authorized only with origin.type ai-generated, groundingReferences, validationStatus.technical verified and a technicalReview approved by a reviewer distinct from the generator. Otherwise pending."
+      "note": "Authorized only with origin.type ai-generated, groundingReferences, validationStatus.technical ai-reviewed (AI read-through plus rule checks, not human SME verification) and a technicalReview approved by a reviewer distinct from the generator. Otherwise pending."
     },
     "pmp-candidates": {
       "decision": "quarantined",
       "reason": "not-imported-sprint-01",
-      "note": "No PMP question is authorized in Sprint 01."
+      "note": "Third-party PMP candidates were evaluated in Sprint 02 and none is imported (see question-bank/reports/pmp-sources.json). Authored PMP questions use the ai-original rule."
     }
   }
 }

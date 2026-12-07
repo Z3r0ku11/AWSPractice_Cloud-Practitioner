@@ -60,3 +60,20 @@ Quarantine reasons (input records): `{"cloudcertprep": {"unsupported-question-ty
 | Rule-quarantined records that duplicate an authorized record | 0 |
 | Authorized without domainId | 0 |
 | Authorized with taskId | 500 |
+
+## pmp-2026
+| Source | Read | Valid | Invalid | Invalid answer | Contradiction | Exact dup merged | Authorized | Quarantined | Pending |
+|---|---|---|---|---|---|---|---|---|---|
+| ai-original | 292 | 292 | 0 | 0 | 0 | 0 | 292 | 0 | 0 |
+
+| Metric | Value |
+|---|---|
+| Authorized records (bank.json) | 292 |
+| Quarantined records | 0 |
+| Exact duplicate groups merged | 0 |
+| Semantic candidate pairs (reported only) | 0 |
+| Records quarantined for exact contradiction | 0 |
+| Records quarantined for semantic contradiction candidate | 0 |
+| Rule-quarantined records that duplicate an authorized record | 0 |
+| Authorized without domainId | 0 |
+| Authorized with taskId | 292 |

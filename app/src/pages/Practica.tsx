@@ -38,12 +38,28 @@ export default function Practica() {
           ))}
         </select>
       </div>
-      <SetupLoader key={cert.id} certId={cert.id} />
+      <SetupLoader key={cert.id} certId={cert.id} initial={initialFromParams(params)} />
     </div>
   )
 }
 
-function SetupLoader({ certId }: { certId: string }) {
+/** Prefill from a link such as the study center's "practicar este tema" (selection, domain, task). */
+interface Initial {
+  selection?: SelectionMode
+  domainId?: string
+  taskId?: string
+}
+
+function initialFromParams(params: URLSearchParams): Initial {
+  const sel = params.get('selection')
+  return {
+    selection: SELECTIONS.find((s) => s.value === sel)?.value,
+    domainId: params.get('domain') ?? undefined,
+    taskId: params.get('task') ?? undefined,
+  }
+}
+
+function SetupLoader({ certId, initial }: { certId: string; initial: Initial }) {
   const cert = getCertification(certId)!
   const bank = useBank(cert.bankId)
   if (bank.status === 'loading') return <p role="status">Cargando preguntas…</p>
@@ -55,20 +71,24 @@ function SetupLoader({ certId }: { certId: string }) {
     )
   }
   if (bank.status !== 'ready') return null
-  return <Setup certId={certId} bank={bank.data} />
+  return <Setup certId={certId} bank={bank.data} initial={initial} />
 }
 
-function Setup({ certId, bank }: { certId: string; bank: LoadedBank }) {
+function Setup({ certId, bank, initial }: { certId: string; bank: LoadedBank; initial: Initial }) {
   const cert = getCertification(certId)!
   const navigate = useNavigate()
   const [progress] = useState(() => loadProgress(certId))
   const [favorites] = useState(() => loadFavorites(certId))
   const [saved] = useState(() => loadSession(certId))
   const [mode, setMode] = useState<QuizMode>('practice')
-  const [selection, setSelection] = useState<SelectionMode>('all')
-  const [domainId, setDomainId] = useState(cert.domains[0]?.id ?? '')
   const taskIds = [...new Set(bank.questions.flatMap((q) => (q.taskId ? [q.taskId] : [])))].sort()
-  const [taskId, setTaskId] = useState('')
+  const initialSelection: SelectionMode =
+    initial.selection === 'competency' && taskIds.length === 0 ? 'all' : (initial.selection ?? 'all')
+  const [selection, setSelection] = useState<SelectionMode>(initialSelection)
+  const [domainId, setDomainId] = useState(
+    cert.domains.some((d) => d.id === initial.domainId) ? (initial.domainId as string) : (cert.domains[0]?.id ?? ''),
+  )
+  const [taskId, setTaskId] = useState(taskIds.includes(initial.taskId ?? '') ? (initial.taskId as string) : '')
   const [countText, setCountText] = useState(String(DEFAULT_COUNT))
 
   const selectionOptions = SELECTIONS.filter((s) => s.value !== 'competency' || taskIds.length > 0)

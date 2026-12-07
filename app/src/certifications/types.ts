@@ -16,6 +16,18 @@ export interface ExamConfig {
   passingScore: number | null
 }
 
+/** One ECO task of a certification that publishes a task/enabler outline (PMP). */
+export interface EcoTask {
+  id: string
+  domainId: string
+  /** Task number inside its domain, in ECO order. */
+  number: number
+  /** Own-wording Spanish title (not ECO text). */
+  title: string
+  /** Verified enabler count. Enabler ids are `<id>-eNN`. */
+  enablerCount: number
+}
+
 export interface CertificationConfig {
   id: string
   code: string
@@ -30,4 +42,6 @@ export interface CertificationConfig {
   availability: Availability
   /** File under /data without extension; null when no authorized bank exists. */
   bankId: string | null
+  /** Task/enabler outline; only certifications with an ECO (PMP) define it. */
+  ecoTasks?: readonly EcoTask[]
 }

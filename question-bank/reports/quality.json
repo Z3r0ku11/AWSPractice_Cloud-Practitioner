@@ -168,6 +168,41 @@
           "suggestedTopicsForUnclassified": {}
         }
       }
+    },
+    "pmp-2026": {
+      "sources": {
+        "ai-original": {
+          "read": 292,
+          "structural_valid": 292,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 0,
+          "exact_duplicates_merged": 0,
+          "authorized": 292,
+          "quarantined": 0,
+          "pending": 0,
+          "quarantined_by_reason": {}
+        }
+      },
+      "cert": {
+        "records_read": 292,
+        "authorized_records": 292,
+        "quarantined_records": 0,
+        "pending_records": 0,
+        "exact_duplicate_groups": 0,
+        "exact_contradiction_items": 0,
+        "semantic_candidate_pairs": 0,
+        "semantic_contradiction_items": 0,
+        "quarantined_exact_duplicate_of_authorized": 0,
+        "classification_authorized": {
+          "records": 292,
+          "withDomainId": 292,
+          "withTaskId": 292,
+          "withServices": 0,
+          "unclassified": 0,
+          "suggestedTopicsForUnclassified": {}
+        }
+      }
     }
   }
 }

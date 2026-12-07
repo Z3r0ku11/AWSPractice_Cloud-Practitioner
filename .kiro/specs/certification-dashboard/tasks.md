@@ -20,3 +20,7 @@ Status: Partly implemented in Sprint 01 (basic dashboard)
 
 ## Sprint 02 scope
 Sprint 02: dashboard per-certification KPIs with null shown as 'Sin datos' and per-domain/competency coverage; basic dashboard (Sprint 01) already verified.
+
+### Sprint 02 implementation (FEAT-004)
+- Dashboard states: empty bank (Banco vacío), Sin datos (null metrics), load error with retry, insufficient bank for the exam simulator and available. Links to Simulacro, Centro de estudio, Flashcards and, for PMP, Fórmulas PMP. PMP adds approach performance, ECO coverage and gaps (components/PmpInsights.tsx). Footer disclaimer unchanged.
+- Old LocalStorage data from v0.2.0 still loads (legacy-storage.test.ts and an e2e test with a v0.2.0 fixture).

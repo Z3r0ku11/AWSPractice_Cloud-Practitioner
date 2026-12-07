@@ -1,5 +1,10 @@
 import {
   STORAGE_VERSION,
+  type ExamDomainResult,
+  type ExamRecord,
+  type ExamsState,
+  type FlashcardEntry,
+  type FlashcardsState,
   type Progress,
   type QuestionStats,
   type QuizSession,
@@ -10,7 +15,7 @@ import {
 /** Namespace for data shared by all certifications (e.g. theme). */
 export const GLOBAL_ID = 'global'
 
-type Kind = 'progress' | 'session' | 'favorites' | 'settings'
+type Kind = 'progress' | 'session' | 'favorites' | 'settings' | 'exams' | 'flashcards'
 
 export const storageKey = (certId: string, kind: Kind) => `cph:v1:${certId}:${kind}`
 
@@ -118,6 +123,87 @@ export function parseSession(v: unknown, certId: string): QuizSession | null {
   return v as unknown as QuizSession
 }
 
+const isPercent = (v: unknown): v is number | null => v === null || (typeof v === 'number' && v >= 0 && v <= 100)
+const isCountOrNull = (v: unknown): v is number | null => v === null || isCount(v)
+
+function parseDomainResult(v: unknown): ExamDomainResult | null {
+  if (!isRecord(v)) return null
+  if (v.domainId !== null && typeof v.domainId !== 'string') return null
+  if (!isCount(v.total) || !isCount(v.correct) || v.correct > v.total || !isPercent(v.percent)) return null
+  return { domainId: v.domainId, total: v.total, correct: v.correct, percent: v.percent }
+}
+
+function parseExamRecord(v: unknown): ExamRecord | null {
+  if (!isRecord(v) || typeof v.id !== 'string') return null
+  if (!isIso(v.startedAt) || !isIso(v.finishedAt)) return null
+  if (!isCountOrNull(v.durationSec)) return null
+  if (v.durationSource !== null && v.durationSource !== 'official' && v.durationSource !== 'user') return null
+  if (typeof v.autoFinished !== 'boolean') return null
+  if (!isCount(v.total) || !isCount(v.answered) || !isCount(v.correct) || !isPercent(v.percent)) return null
+  if (!Array.isArray(v.byDomain)) return null
+  const byDomain: ExamDomainResult[] = []
+  for (const raw of v.byDomain) {
+    const d = parseDomainResult(raw)
+    if (!d) return null
+    byDomain.push(d)
+  }
+  return {
+    id: v.id,
+    startedAt: v.startedAt,
+    finishedAt: v.finishedAt,
+    durationSec: v.durationSec,
+    durationSource: v.durationSource,
+    autoFinished: v.autoFinished,
+    total: v.total,
+    answered: v.answered,
+    correct: v.correct,
+    percent: v.percent,
+    byDomain,
+  }
+}
+
+export function emptyExams(certId: string): ExamsState {
+  return { version: STORAGE_VERSION, certId, active: null, durationSource: null, history: [] }
+}
+
+export function parseExams(v: unknown, certId: string): ExamsState | null {
+  if (!isRecord(v) || v.version !== STORAGE_VERSION || v.certId !== certId) return null
+  if (!Array.isArray(v.history)) return null
+  const history: ExamRecord[] = []
+  for (const raw of v.history) {
+    const r = parseExamRecord(raw)
+    if (!r) return null
+    history.push(r)
+  }
+  const hasActive = v.active !== null && v.active !== undefined
+  const active = hasActive ? parseSession(v.active, certId) : null
+  if (hasActive && !active) return null
+  const durationSource = v.durationSource === 'official' || v.durationSource === 'user' ? v.durationSource : null
+  return { version: STORAGE_VERSION, certId, active, durationSource, history }
+}
+
+function parseFlashcardEntry(v: unknown): FlashcardEntry | null {
+  if (!isRecord(v)) return null
+  if (v.status !== 'pending' && v.status !== 'learned') return null
+  if (typeof v.hard !== 'boolean' || !isIso(v.updatedAt)) return null
+  return { status: v.status, hard: v.hard, updatedAt: v.updatedAt }
+}
+
+export function emptyFlashcards(certId: string): FlashcardsState {
+  return { version: STORAGE_VERSION, certId, cards: {} }
+}
+
+export function parseFlashcards(v: unknown, certId: string): FlashcardsState | null {
+  if (!isRecord(v) || v.version !== STORAGE_VERSION || v.certId !== certId || !isRecord(v.cards)) return null
+  const cards: Record<string, FlashcardEntry> = {}
+  for (const [id, raw] of Object.entries(v.cards)) {
+    const c = parseFlashcardEntry(raw)
+    if (!c) return null
+    cards[id] = c
+  }
+  return { version: STORAGE_VERSION, certId, cards }
+}
+
 export function parseSettings(v: unknown): Settings | null {
   if (!isRecord(v)) return null
   if (v.theme !== 'light' && v.theme !== 'dark' && v.theme !== 'system') return null
@@ -157,6 +243,22 @@ export function loadFavorites(certId: string, storage?: Storage): string[] {
 
 export function saveFavorites(certId: string, favorites: string[], storage?: Storage): boolean {
   return writeJson(storageKey(certId, 'favorites'), favorites, storage)
+}
+
+export function loadExams(certId: string, storage?: Storage): ExamsState {
+  return parseExams(readJson(storageKey(certId, 'exams'), storage), certId) ?? emptyExams(certId)
+}
+
+export function saveExams(state: ExamsState, storage?: Storage): boolean {
+  return writeJson(storageKey(state.certId, 'exams'), state, storage)
+}
+
+export function loadFlashcards(certId: string, storage?: Storage): FlashcardsState {
+  return parseFlashcards(readJson(storageKey(certId, 'flashcards'), storage), certId) ?? emptyFlashcards(certId)
+}
+
+export function saveFlashcards(state: FlashcardsState, storage?: Storage): boolean {
+  return writeJson(storageKey(state.certId, 'flashcards'), state, storage)
 }
 
 const DEFAULT_SETTINGS: Settings = { theme: 'system' }

@@ -17,7 +17,9 @@ from deduplication.dedup import exact_key  # noqa: E402
 from importers.common import QUARANTINE_ROOT, REPO_ROOT  # noqa: E402
 
 AWS_CERTS = ("clf-c02", "aif-c01", "saa-c03")
+PMP_CERT = "pmp-2026"
 BANK_DIR = REPO_ROOT / "question-bank" / "aws"
+PMP_BANK = REPO_ROOT / "question-bank" / "pmi" / PMP_CERT / "bank.json"
 PUBLIC_DIR = REPO_ROOT / "app" / "public" / "data"
 
 
@@ -54,8 +56,8 @@ def assert_no_quarantined_content(cert: str, public_text: str, authorized: list[
 def main() -> int:
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
     counts: dict = {"certifications": {}}
-    for cert in AWS_CERTS:
-        src = BANK_DIR / cert / "bank.json"
+    for cert in AWS_CERTS + (PMP_CERT,):
+        src = PMP_BANK if cert == PMP_CERT else BANK_DIR / cert / "bank.json"
         dst = PUBLIC_DIR / f"{cert}.json"
         shutil.copyfile(src, dst)
         bank = json.loads(src.read_text(encoding="utf-8"))
@@ -68,8 +70,9 @@ def main() -> int:
             "byDomain": dict(sorted(by_domain.items())),
             "byType": dict(sorted(Counter(q["questionType"] for q in questions).items())),
         }
+        if cert == PMP_CERT:
+            counts["certifications"][cert]["byApproach"] = dict(sorted(Counter(q["developmentApproach"] or "null" for q in questions).items()))
         print(f"{cert}: {len(questions)} questions copied; {checked} quarantined records checked, no leak")
-    counts["certifications"]["pmp-2026"] = {"total": 0, "byDomain": {}, "byType": {}}
     (PUBLIC_DIR / "catalog-counts.json").write_text(
         json.dumps(counts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n"
     )

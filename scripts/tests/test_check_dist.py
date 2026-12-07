@@ -58,3 +58,27 @@ def test_flags_credentials_and_unexpected_data_file(tmp_path):
     problems = "\n".join(check_dist.check(dist, banks, quar)[0])
     assert "aws-access-key-id" in problems
     assert "unexpected data file: data/extra.json" in problems
+
+
+def test_ci_mode_does_not_require_quarantine_folder(tmp_path):
+    dist, banks, quar = _setup(tmp_path)
+    missing = tmp_path / "nowhere"
+    assert any("quarantine file missing" in p for p in check_dist.check(dist, banks, missing)[0])
+    assert check_dist.check(dist, banks, missing, require_quarantine=False)[0] == []
+
+
+def test_manifest_detects_changed_missing_and_extra_files(tmp_path):
+    dist, _, _ = _setup(tmp_path)
+    (dist / "version.json").write_text('{"commit":"a"}')
+    assert check_dist.verify_manifest(dist) == ["manifest.json is missing from dist"]
+    assert check_dist.write_manifest(dist) == 6
+    assert check_dist.verify_manifest(dist) == []
+    (dist / "version.json").write_text('{"commit":"b"}')  # excluded from the manifest
+    assert check_dist.verify_manifest(dist) == []
+    (dist / "assets" / "index-abc.js").write_text("console.log(2)")
+    (dist / "index.html").unlink()
+    (dist / "assets" / "extra.js").write_text("x")
+    problems = "\n".join(check_dist.verify_manifest(dist))
+    assert "hash mismatch assets/index-abc.js" in problems
+    assert "missing file index.html" in problems
+    assert "file not in manifest assets/extra.js" in problems

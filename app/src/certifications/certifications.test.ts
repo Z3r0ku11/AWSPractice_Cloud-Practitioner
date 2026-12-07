@@ -27,10 +27,18 @@ describe('certification registry', () => {
     expect(w('pmp-2026')).toEqual([33, 41, 26])
   })
 
-  it('keeps PMP without bank and without an unpublished passing score', () => {
+  it('publishes the PMP bank as a limited sample and keeps the unpublished passing score null', () => {
     const pmp = getCertification('pmp-2026')
-    expect(pmp?.bankId).toBeNull()
+    expect(pmp?.bankId).toBe('pmp-2026')
     expect(pmp?.exam?.passingScore).toBeNull()
-    expect(pmp?.availability).toBe('en-preparacion')
+    expect(pmp?.availability).toBe('muestra-limitada')
+  })
+
+  it('defines the PMP ECO outline: 26 tasks and 138 enablers, only for PMP', () => {
+    const tasks = getCertification('pmp-2026')?.ecoTasks ?? []
+    expect(tasks).toHaveLength(26)
+    expect(new Set(tasks.map((t) => t.id)).size).toBe(26)
+    expect(tasks.reduce((s, t) => s + t.enablerCount, 0)).toBe(138)
+    for (const c of certifications.filter((x) => x.id !== 'pmp-2026')) expect(c.ecoTasks).toBeUndefined()
   })
 })

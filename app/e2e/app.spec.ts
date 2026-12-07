@@ -9,9 +9,9 @@ test.describe('catalog and navigation', () => {
     await expect(clf.getByText('Disponible')).toBeVisible()
     await expect(clf.getByText(String(counts.certifications['clf-c02'].total), { exact: true })).toBeVisible()
     const saa = page.locator('article', { hasText: 'Solutions Architect' })
-    await expect(saa.getByText(`Muestra limitada (${counts.certifications['saa-c03'].total})`)).toBeVisible()
+    await expect(saa.getByText('Disponible')).toBeVisible()
     const pmp = page.locator('article', { hasText: 'Project Management Professional' })
-    await expect(pmp.getByText('En preparación: sin banco autorizado')).toBeVisible()
+    await expect(pmp.getByText(`Muestra limitada (${counts.certifications['pmp-2026'].total})`)).toBeVisible()
     await expect(page.getByText(/no es material oficial de AWS ni de PMI/)).toBeVisible()
   })
 
@@ -20,7 +20,10 @@ test.describe('catalog and navigation', () => {
     const items = [
       'Certificaciones',
       'Práctica',
-      'Mi estudio',
+      'Simulacro',
+      'Centro de estudio',
+      'Flashcards',
+      'Fórmulas PMP',
       'Guía del examen',
       'Mi progreso',
       'Historial',
@@ -31,8 +34,10 @@ test.describe('catalog and navigation', () => {
       await page.getByRole('navigation', { name: 'Principal' }).getByRole('link', { name, exact: true }).click()
       await expect(page.getByRole('heading', { level: 1, name, exact: true })).toBeVisible()
     }
-    await page.goto('/#/mi-estudio')
+    await page.goto('/#/guia-examen')
     await expect(page.getByText('Próximamente')).toBeVisible()
+    await page.goto('/#/mi-estudio')
+    await expect(page.getByRole('heading', { level: 1, name: 'Centro de estudio' })).toBeVisible()
   })
 
   test('dashboard shows "Sin datos" before any answer', async ({ page }) => {

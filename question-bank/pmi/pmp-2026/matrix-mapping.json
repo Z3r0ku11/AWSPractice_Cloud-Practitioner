@@ -1,0 +1,2728 @@
+{
+  "certificationId": "pmp-2026",
+  "note": "Hand-authored mapping ECO enabler > competency > concept > PMBOK 8 section. Section titles come from PMI's public table of contents. The relation between a concept and a section is a proposal by the authoring pass and is pending human review against the book text. Pages are null until verified.",
+  "relationTypes": [
+    "direct",
+    "supporting",
+    "contextual"
+  ],
+  "reviewStatuses": [
+    "pending-human-review",
+    "human-reviewed"
+  ],
+  "pmbokReferences": [
+    {
+      "refId": "s1.3.2",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "1.3.2",
+      "sectionTitle": "Connecting Organizational Governance and Project Governance",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s2.1",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "2.1",
+      "sectionTitle": "Creating Value",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s2.2",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "2.2",
+      "sectionTitle": "Project Environment",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s2.4",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "2.4",
+      "sectionTitle": "Functions Associated With Projects",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s2.5",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "2.5",
+      "sectionTitle": "Project Management Roles",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s3.3",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "3.3",
+      "sectionTitle": "Adopt a Holistic View",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s3.4",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "3.4",
+      "sectionTitle": "Focus on Value",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s3.5",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "3.5",
+      "sectionTitle": "Embed Quality Into Processes and Deliverables",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s3.6",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "3.6",
+      "sectionTitle": "Be an Accountable Leader",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s3.7",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "3.7",
+      "sectionTitle": "Integrate Sustainability Within All Project Areas",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s3.8",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "3.8",
+      "sectionTitle": "Build an Empowered Culture",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s4.1",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "4.1",
+      "sectionTitle": "Project Phases",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s4.2",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "4.2",
+      "sectionTitle": "Project Development Approaches",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s4.3",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "4.3",
+      "sectionTitle": "Considerations for a Development Approach Selection",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s4.4",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "4.4",
+      "sectionTitle": "Delivery Cadence",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "s4.5",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "The Standard for Project Management",
+      "section": "4.5",
+      "sectionTitle": "Project Management Focus Areas",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g2.1",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "2.1",
+      "sectionTitle": "Governance Performance Domain",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g2.2",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "2.2",
+      "sectionTitle": "Scope Performance Domain",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g2.3",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "2.3",
+      "sectionTitle": "Schedule Performance Domain",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g2.4",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "2.4",
+      "sectionTitle": "Finance Performance Domain",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g2.5",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "2.5",
+      "sectionTitle": "Stakeholders Performance Domain",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g2.6",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "2.6",
+      "sectionTitle": "Resources Performance Domain",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g2.7",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "2.7",
+      "sectionTitle": "Risk Performance Domain",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g3",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "3",
+      "sectionTitle": "Tailoring",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g4",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "4",
+      "sectionTitle": "Inputs and Outputs",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "g5",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "5",
+      "sectionTitle": "Tools and Techniques",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "gx2",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "X2",
+      "sectionTitle": "Project Management Offices",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "gx3",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "X3",
+      "sectionTitle": "Artificial Intelligence",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    },
+    {
+      "refId": "gx4",
+      "edition": "PMBOK Guide, Eighth Edition (2025)",
+      "part": "A Guide to the Project Management Body of Knowledge",
+      "section": "X4",
+      "sectionTitle": "Procurement",
+      "page": null,
+      "pageStatus": "pending-human-review",
+      "sectionVerification": "section exists in the public table of contents published by PMI",
+      "sectionSourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/publications/pmbok-guide-eighth-edition_table-of-contents.pdf"
+    }
+  ],
+  "competencies": [
+    {
+      "competencyId": "people-t01-c1",
+      "taskId": "people-t01",
+      "name": "Alinear a los interesados con una visión compartida"
+    },
+    {
+      "competencyId": "people-t01-c2",
+      "taskId": "people-t01",
+      "name": "Diagnosticar malentendidos sobre la visión"
+    },
+    {
+      "competencyId": "people-t02-c1",
+      "taskId": "people-t02",
+      "name": "Analizar la fuente y el contexto del conflicto"
+    },
+    {
+      "competencyId": "people-t02-c2",
+      "taskId": "people-t02",
+      "name": "Resolver y prevenir conflictos"
+    },
+    {
+      "competencyId": "people-t03-c1",
+      "taskId": "people-t03",
+      "name": "Establecer expectativas, roles y empoderamiento"
+    },
+    {
+      "competencyId": "people-t03-c2",
+      "taskId": "people-t03",
+      "name": "Elegir estilo de liderazgo y resolver problemas"
+    },
+    {
+      "competencyId": "people-t04-c1",
+      "taskId": "people-t04",
+      "name": "Identificar y analizar interesados"
+    },
+    {
+      "competencyId": "people-t04-c2",
+      "taskId": "people-t04",
+      "name": "Ejecutar el involucramiento y generar confianza"
+    },
+    {
+      "competencyId": "people-t05-c1",
+      "taskId": "people-t05",
+      "name": "Clasificar y levantar expectativas"
+    },
+    {
+      "competencyId": "people-t05-c2",
+      "taskId": "people-t05",
+      "name": "Facilitar acuerdos y mentoría"
+    },
+    {
+      "competencyId": "people-t06-c1",
+      "taskId": "people-t06",
+      "name": "Gestionar las expectativas de clientes internos y externos"
+    },
+    {
+      "competencyId": "people-t07-c1",
+      "taskId": "people-t07",
+      "name": "Gestionar el conocimiento crítico del proyecto"
+    },
+    {
+      "competencyId": "people-t08-c1",
+      "taskId": "people-t08",
+      "name": "Definir estrategia y colaboración en la comunicación"
+    },
+    {
+      "competencyId": "people-t08-c2",
+      "taskId": "people-t08",
+      "name": "Reportar y apoyar la gobernanza"
+    },
+    {
+      "competencyId": "process-t01-c1",
+      "taskId": "process-t01",
+      "name": "Evaluar necesidades y elegir enfoque"
+    },
+    {
+      "competencyId": "process-t01-c2",
+      "taskId": "process-t01",
+      "name": "Elaborar y mantener el plan integrado"
+    },
+    {
+      "competencyId": "process-t01-c3",
+      "taskId": "process-t01",
+      "name": "Estimar y decidir con datos"
+    },
+    {
+      "competencyId": "process-t02-c1",
+      "taskId": "process-t02",
+      "name": "Definir, acordar y descomponer el alcance"
+    },
+    {
+      "competencyId": "process-t03-c1",
+      "taskId": "process-t03",
+      "name": "Identificar y priorizar el valor"
+    },
+    {
+      "competencyId": "process-t03-c2",
+      "taskId": "process-t03",
+      "name": "Medir y demostrar el valor"
+    },
+    {
+      "competencyId": "process-t04-c1",
+      "taskId": "process-t04",
+      "name": "Planificar los recursos"
+    },
+    {
+      "competencyId": "process-t04-c2",
+      "taskId": "process-t04",
+      "name": "Optimizar necesidades y disponibilidad"
+    },
+    {
+      "competencyId": "process-t05-c1",
+      "taskId": "process-t05",
+      "name": "Planificar y seleccionar"
+    },
+    {
+      "competencyId": "process-t05-c2",
+      "taskId": "process-t05",
+      "name": "Negociar y administrar contratos"
+    },
+    {
+      "competencyId": "process-t06-c1",
+      "taskId": "process-t06",
+      "name": "Planificar finanzas y reservas"
+    },
+    {
+      "competencyId": "process-t06-c2",
+      "taskId": "process-t06",
+      "name": "Monitorear y reportar"
+    },
+    {
+      "competencyId": "process-t07-c1",
+      "taskId": "process-t07",
+      "name": "Planificar la calidad"
+    },
+    {
+      "competencyId": "process-t07-c2",
+      "taskId": "process-t07",
+      "name": "Ejecutar y mejorar la calidad"
+    },
+    {
+      "competencyId": "process-t08-c1",
+      "taskId": "process-t08",
+      "name": "Estimar y construir el cronograma"
+    },
+    {
+      "competencyId": "process-t08-c2",
+      "taskId": "process-t08",
+      "name": "Controlar el cronograma"
+    },
+    {
+      "competencyId": "process-t09-c1",
+      "taskId": "process-t09",
+      "name": "Medir y comunicar el estado"
+    },
+    {
+      "competencyId": "process-t09-c2",
+      "taskId": "process-t09",
+      "name": "Gestionar los artefactos"
+    },
+    {
+      "competencyId": "process-t10-c1",
+      "taskId": "process-t10",
+      "name": "Cerrar el proyecto o la fase"
+    },
+    {
+      "competencyId": "business-environment-t01-c1",
+      "taskId": "business-environment-t01",
+      "name": "Establecer la gobernanza y sus métricas"
+    },
+    {
+      "competencyId": "business-environment-t02-c1",
+      "taskId": "business-environment-t02",
+      "name": "Identificar requisitos y amenazas de cumplimiento"
+    },
+    {
+      "competencyId": "business-environment-t02-c2",
+      "taskId": "business-environment-t02",
+      "name": "Medir y abordar el cumplimiento"
+    },
+    {
+      "competencyId": "business-environment-t03-c1",
+      "taskId": "business-environment-t03",
+      "name": "Controlar los cambios del proyecto"
+    },
+    {
+      "competencyId": "business-environment-t04-c1",
+      "taskId": "business-environment-t04",
+      "name": "Gestionar impedimentos"
+    },
+    {
+      "competencyId": "business-environment-t04-c2",
+      "taskId": "business-environment-t04",
+      "name": "Gestionar incidencias"
+    },
+    {
+      "competencyId": "business-environment-t05-c1",
+      "taskId": "business-environment-t05",
+      "name": "Identificar, analizar y registrar riesgos"
+    },
+    {
+      "competencyId": "business-environment-t05-c2",
+      "taskId": "business-environment-t05",
+      "name": "Planificar, responder y comunicar riesgos"
+    },
+    {
+      "competencyId": "business-environment-t06-c1",
+      "taskId": "business-environment-t06",
+      "name": "Aprender y actualizar prácticas"
+    },
+    {
+      "competencyId": "business-environment-t07-c1",
+      "taskId": "business-environment-t07",
+      "name": "Evaluar cultura e impacto del cambio"
+    },
+    {
+      "competencyId": "business-environment-t08-c1",
+      "taskId": "business-environment-t08",
+      "name": "Vigilar el entorno externo"
+    }
+  ],
+  "concepts": [
+    {
+      "conceptId": "k_vision",
+      "titleEs": "Visión compartida",
+      "summaryEs": "Una visión común alinea decisiones y esfuerzos del equipo y de los interesados.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_rca",
+      "titleEs": "Análisis de causa raíz",
+      "summaryEs": "Separar síntomas de causas permite corregir el origen de un malentendido.",
+      "pmbokReferences": [
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.5",
+          "relationType": "contextual",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_conflict",
+      "titleEs": "Gestión de conflictos",
+      "summaryEs": "Las fuentes y el contexto del conflicto determinan la estrategia de resolución.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_ground_rules",
+      "titleEs": "Reglas básicas del equipo",
+      "summaryEs": "Acuerdos explícitos de convivencia reducen fricciones y orientan la corrección de desvíos.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_team_charter",
+      "titleEs": "Expectativas y acuerdos del equipo",
+      "summaryEs": "El equipo define cómo trabajará y qué espera de cada miembro.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_empower",
+      "titleEs": "Empoderamiento del equipo",
+      "summaryEs": "Delegar decisiones cerca del trabajo mejora la velocidad y el compromiso.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.8",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_problem_solving",
+      "titleEs": "Resolución de problemas del equipo",
+      "summaryEs": "El líder facilita que el equipo analice y resuelva sus propios problemas.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_servant",
+      "titleEs": "Liderazgo de servicio y voz del equipo",
+      "summaryEs": "El líder remueve obstáculos y representa al equipo ante la organización.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.6",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_diversity",
+      "titleEs": "Diversidad y habilidades del equipo",
+      "summaryEs": "Experiencias y perspectivas distintas se aprovechan con inclusión deliberada.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_leadership",
+      "titleEs": "Estilos de liderazgo",
+      "summaryEs": "El estilo se ajusta a la madurez del equipo, el contexto y el enfoque de desarrollo.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.6",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_roles",
+      "titleEs": "Roles y responsabilidades",
+      "summaryEs": "Roles claros evitan vacíos y solapamientos en la entrega.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_stakeholder_id",
+      "titleEs": "Identificación de interesados",
+      "summaryEs": "Se identifican personas y grupos afectados o con influencia, de forma continua.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_stakeholder_analysis",
+      "titleEs": "Análisis y categorización de interesados",
+      "summaryEs": "Se evalúa interés, influencia e impacto para decidir cómo involucrar a cada grupo.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_comm_tailor",
+      "titleEs": "Comunicación adaptada al interesado",
+      "summaryEs": "El mensaje, el canal y la frecuencia se adaptan a las necesidades de cada audiencia.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_engagement_plan",
+      "titleEs": "Plan de involucramiento",
+      "summaryEs": "Acciones planificadas para llevar a cada interesado del nivel actual al deseado.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_trust",
+      "titleEs": "Confianza e influencia",
+      "summaryEs": "La credibilidad y la transparencia permiten influir sin autoridad formal.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_expectations",
+      "titleEs": "Expectativas de interesados y clientes",
+      "summaryEs": "Las expectativas se descubren, se contrastan con el alcance y se mantienen alineadas.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_facilitation",
+      "titleEs": "Facilitación de acuerdos",
+      "summaryEs": "Una discusión facilitada convierte expectativas divergentes en compromisos explícitos.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_mentoring",
+      "titleEs": "Mentoría",
+      "summaryEs": "Compartir experiencia fortalece a personas clave y apoya la alineación.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "contextual",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_satisfaction",
+      "titleEs": "Satisfacción del cliente",
+      "summaryEs": "La satisfacción se mide durante el proyecto para responder antes de la entrega final.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_knowledge",
+      "titleEs": "Gestión del conocimiento",
+      "summaryEs": "Conocimiento crítico se identifica, se captura y se transfiere antes de que se pierda.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.2",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.1",
+          "relationType": "contextual",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_comm_plan",
+      "titleEs": "Estrategia y plan de comunicación",
+      "summaryEs": "Define audiencias, contenidos, medios, frecuencia y responsables.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_transparency",
+      "titleEs": "Transparencia y colaboración",
+      "summaryEs": "Información visible y accesible reduce sorpresas y favorece la colaboración.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_feedback",
+      "titleEs": "Ciclos de retroalimentación",
+      "summaryEs": "La retroalimentación frecuente permite ajustar el rumbo y la comunicación.",
+      "pmbokReferences": [
+        {
+          "refId": "s4.4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_reporting",
+      "titleEs": "Reportes de estado y desempeño",
+      "summaryEs": "Los reportes se diseñan según lo que cada patrocinador o interesado necesita decidir.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_governance",
+      "titleEs": "Gobernanza del proyecto",
+      "summaryEs": "Estructura, reglas y decisiones que conectan el proyecto con la organización.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.1",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s1.3.2",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_complexity",
+      "titleEs": "Complejidad y magnitud del proyecto",
+      "summaryEs": "Evaluar complejidad, incertidumbre y tamaño guía el enfoque y el nivel de planificación.",
+      "pmbokReferences": [
+        {
+          "refId": "s4.3",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g3",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_dev_approach",
+      "titleEs": "Selección del enfoque de desarrollo",
+      "summaryEs": "El enfoque predictivo, adaptativo o híbrido se elige según entregables, proyecto y organización.",
+      "pmbokReferences": [
+        {
+          "refId": "s4.2",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s4.3",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g3",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_sustainability",
+      "titleEs": "Sostenibilidad en el proyecto",
+      "summaryEs": "Los requisitos de sostenibilidad se consideran desde la planificación y durante todo el ciclo.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.7",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g3",
+          "relationType": "contextual",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_exec_strategy",
+      "titleEs": "Estrategia de ejecución",
+      "summaryEs": "Define cómo se entregará el trabajo: fases, cadencia, entregas y dependencias.",
+      "pmbokReferences": [
+        {
+          "refId": "s4.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s4.4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s4.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_integrated_plan",
+      "titleEs": "Plan integrado de dirección",
+      "summaryEs": "Integra alcance, cronograma, costos, recursos y riesgos y se mantiene durante el proyecto.",
+      "pmbokReferences": [
+        {
+          "refId": "s4.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g3",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_estimating",
+      "titleEs": "Estimación",
+      "summaryEs": "Las estimaciones usan datos históricos y técnicas acordes con el enfoque, sin falsa precisión.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.3",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_data_decisions",
+      "titleEs": "Decisiones basadas en datos",
+      "summaryEs": "Los datos del proyecto se recopilan y analizan para decidir y no solo para reportar.",
+      "pmbokReferences": [
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_scope_def",
+      "titleEs": "Definición y acuerdo del alcance",
+      "summaryEs": "El alcance se define con los interesados y se acuerda antes de comprometer el trabajo.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.2",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_wbs",
+      "titleEs": "Descomposición del alcance",
+      "summaryEs": "Dividir el alcance en componentes manejables o en backlog priorizado.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.2",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_value",
+      "titleEs": "Entrega de valor",
+      "summaryEs": "El valor se define con los interesados y se revisa a lo largo del proyecto.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.1",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_prioritization",
+      "titleEs": "Priorización por valor",
+      "summaryEs": "El trabajo se ordena según valor, riesgo y retroalimentación de interesados.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.2",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_incremental",
+      "titleEs": "Entrega incremental",
+      "summaryEs": "Entregar en incrementos permite validar valor temprano y reducir riesgo.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s4.2",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s4.4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_benefits",
+      "titleEs": "Medición de beneficios",
+      "summaryEs": "Un sistema de medición permite comprobar que los beneficios esperados se materializan.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.1",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_resource_plan",
+      "titleEs": "Planificación de recursos",
+      "summaryEs": "Los recursos se planifican según requisitos del trabajo, habilidades y disponibilidad.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.6",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_resource_opt",
+      "titleEs": "Optimización de recursos",
+      "summaryEs": "Se equilibra carga, disponibilidad y desarrollo del equipo durante la ejecución.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.6",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_procurement",
+      "titleEs": "Gestión de adquisiciones",
+      "summaryEs": "Planificar, ejecutar y controlar la compra de bienes y servicios externos.",
+      "pmbokReferences": [
+        {
+          "refId": "gx4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_contract",
+      "titleEs": "Tipos de contrato",
+      "summaryEs": "El tipo de contrato reparte el riesgo entre comprador y proveedor.",
+      "pmbokReferences": [
+        {
+          "refId": "gx4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_vendor",
+      "titleEs": "Administración de proveedores y contratos",
+      "summaryEs": "Se evalúa el desempeño del proveedor y se verifica el cumplimiento del acuerdo.",
+      "pmbokReferences": [
+        {
+          "refId": "gx4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_negotiation",
+      "titleEs": "Negociación de acuerdos",
+      "summaryEs": "La estrategia de negociación se prepara con prioridades, alternativas y límites.",
+      "pmbokReferences": [
+        {
+          "refId": "gx4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_make_buy",
+      "titleEs": "Análisis hacer o comprar",
+      "summaryEs": "Se compara construir internamente con adquirir una solución externa.",
+      "pmbokReferences": [
+        {
+          "refId": "gx4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_budget",
+      "titleEs": "Presupuesto y necesidades financieras",
+      "summaryEs": "Las necesidades financieras se estiman y se acuerdan con el patrocinador.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_reserves",
+      "titleEs": "Reservas de contingencia y gestión",
+      "summaryEs": "Las reservas cubren riesgos cuantificados o incertidumbre y se usan con control.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.7",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_cost_tracking",
+      "titleEs": "Seguimiento del gasto",
+      "summaryEs": "El gasto real se registra y se compara con lo planificado de forma periódica.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_fin_reporting",
+      "titleEs": "Reporte financiero",
+      "summaryEs": "Los reportes financieros se planifican con frecuencia y formato acordados.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_forecast",
+      "titleEs": "Pronósticos financieros",
+      "summaryEs": "Se anticipan desviaciones de costo para actuar antes de que ocurran.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_evm",
+      "titleEs": "Gestión del valor ganado",
+      "summaryEs": "Compara trabajo realizado, plan y costo real para detectar variaciones.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.3",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_quality_req",
+      "titleEs": "Requisitos de calidad",
+      "summaryEs": "Los criterios de calidad se acuerdan con los interesados antes de construir.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_quality_tools",
+      "titleEs": "Procesos y herramientas de calidad",
+      "summaryEs": "Se eligen técnicas de prevención, inspección y mejora acordes con el entregable.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_quality_exec",
+      "titleEs": "Ejecución y revisión de calidad",
+      "summaryEs": "La calidad se integra en el proceso y se revisa de forma continua.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_compliance",
+      "titleEs": "Cumplimiento normativo",
+      "summaryEs": "Requisitos legales, de seguridad o internos se identifican, se miden y se gestionan.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.7",
+          "relationType": "contextual",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s1.3.2",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_coq",
+      "titleEs": "Costo de la calidad",
+      "summaryEs": "Equilibra el costo de prevenir y evaluar con el costo de fallar.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_improvement",
+      "titleEs": "Mejora continua",
+      "summaryEs": "Se ajustan procesos de forma recurrente a partir de evidencia y retrospectivas.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_schedule",
+      "titleEs": "Desarrollo del cronograma",
+      "summaryEs": "El cronograma se prepara según el enfoque y se fija una línea base cuando corresponde.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.3",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_dependencies",
+      "titleEs": "Dependencias y coordinación",
+      "summaryEs": "Se coordinan dependencias con otros proyectos y con las operaciones.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.3",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s1.3.2",
+          "relationType": "contextual",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_schedule_control",
+      "titleEs": "Control del cronograma",
+      "summaryEs": "Se analizan variaciones y se decide la acción correctiva o de ajuste.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.3",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_metrics",
+      "titleEs": "Métricas y análisis del estado",
+      "summaryEs": "Las métricas se definen, se miden y se interpretan antes de comunicar el estado.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_artifacts",
+      "titleEs": "Gestión de artefactos",
+      "summaryEs": "Los artefactos se adaptan al proyecto, se actualizan y son accesibles.",
+      "pmbokReferences": [
+        {
+          "refId": "g4",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g3",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_closure",
+      "titleEs": "Cierre del proyecto o fase",
+      "summaryEs": "Se confirma el cumplimiento de criterios de cierre y se obtiene la aceptación.",
+      "pmbokReferences": [
+        {
+          "refId": "s4.5",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_transition",
+      "titleEs": "Transición a operaciones",
+      "summaryEs": "Se valida que el receptor esté listo para operar lo entregado.",
+      "pmbokReferences": [
+        {
+          "refId": "s4.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_success_metrics",
+      "titleEs": "Métricas de éxito",
+      "summaryEs": "El éxito se define con medidas acordadas más allá de alcance, tiempo y costo.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.1",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.1",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_escalation",
+      "titleEs": "Rutas y umbrales de escalamiento",
+      "summaryEs": "Se define quién decide, en qué umbral y con qué plazo.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.1",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s1.3.2",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_change_control",
+      "titleEs": "Control integrado de cambios",
+      "summaryEs": "Los cambios se evalúan, se aprueban o rechazan y se comunican antes de implementarse.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.3",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_impediments",
+      "titleEs": "Impedimentos y bloqueos",
+      "summaryEs": "Los obstáculos del equipo se evalúan, se priorizan y se remueven.",
+      "pmbokReferences": [
+        {
+          "refId": "s3.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.6",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_issue",
+      "titleEs": "Gestión de incidencias",
+      "summaryEs": "Un riesgo materializado pasa a ser incidencia y requiere resolución con los involucrados.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.7",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_risk_id",
+      "titleEs": "Identificación de riesgos",
+      "summaryEs": "Los riesgos se identifican de forma continua con fuentes y técnicas variadas.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.7",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_risk_analysis",
+      "titleEs": "Análisis de riesgos",
+      "summaryEs": "Se evalúa probabilidad e impacto para priorizar los riesgos.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.7",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_risk_plan",
+      "titleEs": "Plan de gestión de riesgos",
+      "summaryEs": "Define enfoque, roles, umbrales y frecuencia de revisión de riesgos.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.7",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_risk_register",
+      "titleEs": "Registro de riesgos",
+      "summaryEs": "Mantiene riesgos, responsables, respuestas y estado actualizados.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.7",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g4",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_risk_response",
+      "titleEs": "Respuesta y monitoreo de riesgos",
+      "summaryEs": "Se ejecutan respuestas planificadas y se vigila su eficacia y los riesgos nuevos.",
+      "pmbokReferences": [
+        {
+          "refId": "g2.7",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_lessons",
+      "titleEs": "Lecciones aprendidas",
+      "summaryEs": "El aprendizaje se captura durante y al final del proyecto para reutilizarlo.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.2",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.1",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_opa",
+      "titleEs": "Activos de procesos de la organización",
+      "summaryEs": "Políticas, plantillas y repositorios que el proyecto usa y actualiza.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.2",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_org_culture",
+      "titleEs": "Cultura organizacional",
+      "summaryEs": "La cultura condiciona qué enfoques y prácticas serán aceptados.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.2",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.8",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_org_change",
+      "titleEs": "Cambio organizacional",
+      "summaryEs": "Los cambios de la organización afectan alcance, equipo y plan del proyecto.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.2",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.3",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.5",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    },
+    {
+      "conceptId": "k_external_env",
+      "titleEs": "Entorno externo del negocio",
+      "summaryEs": "Cambios regulatorios, tecnológicos, geopolíticos o de mercado influyen en el alcance y el backlog.",
+      "pmbokReferences": [
+        {
+          "refId": "s2.2",
+          "relationType": "direct",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "s3.3",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        },
+        {
+          "refId": "g2.7",
+          "relationType": "supporting",
+          "reviewStatus": "pending-human-review"
+        }
+      ]
+    }
+  ],
+  "enablerMap": {
+    "people-t01-e01": {
+      "competencyId": "people-t01-c1",
+      "conceptIds": [
+        "k_vision"
+      ]
+    },
+    "people-t01-e02": {
+      "competencyId": "people-t01-c1",
+      "conceptIds": [
+        "k_vision"
+      ]
+    },
+    "people-t01-e03": {
+      "competencyId": "people-t01-c1",
+      "conceptIds": [
+        "k_vision"
+      ]
+    },
+    "people-t01-e04": {
+      "competencyId": "people-t01-c2",
+      "conceptIds": [
+        "k_rca"
+      ]
+    },
+    "people-t02-e01": {
+      "competencyId": "people-t02-c1",
+      "conceptIds": [
+        "k_conflict"
+      ]
+    },
+    "people-t02-e02": {
+      "competencyId": "people-t02-c1",
+      "conceptIds": [
+        "k_conflict"
+      ]
+    },
+    "people-t02-e03": {
+      "competencyId": "people-t02-c2",
+      "conceptIds": [
+        "k_conflict"
+      ]
+    },
+    "people-t02-e04": {
+      "competencyId": "people-t02-c2",
+      "conceptIds": [
+        "k_conflict"
+      ]
+    },
+    "people-t02-e05": {
+      "competencyId": "people-t02-c2",
+      "conceptIds": [
+        "k_ground_rules"
+      ]
+    },
+    "people-t02-e06": {
+      "competencyId": "people-t02-c2",
+      "conceptIds": [
+        "k_ground_rules"
+      ]
+    },
+    "people-t03-e01": {
+      "competencyId": "people-t03-c1",
+      "conceptIds": [
+        "k_team_charter"
+      ]
+    },
+    "people-t03-e02": {
+      "competencyId": "people-t03-c1",
+      "conceptIds": [
+        "k_empower"
+      ]
+    },
+    "people-t03-e03": {
+      "competencyId": "people-t03-c2",
+      "conceptIds": [
+        "k_problem_solving"
+      ]
+    },
+    "people-t03-e04": {
+      "competencyId": "people-t03-c2",
+      "conceptIds": [
+        "k_servant"
+      ]
+    },
+    "people-t03-e05": {
+      "competencyId": "people-t03-c1",
+      "conceptIds": [
+        "k_diversity"
+      ]
+    },
+    "people-t03-e06": {
+      "competencyId": "people-t03-c2",
+      "conceptIds": [
+        "k_leadership"
+      ]
+    },
+    "people-t03-e07": {
+      "competencyId": "people-t03-c1",
+      "conceptIds": [
+        "k_roles"
+      ]
+    },
+    "people-t04-e01": {
+      "competencyId": "people-t04-c1",
+      "conceptIds": [
+        "k_stakeholder_id"
+      ]
+    },
+    "people-t04-e02": {
+      "competencyId": "people-t04-c1",
+      "conceptIds": [
+        "k_stakeholder_analysis"
+      ]
+    },
+    "people-t04-e03": {
+      "competencyId": "people-t04-c2",
+      "conceptIds": [
+        "k_comm_tailor"
+      ]
+    },
+    "people-t04-e04": {
+      "competencyId": "people-t04-c2",
+      "conceptIds": [
+        "k_engagement_plan"
+      ]
+    },
+    "people-t04-e05": {
+      "competencyId": "people-t04-c2",
+      "conceptIds": [
+        "k_engagement_plan"
+      ]
+    },
+    "people-t04-e06": {
+      "competencyId": "people-t04-c2",
+      "conceptIds": [
+        "k_trust"
+      ]
+    },
+    "people-t05-e01": {
+      "competencyId": "people-t05-c1",
+      "conceptIds": [
+        "k_stakeholder_analysis"
+      ]
+    },
+    "people-t05-e02": {
+      "competencyId": "people-t05-c1",
+      "conceptIds": [
+        "k_expectations"
+      ]
+    },
+    "people-t05-e03": {
+      "competencyId": "people-t05-c2",
+      "conceptIds": [
+        "k_facilitation"
+      ]
+    },
+    "people-t05-e04": {
+      "competencyId": "people-t05-c2",
+      "conceptIds": [
+        "k_mentoring"
+      ]
+    },
+    "people-t06-e01": {
+      "competencyId": "people-t06-c1",
+      "conceptIds": [
+        "k_expectations"
+      ]
+    },
+    "people-t06-e02": {
+      "competencyId": "people-t06-c1",
+      "conceptIds": [
+        "k_expectations"
+      ]
+    },
+    "people-t06-e03": {
+      "competencyId": "people-t06-c1",
+      "conceptIds": [
+        "k_satisfaction"
+      ]
+    },
+    "people-t07-e01": {
+      "competencyId": "people-t07-c1",
+      "conceptIds": [
+        "k_knowledge"
+      ]
+    },
+    "people-t07-e02": {
+      "competencyId": "people-t07-c1",
+      "conceptIds": [
+        "k_knowledge"
+      ]
+    },
+    "people-t07-e03": {
+      "competencyId": "people-t07-c1",
+      "conceptIds": [
+        "k_knowledge"
+      ]
+    },
+    "people-t08-e01": {
+      "competencyId": "people-t08-c1",
+      "conceptIds": [
+        "k_comm_plan"
+      ]
+    },
+    "people-t08-e02": {
+      "competencyId": "people-t08-c1",
+      "conceptIds": [
+        "k_transparency"
+      ]
+    },
+    "people-t08-e03": {
+      "competencyId": "people-t08-c1",
+      "conceptIds": [
+        "k_feedback"
+      ]
+    },
+    "people-t08-e04": {
+      "competencyId": "people-t08-c2",
+      "conceptIds": [
+        "k_reporting"
+      ]
+    },
+    "people-t08-e05": {
+      "competencyId": "people-t08-c2",
+      "conceptIds": [
+        "k_reporting"
+      ]
+    },
+    "people-t08-e06": {
+      "competencyId": "people-t08-c2",
+      "conceptIds": [
+        "k_governance"
+      ]
+    },
+    "process-t01-e01": {
+      "competencyId": "process-t01-c1",
+      "conceptIds": [
+        "k_complexity"
+      ]
+    },
+    "process-t01-e02": {
+      "competencyId": "process-t01-c1",
+      "conceptIds": [
+        "k_dev_approach"
+      ]
+    },
+    "process-t01-e03": {
+      "competencyId": "process-t01-c1",
+      "conceptIds": [
+        "k_sustainability"
+      ]
+    },
+    "process-t01-e04": {
+      "competencyId": "process-t01-c2",
+      "conceptIds": [
+        "k_exec_strategy"
+      ]
+    },
+    "process-t01-e05": {
+      "competencyId": "process-t01-c2",
+      "conceptIds": [
+        "k_integrated_plan"
+      ]
+    },
+    "process-t01-e06": {
+      "competencyId": "process-t01-c3",
+      "conceptIds": [
+        "k_estimating"
+      ]
+    },
+    "process-t01-e07": {
+      "competencyId": "process-t01-c2",
+      "conceptIds": [
+        "k_integrated_plan"
+      ]
+    },
+    "process-t01-e08": {
+      "competencyId": "process-t01-c2",
+      "conceptIds": [
+        "k_integrated_plan"
+      ]
+    },
+    "process-t01-e09": {
+      "competencyId": "process-t01-c3",
+      "conceptIds": [
+        "k_data_decisions"
+      ]
+    },
+    "process-t02-e01": {
+      "competencyId": "process-t02-c1",
+      "conceptIds": [
+        "k_scope_def"
+      ]
+    },
+    "process-t02-e02": {
+      "competencyId": "process-t02-c1",
+      "conceptIds": [
+        "k_scope_def"
+      ]
+    },
+    "process-t02-e03": {
+      "competencyId": "process-t02-c1",
+      "conceptIds": [
+        "k_wbs"
+      ]
+    },
+    "process-t03-e01": {
+      "competencyId": "process-t03-c1",
+      "conceptIds": [
+        "k_value"
+      ]
+    },
+    "process-t03-e02": {
+      "competencyId": "process-t03-c1",
+      "conceptIds": [
+        "k_prioritization"
+      ]
+    },
+    "process-t03-e03": {
+      "competencyId": "process-t03-c2",
+      "conceptIds": [
+        "k_incremental"
+      ]
+    },
+    "process-t03-e04": {
+      "competencyId": "process-t03-c2",
+      "conceptIds": [
+        "k_value"
+      ]
+    },
+    "process-t03-e05": {
+      "competencyId": "process-t03-c2",
+      "conceptIds": [
+        "k_benefits"
+      ]
+    },
+    "process-t03-e06": {
+      "competencyId": "process-t03-c2",
+      "conceptIds": [
+        "k_incremental"
+      ]
+    },
+    "process-t04-e01": {
+      "competencyId": "process-t04-c1",
+      "conceptIds": [
+        "k_resource_plan"
+      ]
+    },
+    "process-t04-e02": {
+      "competencyId": "process-t04-c2",
+      "conceptIds": [
+        "k_resource_opt"
+      ]
+    },
+    "process-t05-e01": {
+      "competencyId": "process-t05-c1",
+      "conceptIds": [
+        "k_procurement"
+      ]
+    },
+    "process-t05-e02": {
+      "competencyId": "process-t05-c2",
+      "conceptIds": [
+        "k_procurement"
+      ]
+    },
+    "process-t05-e03": {
+      "competencyId": "process-t05-c1",
+      "conceptIds": [
+        "k_contract"
+      ]
+    },
+    "process-t05-e04": {
+      "competencyId": "process-t05-c2",
+      "conceptIds": [
+        "k_vendor"
+      ]
+    },
+    "process-t05-e05": {
+      "competencyId": "process-t05-c2",
+      "conceptIds": [
+        "k_vendor"
+      ]
+    },
+    "process-t05-e06": {
+      "competencyId": "process-t05-c2",
+      "conceptIds": [
+        "k_negotiation"
+      ]
+    },
+    "process-t05-e07": {
+      "competencyId": "process-t05-c2",
+      "conceptIds": [
+        "k_negotiation"
+      ]
+    },
+    "process-t05-e08": {
+      "competencyId": "process-t05-c2",
+      "conceptIds": [
+        "k_vendor"
+      ]
+    },
+    "process-t05-e09": {
+      "competencyId": "process-t05-c1",
+      "conceptIds": [
+        "k_procurement"
+      ]
+    },
+    "process-t05-e10": {
+      "competencyId": "process-t05-c1",
+      "conceptIds": [
+        "k_make_buy"
+      ]
+    },
+    "process-t06-e01": {
+      "competencyId": "process-t06-c1",
+      "conceptIds": [
+        "k_budget"
+      ]
+    },
+    "process-t06-e02": {
+      "competencyId": "process-t06-c1",
+      "conceptIds": [
+        "k_reserves"
+      ]
+    },
+    "process-t06-e03": {
+      "competencyId": "process-t06-c2",
+      "conceptIds": [
+        "k_cost_tracking"
+      ]
+    },
+    "process-t06-e04": {
+      "competencyId": "process-t06-c2",
+      "conceptIds": [
+        "k_fin_reporting"
+      ]
+    },
+    "process-t06-e05": {
+      "competencyId": "process-t06-c2",
+      "conceptIds": [
+        "k_forecast"
+      ]
+    },
+    "process-t06-e06": {
+      "competencyId": "process-t06-c2",
+      "conceptIds": [
+        "k_evm"
+      ]
+    },
+    "process-t06-e07": {
+      "competencyId": "process-t06-c1",
+      "conceptIds": [
+        "k_reserves"
+      ]
+    },
+    "process-t07-e01": {
+      "competencyId": "process-t07-c1",
+      "conceptIds": [
+        "k_quality_req"
+      ]
+    },
+    "process-t07-e02": {
+      "competencyId": "process-t07-c1",
+      "conceptIds": [
+        "k_quality_tools"
+      ]
+    },
+    "process-t07-e03": {
+      "competencyId": "process-t07-c2",
+      "conceptIds": [
+        "k_quality_exec"
+      ]
+    },
+    "process-t07-e04": {
+      "competencyId": "process-t07-c2",
+      "conceptIds": [
+        "k_compliance"
+      ]
+    },
+    "process-t07-e05": {
+      "competencyId": "process-t07-c1",
+      "conceptIds": [
+        "k_coq"
+      ]
+    },
+    "process-t07-e06": {
+      "competencyId": "process-t07-c2",
+      "conceptIds": [
+        "k_quality_exec"
+      ]
+    },
+    "process-t07-e07": {
+      "competencyId": "process-t07-c2",
+      "conceptIds": [
+        "k_improvement"
+      ]
+    },
+    "process-t08-e01": {
+      "competencyId": "process-t08-c1",
+      "conceptIds": [
+        "k_schedule"
+      ]
+    },
+    "process-t08-e02": {
+      "competencyId": "process-t08-c1",
+      "conceptIds": [
+        "k_dependencies"
+      ]
+    },
+    "process-t08-e03": {
+      "competencyId": "process-t08-c1",
+      "conceptIds": [
+        "k_estimating"
+      ]
+    },
+    "process-t08-e04": {
+      "competencyId": "process-t08-c1",
+      "conceptIds": [
+        "k_estimating"
+      ]
+    },
+    "process-t08-e05": {
+      "competencyId": "process-t08-c1",
+      "conceptIds": [
+        "k_schedule"
+      ]
+    },
+    "process-t08-e06": {
+      "competencyId": "process-t08-c1",
+      "conceptIds": [
+        "k_schedule"
+      ]
+    },
+    "process-t08-e07": {
+      "competencyId": "process-t08-c2",
+      "conceptIds": [
+        "k_schedule_control"
+      ]
+    },
+    "process-t08-e08": {
+      "competencyId": "process-t08-c2",
+      "conceptIds": [
+        "k_schedule_control"
+      ]
+    },
+    "process-t09-e01": {
+      "competencyId": "process-t09-c1",
+      "conceptIds": [
+        "k_metrics"
+      ]
+    },
+    "process-t09-e02": {
+      "competencyId": "process-t09-c2",
+      "conceptIds": [
+        "k_artifacts"
+      ]
+    },
+    "process-t09-e03": {
+      "competencyId": "process-t09-c2",
+      "conceptIds": [
+        "k_artifacts"
+      ]
+    },
+    "process-t09-e04": {
+      "competencyId": "process-t09-c2",
+      "conceptIds": [
+        "k_artifacts"
+      ]
+    },
+    "process-t09-e05": {
+      "competencyId": "process-t09-c1",
+      "conceptIds": [
+        "k_metrics"
+      ]
+    },
+    "process-t09-e06": {
+      "competencyId": "process-t09-c1",
+      "conceptIds": [
+        "k_metrics"
+      ]
+    },
+    "process-t09-e07": {
+      "competencyId": "process-t09-c1",
+      "conceptIds": [
+        "k_reporting"
+      ]
+    },
+    "process-t09-e08": {
+      "competencyId": "process-t09-c2",
+      "conceptIds": [
+        "k_artifacts"
+      ]
+    },
+    "process-t10-e01": {
+      "competencyId": "process-t10-c1",
+      "conceptIds": [
+        "k_closure"
+      ]
+    },
+    "process-t10-e02": {
+      "competencyId": "process-t10-c1",
+      "conceptIds": [
+        "k_closure"
+      ]
+    },
+    "process-t10-e03": {
+      "competencyId": "process-t10-c1",
+      "conceptIds": [
+        "k_transition"
+      ]
+    },
+    "process-t10-e04": {
+      "competencyId": "process-t10-c1",
+      "conceptIds": [
+        "k_closure"
+      ]
+    },
+    "business-environment-t01-e01": {
+      "competencyId": "business-environment-t01-c1",
+      "conceptIds": [
+        "k_governance"
+      ]
+    },
+    "business-environment-t01-e02": {
+      "competencyId": "business-environment-t01-c1",
+      "conceptIds": [
+        "k_success_metrics"
+      ]
+    },
+    "business-environment-t01-e03": {
+      "competencyId": "business-environment-t01-c1",
+      "conceptIds": [
+        "k_escalation"
+      ]
+    },
+    "business-environment-t02-e01": {
+      "competencyId": "business-environment-t02-c1",
+      "conceptIds": [
+        "k_compliance"
+      ]
+    },
+    "business-environment-t02-e02": {
+      "competencyId": "business-environment-t02-c1",
+      "conceptIds": [
+        "k_compliance"
+      ]
+    },
+    "business-environment-t02-e03": {
+      "competencyId": "business-environment-t02-c1",
+      "conceptIds": [
+        "k_compliance"
+      ]
+    },
+    "business-environment-t02-e04": {
+      "competencyId": "business-environment-t02-c2",
+      "conceptIds": [
+        "k_compliance"
+      ]
+    },
+    "business-environment-t02-e05": {
+      "competencyId": "business-environment-t02-c2",
+      "conceptIds": [
+        "k_compliance"
+      ]
+    },
+    "business-environment-t02-e06": {
+      "competencyId": "business-environment-t02-c2",
+      "conceptIds": [
+        "k_compliance"
+      ]
+    },
+    "business-environment-t02-e07": {
+      "competencyId": "business-environment-t02-c2",
+      "conceptIds": [
+        "k_compliance"
+      ]
+    },
+    "business-environment-t03-e01": {
+      "competencyId": "business-environment-t03-c1",
+      "conceptIds": [
+        "k_change_control"
+      ]
+    },
+    "business-environment-t03-e02": {
+      "competencyId": "business-environment-t03-c1",
+      "conceptIds": [
+        "k_change_control"
+      ]
+    },
+    "business-environment-t03-e03": {
+      "competencyId": "business-environment-t03-c1",
+      "conceptIds": [
+        "k_change_control"
+      ]
+    },
+    "business-environment-t03-e04": {
+      "competencyId": "business-environment-t03-c1",
+      "conceptIds": [
+        "k_artifacts"
+      ]
+    },
+    "business-environment-t04-e01": {
+      "competencyId": "business-environment-t04-c1",
+      "conceptIds": [
+        "k_impediments"
+      ]
+    },
+    "business-environment-t04-e02": {
+      "competencyId": "business-environment-t04-c1",
+      "conceptIds": [
+        "k_impediments"
+      ]
+    },
+    "business-environment-t04-e03": {
+      "competencyId": "business-environment-t04-c1",
+      "conceptIds": [
+        "k_impediments"
+      ]
+    },
+    "business-environment-t04-e04": {
+      "competencyId": "business-environment-t04-c1",
+      "conceptIds": [
+        "k_impediments"
+      ]
+    },
+    "business-environment-t04-e05": {
+      "competencyId": "business-environment-t04-c2",
+      "conceptIds": [
+        "k_issue"
+      ]
+    },
+    "business-environment-t04-e06": {
+      "competencyId": "business-environment-t04-c2",
+      "conceptIds": [
+        "k_issue"
+      ]
+    },
+    "business-environment-t05-e01": {
+      "competencyId": "business-environment-t05-c1",
+      "conceptIds": [
+        "k_risk_id"
+      ]
+    },
+    "business-environment-t05-e02": {
+      "competencyId": "business-environment-t05-c1",
+      "conceptIds": [
+        "k_risk_analysis"
+      ]
+    },
+    "business-environment-t05-e03": {
+      "competencyId": "business-environment-t05-c2",
+      "conceptIds": [
+        "k_risk_response"
+      ]
+    },
+    "business-environment-t05-e04": {
+      "competencyId": "business-environment-t05-c2",
+      "conceptIds": [
+        "k_risk_plan"
+      ]
+    },
+    "business-environment-t05-e05": {
+      "competencyId": "business-environment-t05-c1",
+      "conceptIds": [
+        "k_risk_register"
+      ]
+    },
+    "business-environment-t05-e06": {
+      "competencyId": "business-environment-t05-c2",
+      "conceptIds": [
+        "k_risk_response"
+      ]
+    },
+    "business-environment-t05-e07": {
+      "competencyId": "business-environment-t05-c2",
+      "conceptIds": [
+        "k_reporting"
+      ]
+    },
+    "business-environment-t06-e01": {
+      "competencyId": "business-environment-t06-c1",
+      "conceptIds": [
+        "k_lessons"
+      ]
+    },
+    "business-environment-t06-e02": {
+      "competencyId": "business-environment-t06-c1",
+      "conceptIds": [
+        "k_improvement"
+      ]
+    },
+    "business-environment-t06-e03": {
+      "competencyId": "business-environment-t06-c1",
+      "conceptIds": [
+        "k_opa"
+      ]
+    },
+    "business-environment-t07-e01": {
+      "competencyId": "business-environment-t07-c1",
+      "conceptIds": [
+        "k_org_culture"
+      ]
+    },
+    "business-environment-t07-e02": {
+      "competencyId": "business-environment-t07-c1",
+      "conceptIds": [
+        "k_org_change"
+      ]
+    },
+    "business-environment-t08-e01": {
+      "competencyId": "business-environment-t08-c1",
+      "conceptIds": [
+        "k_external_env"
+      ]
+    },
+    "business-environment-t08-e02": {
+      "competencyId": "business-environment-t08-c1",
+      "conceptIds": [
+        "k_external_env"
+      ]
+    },
+    "business-environment-t08-e03": {
+      "competencyId": "business-environment-t08-c1",
+      "conceptIds": [
+        "k_external_env"
+      ]
+    }
+  }
+}

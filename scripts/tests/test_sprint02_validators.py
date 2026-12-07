@@ -33,7 +33,7 @@ def ai_rec(**over):
                    "groundingReferences": ["https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html"]}
     r["technicalReview"] = {"status": "approved", "reviewer": "human-1", "reviewedAt": None,
                             "answersChecked": True, "distractorsChecked": True, "notes": None}
-    r["validationStatus"]["technical"] = "verified"
+    r["validationStatus"]["technical"] = "ai-reviewed"
     r.update(over)
     return r
 

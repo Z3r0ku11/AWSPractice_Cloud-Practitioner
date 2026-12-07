@@ -1,0 +1,83 @@
+{
+  "certificationId": "pmp-2026",
+  "authorizedQuestions": 292,
+  "target": 500,
+  "gapToTarget": 208,
+  "tasks": {
+    "total": 26,
+    "withQuestions": 26,
+    "questionsPerTask": {
+      "people-t01": 27,
+      "people-t02": 20,
+      "people-t03": 40,
+      "people-t04": 20,
+      "people-t05": 17,
+      "people-t06": 15,
+      "people-t07": 17,
+      "people-t08": 17,
+      "process-t01": 40,
+      "process-t02": 14,
+      "process-t03": 14,
+      "process-t04": 13,
+      "process-t05": 18,
+      "process-t06": 19,
+      "process-t07": 16,
+      "process-t08": 21,
+      "process-t09": 20,
+      "process-t10": 19,
+      "business-environment-t01": 13,
+      "business-environment-t02": 18,
+      "business-environment-t03": 19,
+      "business-environment-t04": 19,
+      "business-environment-t05": 18,
+      "business-environment-t06": 13,
+      "business-environment-t07": 12,
+      "business-environment-t08": 16
+    }
+  },
+  "enablers": {
+    "total": 138,
+    "withQuestions": 138,
+    "withoutQuestions": 0
+  },
+  "competencies": {
+    "total": 44,
+    "withQuestions": 44
+  },
+  "concepts": {
+    "total": 80,
+    "withQuestions": 80
+  },
+  "pmbokReferences": {
+    "total": 29,
+    "pagesVerified": 0,
+    "pagesPendingHumanReview": 29
+  },
+  "byDomain": {
+    "business-environment": 74,
+    "people": 106,
+    "process": 112
+  },
+  "byApproach": {
+    "adaptive": 79,
+    "hybrid": 66,
+    "predictive": 147
+  },
+  "approachPercent": {
+    "adaptive": 27.1,
+    "hybrid": 22.6,
+    "predictive": 50.3
+  },
+  "byDifficulty": {
+    "easy": 114,
+    "hard": 28,
+    "medium": 150
+  },
+  "byQuestionType": {
+    "multiple": 29,
+    "single": 263
+  },
+  "relationReview": {
+    "pending-human-review": 156
+  }
+}

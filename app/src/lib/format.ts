@@ -18,6 +18,12 @@ export function formatDateTime(iso: string): string {
     : d.toLocaleString('es', { dateStyle: 'medium', timeStyle: 'short' })
 }
 
+/** Calendar date (yyyy-mm-dd) in Spanish, independent of the viewer's time zone. */
+export function formatDate(isoDate: string): string {
+  const d = new Date(`${isoDate}T00:00:00Z`)
+  return Number.isNaN(d.getTime()) ? NO_DATA : d.toLocaleDateString('es', { dateStyle: 'long', timeZone: 'UTC' })
+}
+
 export function formatDuration(totalSeconds: number): string {
   const s = Math.max(0, Math.floor(totalSeconds))
   const mm = String(Math.floor(s / 60)).padStart(2, '0')

@@ -40,8 +40,9 @@ describe('catalog counts (requirement 4)', () => {
     expect(screen.getByText(String(realCounts.certifications['aif-c01'].total))).toBeInTheDocument()
     const pmp = cardFor('Project Management Professional')
     expect(within(pmp).getAllByText('Sin datos', { selector: 'dd' })[0]).toBeInTheDocument()
-    expect(within(pmp).getByText('En preparación: sin banco autorizado')).toBeInTheDocument()
-    expect(within(pmp).queryByRole('link', { name: /Practicar/ })).toBeNull()
+    expect(within(pmp).getByText(`Muestra limitada (${realCounts.certifications['pmp-2026'].total})`)).toBeInTheDocument()
+    expect(within(pmp).queryByText('En preparación: sin banco autorizado')).toBeNull()
+    expect(within(pmp).getByRole('link', { name: /Practicar/ })).toBeInTheDocument()
   })
 
   it('shows Sin datos instead of invented counts when counts fail to load', async () => {

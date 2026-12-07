@@ -11,15 +11,6 @@ name: Deploy STAGE
 
 on:
   workflow_dispatch:
-    inputs:
-      local_content_gates_passed:
-        description: >-
-          Confirm that scripts/validators/check_dist.py and scripts/scan_dist_quarantine.py passed locally
-          on this commit (they need the private quarantine folder, which is not in the repository).
-        type: boolean
-        required: true
-        default: false
-
 permissions:
   id-token: write # GitHub OIDC. No permanent AWS keys are used or stored.
   contents: read
@@ -45,17 +36,12 @@ jobs:
     permissions:
       contents: read
     steps:
-      - name: Guard ref and local gate confirmation
+      - name: Guard ref
         env:
           REF: ${{ github.ref }}
-          CONFIRMED: ${{ inputs.local_content_gates_passed }}
         run: |
           if [ "${REF}" != "${ALLOWED_REF}" ]; then
             echo "Dispatch from ${REF} is not allowed. Use ${ALLOWED_REF}." >&2
-            exit 1
-          fi
-          if [ "${CONFIRMED}" != "true" ]; then
-            echo "Confirm the local content gates (check_dist.py, scan_dist_quarantine.py) before deploying." >&2
             exit 1
           fi
 
@@ -117,6 +103,10 @@ jobs:
 
       - name: Secret scan (tracked files and dist)
         run: python scripts/validators/secret_scan.py
+      # Automatic content gate (DT-01): replaces the former manual confirmation input. The private quarantine
+      # folder is not in the repository, so --ci skips only the quarantined-id lookup; every other check runs.
+      - name: Content gate on dist and manifest
+        run: python scripts/validators/check_dist.py --ci --write-manifest
 
       - name: Stamp the build with the commit SHA
         env:
@@ -137,16 +127,21 @@ jobs:
     timeout-minutes: 30
     # No `environment:` here. The OIDC trust is bound to the branch ref, not to an environment.
     steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: ${{ env.ARTIFACT_NAME }}
-          path: dist
+          path: app/dist
+      - name: Verify artifact manifest and content gate (before any AWS credential)
+        run: python3 scripts/validators/check_dist.py --ci --verify-manifest
 
       - name: Check artifact SHA
         env:
           SHA: ${{ github.sha }}
         run: |
-          found="$(sed -n 's/.*"commit":"\([^"]*\)".*/\1/p' dist/version.json)"
+          found="$(sed -n 's/.*"commit":"\([^"]*\)".*/\1/p' app/dist/version.json)"
           [ "${found}" = "${SHA}" ] || { echo "Artifact SHA ${found} does not match ${SHA}" >&2; exit 1; }
 
       - uses: aws-actions/configure-aws-credentials@b47578312673ae6fa5b5096b330d9fbac3d116df # v4.2.1
@@ -169,26 +164,26 @@ jobs:
       # No --delete anywhere. Order: versioned assets, other static files, authorized data, index.html, version.json.
       - name: 1. Upload versioned assets (long cache)
         run: >
-          aws s3 sync dist/assets "s3://${STAGE_BUCKET}/assets"
+          aws s3 sync app/dist/assets "s3://${STAGE_BUCKET}/assets"
           --cache-control "public,max-age=31536000,immutable"
 
       - name: 2. Upload other static files (short cache)
         run: >
-          aws s3 sync dist "s3://${STAGE_BUCKET}"
-          --exclude "assets/*" --exclude "data/*" --exclude "index.html" --exclude "version.json"
+          aws s3 sync app/dist "s3://${STAGE_BUCKET}"
+          --exclude "assets/*" --exclude "data/*" --exclude "index.html" --exclude "version.json" --exclude "manifest.json"
           --cache-control "public,max-age=300"
 
       - name: 3. Upload authorized data (short cache)
         run: >
-          aws s3 sync dist/data "s3://${STAGE_BUCKET}/data"
+          aws s3 sync app/dist/data "s3://${STAGE_BUCKET}/data"
           --cache-control "public,max-age=300"
 
       - name: 4. Upload index.html (no cache)
-        run: aws s3 cp dist/index.html "s3://${STAGE_BUCKET}/index.html" --cache-control "no-cache"
+        run: aws s3 cp app/dist/index.html "s3://${STAGE_BUCKET}/index.html" --cache-control "no-cache"
 
       - name: 5. Upload version.json with the artifact SHA (no cache)
         run: >
-          aws s3 cp dist/version.json "s3://${STAGE_BUCKET}/version.json"
+          aws s3 cp app/dist/version.json "s3://${STAGE_BUCKET}/version.json"
           --cache-control "no-cache" --content-type "application/json"
 
       - name: Invalidate CloudFront and wait

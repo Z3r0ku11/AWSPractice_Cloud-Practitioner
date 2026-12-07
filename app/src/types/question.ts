@@ -2,7 +2,7 @@
 
 export type QuestionType = 'single' | 'multiple'
 export type StructuralStatus = 'valid' | 'invalid' | 'pending'
-export type TechnicalStatus = 'verified' | 'unverified' | 'contradiction' | 'invalid'
+export type TechnicalStatus = 'verified' | 'ai-reviewed' | 'unverified' | 'contradiction' | 'invalid'
 export type PublicationStatus = 'authorized' | 'quarantined' | 'pending'
 
 export interface QuestionOption {

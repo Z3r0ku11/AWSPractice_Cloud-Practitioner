@@ -12,8 +12,8 @@ const COUNTS = {
   certifications: {
     'clf-c02': { total: 1713, byDomain: {}, byType: {} },
     'aif-c01': { total: 409, byDomain: {}, byType: {} },
-    'saa-c03': { total: 20, byDomain: {}, byType: {} },
-    'pmp-2026': { total: 0, byDomain: {}, byType: {} },
+    'saa-c03': { total: 520, byDomain: {}, byType: {} },
+    'pmp-2026': { total: 292, byDomain: {}, byType: {} },
   },
 }
 
@@ -57,14 +57,15 @@ describe('catalog', () => {
 
   it('shows real counts and availability per certification', async () => {
     renderAt('/')
-    expect(await screen.findByText('Muestra limitada (20)')).toBeInTheDocument()
-    expect(screen.getAllByText('Disponible')).toHaveLength(2)
-    expect(screen.getByText('En preparación: sin banco autorizado')).toBeInTheDocument()
+    expect(await screen.findByText('Muestra limitada (292)')).toBeInTheDocument()
+    expect(screen.getAllByText('Disponible')).toHaveLength(3)
+    expect(screen.queryByText('En preparación: sin banco autorizado')).toBeNull()
     expect(screen.getByText('1713')).toBeInTheDocument()
     expect(screen.getByText('409')).toBeInTheDocument()
-    // PMP has no bank: its question count is a real 0, and there is no practice link for it.
+    expect(screen.getByText('520')).toBeInTheDocument()
+    // PMP now has a limited authorized bank, so it can be practiced.
     const pmp = screen.getByRole('heading', { name: 'Project Management Professional' }).closest('article')!
-    expect(within(pmp).queryByRole('link', { name: /Practicar/ })).toBeNull()
+    expect(within(pmp).getByRole('link', { name: /Practicar/ })).toBeInTheDocument()
   })
 
   it('shows the not-official footer disclaimer', async () => {

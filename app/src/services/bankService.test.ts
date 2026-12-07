@@ -77,7 +77,7 @@ describe('loadBank / loadCatalogCounts', () => {
 describe('generated banks in public/data', () => {
   const counts = readData('catalog-counts').certifications
 
-  it.each(['clf-c02', 'aif-c01', 'saa-c03'])('%s passes the runtime shape check with the cataloged count', (id) => {
+  it.each(['clf-c02', 'aif-c01', 'saa-c03', 'pmp-2026'])('%s passes the runtime shape check with the cataloged count', (id) => {
     const bank = parseBank(readData(id), id)
     expect(bank.skipped).toBe(0)
     expect(bank.questions.length).toBe(counts[id].total)
@@ -88,6 +88,8 @@ describe('generated banks in public/data', () => {
     expect(counts['clf-c02'].total).toBe(1438)
     expect(counts['aif-c01'].total).toBe(409)
     expect(counts['saa-c03'].total).toBe(520)
-    expect(counts['pmp-2026'].total).toBe(0)
+    // The PMP bank grows with authored batches, so its count is compared with the published file instead of a constant.
+    expect(counts['pmp-2026'].total).toBe(parseBank(readData('pmp-2026'), 'pmp-2026').questions.length)
+    expect(counts['pmp-2026'].total).toBeGreaterThan(0)
   })
 })

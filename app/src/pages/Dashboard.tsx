@@ -2,10 +2,13 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { getCertification } from '../certifications'
 import DomainChart from '../components/DomainChart'
+import PmpInsights from '../components/PmpInsights'
 import { computeDomainMetrics, computeMetrics, weakestDomains } from '../engines/analytics'
+import { planExam } from '../engines/exam'
 import { useBank } from '../hooks/useData'
+import { domainName } from '../lib/catalog'
 import { formatCount, formatDateTime, formatPercent, NO_DATA, PERCENT_DISCLAIMER } from '../lib/format'
-import { loadProgress } from '../services/storage'
+import { loadExams, loadProgress } from '../services/storage'
 import NotFound from './NotFound'
 import styles from './Dashboard.module.css'
 
@@ -20,6 +23,7 @@ function CertDashboard({ certId }: { certId: string }) {
   const cert = getCertification(certId)!
   const bank = useBank(cert.bankId)
   const [progress] = useState(() => loadProgress(certId))
+  const [exams] = useState(() => loadExams(certId))
 
   if (!cert.bankId) {
     return (
@@ -43,10 +47,24 @@ function CertDashboard({ certId }: { certId: string }) {
   if (bank.status !== 'ready') return null
 
   const questions = bank.data.questions
+  if (questions.length === 0) {
+    return (
+      <div className="stack">
+        <h1>{cert.code}: panel</h1>
+        <p role="status" className="notice">
+          Banco vacío: el banco de {cert.code} no tiene preguntas autorizadas todavía. No hay métricas que mostrar.
+        </p>
+      </div>
+    )
+  }
   const metrics = computeMetrics(questions, progress.stats)
   const domains = computeDomainMetrics(questions, progress.stats, cert.domains)
   const weakest = weakestDomains(domains, 3)
   const history = progress.history.slice(-5).reverse()
+  const examSize = cert.exam?.questionCount ?? null
+  const plan = examSize === null ? null : planExam(questions, cert.domains, examSize)
+  const lastExam = exams.history.at(-1)
+  const query = `?cert=${cert.id}`
 
   const tiles: { label: string; value: string }[] = [
     { label: 'Cobertura', value: formatPercent(metrics.coverage) },
@@ -72,6 +90,43 @@ function CertDashboard({ certId }: { certId: string }) {
         </Link>
       </section>
 
+      <section aria-labelledby="simulacro-estado">
+        <h2 id="simulacro-estado">Simulacro</h2>
+        {plan === null ? (
+          <p className="notice">{NO_DATA}: el número de preguntas del examen no está verificado.</p>
+        ) : plan.sufficient ? (
+          <p className="notice notice-ok">
+            Disponible: simulacro de {plan.total} preguntas con los pesos oficiales de los dominios.
+          </p>
+        ) : (
+          <p role="status" className="notice">
+            Banco insuficiente para simulacro de {plan.total} preguntas:{' '}
+            {plan.shortfall
+              .map((s) => `${domainName(cert, s.domainId)} tiene ${s.available} de ${s.quota} necesarias`)
+              .join('; ')}
+            . Puedes configurar un simulacro parcial.
+          </p>
+        )}
+        <p>
+          Último simulacro: {lastExam ? `${formatPercent(lastExam.percent)} (${PERCENT_DISCLAIMER})` : NO_DATA}.
+        </p>
+        <div className="row">
+          <Link className="btn" to={`/simulacro${query}`}>
+            {plan?.sufficient ? 'Iniciar simulacro' : 'Configurar simulacro'}
+          </Link>
+          <Link className="btn" to={`/centro-estudio${query}`}>
+            Centro de estudio
+          </Link>
+          <Link className="btn" to={`/flashcards${query}`}>
+            Flashcards
+          </Link>
+          {cert.ecoTasks && (
+            <Link className="btn" to="/formulas-pmp">
+              Fórmulas PMP
+            </Link>
+          )}
+        </div>
+      </section>
       <section aria-labelledby="resumen">
         <h2 id="resumen">Resumen</h2>
         <div className={styles.tiles}>
@@ -116,6 +171,7 @@ function CertDashboard({ certId }: { certId: string }) {
         </div>
       </section>
 
+      <PmpInsights cert={cert} questions={questions} stats={progress.stats} />
       <section aria-labelledby="recomendaciones">
         <h2 id="recomendaciones">Recomendaciones</h2>
         {weakest.length === 0 ? (

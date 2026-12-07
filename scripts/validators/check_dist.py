@@ -11,6 +11,7 @@ Prints counts only. Usage: python scripts/validators/check_dist.py   (exit 0 cle
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -24,13 +25,61 @@ DIST = REPO_ROOT / "app" / "dist"
 BANK_DIR = REPO_ROOT / "question-bank" / "aws"
 QUARANTINE_ROOT = Path(r"C:\AWSPractice\quarantine")
 CERTS = ("clf-c02", "aif-c01", "saa-c03")
-ALLOWED_DATA = {f"{c}.json" for c in CERTS} | {"catalog-counts.json"}
-AUTHORIZED_SOURCES = {"cloudcertprep", "aws-ccp-trainer"}
+PMP_CERT = "pmp-2026"
+REQUIRED_DATA = {f"{c}.json" for c in CERTS} | {"catalog-counts.json"}
+ALLOWED_DATA = REQUIRED_DATA | {f"{PMP_CERT}.json"}
+# ai-original records are published only after the publication rules authorize them (approved technical review).
+AUTHORIZED_SOURCES = {"cloudcertprep", "aws-ccp-trainer", "ai-original"}
+
+
+def bank_file(bank_dir: Path, cert: str) -> Path:
+    """AWS banks live in bank_dir/<cert>; the PMP bank lives in the sibling pmi folder."""
+    if cert == PMP_CERT:
+        return bank_dir.parent / "pmi" / PMP_CERT / "bank.json"
+    return bank_dir / cert / "bank.json"
 FORBIDDEN_SUFFIXES = (".pdf", ".pem", ".key", ".p12", ".pfx", ".env", ".docx", ".xlsx", ".zip")
 FORBIDDEN_PARTS = {"quarantine", "private-docs", ".git"}
 
 
-def check(dist: Path, bank_dir: Path, quarantine_root: Path) -> tuple[list[str], dict[str, int]]:
+MANIFEST_NAME = "manifest.json"
+MANIFEST_EXCLUDED = {MANIFEST_NAME, "version.json"}  # version.json is stamped with the commit SHA after the check
+
+
+def _digest(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def build_manifest(dist: Path) -> dict[str, str]:
+    """SHA-256 of every file in dist (posix relative path -> hex digest), excluding the manifest itself."""
+    return {
+        p.relative_to(dist).as_posix(): _digest(p)
+        for p in sorted(dist.rglob("*"))
+        if p.is_file() and p.relative_to(dist).as_posix() not in MANIFEST_EXCLUDED
+    }
+
+
+def write_manifest(dist: Path) -> int:
+    manifest = build_manifest(dist)
+    (dist / MANIFEST_NAME).write_text(json.dumps({"algorithm": "sha256", "files": manifest}, indent=1) + "\n", encoding="utf-8")
+    return len(manifest)
+
+
+def verify_manifest(dist: Path) -> list[str]:
+    """Problems when dist differs from its manifest (changed, missing or extra files)."""
+    mfile = dist / MANIFEST_NAME
+    if not mfile.exists():
+        return [f"{MANIFEST_NAME} is missing from dist"]
+    expected = json.loads(mfile.read_text(encoding="utf-8")).get("files", {})
+    actual = build_manifest(dist)
+    problems = [f"manifest: hash mismatch {n}" for n in sorted(expected) if n in actual and actual[n] != expected[n]]
+    problems += [f"manifest: missing file {n}" for n in sorted(set(expected) - set(actual))]
+    problems += [f"manifest: file not in manifest {n}" for n in sorted(set(actual) - set(expected))]
+    return problems
+
+
+def check(
+    dist: Path, bank_dir: Path, quarantine_root: Path, require_quarantine: bool = True
+) -> tuple[list[str], dict[str, int]]:
     problems: list[str] = []
     stats = {"files": 0, "questions": 0, "quarantinedIds": 0}
     files = [p for p in dist.rglob("*") if p.is_file()] if dist.exists() else []
@@ -54,22 +103,24 @@ def check(dist: Path, bank_dir: Path, quarantine_root: Path) -> tuple[list[str],
         for line, rule in secret_scan.scan_file(f):
             problems.append(f"credential pattern {rule} at {rel.as_posix()}:{line}")
     present = {f.name for f in files if f.relative_to(dist).parts[0] == "data"}
-    for missing in sorted(ALLOWED_DATA - present):
+    certs = CERTS + ((PMP_CERT,) if f"{PMP_CERT}.json" in present else ())
+    for missing in sorted(REQUIRED_DATA - present):
         problems.append(f"missing data file: {missing}")
 
     quarantined: dict[str, str] = {}
-    for cert in CERTS:
+    for cert in certs:
         qfile = quarantine_root / cert / "quarantine.json"
         if not qfile.exists():
-            problems.append(f"quarantine file missing for {cert}")
+            if require_quarantine:
+                problems.append(f"quarantine file missing for {cert}")
             continue
         for entry in json.loads(qfile.read_text(encoding="utf-8")):
             quarantined[entry["record"]["questionId"]] = cert
     stats["quarantinedIds"] = len(quarantined)
 
-    for cert in CERTS:
+    for cert in certs:
         pub = dist / "data" / f"{cert}.json"
-        src = bank_dir / cert / "bank.json"
+        src = bank_file(bank_dir, cert)
         if not pub.exists() or not src.exists():
             continue
         text = pub.read_text(encoding="utf-8")
@@ -104,13 +155,25 @@ def check(dist: Path, bank_dir: Path, quarantine_root: Path) -> tuple[list[str],
     return problems, stats
 
 
-def main() -> int:
-    problems, stats = check(DIST, BANK_DIR, QUARANTINE_ROOT)
+def main(argv: list[str] | None = None) -> int:
+    """Options: --ci (private quarantine folder not required), --write-manifest, --verify-manifest."""
+    args = set(sys.argv[1:] if argv is None else argv)
+    unknown = args - {"--ci", "--write-manifest", "--verify-manifest"}
+    if unknown:
+        print(f"unknown option(s): {sorted(unknown)}")
+        return 2
+    problems, stats = check(DIST, BANK_DIR, QUARANTINE_ROOT, require_quarantine="--ci" not in args)
+    if "--ci" in args and not QUARANTINE_ROOT.exists():
+        print("check_dist: quarantine folder not available (CI); quarantined-id checks are covered locally")
+    if "--verify-manifest" in args:
+        problems += verify_manifest(DIST)
     print(f"check_dist: {stats['files']} files, {stats['questions']} published questions, "
           f"{stats['quarantinedIds']} quarantined ids checked")
     for p in problems:
         print(f"PROBLEM {p}")
     print(f"check_dist: {len(problems)} problem(s)")
+    if "--write-manifest" in args and not problems:
+        print(f"check_dist: manifest written with {write_manifest(DIST)} files")
     return 1 if problems else 0
 
 

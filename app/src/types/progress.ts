@@ -66,3 +66,56 @@ export interface QuizSession {
 export interface Settings {
   theme: 'light' | 'dark' | 'system'
 }
+
+/** Per-domain result of a finished simulator exam. */
+export interface ExamDomainResult {
+  domainId: string | null
+  total: number
+  correct: number
+  /** null when the domain has no questions. */
+  percent: number | null
+}
+
+/** One finished simulator exam (history under cph:v1:<certId>:exams). */
+export interface ExamRecord {
+  id: string
+  startedAt: string
+  finishedAt: string
+  /** Time limit in seconds; null when the exam had no limit. */
+  durationSec: number | null
+  /** 'official' comes from the certification config, 'user' was chosen by the learner. null without limit. */
+  durationSource: 'official' | 'user' | null
+  autoFinished: boolean
+  total: number
+  answered: number
+  correct: number
+  /** Percent of correct answers over all questions; null when total is 0. Not an official score. */
+  percent: number | null
+  byDomain: ExamDomainResult[]
+}
+
+/** Value stored under cph:v1:<certId>:exams. */
+export interface ExamsState {
+  version: typeof STORAGE_VERSION
+  certId: string
+  /** Exam in progress or just finished, kept so the timer and answers survive a reload. */
+  active: QuizSession | null
+  /** Where the active exam's time limit came from; null when it has no limit. */
+  durationSource: 'official' | 'user' | null
+  history: ExamRecord[]
+}
+
+export type FlashcardStatus = 'pending' | 'learned'
+
+export interface FlashcardEntry {
+  status: FlashcardStatus
+  hard: boolean
+  updatedAt: string
+}
+
+/** Value stored under cph:v1:<certId>:flashcards. Keys are questionIds. */
+export interface FlashcardsState {
+  version: typeof STORAGE_VERSION
+  certId: string
+  cards: Record<string, FlashcardEntry>
+}

@@ -2,6 +2,14 @@
   "probed": 3,
   "reachable": 3,
   "imported": 0,
+  "evaluatedOn": "2026-12-05",
+  "method": "GitHub API repository metadata, file tree and README/LICENSE headers read over HTTPS. No question text was copied into the repository, the quarantine folder or the web artifact. Counts only.",
+  "summary": {
+    "imported": 0,
+    "quarantinedBecauseUnlicensed": 0,
+    "notImportedProvenanceOrLicenseScopeNotCleared": 3,
+    "note": "Nothing was downloaded, so there is nothing to place in C:\\AWSPractice\\quarantine\\. The decision is recorded here and in question-bank/licenses/SOURCES.md."
+  },
   "candidates": [
     {
       "repository": "Sviless/pmp-2026-study-hub",
@@ -9,7 +17,17 @@
       "licenseSpdx": "MIT",
       "pushedAt": "2026-09-29T01:45:19Z",
       "archived": false,
-      "defaultBranch": "main"
+      "defaultBranch": "main",
+      "exists": true,
+      "licenseHolder": "Gustavo Angulo (2026)",
+      "licenseScope": "MIT notice covers the repository as a whole. It does not separately state a content license for the question text.",
+      "provenance": "README states the questions are original practice items written to the public ECO and are not actual exam content. There is no per-question author, source or review record.",
+      "structure": "Static JavaScript data files (questions-people.js, questions-process.js, questions-business.js, cases.js). Static parsing would be required; JavaScript is never executed.",
+      "currency": "Targets the July 2026 ECO (26 tasks). Created and last pushed 2026-09-29.",
+      "declaredQuestionCount": 278,
+      "decision": "not-imported",
+      "reason": "provenance-self-declared-only; content license separate from code license not documented; no technical review record",
+      "nextStep": "Human decision on whether the self-declared origin and the MIT notice are enough. If yes, import by static parsing with a documentedSource per record and the same technical review as authored items."
     },
     {
       "repository": "Aristote-code/pmp-2026-practice-simulator",
@@ -17,7 +35,17 @@
       "licenseSpdx": null,
       "pushedAt": "2026-11-19T11:53:41Z",
       "archived": false,
-      "defaultBranch": "main"
+      "defaultBranch": "main",
+      "exists": true,
+      "licenseHolder": null,
+      "licenseScope": "No license file. All rights are reserved by default, so reuse is not permitted.",
+      "provenance": "README describes four original 180-question forms. No source documentation per question.",
+      "structure": "One JSON file (about 1.3 MB) in the frontend public folder plus application code.",
+      "currency": "Created 2026-08-19, last pushed 2026-11-19.",
+      "declaredQuestionCount": 720,
+      "decision": "rejected",
+      "reason": "no-license",
+      "nextStep": "None unless the owner publishes a license that allows reuse."
     },
     {
       "repository": "Certilum/free-certification-practice-questions",
@@ -25,7 +53,17 @@
       "licenseSpdx": "MIT",
       "pushedAt": "2026-09-24T22:55:37Z",
       "archived": false,
-      "defaultBranch": "main"
+      "defaultBranch": "main",
+      "exists": true,
+      "licenseHolder": "Certilum (2026)",
+      "licenseScope": "MIT notice covers the repository. The question content is a bulk export across many vendors.",
+      "provenance": "Multi-vendor bulk export marked with an export timestamp. No per-question source or author. The PMP file declares 30 questions.",
+      "structure": "Markdown file per certification with questions grouped by domain. The PMP file has 30 questions, the first questions inspected are built around JSON snippets rather than project scenarios.",
+      "currency": "Created 2026-08-04, last pushed 2026-09-24. The PMP file does not map questions to the 26 ECO tasks.",
+      "declaredQuestionCount": 30,
+      "decision": "not-imported",
+      "reason": "provenance-not-documented; low fit to scenario-based PMP questions; no task mapping; too few records to justify review effort",
+      "nextStep": "None planned."
     }
   ]
 }
