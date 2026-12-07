@@ -4,7 +4,8 @@ import { getCertification, type CertificationConfig } from '../certifications'
 import { applyAnswersToStats } from '../engines/analytics'
 import { checkAnswer, finishSession, goTo, setAnswer, toggleMarked } from '../engines/quiz'
 import { isAnswerCorrect, scoreByDomain } from '../engines/scoring'
-import { useBank } from '../hooks/useData'
+import LanguageSelector from '../components/LanguageSelector'
+import { useLocalizedBank } from '../hooks/useLocalizedBank'
 import { domainName } from '../lib/catalog'
 import { formatDuration, formatPercent, PERCENT_DISCLAIMER } from '../lib/format'
 import type { LoadedBank } from '../services/bankService'
@@ -30,7 +31,7 @@ export default function Quiz() {
 }
 
 function QuizLoader({ cert }: { cert: CertificationConfig }) {
-  const bank = useBank(cert.bankId)
+  const bank = useLocalizedBank(cert.bankId)
   const [session, setSession] = useState<QuizSession | null>(() => loadSession(cert.id))
 
   if (!session) {
@@ -53,7 +54,12 @@ function QuizLoader({ cert }: { cert: CertificationConfig }) {
     )
   }
   if (bank.status !== 'ready') return null
-  return <QuizRunner cert={cert} bank={bank.data} session={session} setSession={setSession} />
+  return (
+    <>
+      <LanguageSelector locale={bank.locale} />
+      <QuizRunner cert={cert} bank={bank.data} session={session} setSession={setSession} />
+    </>
+  )
 }
 
 interface RunnerProps {

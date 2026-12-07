@@ -4,7 +4,8 @@ import type { CertificationConfig } from '../certifications'
 import CertPicker from '../components/CertPicker'
 import { createRng, shuffle } from '../engines/quiz'
 import { useCertParam } from '../hooks/useCertParam'
-import { useBank } from '../hooks/useData'
+import LanguageSelector from '../components/LanguageSelector'
+import { useLocalizedBank } from '../hooks/useLocalizedBank'
 import { domainName } from '../lib/catalog'
 import type { LoadedBank } from '../services/bankService'
 import { loadFavorites, loadFlashcards, saveFavorites, saveFlashcards } from '../services/storage'
@@ -34,7 +35,7 @@ export default function Flashcards() {
 }
 
 function FlashcardsLoader({ cert }: { cert: CertificationConfig }) {
-  const bank = useBank(cert.bankId)
+  const bank = useLocalizedBank(cert.bankId)
   if (bank.status === 'loading') return <p role="status">Cargando tarjetas…</p>
   if (bank.status === 'error') {
     return (
@@ -47,7 +48,12 @@ function FlashcardsLoader({ cert }: { cert: CertificationConfig }) {
     )
   }
   if (bank.status !== 'ready') return null
-  return <Deck cert={cert} bank={bank.data} />
+  return (
+    <>
+      <LanguageSelector locale={bank.locale} />
+      <Deck cert={cert} bank={bank.data} />
+    </>
+  )
 }
 
 const entryOf = (state: FlashcardsState, id: string): FlashcardEntry =>

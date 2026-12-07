@@ -18,7 +18,8 @@ import {
 } from '../engines/exam'
 import { goTo, setAnswer, toggleMarked } from '../engines/quiz'
 import { useCertParam } from '../hooks/useCertParam'
-import { useBank } from '../hooks/useData'
+import LanguageSelector from '../components/LanguageSelector'
+import { useLocalizedBank } from '../hooks/useLocalizedBank'
 import { domainName } from '../lib/catalog'
 import { formatCount, formatDateTime, formatDuration, formatPercent, NO_DATA, PERCENT_DISCLAIMER } from '../lib/format'
 import type { LoadedBank } from '../services/bankService'
@@ -41,7 +42,7 @@ export default function Simulacro() {
 }
 
 function ExamLoader({ cert }: { cert: CertificationConfig }) {
-  const bank = useBank(cert.bankId)
+  const bank = useLocalizedBank(cert.bankId)
   if (bank.status === 'loading') return <p role="status">Cargando preguntas…</p>
   if (bank.status === 'error') {
     return (
@@ -54,7 +55,12 @@ function ExamLoader({ cert }: { cert: CertificationConfig }) {
     )
   }
   if (bank.status !== 'ready') return null
-  return <ExamHome cert={cert} bank={bank.data} />
+  return (
+    <>
+      <LanguageSelector locale={bank.locale} />
+      <ExamHome cert={cert} bank={bank.data} />
+    </>
+  )
 }
 
 function ExamHome({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {

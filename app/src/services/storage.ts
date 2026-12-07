@@ -15,7 +15,7 @@ import {
 /** Namespace for data shared by all certifications (e.g. theme). */
 export const GLOBAL_ID = 'global'
 
-type Kind = 'progress' | 'session' | 'favorites' | 'settings' | 'exams' | 'flashcards'
+type Kind = 'progress' | 'session' | 'favorites' | 'settings' | 'exams' | 'flashcards' | 'language'
 
 export const storageKey = (certId: string, kind: Kind) => `cph:v1:${certId}:${kind}`
 
@@ -271,6 +271,14 @@ export function saveSettings(settings: Settings, certId: string = GLOBAL_ID, sto
   return writeJson(storageKey(certId, 'settings'), settings, storage)
 }
 
+/** Content-language preference (global). Unknown values fall back to "original". */
+export function loadLanguage(storage?: Storage): 'original' | 'es-419' {
+  const v = readJson(storageKey(GLOBAL_ID, 'language'), storage)
+  return v === 'es-419' ? 'es-419' : 'original'
+}
+export function saveLanguage(language: 'original' | 'es-419', storage?: Storage): boolean {
+  return writeJson(storageKey(GLOBAL_ID, 'language'), language, storage)
+}
 /* ---------- export / import ---------- */
 
 export const EXPORT_APP = 'certification-practice-hub'
