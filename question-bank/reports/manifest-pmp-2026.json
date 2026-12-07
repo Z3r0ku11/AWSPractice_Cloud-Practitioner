@@ -1,6 +1,6 @@
 {
   "certificationId": "pmp-2026",
-  "count": 351,
+  "count": 407,
   "records": [
     {
       "questionId": "pmp-2026-ai-original-business-environment-t01-01",
@@ -43,6 +43,34 @@
       "sha256": "7b95d826c842a144eb0d08d1981a3d582cfb21b8ccbc8c7017c91088bd940bc1"
     },
     {
+      "questionId": "pmp-2026-ai-original-business-environment-t01-11",
+      "sha256": "92c33c144a3f1430db08d949bdbc0d82d927d72e00bd8a722e8b61f97620b2b0"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t01-12",
+      "sha256": "c81648a69108fe36e31ef2a9210bcba90b37df504cea246e6719947bd7d6ef27"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t01-13",
+      "sha256": "d993d11a5b5038ea2052e242f089df9e862e594d57b46f0a5c9432fcdde4da67"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t01-14",
+      "sha256": "e376bd383b4435f8ef3e4e76fa0fffce96efa30f12ecf6b0fb9102227404b704"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t01-15",
+      "sha256": "a0a2b7ea6a8036ae0b0d1327520de6903914071bd9230f707e5edc163b013cc8"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t01-16",
+      "sha256": "eda315b8ebf55c57c1a36b2aa078b74342f074d41b298156e29a4646da843861"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t01-17",
+      "sha256": "3c12f2b470bad40fc78972fd71236020df4f7808bfb9b42088c080c000bf4e97"
+    },
+    {
       "questionId": "pmp-2026-ai-original-business-environment-t02-01",
       "sha256": "d6c3cdbf5f98aa8fec05a3fd65f7098fc4e2502c413251c6a60423e613a1bb02"
     },
@@ -81,6 +109,34 @@
     {
       "questionId": "pmp-2026-ai-original-business-environment-t02-10",
       "sha256": "4c6f6365c2a6e9f652bf803f4b581dad657d4d762f56907af43b11db209c39bd"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t02-11",
+      "sha256": "5c01281d72e782c305c9fef432621b2de1be1668e21d4a4513432d473d28f1d5"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t02-12",
+      "sha256": "093e74d1408b7837315f45d4cf297ee07654eacfe94dedab8197c449870fa616"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t02-13",
+      "sha256": "055995253d0ec479eebc8b0b28bdae885b150ee7db00ad948897c27713aad8aa"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t02-14",
+      "sha256": "d6f2c327b917989450e3d466bdb9b5c721cee3796aeffa7e2353eb9d826df036"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t02-15",
+      "sha256": "99f00d2b90d62ce4a330152fe593ddd300e67ba882e8c913dbd6839e5fc27af0"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t02-16",
+      "sha256": "ccd5351578d5ba8f06144997c8e31c054c359928d10ed79ce1e9aa0041fb1f1f"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t02-17",
+      "sha256": "d6aded0c48c987c94beee3aba7e834a398089061ac223d47f6ef9582bc3ae767"
     },
     {
       "questionId": "pmp-2026-ai-original-business-environment-t03-01",
@@ -123,6 +179,34 @@
       "sha256": "ae25baf1e9a63e7e4ebe525116a6135a0d3ec217d1578b21c72950b4fd4e6475"
     },
     {
+      "questionId": "pmp-2026-ai-original-business-environment-t03-11",
+      "sha256": "fcd780f73aa9eab1bc48cbc86fcd74d5f1600abc86441d130623e4b0f4c3f75f"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t03-12",
+      "sha256": "1746e7642e08cb84e1f9abec32e2b26653cfbce59817318db164e72900668a7b"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t03-13",
+      "sha256": "590bca11ef0925346dc9acfc133a64db4161d2c2212b9911f200a74925e84c01"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t03-14",
+      "sha256": "501d85307bc9080f266126c76cd943317466f162b63615fad69d6f6169c11127"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t03-15",
+      "sha256": "4fd64e80c0b03d5c04d950312aedeb7a6333e76baf073093fbb361b676b6e609"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t03-16",
+      "sha256": "f02c901562209aba2b76560e69eabf9fcc1a286a9110c2c1c9c19a3a2b1603be"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t03-17",
+      "sha256": "712ff54e42ea15fbf4786663e419e74e84dbef4abe63f100e44095bf47dd005a"
+    },
+    {
       "questionId": "pmp-2026-ai-original-business-environment-t04-01",
       "sha256": "3ebff5704699900a88ba5fb3b5b975c96f7f83219ac58e6f775f8373bc3ef721"
     },
@@ -161,6 +245,34 @@
     {
       "questionId": "pmp-2026-ai-original-business-environment-t04-10",
       "sha256": "24936544f2102bab24b0fb188abf8d3cc8a376dc1dcb03aa830efd52f1abf2eb"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t04-11",
+      "sha256": "2bd096c864bcc830b8a9344b1c6abb2b3b64382b33c16d1a2f976daaa8ce15e1"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t04-12",
+      "sha256": "bd0cfa4f781e7e33f1a93bdf50e4155f6a37c3cbe46eed9f2f02b3fd322cdc38"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t04-13",
+      "sha256": "5086435196f5a341dd90c05e6b66924193d57f63f9b6ed117c6a74bb81b38390"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t04-14",
+      "sha256": "e8b637270c64b61ad7a1cb276c19e1698f78474e003ffcb7e5cacf650d79152d"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t04-15",
+      "sha256": "20841b2188442c4432e6a2ad079e6fb8daeac5b2d4e41359ea53e74f119f8154"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t04-16",
+      "sha256": "feae5c0e72c3a65798d4d1a95f890db36617a2135be53bd5cc45cbfd0b9c01a9"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t04-17",
+      "sha256": "e0d4104bd35b1d1e6184f72792bec8cf3ee418fcf4878588a9ec93bc8aea3491"
     },
     {
       "questionId": "pmp-2026-ai-original-business-environment-t05-01",
@@ -203,6 +315,34 @@
       "sha256": "67cd1782b1025a3463704ad871741abf9906bfe58a5d24d0871e03817e25b6b0"
     },
     {
+      "questionId": "pmp-2026-ai-original-business-environment-t05-11",
+      "sha256": "b0df03d768bac30908561326a60a489c0cf99c8ddf3c85d9ac180735b928c5d5"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t05-12",
+      "sha256": "d38d2148cf5c19aa4dfc96fe7ce2a435e348dbc58ded6e5b4d01c94b2ccedc43"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t05-13",
+      "sha256": "5eb4e0a663805bdb115eccb1a8e42612d70aef1531804af60783ea92497be43d"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t05-14",
+      "sha256": "9a62db5272ecf1af8af7e235ac899900941816975fd6af96ee17aee3051d5422"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t05-15",
+      "sha256": "31f5b0d01db736d6d2f5247a098f65b808f7ff2d79927feb71652d08d7a0089f"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t05-16",
+      "sha256": "907fc33a9c41008cce130db91daf633104a67bb7badb88eed145cda76dc4f692"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t05-17",
+      "sha256": "8912f55d23fce318af5e42a7cbeadf537dff0a1b7c83eecac75c2033edcaf1e8"
+    },
+    {
       "questionId": "pmp-2026-ai-original-business-environment-t06-01",
       "sha256": "1faaf5ca10ce4ae98e834754ffe041a7d33d42e911c1a8ac50c35c4a81de0ec2"
     },
@@ -233,6 +373,34 @@
     {
       "questionId": "pmp-2026-ai-original-business-environment-t06-08",
       "sha256": "214c5feba6a88d85b63ec103bf330a6a9a92eca1627db091bd66dd2f0a6f3194"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t06-09",
+      "sha256": "98bffda4365ecfbec6baaea434d231e86f0dc7bcbaa6dcb0e4b3d26b0b1a18a0"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t06-10",
+      "sha256": "24516960cfb0815cea176d30cd832301230860db26decd26bf07a069fdb73898"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t06-11",
+      "sha256": "da993028f099206bca1100ef23b8af86d9c665ac7d24818c680893fe8352e90c"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t06-12",
+      "sha256": "fa544bf23794756f77e10e670f0692dc0021b3bdf824ff220aeb093b73227612"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t06-13",
+      "sha256": "db156e48081b4025492814dbf91a33327b9f5c086ae827147e9517acdc233e21"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t06-14",
+      "sha256": "526a3ff72fbc413b524ba63c8645b403e622326f4185cdc45049285ff3c657e9"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t06-15",
+      "sha256": "1432e0ae56cb6aaf153285265d270af12129b67c67d5608f4271a7b2ffa47a77"
     },
     {
       "questionId": "pmp-2026-ai-original-business-environment-t07-01",
@@ -267,6 +435,34 @@
       "sha256": "c0246645f5bf43d897fb1a09d43e5dd30d2b5afe631e19795adb3dee7167d5f1"
     },
     {
+      "questionId": "pmp-2026-ai-original-business-environment-t07-09",
+      "sha256": "cdf2ac18e3cf5af8a8e954d036ad980466367c53c9245f5606e3b4d677bb5634"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t07-10",
+      "sha256": "87e7ccda2f950755307d72a334484a7998946eb4a752ef391bf1a0b71d300141"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t07-11",
+      "sha256": "1a5990e105aa337c7dafcb6a8889261de5a307d82f1689f5b3d83ddd0b8a25aa"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t07-12",
+      "sha256": "a9c2c5f4e0f3db58af781a1e6bd52e54b24c5c9da307ccfcf9e3faa64418f38a"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t07-13",
+      "sha256": "1402e670f70054a3ec7cc23bfa318d15b59ac68170082258b77e7699fd75474f"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t07-14",
+      "sha256": "f31bea6a1c7e221e3206748bc67364ca62344516bd932efac1ce957b3674c2eb"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t07-15",
+      "sha256": "c8d74e4e754b44304e7f069ff712d50e2a15c689d36598e91fb70b360a1e570c"
+    },
+    {
       "questionId": "pmp-2026-ai-original-business-environment-t08-01",
       "sha256": "20db9c864568107bd31c4751b3abb97963d11ac9429fa1586a15ff35affcfef8"
     },
@@ -297,6 +493,34 @@
     {
       "questionId": "pmp-2026-ai-original-business-environment-t08-08",
       "sha256": "de47c0f6681b42c04ee45323adcaaa7cf9b18162b2dbc364a9c618c2e1ec3f33"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t08-09",
+      "sha256": "8160e4a6607f3a8711f41fa3328a3f2f07c9d4ece240befde3f22af815d6721a"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t08-10",
+      "sha256": "7ef172b0a7e2dc33272e1af71975dd926a0f04b6da58480f19e8e1073020ca38"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t08-11",
+      "sha256": "9d90f76459be17e670cd1f2ca1d8f60dc345b8f164a27b7362378decff4f1393"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t08-12",
+      "sha256": "a2b6847c055dfe3440fcb9cb7303b7e4890aca43e2149ea1330edc162c002948"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t08-13",
+      "sha256": "4e70a611ae78fc56665dc11052b152643afe53614acfac7c3caff64f4048af04"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t08-14",
+      "sha256": "79a85b82e7a0f5a09d47c86d30129feca276d21dd6f1f34b115bc4cf7d001d52"
+    },
+    {
+      "questionId": "pmp-2026-ai-original-business-environment-t08-15",
+      "sha256": "eb9d2a610f68307e342ea2e071133306038f5ed74c3a5ac6ad2baa4b8a774078"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t01-01",
@@ -436,11 +660,11 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-14",
-      "sha256": "8c8492182cc9f994969cea9e7858e73b6d928476b230fa8639f8d0c9fb7a6bde"
+      "sha256": "70a515aa43c698b4dfc932b72698eb9d573ef6f8892e30990726e4b1b68e12b0"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-15",
-      "sha256": "2a23928e906a32c8c3a70aa4056332e5dc6d2976afc0bf594b33eec558d9b0a5"
+      "sha256": "c9db796ed082d89a29acc07238526ca3a0028bd6a5afcb267318f1a701bbd7a0"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-16",
@@ -448,7 +672,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-17",
-      "sha256": "72a6a66fa40723b64b758dc6130e8c6ba8dd20e870b28d45e80156d4a26d674d"
+      "sha256": "679f685b8c2a8051cd65df38b8a57e64c6dc71244235919071903ef6b903ee81"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-18",
@@ -456,11 +680,11 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-19",
-      "sha256": "3c048414a35823c3887598bbf6dd22ce1755a1b424c7b8a6d6b55f0335aeacee"
+      "sha256": "943ea3d3ede6766e5f976728c4757ed620d5feb8483f2cdd7f111773c3dc0b27"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-20",
-      "sha256": "ad5dcb6868e9fce5c4e33e920bde656565a546872e5b3ddc1675d2b5bb413fcf"
+      "sha256": "9da9c08c08843934048ebbc0929e01c078f13470854e0c4f2c5c91bc164b10cc"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-21",
@@ -468,7 +692,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t02-22",
-      "sha256": "c11af304b79964ff71b93a709eddaf1a09689232c5809558eea2f2ca5407447f"
+      "sha256": "52d5f7d9b1cd6a2fddc42d8a40ff159a6b29a0d1a30f6605f57dcf29dbbca2f2"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t03-01",
@@ -604,7 +828,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-12",
-      "sha256": "420275fa0c4cfc0ce1aa9b45253bfdd9877b7b08f3079f71b266522dadbe9b39"
+      "sha256": "6272a94b18ad361a552b1ce5b263145ba82930ed1d1f454389e71870b71a06fa"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-13",
@@ -612,19 +836,19 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-14",
-      "sha256": "ab1ebdd51d3df99b12f3c340703abf49a50738655852ff273eda7038557f40c4"
+      "sha256": "7f7d621146bac187e35ddb6f2ab4fe94900e2688287a9174871e838bd5a46951"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-15",
-      "sha256": "beafedd0aa47df534b0330e74983b5f3aba5437886e0b1ae0506ae98b6b686cd"
+      "sha256": "e538fc3147bfd23644b102991d13aae6e41f5ecbda318e95fbb6c4198466c36b"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-16",
-      "sha256": "4b2fe29b5e16f4a094734e0d0cbd6cf87f9a82c1adba79602166f91e4097f48b"
+      "sha256": "69e90b740b540dbfca56cab958291fdbff5bdfa0d7ab4df74a14118b10347a1b"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-17",
-      "sha256": "a06d92b6a8fa3070387a6ddd1b53a0da3990937f9b8a1d1f80ec749723ba0c54"
+      "sha256": "1c11e72846c8b2f859784d7c92fdf0461f76a2838ac100a1247b1561abb663f6"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-18",
@@ -636,7 +860,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-20",
-      "sha256": "cb32ee4425589bbb51343861ec147f8928d433b34c86211ac28be104dccdd821"
+      "sha256": "d9c2b83c2e4c6120923e70b62469ab4e2666e2374a304c169ec58768de308dc6"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t04-21",
@@ -684,19 +908,19 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t05-11",
-      "sha256": "fa24cb1c7a45482e5548f37574c911177b658b65eb35923dcfbcc45e28f0b058"
+      "sha256": "369ddde9389671fc0348e9aa5089cc42bb8bbc58bf69fd504ad70ccc0145227f"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t05-12",
-      "sha256": "df1c5892cbafdf8e7fa850c0c35eaeb3446c10fca25d40f591823244c897c265"
+      "sha256": "a7baa2bf170930b60d4735eb9843169b40b9e1fd67f62823a5ce5de6009b3f15"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t05-13",
-      "sha256": "d46aaf9bedc933dfa4c9151e2873976f975c08d0d6997b0184c59bcaf41cec6a"
+      "sha256": "5bdce48fc85339dfac6f085f02d476778e5ebb3af23b893b593fdf212720cd4e"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t05-14",
-      "sha256": "a4146275aec63e8c6ff2899a333a610fe616d6e06b2939ea878ee5c8de8117d8"
+      "sha256": "c9337c8ea21d07cb1a5bb34549ec3b378ba07600b67c6e21a3c7aee9a87846f0"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t05-15",
@@ -720,7 +944,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t05-20",
-      "sha256": "6ec60dca73b31a00b4f92af45ee9a46baef0cbe3fc8162d22c695d7be1ecabd9"
+      "sha256": "c6fcd76bf901b040eaff9f5df54510cc32f9316b081f8fec8ebef299d21a67fe"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-01",
@@ -764,11 +988,11 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-11",
-      "sha256": "a5f8f1ffed6cc61cd3639c78a09ac22f5f62b79f6ed8fa209e7d5ef2c1c62ece"
+      "sha256": "887f508f7d0ecbda1e05dcab5aeb51de64eab517e3eae85ff998c81005d100f7"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-12",
-      "sha256": "434d079e0d369ef92542699f4701d270c5fe3e20259714765594f819844d2b2c"
+      "sha256": "a122351dea25149778a424c36ddf3e31d35190343e6f5818f64cbc2585035bab"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-13",
@@ -776,11 +1000,11 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-14",
-      "sha256": "6838b5c0395bd0389d5fc60037378165417ffe5e4ac60fa6b9cc04a3ff55c38d"
+      "sha256": "449798bf739548365aaf6b9cdd94be701e9861905bbd265f208924a1b809317d"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-15",
-      "sha256": "3e6420bef0889371dd808684329fdfab0e0d516d0ea2dab87e1a9b4e1b89e2ed"
+      "sha256": "9494af465e2fed3d2db0a3b8edd5c2a85cbc8e6ce5ef431583bc1bdc1258f13b"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-16",
@@ -792,7 +1016,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-18",
-      "sha256": "aa748d6c6e024a828b29f1a157b7d405dc809618c22d1c162cdaf92c9eaefc52"
+      "sha256": "28662784d5c81eb4f3379980cab308174895abff78b706cd3aade66c492a497e"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t06-19",
@@ -844,7 +1068,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t07-11",
-      "sha256": "b92a4e0807cd1d4c6eab83ba13f3a88914be347c7dc89a78562684d0ea6234a5"
+      "sha256": "1c1767264f893a7603494f609147249e154ece4e6928044c61ceda3993896cef"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t07-12",
@@ -852,7 +1076,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t07-13",
-      "sha256": "2e4e6185d2671c330e17c12008137fa106a5832ea4932b6982708f3ff54b11a4"
+      "sha256": "cb99e298418493010eebe931b0e24bf20db305fb15f03b0f9d1b7eb18d1ff596"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t07-14",
@@ -872,15 +1096,15 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t07-18",
-      "sha256": "7bcc938606b2a1a3f6b48aa873c2dbd467533458e38eff533343e6b7f93ad17b"
+      "sha256": "2c2d614adb52da02fce14b7d0b8f857a27c70fae8b30451a5a555ed0bad1c360"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t07-19",
-      "sha256": "404a2e57191b91e62c1125d74a8224f9b4c6752e61dfd92d9314ca532c3982f2"
+      "sha256": "2f2894e4d6e241a7e44e7f48b7c37f8236b775dc5e83edf92de61a60b0232738"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t07-20",
-      "sha256": "7537f0e3c154691366658354dd0bf6e221efbfcaef43d02e15ed0ef114a4fe07"
+      "sha256": "8625c1b392c96f94551e83396d8f553e54e825ad8a77dfb73f3f9cac1063dac3"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t08-01",
@@ -932,7 +1156,7 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t08-13",
-      "sha256": "07ee3726b885d54b14f0670e389bc41653437cac5f03e7edde246af6c514cc6b"
+      "sha256": "c0123fd2a04afcc88e5e1218d3eb1ab4d6b2ebb084e5652116fa197fcd02817e"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t08-14",
@@ -940,11 +1164,11 @@
     },
     {
       "questionId": "pmp-2026-ai-original-people-t08-15",
-      "sha256": "5c31d9173532f0180f1e2b3cf46ff5529fee78002a9ae4a8117d9803bb7213f5"
+      "sha256": "1829785e162c8e42e6c4c8fd3d60279d1842a10b58de01e04667f2240a8fe854"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t08-16",
-      "sha256": "c086abadf6e82be542eddb7e052c06d789fd7e29cc5d20981cfa0a8961ae7a01"
+      "sha256": "8f004131665f149c844c8e8f0b0d6a90d035a9587679e67496471bd42109dab9"
     },
     {
       "questionId": "pmp-2026-ai-original-people-t08-17",

@@ -1,9 +1,9 @@
 {
   "certificationId": "pmp-2026",
   "domainCoverage": {
-    "total": 351,
+    "total": 407,
     "byDomain": {
-      "business-environment": 74,
+      "business-environment": 130,
       "people": 165,
       "process": 112
     },
@@ -11,16 +11,16 @@
     "missingDomains": null
   },
   "competencyCoverage": {
-    "total": 351,
+    "total": 407,
     "byTask": {
-      "business-environment-t01": 10,
-      "business-environment-t02": 10,
-      "business-environment-t03": 10,
-      "business-environment-t04": 10,
-      "business-environment-t05": 10,
-      "business-environment-t06": 8,
-      "business-environment-t07": 8,
-      "business-environment-t08": 8,
+      "business-environment-t01": 17,
+      "business-environment-t02": 17,
+      "business-environment-t03": 17,
+      "business-environment-t04": 17,
+      "business-environment-t05": 17,
+      "business-environment-t06": 15,
+      "business-environment-t07": 15,
+      "business-environment-t08": 15,
       "people-t01": 21,
       "people-t02": 22,
       "people-t03": 22,
@@ -48,17 +48,17 @@
     "semanticContradictionPairs": 0
   },
   "semanticDuplicates": {
-    "records": 351,
+    "records": 407,
     "exactDuplicateExtras": 0,
     "semanticCandidatePairs": 0
   },
   "sourceQuality": {
     "ai-original": {
-      "aiGenerated": 351,
-      "publication:authorized": 351,
-      "structural:valid": 351,
-      "technical:ai-reviewed": 351,
-      "total": 351
+      "aiGenerated": 407,
+      "publication:authorized": 407,
+      "structural:valid": 407,
+      "technical:ai-reviewed": 407,
+      "total": 407
     }
   }
 }
