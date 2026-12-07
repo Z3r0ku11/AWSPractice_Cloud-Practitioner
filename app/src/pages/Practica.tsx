@@ -2,7 +2,8 @@ import { useState, type FormEvent } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { certifications, getCertification } from '../certifications'
 import { availableCount, createSession, selectQuestions } from '../engines/quiz'
-import { useBank } from '../hooks/useData'
+import LanguageSelector from '../components/LanguageSelector'
+import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
 import type { LoadedBank } from '../services/bankService'
 import { loadFavorites, loadProgress, loadSession, saveSession } from '../services/storage'
 import type { QuizMode, SelectionMode } from '../types/progress'
@@ -61,7 +62,7 @@ function initialFromParams(params: URLSearchParams): Initial {
 
 function SetupLoader({ certId, initial }: { certId: string; initial: Initial }) {
   const cert = getCertification(certId)!
-  const bank = useBank(cert.bankId)
+  const bank = useLocalizedBank(cert.bankId)
   if (bank.status === 'loading') return <p role="status">Cargando preguntas…</p>
   if (bank.status === 'error') {
     return (
@@ -71,10 +72,15 @@ function SetupLoader({ certId, initial }: { certId: string; initial: Initial }) 
     )
   }
   if (bank.status !== 'ready') return null
-  return <Setup certId={certId} bank={bank.data} initial={initial} />
+  return (
+    <>
+      <LanguageSelector locale={bank.locale} />
+      <Setup certId={certId} bank={bank.data} initial={initial} locale={bank.locale} />
+    </>
+  )
 }
 
-function Setup({ certId, bank, initial }: { certId: string; bank: LoadedBank; initial: Initial }) {
+function Setup({ certId, bank, initial, locale }: { certId: string; bank: LoadedBank; initial: Initial; locale: LocaleState }) {
   const cert = getCertification(certId)!
   const navigate = useNavigate()
   const [progress] = useState(() => loadProgress(certId))
@@ -181,7 +187,7 @@ function Setup({ certId, bank, initial }: { certId: string; bank: LoadedBank; in
           <select id="domain" value={domainId} onChange={(e) => setDomainId(e.target.value)}>
             {cert.domains.map((d) => (
               <option key={d.id} value={d.id}>
-                {d.id} · {d.name}
+                {d.id} · {locale.domainName(cert, d.id)}
               </option>
             ))}
           </select>

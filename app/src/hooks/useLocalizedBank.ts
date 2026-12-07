@@ -1,8 +1,18 @@
-import { useMemo } from 'react'
+import { useCallback, useMemo } from 'react'
+import type { CertificationConfig } from '../certifications'
+import { domainName as baseDomainName } from '../lib/catalog'
 import { useBank, type Retryable } from './useData'
 import { usePromise } from './usePromise'
-import { loadCatalog, isCatalogComplete, localizeBank, type Language, type LocaleCatalog } from '../services/localeService'
+import {
+  ES419_DOMAIN_NAMES,
+  isCatalogComplete,
+  loadCatalog,
+  localizeQuestion,
+  type Language,
+  type LocaleCatalog,
+} from '../services/localeService'
 import type { LoadedBank } from '../services/bankService'
+import type { Question } from '../types/question'
 import { useLanguagePreference } from '../state/language'
 
 const catalogs = new Map<string, Promise<LocaleCatalog | null>>()
@@ -25,9 +35,15 @@ export interface LocaleState {
   effective: Language
   /** true when es-419 can be selected for this certification. */
   available: boolean
+  /** Presentation only: swaps the text of a question. Selection, timer, scoring and saving use the original bank. */
+  view: (q: Question) => Question
+  domainName: (cert: CertificationConfig, domainId: string | null) => string
 }
 
-/** useBank plus the es-419 text layer. Without a complete catalog the original bank object is returned as is. */
+/**
+ * useBank plus a presentation layer. `data` is always the original bank object (same identity whatever the
+ * language), so changing language never rebuilds sessions. Render text through locale.view().
+ */
 export function useLocalizedBank(bankId: string | null): Retryable<LoadedBank> & { locale: LocaleState } {
   const bank = useBank(bankId)
   const catalog = usePromise(bankId ? getCatalog(bankId) : null)
@@ -36,10 +52,19 @@ export function useLocalizedBank(bankId: string | null): Retryable<LoadedBank> &
   const cat = catalog.status === 'ready' ? catalog.data : null
   const available = !!loaded && isCatalogComplete(cat, loaded)
   const effective: Language = preference === 'es-419' && available ? 'es-419' : 'original'
-  const localized = useMemo(
-    () => (loaded && cat && effective === 'es-419' ? localizeBank(loaded, cat) : loaded),
-    [loaded, cat, effective],
+  const view = useCallback(
+    (q: Question) => (cat && effective === 'es-419' ? localizeQuestion(q, cat) : q),
+    [cat, effective],
   )
-  const result = bank.status === 'ready' && localized ? { ...bank, data: localized } : bank
-  return { ...result, locale: { preference, effective, available } }
+  const domainName = useCallback(
+    (cert: CertificationConfig, domainId: string | null) =>
+      (effective === 'es-419' && domainId !== null ? ES419_DOMAIN_NAMES[cert.id]?.[domainId] : undefined) ??
+      baseDomainName(cert, domainId),
+    [effective],
+  )
+  const locale = useMemo<LocaleState>(
+    () => ({ preference, effective, available, view, domainName }),
+    [preference, effective, available, view, domainName],
+  )
+  return { ...bank, locale }
 }

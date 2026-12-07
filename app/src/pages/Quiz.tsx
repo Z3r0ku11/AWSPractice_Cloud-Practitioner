@@ -5,8 +5,7 @@ import { applyAnswersToStats } from '../engines/analytics'
 import { checkAnswer, finishSession, goTo, setAnswer, toggleMarked } from '../engines/quiz'
 import { isAnswerCorrect, scoreByDomain } from '../engines/scoring'
 import LanguageSelector from '../components/LanguageSelector'
-import { useLocalizedBank } from '../hooks/useLocalizedBank'
-import { domainName } from '../lib/catalog'
+import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
 import { formatDuration, formatPercent, PERCENT_DISCLAIMER } from '../lib/format'
 import type { LoadedBank } from '../services/bankService'
 import {
@@ -57,7 +56,7 @@ function QuizLoader({ cert }: { cert: CertificationConfig }) {
   return (
     <>
       <LanguageSelector locale={bank.locale} />
-      <QuizRunner cert={cert} bank={bank.data} session={session} setSession={setSession} />
+      <QuizRunner cert={cert} bank={bank.data} session={session} setSession={setSession} locale={bank.locale} />
     </>
   )
 }
@@ -67,9 +66,10 @@ interface RunnerProps {
   bank: LoadedBank
   session: QuizSession
   setSession: (s: QuizSession | null) => void
+  locale: LocaleState
 }
 
-function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
+function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
   const navigate = useNavigate()
   const [favorites, setFavorites] = useState(() => loadFavorites(cert.id))
   const [confirming, setConfirming] = useState(false)
@@ -144,6 +144,7 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
         cert={cert}
         session={session}
         questions={questions}
+        locale={locale}
         onNew={() => {
           clearSession(cert.id)
           navigate(`/practica?cert=${cert.id}`)
@@ -183,7 +184,8 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
   }
 
   const order = session.optionOrder[id] ?? question.options.map((o) => o.id)
-  const optionsById = new Map(question.options.map((o) => [o.id, o]))
+  const shown = locale.view(question)
+  const optionsById = new Map(shown.options.map((o) => [o.id, o]))
   const correct = isAnswerCorrect(question, selected)
 
   return (
@@ -211,7 +213,7 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
 
       <section className="card stack" aria-label="Pregunta">
         <fieldset className={styles.fieldset}>
-          <legend className={styles.question}>{question.question}</legend>
+          <legend className={styles.question}>{shown.question}</legend>
           {isMultiple && <p className="muted">Esta pregunta tiene varias respuestas correctas.</p>}
           <ul className={styles.options}>
             {order.map((optionId) => {
@@ -260,7 +262,7 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
             <p>
               <strong>{correct ? 'Correcto' : 'Incorrecto'}</strong>
             </p>
-            <p>{question.explanation ?? 'Sin explicación disponible.'}</p>
+            <p>{shown.explanation ?? 'Sin explicación disponible.'}</p>
           </div>
         )}
       </section>
@@ -322,10 +324,11 @@ interface ResultsProps {
   cert: CertificationConfig
   session: QuizSession
   questions: Question[]
+  locale: LocaleState
   onNew: () => void
 }
 
-function Results({ cert, session, questions, onNew }: ResultsProps) {
+function Results({ cert, session, questions, locale, onNew }: ResultsProps) {
   let correct = 0
   let answered = 0
   const review: Question[] = []
@@ -364,7 +367,7 @@ function Results({ cert, session, questions, onNew }: ResultsProps) {
             <tbody>
               {byDomain.map((d) => (
                 <tr key={d.domainId ?? 'none'}>
-                  <th scope="row">{domainName(cert, d.domainId)}</th>
+                  <th scope="row">{locale.domainName(cert, d.domainId)}</th>
                   <td>
                     {d.correct} de {d.total}
                   </td>
@@ -380,7 +383,8 @@ function Results({ cert, session, questions, onNew }: ResultsProps) {
         <h2 id="res-revision">Revisión de respuestas incorrectas o sin responder ({review.length})</h2>
         {review.length === 0 && <p>No hay respuestas incorrectas.</p>}
         <ol className={styles.review}>
-          {review.map((q) => {
+          {review.map((orig) => {
+            const q = locale.view(orig)
             const sel = session.answers[q.questionId] ?? []
             const text = (ids: readonly string[]) =>
               ids

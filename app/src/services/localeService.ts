@@ -24,6 +24,11 @@ export interface LocaleCatalog {
   questions: Record<string, LocaleEntry>
 }
 
+/** es-419 domain labels, per certification. Only used while the es-419 catalog of that certification is active. */
+export const ES419_DOMAIN_NAMES: Record<string, Record<string, string>> = {
+  'pmp-2026': { people: 'Personas', process: 'Procesos', 'business-environment': 'Entorno de negocio' },
+}
+
 type FetchLike = (input: string) => Promise<Pick<Response, 'ok' | 'status' | 'json'>>
 const isRecord = (v: unknown): v is Record<string, unknown> =>
   typeof v === 'object' && v !== null && !Array.isArray(v)

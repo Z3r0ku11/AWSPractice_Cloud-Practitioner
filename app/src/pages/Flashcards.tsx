@@ -5,8 +5,7 @@ import CertPicker from '../components/CertPicker'
 import { createRng, shuffle } from '../engines/quiz'
 import { useCertParam } from '../hooks/useCertParam'
 import LanguageSelector from '../components/LanguageSelector'
-import { useLocalizedBank } from '../hooks/useLocalizedBank'
-import { domainName } from '../lib/catalog'
+import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
 import type { LoadedBank } from '../services/bankService'
 import { loadFavorites, loadFlashcards, saveFavorites, saveFlashcards } from '../services/storage'
 import type { FlashcardEntry, FlashcardsState } from '../types/progress'
@@ -51,7 +50,7 @@ function FlashcardsLoader({ cert }: { cert: CertificationConfig }) {
   return (
     <>
       <LanguageSelector locale={bank.locale} />
-      <Deck cert={cert} bank={bank.data} />
+      <Deck cert={cert} bank={bank.data} locale={bank.locale} />
     </>
   )
 }
@@ -59,7 +58,7 @@ function FlashcardsLoader({ cert }: { cert: CertificationConfig }) {
 const entryOf = (state: FlashcardsState, id: string): FlashcardEntry =>
   state.cards[id] ?? { status: 'pending', hard: false, updatedAt: new Date(0).toISOString() }
 
-function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
+function Deck({ cert, bank, locale }: { cert: CertificationConfig; bank: LoadedBank; locale: LocaleState }) {
   const [state, setState] = useState<FlashcardsState>(() => loadFlashcards(cert.id))
   const [favorites, setFavorites] = useState<string[]>(() => loadFavorites(cert.id))
   const [domainId, setDomainId] = useState('')
@@ -142,7 +141,7 @@ function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
               <option value="">Todos</option>
               {cert.domains.map((d) => (
                 <option key={d.id} value={d.id}>
-                  {d.id === d.name ? d.name : `${d.id} · ${d.name}`}
+                  {d.id === d.name ? locale.domainName(cert, d.id) : `${d.id} · ${locale.domainName(cert, d.id)}`}
                 </option>
               ))}
             </select>
@@ -198,7 +197,8 @@ function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
         <CardView
           key={card.questionId}
           cert={cert}
-          card={card}
+          card={locale.view(card)}
+          locale={locale}
           position={index}
           total={deck.length}
           entry={entryOf(state, card.questionId)}
@@ -224,6 +224,7 @@ function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
 }
 
 interface CardProps {
+  locale: LocaleState
   cert: CertificationConfig
   card: Question
   position: number
@@ -254,7 +255,7 @@ function CardView(p: CardProps) {
           </strong>
         </p>
         <p className="row">
-          <span className="badge">{domainName(p.cert, card.domainId)}</span>
+          <span className="badge">{p.locale.domainName(p.cert, card.domainId)}</span>
           <span className={entry.status === 'learned' ? 'badge badge-ok' : 'badge badge-warn'}>
             {entry.status === 'learned' ? 'Aprendida' : 'Pendiente'}
           </span>
