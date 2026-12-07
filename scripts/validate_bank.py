@@ -11,6 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from importers.common import REPO_ROOT  # noqa: E402
+from validators.answer_distribution import distribution_problems, length_bias  # noqa: E402
 from validators.contradictions import contradiction_report, exact_contradiction_keys  # noqa: E402
 from validators.coverage import competency_coverage, domain_coverage  # noqa: E402
 from validators.manifest import build_manifest  # noqa: E402
@@ -93,7 +94,14 @@ def main() -> int:
         n = len(questions)
         if write:
             write_reports(path, questions)
-        print(f"{path.parent.name}: {n} records, {len(found)} problems")
+        cert = path.parent.name
+        if cert == "pmp-2026":
+            found.extend(f"{path}: {p}" for p in distribution_problems(questions))
+        else:
+            dist = distribution_problems(questions)
+            share = length_bias(questions)["share"]
+            print(f"{cert}: distribution report-only: {len(dist)} findings, correct-longest share {share}")
+        print(f"{cert}: {n} records, {len(found)} problems")
         problems.extend(found)
     for path in sorted(PUBLIC_DIR.glob("*-c0*.json")) + sorted(PUBLIC_DIR.glob("pmp-2026.json")):
         found = check_bank(path)
