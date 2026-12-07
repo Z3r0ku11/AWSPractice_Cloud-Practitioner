@@ -3,6 +3,8 @@
   "reachable": 3,
   "imported": 0,
   "evaluatedOn": "2026-12-05",
+  "rechecked": "2026-12-07",
+  "recheckResult": "Metadata re-read through the GitHub API: all 3 repositories reachable, licence and last push unchanged, nothing imported.",
   "method": "GitHub API repository metadata, file tree and README/LICENSE headers read over HTTPS. No question text was copied into the repository, the quarantine folder or the web artifact. Counts only.",
   "summary": {
     "imported": 0,
@@ -67,3 +69,4 @@
     }
   ]
 }
+
