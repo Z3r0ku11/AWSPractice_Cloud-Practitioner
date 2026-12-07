@@ -11,4 +11,4 @@ Counts only. No question text.
 | aif-c01 | cloudcertprep | 5 | 419 |
 | saa-c03 | cloudcertprep | 4 | 20 |
 | saa-c03 | ai-original | 20 | 500 |
-| pmp-2026 | ai-original | 42 | 407 |
+| pmp-2026 | ai-original | 51 | 500 |

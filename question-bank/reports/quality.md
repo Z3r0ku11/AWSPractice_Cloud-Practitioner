@@ -64,11 +64,11 @@ Quarantine reasons (input records): `{"cloudcertprep": {"unsupported-question-ty
 ## pmp-2026
 | Source | Read | Valid | Invalid | Invalid answer | Contradiction | Exact dup merged | Authorized | Quarantined | Pending |
 |---|---|---|---|---|---|---|---|---|---|
-| ai-original | 407 | 407 | 0 | 0 | 0 | 0 | 407 | 0 | 0 |
+| ai-original | 500 | 500 | 0 | 0 | 0 | 0 | 500 | 0 | 0 |
 
 | Metric | Value |
 |---|---|
-| Authorized records (bank.json) | 407 |
+| Authorized records (bank.json) | 500 |
 | Quarantined records | 0 |
 | Exact duplicate groups merged | 0 |
 | Semantic candidate pairs (reported only) | 0 |
@@ -76,4 +76,4 @@ Quarantine reasons (input records): `{"cloudcertprep": {"unsupported-question-ty
 | Records quarantined for semantic contradiction candidate | 0 |
 | Rule-quarantined records that duplicate an authorized record | 0 |
 | Authorized without domainId | 0 |
-| Authorized with taskId | 407 |
+| Authorized with taskId | 500 |
