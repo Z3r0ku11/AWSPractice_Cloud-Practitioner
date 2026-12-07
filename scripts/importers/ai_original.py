@@ -11,12 +11,19 @@ Authoring format (one JSON file per domain batch, ``{"domain": "D1", "questions"
 A batch may set "task" once; items then inherit it. When references.json holds an "eco-<taskId>" key (PMP), it is
 added to the grounding references automatically.
 Option order is shuffled deterministically per id so answer positions are balanced.
+When question-bank/reports/pmp-id-positions.json exists for the certification (PMP), the ids listed there keep their
+``shuffled_order`` positions forever (learner progress stores option ids). Single-answer items NOT in that file are placed by
+``balanced_order``: the correct option goes to the letter with the lowest running count (the frozen letters plus the new items
+handled so far, in id order), ties broken by a hash of the id. Adding new items can therefore move the positions of other
+NEW items that were never published; it never moves a frozen id.
 Review decisions live in reviews.json and are written by a pass separate from the authoring pass.
 """
 from __future__ import annotations
 import hashlib
 import json
 import random
+import re
+from collections import Counter
 from pathlib import Path
 
 from .common import REPO_ROOT, build_record, clean_block, clean_line, letter
@@ -24,6 +31,7 @@ from .common import REPO_ROOT, build_record, clean_block, clean_line, letter
 SOURCE = "ai-original"
 AUTHORED_ROOT = REPO_ROOT / "question-bank" / "authored"
 GENERATOR = "kiro-agent-authoring-pass"
+FROZEN_POSITIONS = REPO_ROOT / "question-bank" / "reports" / "pmp-id-positions.json"
 DIFFICULTY = {"e": "easy", "m": "medium", "h": "hard"}
 APPROACH = {"p": "predictive", "a": "adaptive", "h": "hybrid"}
 
@@ -47,6 +55,38 @@ def shuffled_order(item_id: str, n: int) -> list[int]:
     return order
 
 
+def load_frozen_positions(cert: str, path: Path | None = None) -> dict[str, list[str]]:
+    """questionId -> correct letters of items whose option positions must never move. Empty when no file exists."""
+    path = path or FROZEN_POSITIONS
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if data.get("certificationId") != cert:
+        return {}
+    return {k: list(v) for k, v in data.get("positions", {}).items()}
+
+
+def balanced_order(item_id: str, n: int, counts: dict[str, int]) -> list[int]:
+    """Permutation of range(n) that puts option 0 (the correct one) on the least used letter among A-D.
+
+    ``counts`` maps letter to how many single-answer items already have it as the correct answer. Ties are
+    broken by a hash of the id, so the result is deterministic. The other options keep the order of ``shuffled_order``.
+    """
+    candidates = [letter(i) for i in range(min(n, 4))]
+    low = min(counts.get(c, 0) for c in candidates)
+    tied = [c for c in candidates if counts.get(c, 0) == low]
+    target_letter = min(tied, key=lambda c: hashlib.sha256(f"{item_id}:{c}".encode("utf-8")).hexdigest())
+    target = candidates.index(target_letter)
+    rest = [i + 1 for i in shuffled_order(item_id, n - 1)]
+    order = rest[:target] + [0] + rest[target:]
+    return order
+
+
+def record_id(cert: str, authoring_id: str) -> str:
+    """questionId that ``build_record`` assigns to an authored item."""
+    return f"{cert}-{SOURCE}-" + re.sub(r"[^A-Za-z0-9._-]+", "-", authoring_id)
+
+
 def compose_explanation(item: dict, correct_n: int) -> str:
     wrong = item["o"][correct_n:]
     head = "Correct answer: " if correct_n == 1 else "Correct answers: "
@@ -57,9 +97,10 @@ def compose_explanation(item: dict, correct_n: int) -> str:
 
 
 def convert_item(cert: str, domain: str, item: dict, file_label: str, refs: dict[str, str], review: dict | None,
-                 reviewer: str | None, reviewed_at: str | None, generated_at: str | None) -> dict:
+                 reviewer: str | None, reviewed_at: str | None, generated_at: str | None,
+                 order: list[int] | None = None) -> dict:
     correct_n = int(item.get("m", 1))
-    order = shuffled_order(f"{cert}-{item['id']}", len(item["o"]))
+    order = order or shuffled_order(f"{cert}-{item['id']}", len(item["o"]))
     options = [item["o"][i] for i in order]
     correct_letters = sorted(letter(pos) for pos, i in enumerate(order) if i < correct_n)
     rec = build_record(
@@ -111,22 +152,36 @@ def convert_item(cert: str, domain: str, item: dict, file_label: str, refs: dict
     return rec
 
 
-def import_ai_original(cert: str, root: Path = AUTHORED_ROOT) -> list[dict]:
+def import_ai_original(cert: str, root: Path = AUTHORED_ROOT, frozen: dict[str, list[str]] | None = None) -> list[dict]:
     folder = root / cert
     if not folder.exists():
         return []
     refs = load_references(cert, root)
     reviews = load_reviews(cert, root)
     decisions = reviews.get("decisions", {})
-    records: list[dict] = []
+    frozen = load_frozen_positions(cert) if frozen is None else frozen
+    batches: list[tuple[dict, str, dict]] = []
     for path in sorted(folder.glob("d[0-9]-*.json")):
         batch = json.loads(path.read_text(encoding="utf-8"))
         label = f"question-bank/authored/{cert}/{path.name}"
         for item in batch["questions"]:
             if batch.get("task") and not item.get("t"):
                 item = {**item, "t": batch["task"]}
-            records.append(
-                convert_item(cert, batch["domain"], item, label, refs, decisions.get(item["id"]),
-                             reviews.get("reviewer"), reviews.get("reviewedAt"), batch.get("generatedAt"))
-            )
+            batches.append((batch, label, item))
+    orders: dict[str, list[int]] = {}
+    if frozen:
+        counts = Counter(letters[0] for letters in frozen.values() if len(letters) == 1)
+        new_singles = [item for _, _, item in batches
+                       if record_id(cert, item["id"]) not in frozen and int(item.get("m", 1)) == 1]
+        for item in sorted(new_singles, key=lambda it: it["id"]):
+            order = balanced_order(f"{cert}-{item['id']}", len(item["o"]), counts)
+            orders[item["id"]] = order
+            counts[letter(order.index(0))] += 1
+    records: list[dict] = []
+    for batch, label, item in batches:
+        records.append(
+            convert_item(cert, batch["domain"], item, label, refs, decisions.get(item["id"]),
+                         reviews.get("reviewer"), reviews.get("reviewedAt"), batch.get("generatedAt"),
+                         order=orders.get(item["id"]))
+        )
     return records

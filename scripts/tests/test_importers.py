@@ -2,7 +2,7 @@ import json
 
 import yaml
 
-from importers import awspractice_yaml, cloudcertprep, original_md, pmp_stub, trainer_html
+from importers import ai_original, awspractice_yaml, cloudcertprep, original_md, pmp_stub, trainer_html
 from importers.common import build_record, ensure_unique_ids
 
 EXAM = """---
@@ -169,3 +169,46 @@ def test_ensure_unique_ids():
     recs = [mk(), mk(), mk()]
     ensure_unique_ids(recs)
     assert len({r["questionId"] for r in recs}) == 3
+
+def _authored(tmp_path, ids):
+    folder = tmp_path / "pmp-2026"
+    folder.mkdir()
+    (folder / "references.json").write_text(json.dumps({"references": {"g": "Guide section"}}), encoding="utf-8")
+    items = [{"id": i, "t": "people-t01", "q": "Question " + i, "o": ["right", "w1", "w2", "w3"], "w": ["a", "b", "c"], "e": "why",
+              "r": ["g"], "df": "m", "a": "a", "en": [1]} for i in ids]
+    (folder / "d1-01.json").write_text(json.dumps({"domain": "people", "questions": items}), encoding="utf-8")
+    return tmp_path
+
+
+def test_balanced_order_is_deterministic_and_keeps_option_zero_correct():
+    counts = {"A": 5, "B": 1, "C": 3, "D": 3}
+    order = ai_original.balanced_order("pmp-2026-x", 4, counts)
+    assert order == ai_original.balanced_order("pmp-2026-x", 4, dict(counts))
+    assert sorted(order) == [0, 1, 2, 3] and order.index(0) == 1  # B is the least used letter
+
+
+def test_new_items_are_balanced_and_frozen_ids_keep_shuffled_order(tmp_path):
+    ids = [f"people-t01-{n:02d}" for n in range(1, 41)]
+    root = _authored(tmp_path, ids)
+    frozen_ids = ids[:10]
+    base = {r["questionId"]: r for r in ai_original.import_ai_original("pmp-2026", root, frozen={})}
+    frozen = {ai_original.record_id("pmp-2026", i): base[ai_original.record_id("pmp-2026", i)]["correctAnswers"] for i in frozen_ids}
+    recs = {r["questionId"]: r for r in ai_original.import_ai_original("pmp-2026", root, frozen=frozen)}
+    again = {r["questionId"]: r for r in ai_original.import_ai_original("pmp-2026", root, frozen=frozen)}
+    assert recs == again
+    for qid, letters in frozen.items():
+        assert recs[qid]["correctAnswers"] == letters == base[qid]["correctAnswers"]
+        assert recs[qid]["options"] == base[qid]["options"]
+    new = [r for qid, r in recs.items() if qid not in frozen]
+    assert len(new) == 30
+    combined = [r["correctAnswers"][0] for r in recs.values()]
+    shares = {letter: combined.count(letter) / len(combined) for letter in "ABCD"}
+    assert all(0.20 <= s <= 0.30 for s in shares.values()), shares
+
+
+def test_without_frozen_file_every_item_uses_shuffled_order(tmp_path):
+    root = _authored(tmp_path, ["people-t01-01", "people-t01-02"])
+    recs = ai_original.import_ai_original("pmp-2026", root, frozen={})
+    for r in recs:
+        order = ai_original.shuffled_order("pmp-2026-" + r["questionId"].split("ai-original-")[1], 4)
+        assert r["options"][order.index(0)]["text"] == "right"
