@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { getCertification, type CertificationConfig } from '../certifications'
 import { applyAnswersToStats } from '../engines/analytics'
 import { checkAnswer, finishSession, goTo, setAnswer, toggleMarked } from '../engines/quiz'
 import { isAnswerCorrect, scoreByDomain } from '../engines/scoring'
 import LanguageSelector from '../components/LanguageSelector'
 import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
+import { useResolvedCerts } from '../hooks/useResolvedCerts'
+import type { ResolvedCert } from '../lib/activeBank'
 import { formatDuration, formatPercent, PERCENT_DISCLAIMER } from '../lib/format'
 import type { LoadedBank } from '../services/bankService'
 import {
@@ -24,14 +25,23 @@ import styles from './Quiz.module.css'
 
 export default function Quiz() {
   const { certId = '' } = useParams()
-  const cert = getCertification(certId)
+  const resolved = useResolvedCerts()
+  if (resolved.status === 'loading') return <p role="status">Cargando catálogo…</p>
+  if (resolved.status === 'error') {
+    return (
+      <p role="alert" className="notice notice-bad">
+        No se pudieron cargar los conteos del catálogo: {resolved.message}
+      </p>
+    )
+  }
+  const cert = resolved.certs.find((c) => c.id === certId)
   if (!cert || !cert.bankId) return <NotFound />
   return <QuizLoader key={cert.id} cert={cert} />
 }
 
-function QuizLoader({ cert }: { cert: CertificationConfig }) {
-  const bank = useLocalizedBank(cert.bankId)
-  const [session, setSession] = useState<QuizSession | null>(() => loadSession(cert.id))
+function QuizLoader({ cert }: { cert: ResolvedCert }) {
+  const bank = useLocalizedBank(cert.bankId, cert.bankVersion, cert.id)
+  const [session, setSession] = useState<QuizSession | null>(() => loadSession(cert.id, undefined, cert.scope))
 
   if (!session) {
     return (
@@ -62,7 +72,7 @@ function QuizLoader({ cert }: { cert: CertificationConfig }) {
 }
 
 interface RunnerProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   bank: LoadedBank
   session: QuizSession
   setSession: (s: QuizSession | null) => void
@@ -71,7 +81,7 @@ interface RunnerProps {
 
 function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
   const navigate = useNavigate()
-  const [favorites, setFavorites] = useState(() => loadFavorites(cert.id))
+  const [favorites, setFavorites] = useState(() => loadFavorites(cert.id, undefined, cert.scope))
   const [confirming, setConfirming] = useState(false)
   const [now, setNow] = useState(() => Date.now())
 
@@ -84,24 +94,28 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
   const update = useCallback(
     (next: QuizSession) => {
       setSession(next)
-      saveSession(next)
+      saveSession(next, undefined, cert.scope)
     },
-    [setSession],
+    [setSession, cert.scope],
   )
 
   const finish = useCallback(() => {
     const finishedAt = new Date()
     const { session: done, summary } = finishSession(session, questions, finishedAt)
-    const progress = loadProgress(cert.id)
-    saveProgress({
-      ...progress,
-      stats: applyAnswersToStats(progress.stats, questions, session.answers, finishedAt),
-      history: [...progress.history, summary],
-    })
+    const progress = loadProgress(cert.id, undefined, cert.scope)
+    saveProgress(
+      {
+        ...progress,
+        stats: applyAnswersToStats(progress.stats, questions, session.answers, finishedAt),
+        history: [...progress.history, summary],
+      },
+      undefined,
+      cert.scope,
+    )
     setConfirming(false)
     update(done)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [session, bank, cert.id, update])
+  }, [session, bank, cert.id, cert.scope, update])
 
   const startedMs = Date.parse(session.startedAt)
   const limit = session.timeLimitSec
@@ -128,7 +142,7 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
           type="button"
           className="btn"
           onClick={() => {
-            clearSession(cert.id)
+            clearSession(cert.id, undefined, cert.scope)
             setSession(null)
           }}
         >
@@ -146,7 +160,7 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
         questions={questions}
         locale={locale}
         onNew={() => {
-          clearSession(cert.id)
+          clearSession(cert.id, undefined, cert.scope)
           navigate(`/practica?cert=${cert.id}`)
         }}
       />
@@ -180,7 +194,7 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
   const toggleFavorite = () => {
     const next = isFavorite ? favorites.filter((f) => f !== id) : [...favorites, id]
     setFavorites(next)
-    saveFavorites(cert.id, next)
+    saveFavorites(cert.id, next, undefined, cert.scope)
   }
 
   const order = session.optionOrder[id] ?? question.options.map((o) => o.id)
@@ -321,7 +335,7 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
 }
 
 interface ResultsProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   session: QuizSession
   questions: Question[]
   locale: LocaleState

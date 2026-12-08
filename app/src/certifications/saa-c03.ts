@@ -18,6 +18,7 @@ export const saaC03: CertificationConfig = {
     { id: 'D4', name: 'Design Cost-Optimized Architectures', weightPercent: 20 },
   ],
   exam: { questionCount: 65, durationMinutes: null, passingScore: 720 },
-  availability: 'disponible',
-  bankId: 'saa-c03',
+  availability: 'en-preparacion',
+  // Sprint 03 Spanish-first: no active bank yet. The runtime bank comes from catalog-counts.json (lib/activeBank.ts).
+  bankId: null,
 }

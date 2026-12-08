@@ -1,4 +1,5 @@
 import { certifications } from '../certifications'
+import { resolveCert } from '../lib/activeBank'
 import CertCard from '../components/CertCard'
 import { useCatalogCounts } from '../hooks/useData'
 import { loadProgress } from '../services/storage'
@@ -20,12 +21,16 @@ export default function Catalog({ detailed = false }: Props) {
       {counts.status === 'loading' && <p role="status">Cargando catálogo…</p>}
       <div className="grid">
         {certifications.map((cert) => {
-          const total = counts.status === 'ready' ? (counts.data.certifications[cert.id]?.total ?? null) : null
-          const answered = Object.keys(loadProgress(cert.id).stats).length
+          const data = counts.status === 'ready' ? counts.data : null
+          const resolved = resolveCert(cert, data)
+          // A certification missing from the counts has 0 active questions; unknown only while loading or on error.
+          const total = data ? resolved.activeTotal : null
+          // Progress of the active bank only; legacy results are never counted here.
+          const answered = resolved.scope ? Object.keys(loadProgress(cert.id, undefined, resolved.scope).stats).length : 0
           return (
             <CertCard
               key={cert.id}
-              cert={cert}
+              cert={resolved}
               total={total}
               answered={answered}
               showDomains={detailed}

@@ -5,30 +5,13 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
 import { clearDataCache } from '../hooks/useData'
 import { loadProgress, loadSession } from '../services/storage'
+import { scopeOf, stubBanks } from '../test/data'
 import { makeMulti, makeQuestion } from '../test/fixtures'
 import type { Question } from '../types/question'
 
-const COUNTS = {
-  certifications: {
-    'clf-c02': { total: 1713, byDomain: {}, byType: {} },
-    'aif-c01': { total: 409, byDomain: {}, byType: {} },
-    'saa-c03': { total: 520, byDomain: {}, byType: {} },
-    'pmp-2026': { total: 292, byDomain: {}, byType: {} },
-  },
-}
-
 function stubData(questions: Question[]) {
-  vi.stubGlobal(
-    'fetch',
-    vi.fn(async (url: string) => {
-      const body = url.endsWith('catalog-counts.json')
-        ? COUNTS
-        : { certificationId: 'clf-c02', contentVersion: '1.0.0', count: questions.length, questions }
-      return { ok: true, status: 200, json: async () => body }
-    }),
-  )
+  stubBanks({ 'clf-c02': questions })
 }
-
 function renderAt(path: string) {
   return render(
     <MemoryRouter initialEntries={[path]}>
@@ -55,17 +38,22 @@ describe('catalog', () => {
     localStorage.clear()
   })
 
-  it('shows real counts and availability per certification', async () => {
+  it('shows Banco en preparación and no counts for every certification while no bank is active', async () => {
     renderAt('/')
-    expect(await screen.findByText('Muestra limitada (292)')).toBeInTheDocument()
-    expect(screen.getAllByText('Disponible')).toHaveLength(3)
-    expect(screen.queryByText('En preparación: sin banco autorizado')).toBeNull()
-    expect(screen.getByText('1713')).toBeInTheDocument()
-    expect(screen.getByText('409')).toBeInTheDocument()
-    expect(screen.getByText('520')).toBeInTheDocument()
-    // PMP now has a limited authorized bank, so it can be practiced.
-    const pmp = screen.getByRole('heading', { name: 'Project Management Professional' }).closest('article')!
-    expect(within(pmp).getByRole('link', { name: /Practicar/ })).toBeInTheDocument()
+    expect(await screen.findAllByText('Banco en preparación')).toHaveLength(4)
+    expect(screen.getAllByText('0 preguntas activas')).toHaveLength(4)
+    expect(screen.queryByText('Disponible')).toBeNull()
+    expect(screen.queryByRole('link', { name: /Practicar/ })).toBeNull()
+    for (const b of screen.getAllByRole('button', { name: /Practicar/ })) expect(b).toBeDisabled()
+  })
+  it('shows only the active bank count and keeps the others in preparation', async () => {
+    stubBanks({ 'clf-c02': Array.from({ length: 7 }, (_, i) => makeQuestion('x' + i)) })
+    renderAt('/')
+    const card = (await screen.findByRole('heading', { name: 'AWS Certified Cloud Practitioner' })).closest('article')!
+    expect(await within(card).findByText('7')).toBeInTheDocument()
+    expect(within(card).getByText('Disponible')).toBeInTheDocument()
+    expect(within(card).getByRole('link', { name: /Practicar/ })).toBeInTheDocument()
+    expect(screen.getAllByText('Banco en preparación')).toHaveLength(3)
   })
 
   it('shows the not-official footer disclaimer', async () => {
@@ -112,7 +100,7 @@ describe('quiz flow', () => {
     await user.click(screen.getByRole('button', { name: 'Confirmar y finalizar' }))
     expect(await screen.findByText(/porcentaje de aciertos, no es una puntuación oficial/)).toBeInTheDocument()
     expect(within(screen.getByRole('region', { name: 'Resultado' })).getByText('100 %')).toBeInTheDocument()
-    const progress = loadProgress('clf-c02')
+    const progress = loadProgress('clf-c02', undefined, scopeOf('clf-c02'))
     expect(progress.history).toHaveLength(1)
     expect(progress.stats.q1.correct).toBe(1)
   })
@@ -124,7 +112,7 @@ describe('quiz flow', () => {
     await user.click(screen.getByRole('button', { name: 'Finalizar' }))
     await user.click(screen.getByRole('button', { name: 'Confirmar y finalizar' }))
     expect(await screen.findByText(/Sin responder: 1/)).toBeInTheDocument()
-    expect(loadProgress('clf-c02').stats).toEqual({})
+    expect(loadProgress('clf-c02', undefined, scopeOf('clf-c02')).stats).toEqual({})
   })
 
   it('resumes the saved session after a reload', async () => {
@@ -132,7 +120,7 @@ describe('quiz flow', () => {
     const user = userEvent.setup()
     await startSession(user)
     await user.click(screen.getByRole('radio', { name: 'Option A' }))
-    expect(loadSession('clf-c02')?.answers.q1).toEqual(['A'])
+    expect(loadSession('clf-c02', undefined, scopeOf('clf-c02'))?.answers.q1).toEqual(['A'])
     document.body.innerHTML = ''
     clearDataCache()
     renderAt('/quiz/clf-c02')

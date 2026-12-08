@@ -26,7 +26,7 @@ export function makeQuestion(id: string, over: Partial<Question> = {}): Question
     sourceLastVerified: null,
     validationStatus: { structural: 'valid', technical: 'unverified' },
     publicationStatus: 'authorized',
-    language: 'en',
+    language: 'es',
     contentVersion: '1.0.0',
     ...over,
   }

@@ -9,11 +9,17 @@ import { usePromise, type Async } from './usePromise'
 const banks = new Map<string, Promise<LoadedBank>>()
 let counts: Promise<CatalogCounts> | null = null
 
-function getBank(bankId: string): Promise<LoadedBank> {
-  let p = banks.get(bankId)
+/** Banks are keyed by bank id + version, so two versions of a bank never share a cache entry. */
+const bankKey = (bankId: string, version: string | null) => `${bankId}@${version ?? ''}`
+
+function getBank(bankId: string, version: string | null, certId?: string): Promise<LoadedBank> {
+  const key = bankKey(bankId, version)
+  let p = banks.get(key)
   if (!p) {
-    p = loadBank(bankId)
-    banks.set(bankId, p)
+    p = loadBank(bankId, undefined, certId)
+    // The consumer (usePromise) attaches its handlers after render; mark the rejection as handled meanwhile.
+    p.catch(() => undefined)
+    banks.set(key, p)
   }
   return p
 }
@@ -31,13 +37,17 @@ export function clearDataCache(): void {
 
 export type Retryable<T> = Async<T> & { retry: () => void }
 
-export function useBank(bankId: string | null): Retryable<LoadedBank> {
+export function useBank(
+  bankId: string | null,
+  version: string | null = null,
+  certId?: string,
+): Retryable<LoadedBank> {
   const [, setAttempt] = useState(0)
-  const promise = bankId ? getBank(bankId) : null
+  const promise = bankId ? getBank(bankId, version, certId) : null
   const retry = useCallback(() => {
-    if (bankId) banks.delete(bankId)
+    if (bankId) banks.delete(bankKey(bankId, version))
     setAttempt((n) => n + 1)
-  }, [bankId])
+  }, [bankId, version])
   return { ...usePromise(promise), retry }
 }
 

@@ -17,6 +17,7 @@ export const clfC02: CertificationConfig = {
     { id: 'D4', name: 'Billing, Pricing & Support', weightPercent: 12 },
   ],
   exam: { questionCount: 65, durationMinutes: null, passingScore: 700 },
-  availability: 'disponible',
-  bankId: 'clf-c02',
+  availability: 'en-preparacion',
+  // Sprint 03 Spanish-first: no active bank yet. The runtime bank comes from catalog-counts.json (lib/activeBank.ts).
+  bankId: null,
 }

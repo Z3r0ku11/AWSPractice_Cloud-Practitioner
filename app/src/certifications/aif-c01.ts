@@ -17,6 +17,7 @@ export const aifC01: CertificationConfig = {
     { id: 'D5', name: 'Security, Compliance, and Governance', weightPercent: 14 },
   ],
   exam: { questionCount: 65, durationMinutes: 90, passingScore: 700 },
-  availability: 'disponible',
-  bankId: 'aif-c01',
+  availability: 'en-preparacion',
+  // Sprint 03 Spanish-first: no active bank yet. The runtime bank comes from catalog-counts.json (lib/activeBank.ts).
+  bankId: null,
 }

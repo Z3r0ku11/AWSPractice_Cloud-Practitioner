@@ -7,6 +7,7 @@ import { getCertification } from '../certifications'
 import { startExam } from '../engines/exam'
 import { clearDataCache } from '../hooks/useData'
 import { emptyExams, loadExams, loadProgress, saveExams } from '../services/storage'
+import { scopeOf, stubBanks } from '../test/data'
 import { makeQuestion } from '../test/fixtures'
 import type { Question } from '../types/question'
 
@@ -19,14 +20,7 @@ function bank(perDomain: number): Question[] {
 }
 
 function stub(questions: Question[]) {
-  vi.stubGlobal(
-    'fetch',
-    vi.fn(async () => ({
-      ok: true,
-      status: 200,
-      json: async () => ({ certificationId: 'clf-c02', contentVersion: '1.0.0', count: questions.length, questions }),
-    })),
-  )
+  stubBanks({ 'clf-c02': questions })
 }
 
 function renderSim() {
@@ -109,7 +103,7 @@ describe('Simulacro run', () => {
     await user.click(screen.getAllByRole('radio')[1])
     await user.click(screen.getByRole('button', { name: 'Siguiente' }))
     expect(screen.getByText(/Pregunta 2 de 4/)).toBeInTheDocument()
-    expect(localStorage.getItem('cph:v1:clf-c02:exams')).not.toBeNull()
+    expect(localStorage.getItem(`cph:v1:clf-c02:${scopeOf('clf-c02')}:exams`)).not.toBeNull()
     view.unmount()
     clearDataCache()
     renderSim()
@@ -127,11 +121,11 @@ describe('Simulacro run', () => {
     expect(await screen.findByRole('heading', { name: /Resultados del simulacro/ })).toBeInTheDocument()
     expect(screen.getByText(/porcentaje de aciertos, no es una puntuación oficial/, { selector: 'p' })).toBeInTheDocument()
     expect(screen.getByText(/Sin responder: 3/)).toBeInTheDocument()
-    const exams = loadExams('clf-c02')
+    const exams = loadExams('clf-c02', undefined, scopeOf('clf-c02'))
     expect(exams.history).toHaveLength(1)
     expect(exams.history[0]).toMatchObject({ total: 4, answered: 1, autoFinished: false, durationSec: null, durationSource: null })
-    expect(loadProgress('clf-c02').history).toHaveLength(1)
-    expect(Object.keys(loadProgress('clf-c02').stats)).toHaveLength(1)
+    expect(loadProgress('clf-c02', undefined, scopeOf('clf-c02')).history).toHaveLength(1)
+    expect(Object.keys(loadProgress('clf-c02', undefined, scopeOf('clf-c02')).stats)).toHaveLength(1)
     await user.click(screen.getByRole('button', { name: 'Nuevo simulacro' }))
     expect(await screen.findByRole('heading', { name: /Historial de simulacros de CLF-C02/ })).toBeInTheDocument()
     expect(screen.getByRole('table', { name: 'Simulacros finalizados' })).toBeInTheDocument()
@@ -161,12 +155,12 @@ describe('Simulacro run', () => {
       now: started,
       durationSec: 600,
     })
-    saveExams({ ...emptyExams('clf-c02'), active: session, durationSource: 'user' })
+    saveExams({ ...emptyExams('clf-c02'), active: session, durationSource: 'user' }, undefined, scopeOf('clf-c02'))
     renderSim()
     expect(await screen.findByRole('heading', { name: /Resultados del simulacro/ })).toBeInTheDocument()
     expect(screen.getByText(/se agotó el tiempo/)).toBeInTheDocument()
     expect(screen.getByText(/elegido por ti, no oficial/)).toBeInTheDocument()
-    const rec = loadExams('clf-c02').history[0]
+    const rec = loadExams('clf-c02', undefined, scopeOf('clf-c02')).history[0]
     expect(rec.autoFinished).toBe(true)
     expect(rec.finishedAt).toBe(new Date(started.getTime() + 600_000).toISOString())
   })
@@ -175,11 +169,11 @@ describe('Simulacro run', () => {
     const questions = bank(30)
     stub(questions)
     const session = startExam({ id: 'dup', certId: 'clf-c02', questions: questions.slice(0, 4), seed: 1, now: new Date(Date.now() - 900_000), durationSec: 60 })
-    saveExams({ ...emptyExams('clf-c02'), active: session, durationSource: 'official' })
+    saveExams({ ...emptyExams('clf-c02'), active: session, durationSource: 'official' }, undefined, scopeOf('clf-c02'))
     renderSim()
     await screen.findByRole('heading', { name: /Resultados del simulacro/ })
-    expect(loadExams('clf-c02').history).toHaveLength(1)
-    expect(loadProgress('clf-c02').history).toHaveLength(1)
+    expect(loadExams('clf-c02', undefined, scopeOf('clf-c02')).history).toHaveLength(1)
+    expect(loadProgress('clf-c02', undefined, scopeOf('clf-c02')).history).toHaveLength(1)
   })
 })
 
@@ -189,14 +183,7 @@ describe('Simulacro with an official duration (AIF-C01: 65 questions, 90 minutes
     const qs = aif.domains.flatMap((d) =>
       Array.from({ length: 30 }, (_, i) => makeQuestion(`${d.id}-${i}`, { certificationId: 'aif-c01', domainId: d.id })),
     )
-    vi.stubGlobal(
-      'fetch',
-      vi.fn(async () => ({
-        ok: true,
-        status: 200,
-        json: async () => ({ certificationId: 'aif-c01', contentVersion: '1.0.0', count: qs.length, questions: qs }),
-      })),
-    )
+    stubBanks({ 'aif-c01': qs })
     const user = userEvent.setup()
     render(
       <MemoryRouter initialEntries={['/simulacro?cert=aif-c01']}>
@@ -209,7 +196,7 @@ describe('Simulacro with an official duration (AIF-C01: 65 questions, 90 minutes
     expect(screen.getByText(/Tiempo: 18:00 \(duración oficial/)).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: /Comenzar simulacro/ }))
     expect(await screen.findByRole('timer')).toHaveTextContent(/Tiempo restante 1[78]:\d\d/)
-    expect(loadExams('aif-c01').durationSource).toBe('official')
-    expect(loadExams('aif-c01').active?.timeLimitSec).toBe(1080)
+    expect(loadExams('aif-c01', undefined, scopeOf('aif-c01')).durationSource).toBe('official')
+    expect(loadExams('aif-c01', undefined, scopeOf('aif-c01')).active?.timeLimitSec).toBe(1080)
   })
 })

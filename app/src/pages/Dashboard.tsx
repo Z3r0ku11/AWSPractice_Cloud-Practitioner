@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { getCertification } from '../certifications'
 import DomainChart from '../components/DomainChart'
 import PmpInsights from '../components/PmpInsights'
 import { computeDomainMetrics, computeMetrics, weakestDomains } from '../engines/analytics'
 import { planExam } from '../engines/exam'
 import { useBank } from '../hooks/useData'
+import { useResolvedCerts } from '../hooks/useResolvedCerts'
+import type { ResolvedCert } from '../lib/activeBank'
 import { domainName } from '../lib/catalog'
 import { formatCount, formatDateTime, formatPercent, NO_DATA, PERCENT_DISCLAIMER } from '../lib/format'
 import { loadExams, loadProgress } from '../services/storage'
@@ -14,22 +15,42 @@ import styles from './Dashboard.module.css'
 
 export default function Dashboard() {
   const { certId = '' } = useParams()
-  const cert = getCertification(certId)
+  const resolved = useResolvedCerts()
+  if (resolved.status === 'loading') return <p role="status">Cargando panel…</p>
+  const cert = resolved.certs.find((c) => c.id === certId)
   if (!cert) return <NotFound />
-  return <CertDashboard key={cert.id} certId={cert.id} />
+  if (resolved.status === 'error') {
+    return (
+      <p role="alert" className="notice notice-bad">
+        No se pudieron cargar los conteos del catálogo: {resolved.message}{' '}
+        <button type="button" className="btn" onClick={resolved.retry}>
+          Reintentar
+        </button>
+      </p>
+    )
+  }
+  return <CertDashboard key={cert.id} cert={cert} />
 }
 
-function CertDashboard({ certId }: { certId: string }) {
-  const cert = getCertification(certId)!
-  const bank = useBank(cert.bankId)
-  const [progress] = useState(() => loadProgress(certId))
-  const [exams] = useState(() => loadExams(certId))
-
+function CertDashboard({ cert }: { cert: ResolvedCert }) {
+  const certId = cert.id
+  const bank = useBank(cert.bankId, cert.bankVersion, cert.id)
+  // Statistics come only from the active bank scope; legacy results are shown in Historial.
+  const [progress] = useState(() => loadProgress(certId, undefined, cert.scope))
+  const [exams] = useState(() => loadExams(certId, undefined, cert.scope))
   if (!cert.bankId) {
     return (
       <div className="stack">
         <h1>{cert.code}</h1>
-        <p className="notice">En preparación: sin banco autorizado. No hay preguntas ni métricas todavía.</p>
+        <p className="notice">
+          <strong>Banco en preparación</strong>. {NO_DATA}: no hay preguntas activas en español ni métricas todavía.
+        </p>
+        <button type="button" className="btn btn-primary" disabled aria-describedby="sin-contenido">
+          Practicar
+        </button>
+        <p id="sin-contenido" className="muted">
+          No se puede iniciar la práctica ni el simulacro porque no hay contenido suficiente.
+        </p>
       </div>
     )
   }
@@ -52,7 +73,7 @@ function CertDashboard({ certId }: { certId: string }) {
       <div className="stack">
         <h1>{cert.code}: panel</h1>
         <p role="status" className="notice">
-          Banco vacío: el banco de {cert.code} no tiene preguntas autorizadas todavía. No hay métricas que mostrar.
+          Banco en preparación: el banco de {cert.code} no tiene preguntas activas todavía. No hay métricas que mostrar.
         </p>
       </div>
     )

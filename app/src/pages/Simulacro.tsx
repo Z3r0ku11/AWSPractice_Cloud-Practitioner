@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
-import type { CertificationConfig } from '../certifications'
+import BankInPreparation from '../components/BankInPreparation'
 import CertPicker from '../components/CertPicker'
 import { applyAnswersToStats } from '../engines/analytics'
 import {
@@ -20,6 +20,7 @@ import { goTo, setAnswer, toggleMarked } from '../engines/quiz'
 import { useCertParam } from '../hooks/useCertParam'
 import LanguageSelector from '../components/LanguageSelector'
 import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
+import { isInsufficient, type ResolvedCert } from '../lib/activeBank'
 import { formatCount, formatDateTime, formatDuration, formatPercent, NO_DATA, PERCENT_DISCLAIMER } from '../lib/format'
 import type { LoadedBank } from '../services/bankService'
 import { loadProgress, loadExams, saveExams, saveProgress } from '../services/storage'
@@ -30,18 +31,32 @@ import styles from './Simulacro.module.css'
 const randomSeed = () => Math.floor(Math.random() * 2 ** 31)
 
 export default function Simulacro() {
-  const { cert, list, setCert } = useCertParam()
+  const { status, message, retry, cert, list, setCert } = useCertParam()
   return (
     <div className="stack">
       <h1>Simulacro</h1>
-      <CertPicker list={list} value={cert.id} onChange={setCert} />
-      <ExamLoader key={cert.id} cert={cert} />
+      {status === 'loading' && <p role="status">Cargando catálogo…</p>}
+      {status === 'error' && (
+        <p role="alert" className="notice notice-bad">
+          No se pudieron cargar los conteos del catálogo: {message}{' '}
+          <button type="button" className="btn" onClick={retry}>
+            Reintentar
+          </button>
+        </p>
+      )}
+      {status === 'ready' && !cert && <BankInPreparation action="Comenzar simulacro" />}
+      {cert && (
+        <>
+          <CertPicker list={list} value={cert.id} onChange={setCert} />
+          <ExamLoader key={cert.id} cert={cert} />
+        </>
+      )}
     </div>
   )
 }
 
-function ExamLoader({ cert }: { cert: CertificationConfig }) {
-  const bank = useLocalizedBank(cert.bankId)
+function ExamLoader({ cert }: { cert: ResolvedCert }) {
+  const bank = useLocalizedBank(cert.bankId, cert.bankVersion, cert.id)
   if (bank.status === 'loading') return <p role="status">Cargando preguntas…</p>
   if (bank.status === 'error') {
     return (
@@ -54,6 +69,7 @@ function ExamLoader({ cert }: { cert: CertificationConfig }) {
     )
   }
   if (bank.status !== 'ready') return null
+  if (isInsufficient(bank.data.questions.length)) return <BankInPreparation action="Comenzar simulacro" code={cert.code} />
   return (
     <>
       <LanguageSelector locale={bank.locale} />
@@ -62,13 +78,16 @@ function ExamLoader({ cert }: { cert: CertificationConfig }) {
   )
 }
 
-function ExamHome({ cert, bank, locale }: { cert: CertificationConfig; bank: LoadedBank
+function ExamHome({ cert, bank, locale }: { cert: ResolvedCert; bank: LoadedBank
   locale: LocaleState }) {
-  const [state, setState] = useState<ExamsState>(() => loadExams(cert.id))
-  const persist = useCallback((next: ExamsState) => {
-    setState(next)
-    saveExams(next)
-  }, [])
+  const [state, setState] = useState<ExamsState>(() => loadExams(cert.id, undefined, cert.scope))
+  const persist = useCallback(
+    (next: ExamsState) => {
+      setState(next)
+      saveExams(next, undefined, cert.scope)
+    },
+    [cert.scope],
+  )
 
   const active = state.active
   if (!active) return <ExamSetup cert={cert} bank={bank} state={state} persist={persist} locale={locale} />
@@ -108,7 +127,7 @@ function ExamHome({ cert, bank, locale }: { cert: CertificationConfig; bank: Loa
 /* ---------- setup ---------- */
 
 interface SetupProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   bank: LoadedBank
   locale: LocaleState
   state: ExamsState
@@ -257,7 +276,7 @@ function ExamSetup({ cert, bank, state, persist, locale }: SetupProps) {
   )
 }
 
-function ExamHistory({ cert, history }: { cert: CertificationConfig; history: ExamRecord[] }) {
+function ExamHistory({ cert, history }: { cert: ResolvedCert; history: ExamRecord[] }) {
   const rows = [...history].reverse()
   return (
     <section aria-labelledby="hist-sim">
@@ -301,7 +320,7 @@ function ExamHistory({ cert, history }: { cert: CertificationConfig; history: Ex
 /* ---------- runner ---------- */
 
 interface RunnerProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   state: ExamsState
   questions: Question[]
   persist: (s: ExamsState) => void
@@ -320,16 +339,20 @@ function ExamRunner({ cert, state, questions, persist, locale }: RunnerProps) {
     (finished: FinishedExam) => {
       if (done.current) return
       done.current = true
-      const progress = loadProgress(cert.id)
-      saveProgress({
-        ...progress,
-        stats: applyAnswersToStats(progress.stats, questions, finished.session.answers, new Date(finished.session.finishedAt as string)),
-        history: [...progress.history, finished.summary],
-      })
+      const progress = loadProgress(cert.id, undefined, cert.scope)
+      saveProgress(
+        {
+          ...progress,
+          stats: applyAnswersToStats(progress.stats, questions, finished.session.answers, new Date(finished.session.finishedAt as string)),
+          history: [...progress.history, finished.summary],
+        },
+        undefined,
+        cert.scope,
+      )
       setConfirming(false)
       persist(recordFinishedExam(state, finished))
     },
-    [cert.id, questions, persist, state],
+    [cert.id, cert.scope, questions, persist, state],
   )
 
   const finishNow = () => conclude(finishExam(session, questions, new Date(), state.durationSource))
@@ -503,7 +526,7 @@ function ExamRunner({ cert, state, questions, persist, locale }: RunnerProps) {
 type ReviewFilter = 'todas' | 'incorrectas' | 'sin-responder' | 'marcadas'
 
 interface ResultsProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   session: QuizSession
   questions: Question[]
   locale: LocaleState

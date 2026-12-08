@@ -4,7 +4,7 @@ export function availabilityLabel(cert: CertificationConfig, total: number | nul
   const map: Record<Availability, string> = {
     disponible: 'Disponible',
     'muestra-limitada': total === null ? 'Muestra limitada' : `Muestra limitada (${total})`,
-    'en-preparacion': 'En preparación: sin banco autorizado',
+    'en-preparacion': 'Banco en preparación',
   }
   return map[cert.availability]
 }

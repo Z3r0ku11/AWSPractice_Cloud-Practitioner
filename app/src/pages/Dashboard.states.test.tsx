@@ -1,5 +1,3 @@
-import { readFileSync } from 'node:fs'
-import { resolve } from 'node:path'
 import { render, screen, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { afterEach, describe, expect, it, vi } from 'vitest'
@@ -7,25 +5,15 @@ import App from '../App'
 import { getCertification } from '../certifications'
 import { computeEcoCoverage } from '../engines/analytics'
 import { clearDataCache } from '../hooks/useData'
-import { parseBank } from '../services/bankService'
 import { emptyExams, emptyProgress, saveExams, saveProgress } from '../services/storage'
+import { makePmpBank, scopeOf, stubBanks } from '../test/data'
 import { makeQuestion } from '../test/fixtures'
 import type { Question } from '../types/question'
 
-const pmpBank = parseBank(
-  JSON.parse(readFileSync(resolve(__dirname, '../../public/data/pmp-2026.json'), 'utf-8')),
-  'pmp-2026',
-)
+const pmpBank = { questions: makePmpBank() }
 
 function stubBank(certId: string, questions: Question[], ok = true) {
-  vi.stubGlobal(
-    'fetch',
-    vi.fn(async () => ({
-      ok,
-      status: ok ? 200 : 500,
-      json: async () => ({ certificationId: certId, contentVersion: '1.0.0', count: questions.length, questions }),
-    })),
-  )
+  stubBanks({ [certId]: questions }, ok ? {} : { failBank: { [certId]: 500 } })
 }
 
 async function open(certId: string) {
@@ -54,13 +42,13 @@ describe('dashboard states', () => {
   it('empty bank: says the bank is empty instead of showing metrics', async () => {
     stubBank('clf-c02', [])
     await open('clf-c02')
-    expect(await screen.findByText(/Banco vacío: el banco de CLF-C02 no tiene preguntas autorizadas/)).toBeInTheDocument()
+    expect(await screen.findByText(/Banco en preparación/)).toBeInTheDocument()
     expect(screen.queryByText('Cobertura')).toBeNull()
     expect(screen.queryByText('0 %')).toBeNull()
   })
 
   it('load error: shows the failure with a retry button', async () => {
-    stubBank('clf-c02', [], false)
+    stubBank('clf-c02', clfBank(1), false)
     await open('clf-c02')
     expect(await screen.findByRole('alert')).toHaveTextContent(/No se pudo cargar el banco de CLF-C02/)
     expect(screen.getByRole('button', { name: 'Reintentar' })).toBeInTheDocument()
@@ -92,7 +80,8 @@ describe('dashboard states', () => {
   })
 
   it('shows the last exam percent with the disclaimer', async () => {
-    saveExams({
+    saveExams(
+      {
       ...emptyExams('clf-c02'),
       history: [
         {
@@ -109,7 +98,7 @@ describe('dashboard states', () => {
           byDomain: [],
         },
       ],
-    })
+    }, undefined, scopeOf('clf-c02'))
     stubBank('clf-c02', clfBank(30))
     await open('clf-c02')
     expect(await screen.findByText(/Último simulacro: 75 % \(porcentaje de aciertos, no es una puntuación oficial\)/)).toBeInTheDocument()
@@ -127,7 +116,7 @@ describe('dashboard states', () => {
     progress.stats = {
       'D1-0': { attempts: 2, correct: 1, consecutiveCorrect: 1, lastCorrect: true, lastAnsweredAt: '2026-12-01T10:15:00.000Z' },
     }
-    saveProgress(progress)
+    saveProgress(progress, undefined, scopeOf('clf-c02'))
     stubBank('clf-c02', clfBank(30))
     await open('clf-c02')
     await screen.findByRole('heading', { name: /panel/ })
@@ -167,7 +156,7 @@ describe('PMP dashboard with the published bank', () => {
     progress.stats = {
       [first.questionId]: { attempts: 3, correct: 0, consecutiveCorrect: 0, lastCorrect: false, lastAnsweredAt: '2026-12-01T10:00:00.000Z' },
     }
-    saveProgress(progress)
+    saveProgress(progress, undefined, scopeOf('pmp-2026'))
     stubBank('pmp-2026', pmpBank.questions)
     await open('pmp-2026')
     await screen.findByRole('heading', { name: 'Cobertura de la matriz ECO' })
