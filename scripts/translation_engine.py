@@ -2,7 +2,8 @@
 Reuses scripts/i18n_catalog.py (bank loading, entry_ok, sources) and question-bank/i18n/es-419/glossary.md.
 No provider is called by `plan`/`dry-run`/`estimate`. `run` needs --provider; Bedrock additionally needs
 --authorize-bedrock AND env CPH_BEDROCK_AUTHORIZED=yes, otherwise it refuses before any client is created.
-Usage:
+DISABLED since Sprint 03 (Spanish-first): every command needs --enable (or CPH_TRANSLATION_ENABLED=yes), otherwise it exits 2.
+Usage (add --enable):
   python scripts/translation_engine.py dry-run  --bank B [--batch-size 25]
   python scripts/translation_engine.py estimate --bank B [--batch-size 25] [--price-in 0 --price-out 0]
   python scripts/translation_engine.py run --bank B --provider bedrock --authorize-bedrock --model-id M [--workers 4]
@@ -209,6 +210,10 @@ def main(argv=None) -> int:
     ap.add_argument("--model-id")
     ap.add_argument("--region")
     ap.add_argument("--state-dir", type=Path, default=DEFAULT_STATE)
+    ap.add_argument("--enable", action="store_true", help="required: the translation engine is disabled by default")
+    if not cat.translation_enabled(sys.argv[1:] if argv is None else argv):
+        print(cat.DISABLED_MESSAGE, file=sys.stderr)
+        return 2
     a = ap.parse_args(argv)
     qs, src = cat.load_bank(a.bank), cat.load_sources(a.bank)
     todo = pending(qs, src)

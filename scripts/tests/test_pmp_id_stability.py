@@ -9,7 +9,6 @@ from importers.ai_original import FROZEN_POSITIONS, import_ai_original  # noqa: 
 from importers.common import REPO_ROOT  # noqa: E402
 
 BANK = REPO_ROOT / "question-bank" / "pmi" / "pmp-2026" / "bank.json"
-PUBLIC = REPO_ROOT / "app" / "public" / "data" / "pmp-2026.json"
 
 
 def _frozen() -> dict[str, list[str]]:
@@ -30,6 +29,6 @@ def test_importer_keeps_ids_and_correct_letters():
 
 def test_built_bank_and_public_copy_keep_frozen_ids_and_letters():
     frozen = _frozen()
-    for path in (BANK, PUBLIC):
-        letters = _letters(path)
-        assert {k: letters.get(k) for k in frozen} == frozen, path.name
+    # The public copy is no longer published (legacy PMP bank is INACTIVE); the source bank keeps ids and letters.
+    letters = _letters(BANK)
+    assert {k: letters.get(k) for k in frozen} == frozen, BANK.name

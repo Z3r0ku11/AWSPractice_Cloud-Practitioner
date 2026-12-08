@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "description": "Owner-identified Spanish sources. None is authorized: content is imported only after license and reuse authorization evidence is recorded. URLs and licenses are never inferred.",
+  "sources": [
+    {
+      "sourceId": "examundo-clf-c02",
+      "certificationId": "clf-c02",
+      "name": "Examundo",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "certifydeck-clf-c02",
+      "certificationId": "clf-c02",
+      "name": "CertifyDeck",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "certificatest-clf-c02",
+      "certificationId": "clf-c02",
+      "name": "CertificaTest",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "dominickcg-clf-c02",
+      "certificationId": "clf-c02",
+      "name": "dominickcg",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "anedre-saa-c03",
+      "certificationId": "saa-c03",
+      "name": "Anedre",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "l1tnzo-saa-c03",
+      "certificationId": "saa-c03",
+      "name": "L1TnzO",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "examundo-saa-c03",
+      "certificationId": "saa-c03",
+      "name": "Examundo",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "auladex-saa-c03",
+      "certificationId": "saa-c03",
+      "name": "Auladex",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "the-work-gym-pmp-2026",
+      "certificationId": "pmp-2026",
+      "name": "The Work Gym",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "sazert-pmp-2026",
+      "certificationId": "pmp-2026",
+      "name": "Sazert",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "examundo-pmp-2026",
+      "certificationId": "pmp-2026",
+      "name": "Examundo",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    },
+    {
+      "sourceId": "udemy-authorized-pmp-2026",
+      "certificationId": "pmp-2026",
+      "name": "Material autorizado de Udemy",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "pending-approval",
+      "evidenceRef": null
+    }
+  ],
+  "pendingCertifications": [
+    {
+      "certificationId": "aif-c01",
+      "reason": "pending-new-spanish-sources"
+    }
+  ]
+}

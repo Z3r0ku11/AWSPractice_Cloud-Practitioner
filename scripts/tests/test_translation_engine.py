@@ -40,7 +40,7 @@ def test_estimate_no_provider_and_null_cost():
 def test_dry_run_cli_makes_no_writes_or_provider(monkeypatch, capsys, tmp_path):
     monkeypatch.setattr(cat, "load_bank", lambda b: qs(3))
     monkeypatch.setattr(cat, "load_sources", lambda b: {})
-    assert te.main(["dry-run", "--bank", "pmp-2026", "--batch-size", "2"]) == 0
+    assert te.main(["dry-run", "--bank", "pmp-2026", "--batch-size", "2", "--enable"]) == 0
     out = json.loads(capsys.readouterr().out)
     assert out["dryRun"] and out["batches"] == 2 and "Choose" not in json.dumps(out)
 
@@ -60,7 +60,25 @@ def test_cli_run_refused(monkeypatch, tmp_path):
     monkeypatch.delenv("CPH_BEDROCK_AUTHORIZED", raising=False)
     monkeypatch.setattr(cat, "load_bank", lambda b: qs(1))
     monkeypatch.setattr(cat, "load_sources", lambda b: {})
-    assert te.main(["run", "--bank", "pmp-2026", "--provider", "bedrock", "--model-id", "m", "--state-dir", str(tmp_path)]) == 2
+    assert te.main(["run", "--bank", "pmp-2026", "--provider", "bedrock", "--model-id", "m", "--state-dir", str(tmp_path),
+                    "--enable"]) == 2
+
+
+def test_engine_and_catalog_are_disabled_by_default(monkeypatch, capsys):
+    monkeypatch.delenv("CPH_TRANSLATION_ENABLED", raising=False)
+    monkeypatch.setattr(cat, "load_bank", lambda b: pytest.fail("must not load banks when disabled"))
+    assert te.main(["dry-run", "--bank", "pmp-2026"]) == 2
+    assert te.main(["run", "--bank", "pmp-2026", "--provider", "bedrock", "--authorize-bedrock", "--model-id", "m"]) == 2
+    monkeypatch.setattr("sys.argv", ["i18n_catalog.py", "status"])
+    assert cat.main() == 2
+    assert "disabled" in capsys.readouterr().err
+
+
+def test_env_var_enables_the_tooling(monkeypatch):
+    monkeypatch.setenv("CPH_TRANSLATION_ENABLED", "yes")
+    assert cat.translation_enabled([]) is True
+    monkeypatch.setenv("CPH_TRANSLATION_ENABLED", "no")
+    assert cat.translation_enabled([]) is False
 
 
 def test_bedrock_uses_injected_client_only():

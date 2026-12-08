@@ -4,6 +4,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from validators import source_registry
+
 RULES_PATH = Path(__file__).with_name("publication_rules.json")
 
 
@@ -34,8 +36,12 @@ def ai_review_gap(record: dict) -> str | None:
     return None
 
 
-def decide(record: dict, rules: dict) -> tuple[str, str | None]:
-    """Return (publicationStatus, reason). reason is None when authorized or pending."""
+def decide(record: dict, rules: dict, registry: list[dict] | None = None) -> tuple[str, str | None]:
+    """Return (publicationStatus, reason). reason is None when authorized or pending.
+
+    Sources listed in the source registry (Spanish-first sources) are published only when the registry gate says
+    authorized; the rule decision never overrides the registry. validationStatus is read, never changed.
+    """
     status = record["validationStatus"]
     if status["structural"] != "valid":
         return "quarantined", "schema-invalid"
@@ -43,7 +49,18 @@ def decide(record: dict, rules: dict) -> tuple[str, str | None]:
         return "quarantined", "invalid-answer"
     if status["technical"] == "contradiction":
         return "quarantined", "contradiction"
-    rule = rules["sources"].get(record_source(record))
+    if status["technical"] == "needs-review":
+        return "pending", "technical-review-required"
+    source = record_source(record)
+    rule = rules["sources"].get(source)
+    entry = source_registry.find(source_registry.load_registry() if registry is None else registry, source)
+    if entry is not None or (rule or {}).get("registryGoverned"):
+        gated = source_registry.gate(entry)
+        if gated == "authorized":
+            return "authorized", None
+        if gated == "pending-approval":
+            return "pending", None
+        return "quarantined", (rule or {}).get("reason", "source-not-authorized")
     if rule is None:
         return "pending", None
     if rule.get("requiresTechnicalReview") or (record.get("origin") or {}).get("type") == "ai-generated":

@@ -36,6 +36,78 @@
       "decision": "quarantined",
       "reason": "not-imported-sprint-01",
       "note": "Third-party PMP candidates were evaluated in Sprint 02 and none is imported (see question-bank/reports/pmp-sources.json). Authored PMP questions use the ai-original rule."
+    },
+    "examundo-clf-c02": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (Examundo). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "certifydeck-clf-c02": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (CertifyDeck). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "certificatest-clf-c02": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (CertificaTest). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "dominickcg-clf-c02": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (dominickcg). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "anedre-saa-c03": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (Anedre). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "l1tnzo-saa-c03": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (L1TnzO). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "examundo-saa-c03": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (Examundo). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "auladex-saa-c03": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (Auladex). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "the-work-gym-pmp-2026": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (The Work Gym). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "sazert-pmp-2026": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (Sazert). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "examundo-pmp-2026": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (Examundo). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+    },
+    "udemy-authorized-pmp-2026": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "source-not-authorized",
+      "note": "Spanish-first source (Material autorizado de Udemy). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
     }
   }
 }

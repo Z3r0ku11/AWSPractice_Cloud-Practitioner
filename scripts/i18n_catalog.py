@@ -1,6 +1,7 @@
 """es-419 catalog tooling. Counts only in reports; never writes question text outside the translation sources.
 Sources of truth: question-bank/i18n/es-419/<bank>/*.json  ({"questions": {id: {"question", "options": {optId: text}, "explanation"}}}).
-Usage:
+DISABLED since Sprint 03 (Spanish-first): every command needs --enable (or CPH_TRANSLATION_ENABLED=yes), otherwise it exits 2.
+Usage (add --enable):
   python scripts/i18n_catalog.py status [--bank pmp-2026]          coverage per bank (counts)
   python scripts/i18n_catalog.py export --bank B --limit N [--out F]  next N untranslated originals (work file for the translator)
   python scripts/i18n_catalog.py build [--bank B]                  merge sources into app/public/data/i18n/es-419/<bank>.json
@@ -10,7 +11,12 @@ The app enables es-419 for a bank only when the catalog covers every question, s
 from __future__ import annotations
 import argparse
 import json
+import os
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from validators import lifecycle  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "app" / "public" / "data"
@@ -18,8 +24,16 @@ SOURCES = ROOT / "question-bank" / "i18n" / "es-419"
 BANKS = ["pmp-2026", "aif-c01", "clf-c02", "saa-c03"]
 
 
+ENABLE_ENV = "CPH_TRANSLATION_ENABLED"
+DISABLED_MESSAGE = ("translation tooling is disabled (Sprint 03 Spanish-first): pass --enable or set "
+                    f"{ENABLE_ENV}=yes to run it")
+def translation_enabled(argv: list[str]) -> bool:
+    """Legacy es-419 translation tooling runs only with an explicit --enable flag or CPH_TRANSLATION_ENABLED=yes."""
+    return "--enable" in argv or os.environ.get(ENABLE_ENV) == "yes"
 def load_bank(bank: str) -> list[dict]:
-    return json.loads((PUBLIC / f"{bank}.json").read_text(encoding="utf-8"))["questions"]
+    """Questions of the legacy bank, read from question-bank/ through the lifecycle manifest (public copies are gone)."""
+    entry = next(e for e in lifecycle.load_lifecycle() if e["bankId"] == bank)
+    return json.loads((ROOT / entry["path"]).read_text(encoding="utf-8"))["questions"]
 
 
 def load_sources(bank: str) -> dict[str, dict]:
@@ -90,6 +104,10 @@ def main() -> int:
     ap.add_argument("--bank", choices=BANKS)
     ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--out", type=Path)
+    ap.add_argument("--enable", action="store_true", help="required: the translation tooling is disabled by default")
+    if not translation_enabled(sys.argv[1:]):
+        print(DISABLED_MESSAGE, file=sys.stderr)
+        return 2
     a = ap.parse_args()
     banks = [a.bank] if a.bank else BANKS
     if a.cmd == "status":
