@@ -98,11 +98,12 @@ def check(
             or "private-docs" in low
         ):
             problems.append(f"forbidden file or path: {rel.as_posix()}")
-        if rel.parts[0] == "data" and (len(rel.parts) != 2 or rel.name not in ALLOWED_DATA):
+        is_i18n = len(rel.parts) == 4 and rel.parts[1:3] == ("i18n", "es-419") and rel.name in {f"{c}.json" for c in CERTS + (PMP_CERT,)}
+        if rel.parts[0] == "data" and not is_i18n and (len(rel.parts) != 2 or rel.name not in ALLOWED_DATA):
             problems.append(f"unexpected data file: {rel.as_posix()}")
         for line, rule in secret_scan.scan_file(f):
             problems.append(f"credential pattern {rule} at {rel.as_posix()}:{line}")
-    present = {f.name for f in files if f.relative_to(dist).parts[0] == "data"}
+    present = {f.name for f in files if f.relative_to(dist).parts[0] == "data" and len(f.relative_to(dist).parts) == 2}
     certs = CERTS + ((PMP_CERT,) if f"{PMP_CERT}.json" in present else ())
     for missing in sorted(REQUIRED_DATA - present):
         problems.append(f"missing data file: {missing}")
