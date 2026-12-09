@@ -13,13 +13,13 @@ export const pmp2026: CertificationConfig = {
   body: 'Project Management Institute',
   accent: 'pmp',
   domains: [
-    { id: 'people', name: 'People', weightPercent: 33 },
-    { id: 'process', name: 'Process', weightPercent: 41 },
-    { id: 'business-environment', name: 'Business Environment', weightPercent: 26 },
+    { id: 'people', name: 'Personas', weightPercent: 33 },
+    { id: 'process', name: 'Proceso', weightPercent: 41 },
+    { id: 'business-environment', name: 'Entorno empresarial', weightPercent: 26 },
   ],
   exam: { questionCount: 180, durationMinutes: 240, passingScore: null },
   availability: 'en-preparacion',
-  // Sprint 03 Spanish-first: no active bank yet. The runtime bank comes from catalog-counts.json (lib/activeBank.ts).
+  // The runtime bank comes from catalog-counts.json (lib/activeBank.ts).
   bankId: null,
   ecoTasks: pmpEcoTasks,
 }

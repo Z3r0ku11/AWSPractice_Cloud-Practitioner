@@ -6,10 +6,7 @@ export const counts = JSON.parse(readFileSync('public/data/catalog-counts.json',
   certifications: Record<string, { total: number }>
 }
 
-/**
- * Test-only data. The repo publishes no active bank yet (catalog-counts.json has 0 active questions), so flows that
- * need content intercept data/*.json in the browser. Nothing here is committed under app/public/data.
- */
+/** Test-only fixtures intercept banks for deterministic flows. `realbank.spec.ts` exercises the published banks. */
 export const BANK_VERSION = '1.0.0'
 export const bankIdOf = (certId: string) => `${certId}-es`
 export const scopeOf = (certId: string) => `${bankIdOf(certId)}@${BANK_VERSION}`

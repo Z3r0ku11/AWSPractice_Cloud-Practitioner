@@ -320,7 +320,7 @@ export const studyUnits: readonly StudyUnit[] = [
     certId: 'pmp-2026',
     domainId: 'people',
     taskId: null,
-    title: 'People: liderar y comprometer a las personas',
+    title: 'Personas: liderar y comprometer al equipo',
     summary:
       'El dominio People trata de liderar al equipo, resolver conflictos, comprometer a los interesados y comunicar con claridad. El director de proyecto facilita antes que imponer.',
     keyPoints: [
@@ -338,7 +338,7 @@ export const studyUnits: readonly StudyUnit[] = [
     certId: 'pmp-2026',
     domainId: 'process',
     taskId: null,
-    title: 'Process: planificar, ejecutar y controlar el trabajo',
+    title: 'Proceso: planificar, ejecutar y controlar el trabajo',
     summary:
       'El dominio Process cubre cómo se planifica y se entrega el proyecto: alcance, cronograma, costos, calidad, recursos, adquisiciones y cierre. El enfoque (predictivo, ágil o híbrido) determina cómo se aplican.',
     keyPoints: [
@@ -356,9 +356,9 @@ export const studyUnits: readonly StudyUnit[] = [
     certId: 'pmp-2026',
     domainId: 'business-environment',
     taskId: null,
-    title: 'Business Environment: gobernanza, cumplimiento y cambio',
+    title: 'Entorno empresarial: gobernanza, cumplimiento y cambio',
     summary:
-      'El dominio Business Environment une el proyecto con la organización: gobernanza, cumplimiento, gestión de cambios, riesgos y evolución del entorno externo.',
+      'El dominio Entorno empresarial une el proyecto con la organización: gobernanza, cumplimiento, gestión de cambios, riesgos y evolución del entorno externo.',
     keyPoints: [
       'La gobernanza define la estructura, los derechos de decisión y los informes del proyecto.',
       'Los cambios se evalúan y se aprueban mediante un proceso definido.',

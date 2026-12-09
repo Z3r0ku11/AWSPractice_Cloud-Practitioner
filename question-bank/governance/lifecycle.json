@@ -65,19 +65,8 @@
       "lifecycle": "ACTIVE",
       "reason": "spanish-first-original-bank",
       "deactivatedAt": null,
-      "questionCount": 48,
+      "questionCount": 200,
       "path": "question-bank/aws/clf-c02/es/1.0.0/bank.json"
-    },
-    {
-      "bankId": "saa-c03-es-1.0.0",
-      "certificationId": "saa-c03",
-      "language": "es",
-      "version": "1.0.0",
-      "lifecycle": "ACTIVE",
-      "reason": "spanish-first-original-bank",
-      "deactivatedAt": null,
-      "questionCount": 31,
-      "path": "question-bank/aws/saa-c03/es/1.0.0/bank.json"
     },
     {
       "bankId": "aif-c01-es-1.0.0",
@@ -87,7 +76,7 @@
       "lifecycle": "ACTIVE",
       "reason": "spanish-first-original-bank",
       "deactivatedAt": null,
-      "questionCount": 30,
+      "questionCount": 150,
       "path": "question-bank/aws/aif-c01/es/1.0.0/bank.json"
     },
     {
@@ -98,8 +87,19 @@
       "lifecycle": "ACTIVE",
       "reason": "spanish-first-original-bank",
       "deactivatedAt": null,
-      "questionCount": 31,
+      "questionCount": 200,
       "path": "question-bank/pmi/pmp-2026/es/1.0.0/bank.json"
+    },
+    {
+      "bankId": "saa-c03-es-1.0.0",
+      "certificationId": "saa-c03",
+      "language": "es",
+      "version": "1.0.0",
+      "lifecycle": "ACTIVE",
+      "reason": "spanish-first-original-bank",
+      "deactivatedAt": null,
+      "questionCount": 200,
+      "path": "question-bank/aws/saa-c03/es/1.0.0/bank.json"
     }
   ]
 }

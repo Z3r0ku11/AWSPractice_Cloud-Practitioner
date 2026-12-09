@@ -95,9 +95,9 @@ describe('per-domain bars and weakest-domain recommendations (requirement 3)', (
       'listitem',
     )
     expect(items.map((li) => li.textContent)).toEqual([
-      'Repasa Security & Compliance: 0 % de aciertos.',
-      'Repasa Cloud Technology & Services: 50 % de aciertos.',
-      'Repasa Cloud Concepts: 100 % de aciertos.',
+      'Repasa Seguridad y cumplimiento: 0 % de aciertos.',
+      'Repasa Tecnología y servicios en la nube: 50 % de aciertos.',
+      'Repasa Conceptos de la nube: 100 % de aciertos.',
     ])
   })
 })

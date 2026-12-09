@@ -1,16 +1,16 @@
 {
   "certifications": {
     "aif-c01": {
-      "total": 30,
+      "total": 150,
       "byDomain": {
-        "D1": 9,
-        "D2": 6,
-        "D3": 5,
-        "D4": 4,
-        "D5": 6
+        "D1": 41,
+        "D2": 34,
+        "D3": 29,
+        "D4": 20,
+        "D5": 26
       },
       "byType": {
-        "single": 30
+        "single": 150
       },
       "banks": [
         {
@@ -18,21 +18,21 @@
           "language": "es",
           "version": "1.0.0",
           "lifecycle": "ACTIVE",
-          "total": 30
+          "total": 150
         }
       ]
     },
     "clf-c02": {
-      "total": 48,
+      "total": 200,
       "byDomain": {
-        "D1": 10,
-        "D2": 13,
-        "D3": 17,
-        "D4": 8
+        "D1": 50,
+        "D2": 53,
+        "D3": 77,
+        "D4": 20
       },
       "byType": {
         "multiple": 2,
-        "single": 46
+        "single": 198
       },
       "banks": [
         {
@@ -40,19 +40,19 @@
           "language": "es",
           "version": "1.0.0",
           "lifecycle": "ACTIVE",
-          "total": 48
+          "total": 200
         }
       ]
     },
     "pmp-2026": {
-      "total": 31,
+      "total": 200,
       "byDomain": {
-        "business-environment": 10,
-        "people": 9,
-        "process": 12
+        "business-environment": 43,
+        "people": 65,
+        "process": 92
       },
       "byType": {
-        "single": 31
+        "single": 200
       },
       "banks": [
         {
@@ -60,26 +60,26 @@
           "language": "es",
           "version": "1.0.0",
           "lifecycle": "ACTIVE",
-          "total": 31
+          "total": 200
         }
       ],
       "byApproach": {
-        "adaptive": 4,
-        "hybrid": 4,
-        "predictive": 23
+        "adaptive": 40,
+        "hybrid": 8,
+        "predictive": 152
       }
     },
     "saa-c03": {
-      "total": 31,
+      "total": 200,
       "byDomain": {
-        "D1": 9,
-        "D2": 9,
-        "D3": 7,
-        "D4": 6
+        "D1": 57,
+        "D2": 53,
+        "D3": 51,
+        "D4": 39
       },
       "byType": {
         "multiple": 1,
-        "single": 30
+        "single": 199
       },
       "banks": [
         {
@@ -87,7 +87,7 @@
           "language": "es",
           "version": "1.0.0",
           "lifecycle": "ACTIVE",
-          "total": 31
+          "total": 200
         }
       ]
     }

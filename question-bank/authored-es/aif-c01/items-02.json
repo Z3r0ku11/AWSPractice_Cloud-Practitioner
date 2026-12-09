@@ -1,0 +1,2524 @@
+{
+ "questions": [
+  {
+   "id": "mass-001-1",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Una organización necesita que un modelo aprenda a partir de ejemplos que incluyen una etiqueta conocida. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Aprendizaje supervisado",
+    "Aprendizaje no supervisado",
+    "Aprendizaje por refuerzo sin recompensas",
+    "Reglas de red"
+   ],
+   "e": "El aprendizaje supervisado usa ejemplos etiquetados para aprender una función de predicción.",
+   "w": [
+    "No satisface el requisito principal: aprendizaje no supervisado.",
+    "No es la opción adecuada porque aprendizaje por refuerzo sin recompensas.",
+    "No resuelve el escenario descrito: reglas de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-2",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Durante el diseño de una solución se establece que un modelo aprenda a partir de ejemplos que incluyen una etiqueta conocida. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Aprendizaje supervisado",
+    "Aprendizaje no supervisado",
+    "Aprendizaje por refuerzo sin recompensas",
+    "Reglas de red"
+   ],
+   "e": "El aprendizaje supervisado usa ejemplos etiquetados para aprender una función de predicción.",
+   "w": [
+    "No satisface el requisito principal: aprendizaje no supervisado.",
+    "No es la opción adecuada porque aprendizaje por refuerzo sin recompensas.",
+    "No resuelve el escenario descrito: reglas de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-3",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un modelo aprenda a partir de ejemplos que incluyen una etiqueta conocida. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Aprendizaje supervisado",
+    "Aprendizaje no supervisado",
+    "Aprendizaje por refuerzo sin recompensas",
+    "Reglas de red"
+   ],
+   "e": "El aprendizaje supervisado usa ejemplos etiquetados para aprender una función de predicción.",
+   "w": [
+    "No satisface el requisito principal: aprendizaje no supervisado.",
+    "No es la opción adecuada porque aprendizaje por refuerzo sin recompensas.",
+    "No resuelve el escenario descrito: reglas de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-4",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un modelo aprenda a partir de ejemplos que incluyen una etiqueta conocida. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Aprendizaje supervisado",
+    "Aprendizaje no supervisado",
+    "Aprendizaje por refuerzo sin recompensas",
+    "Reglas de red"
+   ],
+   "e": "El aprendizaje supervisado usa ejemplos etiquetados para aprender una función de predicción.",
+   "w": [
+    "No satisface el requisito principal: aprendizaje no supervisado.",
+    "No es la opción adecuada porque aprendizaje por refuerzo sin recompensas.",
+    "No resuelve el escenario descrito: reglas de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-1",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Una organización necesita que se descubran grupos naturales en datos sin etiquetas previas. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Aprendizaje no supervisado",
+    "Clasificación supervisada",
+    "Regresión supervisada",
+    "Inferencia manual"
+   ],
+   "e": "El aprendizaje no supervisado busca patrones o grupos sin etiquetas conocidas.",
+   "w": [
+    "No satisface el requisito principal: clasificación supervisada.",
+    "No es la opción adecuada porque regresión supervisada.",
+    "No resuelve el escenario descrito: inferencia manual."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-2",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Durante el diseño de una solución se establece que se descubran grupos naturales en datos sin etiquetas previas. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Aprendizaje no supervisado",
+    "Clasificación supervisada",
+    "Regresión supervisada",
+    "Inferencia manual"
+   ],
+   "e": "El aprendizaje no supervisado busca patrones o grupos sin etiquetas conocidas.",
+   "w": [
+    "No satisface el requisito principal: clasificación supervisada.",
+    "No es la opción adecuada porque regresión supervisada.",
+    "No resuelve el escenario descrito: inferencia manual."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-3",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se descubran grupos naturales en datos sin etiquetas previas. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Aprendizaje no supervisado",
+    "Clasificación supervisada",
+    "Regresión supervisada",
+    "Inferencia manual"
+   ],
+   "e": "El aprendizaje no supervisado busca patrones o grupos sin etiquetas conocidas.",
+   "w": [
+    "No satisface el requisito principal: clasificación supervisada.",
+    "No es la opción adecuada porque regresión supervisada.",
+    "No resuelve el escenario descrito: inferencia manual."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-4",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se descubran grupos naturales en datos sin etiquetas previas. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Aprendizaje no supervisado",
+    "Clasificación supervisada",
+    "Regresión supervisada",
+    "Inferencia manual"
+   ],
+   "e": "El aprendizaje no supervisado busca patrones o grupos sin etiquetas conocidas.",
+   "w": [
+    "No satisface el requisito principal: clasificación supervisada.",
+    "No es la opción adecuada porque regresión supervisada.",
+    "No resuelve el escenario descrito: inferencia manual."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-1",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Una organización necesita que un agente aprenda a elegir acciones mediante recompensas de un entorno. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Aprendizaje por refuerzo",
+    "Aprendizaje supervisado",
+    "Agrupamiento",
+    "Regresión lineal"
+   ],
+   "e": "El aprendizaje por refuerzo optimiza acciones a partir de recompensas y penalizaciones.",
+   "w": [
+    "No satisface el requisito principal: aprendizaje supervisado.",
+    "No es la opción adecuada porque agrupamiento.",
+    "No resuelve el escenario descrito: regresión lineal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-2",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Durante el diseño de una solución se establece que un agente aprenda a elegir acciones mediante recompensas de un entorno. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Aprendizaje por refuerzo",
+    "Aprendizaje supervisado",
+    "Agrupamiento",
+    "Regresión lineal"
+   ],
+   "e": "El aprendizaje por refuerzo optimiza acciones a partir de recompensas y penalizaciones.",
+   "w": [
+    "No satisface el requisito principal: aprendizaje supervisado.",
+    "No es la opción adecuada porque agrupamiento.",
+    "No resuelve el escenario descrito: regresión lineal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-3",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un agente aprenda a elegir acciones mediante recompensas de un entorno. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Aprendizaje por refuerzo",
+    "Aprendizaje supervisado",
+    "Agrupamiento",
+    "Regresión lineal"
+   ],
+   "e": "El aprendizaje por refuerzo optimiza acciones a partir de recompensas y penalizaciones.",
+   "w": [
+    "No satisface el requisito principal: aprendizaje supervisado.",
+    "No es la opción adecuada porque agrupamiento.",
+    "No resuelve el escenario descrito: regresión lineal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-4",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un agente aprenda a elegir acciones mediante recompensas de un entorno. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Aprendizaje por refuerzo",
+    "Aprendizaje supervisado",
+    "Agrupamiento",
+    "Regresión lineal"
+   ],
+   "e": "El aprendizaje por refuerzo optimiza acciones a partir de recompensas y penalizaciones.",
+   "w": [
+    "No satisface el requisito principal: aprendizaje supervisado.",
+    "No es la opción adecuada porque agrupamiento.",
+    "No resuelve el escenario descrito: regresión lineal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-1",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Una organización necesita que se prediga un valor numérico como una demanda o un precio. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Regresión",
+    "Clasificación multiclase",
+    "Agrupamiento",
+    "Detección de idioma"
+   ],
+   "e": "La regresión predice valores continuos.",
+   "w": [
+    "No satisface el requisito principal: clasificación multiclase.",
+    "No es la opción adecuada porque agrupamiento.",
+    "No resuelve el escenario descrito: detección de idioma."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-2",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Durante el diseño de una solución se establece que se prediga un valor numérico como una demanda o un precio. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Regresión",
+    "Clasificación multiclase",
+    "Agrupamiento",
+    "Detección de idioma"
+   ],
+   "e": "La regresión predice valores continuos.",
+   "w": [
+    "No satisface el requisito principal: clasificación multiclase.",
+    "No es la opción adecuada porque agrupamiento.",
+    "No resuelve el escenario descrito: detección de idioma."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-3",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se prediga un valor numérico como una demanda o un precio. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Regresión",
+    "Clasificación multiclase",
+    "Agrupamiento",
+    "Detección de idioma"
+   ],
+   "e": "La regresión predice valores continuos.",
+   "w": [
+    "No satisface el requisito principal: clasificación multiclase.",
+    "No es la opción adecuada porque agrupamiento.",
+    "No resuelve el escenario descrito: detección de idioma."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-4",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se prediga un valor numérico como una demanda o un precio. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Regresión",
+    "Clasificación multiclase",
+    "Agrupamiento",
+    "Detección de idioma"
+   ],
+   "e": "La regresión predice valores continuos.",
+   "w": [
+    "No satisface el requisito principal: clasificación multiclase.",
+    "No es la opción adecuada porque agrupamiento.",
+    "No resuelve el escenario descrito: detección de idioma."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-1",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Una organización necesita que se asigne cada registro a una clase previamente definida. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Clasificación",
+    "Regresión",
+    "Agrupamiento sin etiquetas",
+    "Almacenamiento vectorial"
+   ],
+   "e": "La clasificación asigna ejemplos a categorías discretas conocidas.",
+   "w": [
+    "No satisface el requisito principal: regresión.",
+    "No es la opción adecuada porque agrupamiento sin etiquetas.",
+    "No resuelve el escenario descrito: almacenamiento vectorial."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-2",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Durante el diseño de una solución se establece que se asigne cada registro a una clase previamente definida. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Clasificación",
+    "Regresión",
+    "Agrupamiento sin etiquetas",
+    "Almacenamiento vectorial"
+   ],
+   "e": "La clasificación asigna ejemplos a categorías discretas conocidas.",
+   "w": [
+    "No satisface el requisito principal: regresión.",
+    "No es la opción adecuada porque agrupamiento sin etiquetas.",
+    "No resuelve el escenario descrito: almacenamiento vectorial."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-3",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se asigne cada registro a una clase previamente definida. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Clasificación",
+    "Regresión",
+    "Agrupamiento sin etiquetas",
+    "Almacenamiento vectorial"
+   ],
+   "e": "La clasificación asigna ejemplos a categorías discretas conocidas.",
+   "w": [
+    "No satisface el requisito principal: regresión.",
+    "No es la opción adecuada porque agrupamiento sin etiquetas.",
+    "No resuelve el escenario descrito: almacenamiento vectorial."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-4",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se asigne cada registro a una clase previamente definida. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Clasificación",
+    "Regresión",
+    "Agrupamiento sin etiquetas",
+    "Almacenamiento vectorial"
+   ],
+   "e": "La clasificación asigna ejemplos a categorías discretas conocidas.",
+   "w": [
+    "No satisface el requisito principal: regresión.",
+    "No es la opción adecuada porque agrupamiento sin etiquetas.",
+    "No resuelve el escenario descrito: almacenamiento vectorial."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-1",
+   "d": "D1",
+   "r": [
+    "sagemaker"
+   ],
+   "q": "Una organización necesita que los datos se separen para ajustar el modelo, elegir hiperparámetros y medir el rendimiento final. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Conjuntos de entrenamiento, validación y prueba",
+    "Un único conjunto usado para todas las etapas",
+    "Solo datos de producción sin etiquetas",
+    "Una tabla de permisos IAM"
+   ],
+   "e": "Separar los conjuntos evita evaluar el modelo con los mismos datos usados para ajustarlo.",
+   "w": [
+    "No satisface el requisito principal: un único conjunto usado para todas las etapas.",
+    "No es la opción adecuada porque solo datos de producción sin etiquetas.",
+    "No resuelve el escenario descrito: una tabla de permisos iam."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-2",
+   "d": "D1",
+   "r": [
+    "sagemaker"
+   ],
+   "q": "Durante el diseño de una solución se establece que los datos se separen para ajustar el modelo, elegir hiperparámetros y medir el rendimiento final. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Conjuntos de entrenamiento, validación y prueba",
+    "Un único conjunto usado para todas las etapas",
+    "Solo datos de producción sin etiquetas",
+    "Una tabla de permisos IAM"
+   ],
+   "e": "Separar los conjuntos evita evaluar el modelo con los mismos datos usados para ajustarlo.",
+   "w": [
+    "No satisface el requisito principal: un único conjunto usado para todas las etapas.",
+    "No es la opción adecuada porque solo datos de producción sin etiquetas.",
+    "No resuelve el escenario descrito: una tabla de permisos iam."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-3",
+   "d": "D1",
+   "r": [
+    "sagemaker"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los datos se separen para ajustar el modelo, elegir hiperparámetros y medir el rendimiento final. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Conjuntos de entrenamiento, validación y prueba",
+    "Un único conjunto usado para todas las etapas",
+    "Solo datos de producción sin etiquetas",
+    "Una tabla de permisos IAM"
+   ],
+   "e": "Separar los conjuntos evita evaluar el modelo con los mismos datos usados para ajustarlo.",
+   "w": [
+    "No satisface el requisito principal: un único conjunto usado para todas las etapas.",
+    "No es la opción adecuada porque solo datos de producción sin etiquetas.",
+    "No resuelve el escenario descrito: una tabla de permisos iam."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-4",
+   "d": "D1",
+   "r": [
+    "sagemaker"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los datos se separen para ajustar el modelo, elegir hiperparámetros y medir el rendimiento final. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Conjuntos de entrenamiento, validación y prueba",
+    "Un único conjunto usado para todas las etapas",
+    "Solo datos de producción sin etiquetas",
+    "Una tabla de permisos IAM"
+   ],
+   "e": "Separar los conjuntos evita evaluar el modelo con los mismos datos usados para ajustarlo.",
+   "w": [
+    "No satisface el requisito principal: un único conjunto usado para todas las etapas.",
+    "No es la opción adecuada porque solo datos de producción sin etiquetas.",
+    "No resuelve el escenario descrito: una tabla de permisos iam."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-1",
+   "d": "D1",
+   "r": [
+    "overfitting"
+   ],
+   "q": "Una organización necesita que el rendimiento sea excelente en entrenamiento pero disminuya mucho en datos nuevos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Sobreajuste",
+    "Subajuste",
+    "Cifrado insuficiente",
+    "Escalado horizontal"
+   ],
+   "e": "El sobreajuste ocurre cuando el modelo memoriza los datos de entrenamiento y generaliza mal.",
+   "w": [
+    "No satisface el requisito principal: subajuste.",
+    "No es la opción adecuada porque cifrado insuficiente.",
+    "No resuelve el escenario descrito: escalado horizontal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-2",
+   "d": "D1",
+   "r": [
+    "overfitting"
+   ],
+   "q": "Durante el diseño de una solución se establece que el rendimiento sea excelente en entrenamiento pero disminuya mucho en datos nuevos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Sobreajuste",
+    "Subajuste",
+    "Cifrado insuficiente",
+    "Escalado horizontal"
+   ],
+   "e": "El sobreajuste ocurre cuando el modelo memoriza los datos de entrenamiento y generaliza mal.",
+   "w": [
+    "No satisface el requisito principal: subajuste.",
+    "No es la opción adecuada porque cifrado insuficiente.",
+    "No resuelve el escenario descrito: escalado horizontal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-3",
+   "d": "D1",
+   "r": [
+    "overfitting"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el rendimiento sea excelente en entrenamiento pero disminuya mucho en datos nuevos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Sobreajuste",
+    "Subajuste",
+    "Cifrado insuficiente",
+    "Escalado horizontal"
+   ],
+   "e": "El sobreajuste ocurre cuando el modelo memoriza los datos de entrenamiento y generaliza mal.",
+   "w": [
+    "No satisface el requisito principal: subajuste.",
+    "No es la opción adecuada porque cifrado insuficiente.",
+    "No resuelve el escenario descrito: escalado horizontal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-4",
+   "d": "D1",
+   "r": [
+    "overfitting"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el rendimiento sea excelente en entrenamiento pero disminuya mucho en datos nuevos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Sobreajuste",
+    "Subajuste",
+    "Cifrado insuficiente",
+    "Escalado horizontal"
+   ],
+   "e": "El sobreajuste ocurre cuando el modelo memoriza los datos de entrenamiento y generaliza mal.",
+   "w": [
+    "No satisface el requisito principal: subajuste.",
+    "No es la opción adecuada porque cifrado insuficiente.",
+    "No resuelve el escenario descrito: escalado horizontal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-1",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Una organización necesita que se priorice no perder casos positivos aunque aumenten algunas falsas alarmas. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Recall (sensibilidad)",
+    "Precisión exclusivamente",
+    "Latencia",
+    "Costo de almacenamiento"
+   ],
+   "e": "Recall mide la proporción de positivos reales que el modelo logra encontrar.",
+   "w": [
+    "No satisface el requisito principal: precisión exclusivamente.",
+    "No es la opción adecuada porque latencia.",
+    "No resuelve el escenario descrito: costo de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-2",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Durante el diseño de una solución se establece que se priorice no perder casos positivos aunque aumenten algunas falsas alarmas. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Recall (sensibilidad)",
+    "Precisión exclusivamente",
+    "Latencia",
+    "Costo de almacenamiento"
+   ],
+   "e": "Recall mide la proporción de positivos reales que el modelo logra encontrar.",
+   "w": [
+    "No satisface el requisito principal: precisión exclusivamente.",
+    "No es la opción adecuada porque latencia.",
+    "No resuelve el escenario descrito: costo de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-3",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se priorice no perder casos positivos aunque aumenten algunas falsas alarmas. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Recall (sensibilidad)",
+    "Precisión exclusivamente",
+    "Latencia",
+    "Costo de almacenamiento"
+   ],
+   "e": "Recall mide la proporción de positivos reales que el modelo logra encontrar.",
+   "w": [
+    "No satisface el requisito principal: precisión exclusivamente.",
+    "No es la opción adecuada porque latencia.",
+    "No resuelve el escenario descrito: costo de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-4",
+   "d": "D1",
+   "r": [
+    "what-is-ml"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se priorice no perder casos positivos aunque aumenten algunas falsas alarmas. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Recall (sensibilidad)",
+    "Precisión exclusivamente",
+    "Latencia",
+    "Costo de almacenamiento"
+   ],
+   "e": "Recall mide la proporción de positivos reales que el modelo logra encontrar.",
+   "w": [
+    "No satisface el requisito principal: precisión exclusivamente.",
+    "No es la opción adecuada porque latencia.",
+    "No resuelve el escenario descrito: costo de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-1",
+   "d": "D2",
+   "r": [
+    "foundation-models"
+   ],
+   "q": "Una organización necesita que un modelo preentrenado pueda adaptarse a tareas distintas mediante instrucciones o ajuste. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Modelo fundacional",
+    "Base de datos relacional",
+    "Regla de firewall",
+    "Balanceador de carga"
+   ],
+   "e": "Un modelo fundacional se preentrena a gran escala y sirve de base para varias tareas.",
+   "w": [
+    "No satisface el requisito principal: base de datos relacional.",
+    "No es la opción adecuada porque regla de firewall.",
+    "No resuelve el escenario descrito: balanceador de carga."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-2",
+   "d": "D2",
+   "r": [
+    "foundation-models"
+   ],
+   "q": "Durante el diseño de una solución se establece que un modelo preentrenado pueda adaptarse a tareas distintas mediante instrucciones o ajuste. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Modelo fundacional",
+    "Base de datos relacional",
+    "Regla de firewall",
+    "Balanceador de carga"
+   ],
+   "e": "Un modelo fundacional se preentrena a gran escala y sirve de base para varias tareas.",
+   "w": [
+    "No satisface el requisito principal: base de datos relacional.",
+    "No es la opción adecuada porque regla de firewall.",
+    "No resuelve el escenario descrito: balanceador de carga."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-3",
+   "d": "D2",
+   "r": [
+    "foundation-models"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un modelo preentrenado pueda adaptarse a tareas distintas mediante instrucciones o ajuste. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Modelo fundacional",
+    "Base de datos relacional",
+    "Regla de firewall",
+    "Balanceador de carga"
+   ],
+   "e": "Un modelo fundacional se preentrena a gran escala y sirve de base para varias tareas.",
+   "w": [
+    "No satisface el requisito principal: base de datos relacional.",
+    "No es la opción adecuada porque regla de firewall.",
+    "No resuelve el escenario descrito: balanceador de carga."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-4",
+   "d": "D2",
+   "r": [
+    "foundation-models"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un modelo preentrenado pueda adaptarse a tareas distintas mediante instrucciones o ajuste. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Modelo fundacional",
+    "Base de datos relacional",
+    "Regla de firewall",
+    "Balanceador de carga"
+   ],
+   "e": "Un modelo fundacional se preentrena a gran escala y sirve de base para varias tareas.",
+   "w": [
+    "No satisface el requisito principal: base de datos relacional.",
+    "No es la opción adecuada porque regla de firewall.",
+    "No resuelve el escenario descrito: balanceador de carga."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-1",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Una organización necesita que el texto se divida en unidades que el modelo procese y genere. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Tokens",
+    "Subredes",
+    "Roles IAM",
+    "Regiones"
+   ],
+   "e": "Los tokens son unidades de texto, como palabras o fragmentos, que procesa un modelo de lenguaje.",
+   "w": [
+    "No satisface el requisito principal: subredes.",
+    "No es la opción adecuada porque roles iam.",
+    "No resuelve el escenario descrito: regiones."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-2",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Durante el diseño de una solución se establece que el texto se divida en unidades que el modelo procese y genere. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Tokens",
+    "Subredes",
+    "Roles IAM",
+    "Regiones"
+   ],
+   "e": "Los tokens son unidades de texto, como palabras o fragmentos, que procesa un modelo de lenguaje.",
+   "w": [
+    "No satisface el requisito principal: subredes.",
+    "No es la opción adecuada porque roles iam.",
+    "No resuelve el escenario descrito: regiones."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-3",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el texto se divida en unidades que el modelo procese y genere. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Tokens",
+    "Subredes",
+    "Roles IAM",
+    "Regiones"
+   ],
+   "e": "Los tokens son unidades de texto, como palabras o fragmentos, que procesa un modelo de lenguaje.",
+   "w": [
+    "No satisface el requisito principal: subredes.",
+    "No es la opción adecuada porque roles iam.",
+    "No resuelve el escenario descrito: regiones."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-4",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el texto se divida en unidades que el modelo procese y genere. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Tokens",
+    "Subredes",
+    "Roles IAM",
+    "Regiones"
+   ],
+   "e": "Los tokens son unidades de texto, como palabras o fragmentos, que procesa un modelo de lenguaje.",
+   "w": [
+    "No satisface el requisito principal: subredes.",
+    "No es la opción adecuada porque roles iam.",
+    "No resuelve el escenario descrito: regiones."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-1",
+   "d": "D2",
+   "r": [
+    "embeddings"
+   ],
+   "q": "Una organización necesita que el significado de documentos se represente como vectores para comparar similitud. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Embeddings",
+    "Copias de seguridad",
+    "Reglas de acceso",
+    "Métricas de CPU"
+   ],
+   "e": "Los embeddings representan datos en un espacio vectorial útil para búsquedas semánticas.",
+   "w": [
+    "No satisface el requisito principal: copias de seguridad.",
+    "No es la opción adecuada porque reglas de acceso.",
+    "No resuelve el escenario descrito: métricas de cpu."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-2",
+   "d": "D2",
+   "r": [
+    "embeddings"
+   ],
+   "q": "Durante el diseño de una solución se establece que el significado de documentos se represente como vectores para comparar similitud. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Embeddings",
+    "Copias de seguridad",
+    "Reglas de acceso",
+    "Métricas de CPU"
+   ],
+   "e": "Los embeddings representan datos en un espacio vectorial útil para búsquedas semánticas.",
+   "w": [
+    "No satisface el requisito principal: copias de seguridad.",
+    "No es la opción adecuada porque reglas de acceso.",
+    "No resuelve el escenario descrito: métricas de cpu."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-3",
+   "d": "D2",
+   "r": [
+    "embeddings"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el significado de documentos se represente como vectores para comparar similitud. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Embeddings",
+    "Copias de seguridad",
+    "Reglas de acceso",
+    "Métricas de CPU"
+   ],
+   "e": "Los embeddings representan datos en un espacio vectorial útil para búsquedas semánticas.",
+   "w": [
+    "No satisface el requisito principal: copias de seguridad.",
+    "No es la opción adecuada porque reglas de acceso.",
+    "No resuelve el escenario descrito: métricas de cpu."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-4",
+   "d": "D2",
+   "r": [
+    "embeddings"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el significado de documentos se represente como vectores para comparar similitud. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Embeddings",
+    "Copias de seguridad",
+    "Reglas de acceso",
+    "Métricas de CPU"
+   ],
+   "e": "Los embeddings representan datos en un espacio vectorial útil para búsquedas semánticas.",
+   "w": [
+    "No satisface el requisito principal: copias de seguridad.",
+    "No es la opción adecuada porque reglas de acceso.",
+    "No resuelve el escenario descrito: métricas de cpu."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-1",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Una organización necesita que el modelo produzca una afirmación plausible pero no respaldada por los datos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Alucinación",
+    "Compilación",
+    "Cifrado",
+    "Balanceo"
+   ],
+   "e": "Una alucinación es una salida aparentemente segura pero falsa o no fundamentada.",
+   "w": [
+    "No satisface el requisito principal: compilación.",
+    "No es la opción adecuada porque cifrado.",
+    "No resuelve el escenario descrito: balanceo."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-2",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Durante el diseño de una solución se establece que el modelo produzca una afirmación plausible pero no respaldada por los datos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Alucinación",
+    "Compilación",
+    "Cifrado",
+    "Balanceo"
+   ],
+   "e": "Una alucinación es una salida aparentemente segura pero falsa o no fundamentada.",
+   "w": [
+    "No satisface el requisito principal: compilación.",
+    "No es la opción adecuada porque cifrado.",
+    "No resuelve el escenario descrito: balanceo."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-3",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el modelo produzca una afirmación plausible pero no respaldada por los datos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Alucinación",
+    "Compilación",
+    "Cifrado",
+    "Balanceo"
+   ],
+   "e": "Una alucinación es una salida aparentemente segura pero falsa o no fundamentada.",
+   "w": [
+    "No satisface el requisito principal: compilación.",
+    "No es la opción adecuada porque cifrado.",
+    "No resuelve el escenario descrito: balanceo."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-4",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el modelo produzca una afirmación plausible pero no respaldada por los datos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Alucinación",
+    "Compilación",
+    "Cifrado",
+    "Balanceo"
+   ],
+   "e": "Una alucinación es una salida aparentemente segura pero falsa o no fundamentada.",
+   "w": [
+    "No satisface el requisito principal: compilación.",
+    "No es la opción adecuada porque cifrado.",
+    "No resuelve el escenario descrito: balanceo."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-1",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Una organización necesita que las respuestas del modelo sean más variadas al aumentar un parámetro de aleatoriedad. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Temperatura",
+    "Longitud del contexto",
+    "Tamaño del lote de entrenamiento",
+    "Cifrado de almacenamiento"
+   ],
+   "e": "Una temperatura mayor suele aumentar la diversidad de las salidas.",
+   "w": [
+    "No satisface el requisito principal: longitud del contexto.",
+    "No es la opción adecuada porque tamaño del lote de entrenamiento.",
+    "No resuelve el escenario descrito: cifrado de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-2",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Durante el diseño de una solución se establece que las respuestas del modelo sean más variadas al aumentar un parámetro de aleatoriedad. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Temperatura",
+    "Longitud del contexto",
+    "Tamaño del lote de entrenamiento",
+    "Cifrado de almacenamiento"
+   ],
+   "e": "Una temperatura mayor suele aumentar la diversidad de las salidas.",
+   "w": [
+    "No satisface el requisito principal: longitud del contexto.",
+    "No es la opción adecuada porque tamaño del lote de entrenamiento.",
+    "No resuelve el escenario descrito: cifrado de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-3",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las respuestas del modelo sean más variadas al aumentar un parámetro de aleatoriedad. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Temperatura",
+    "Longitud del contexto",
+    "Tamaño del lote de entrenamiento",
+    "Cifrado de almacenamiento"
+   ],
+   "e": "Una temperatura mayor suele aumentar la diversidad de las salidas.",
+   "w": [
+    "No satisface el requisito principal: longitud del contexto.",
+    "No es la opción adecuada porque tamaño del lote de entrenamiento.",
+    "No resuelve el escenario descrito: cifrado de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-4",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las respuestas del modelo sean más variadas al aumentar un parámetro de aleatoriedad. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Temperatura",
+    "Longitud del contexto",
+    "Tamaño del lote de entrenamiento",
+    "Cifrado de almacenamiento"
+   ],
+   "e": "Una temperatura mayor suele aumentar la diversidad de las salidas.",
+   "w": [
+    "No satisface el requisito principal: longitud del contexto.",
+    "No es la opción adecuada porque tamaño del lote de entrenamiento.",
+    "No resuelve el escenario descrito: cifrado de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-1",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Una organización necesita que se limite la selección de tokens a una masa de probabilidad acumulada. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Top-p (nucleus sampling)",
+    "Control de acceso basado en roles",
+    "Normalización de datos",
+    "Compresión de imágenes"
+   ],
+   "e": "Top-p restringe la selección a los tokens cuya probabilidad acumulada alcanza el umbral.",
+   "w": [
+    "No satisface el requisito principal: control de acceso basado en roles.",
+    "No es la opción adecuada porque normalización de datos.",
+    "No resuelve el escenario descrito: compresión de imágenes."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-2",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Durante el diseño de una solución se establece que se limite la selección de tokens a una masa de probabilidad acumulada. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Top-p (nucleus sampling)",
+    "Control de acceso basado en roles",
+    "Normalización de datos",
+    "Compresión de imágenes"
+   ],
+   "e": "Top-p restringe la selección a los tokens cuya probabilidad acumulada alcanza el umbral.",
+   "w": [
+    "No satisface el requisito principal: control de acceso basado en roles.",
+    "No es la opción adecuada porque normalización de datos.",
+    "No resuelve el escenario descrito: compresión de imágenes."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-3",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se limite la selección de tokens a una masa de probabilidad acumulada. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Top-p (nucleus sampling)",
+    "Control de acceso basado en roles",
+    "Normalización de datos",
+    "Compresión de imágenes"
+   ],
+   "e": "Top-p restringe la selección a los tokens cuya probabilidad acumulada alcanza el umbral.",
+   "w": [
+    "No satisface el requisito principal: control de acceso basado en roles.",
+    "No es la opción adecuada porque normalización de datos.",
+    "No resuelve el escenario descrito: compresión de imágenes."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-4",
+   "d": "D2",
+   "r": [
+    "llm"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se limite la selección de tokens a una masa de probabilidad acumulada. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Top-p (nucleus sampling)",
+    "Control de acceso basado en roles",
+    "Normalización de datos",
+    "Compresión de imágenes"
+   ],
+   "e": "Top-p restringe la selección a los tokens cuya probabilidad acumulada alcanza el umbral.",
+   "w": [
+    "No satisface el requisito principal: control de acceso basado en roles.",
+    "No es la opción adecuada porque normalización de datos.",
+    "No resuelve el escenario descrito: compresión de imágenes."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-1",
+   "d": "D2",
+   "r": [
+    "prompt-eng"
+   ],
+   "q": "Una organización necesita que el modelo responda sin ejemplos específicos, usando solo instrucciones y contexto. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Zero-shot prompting",
+    "Few-shot prompting",
+    "Ajuste fino",
+    "Preentrenamiento"
+   ],
+   "e": "Zero-shot proporciona una tarea sin ejemplos de demostración.",
+   "w": [
+    "No satisface el requisito principal: few-shot prompting.",
+    "No es la opción adecuada porque ajuste fino.",
+    "No resuelve el escenario descrito: preentrenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-2",
+   "d": "D2",
+   "r": [
+    "prompt-eng"
+   ],
+   "q": "Durante el diseño de una solución se establece que el modelo responda sin ejemplos específicos, usando solo instrucciones y contexto. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Zero-shot prompting",
+    "Few-shot prompting",
+    "Ajuste fino",
+    "Preentrenamiento"
+   ],
+   "e": "Zero-shot proporciona una tarea sin ejemplos de demostración.",
+   "w": [
+    "No satisface el requisito principal: few-shot prompting.",
+    "No es la opción adecuada porque ajuste fino.",
+    "No resuelve el escenario descrito: preentrenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-3",
+   "d": "D2",
+   "r": [
+    "prompt-eng"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el modelo responda sin ejemplos específicos, usando solo instrucciones y contexto. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Zero-shot prompting",
+    "Few-shot prompting",
+    "Ajuste fino",
+    "Preentrenamiento"
+   ],
+   "e": "Zero-shot proporciona una tarea sin ejemplos de demostración.",
+   "w": [
+    "No satisface el requisito principal: few-shot prompting.",
+    "No es la opción adecuada porque ajuste fino.",
+    "No resuelve el escenario descrito: preentrenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-4",
+   "d": "D2",
+   "r": [
+    "prompt-eng"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el modelo responda sin ejemplos específicos, usando solo instrucciones y contexto. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Zero-shot prompting",
+    "Few-shot prompting",
+    "Ajuste fino",
+    "Preentrenamiento"
+   ],
+   "e": "Zero-shot proporciona una tarea sin ejemplos de demostración.",
+   "w": [
+    "No satisface el requisito principal: few-shot prompting.",
+    "No es la opción adecuada porque ajuste fino.",
+    "No resuelve el escenario descrito: preentrenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-1",
+   "d": "D3",
+   "r": [
+    "prompt-eng"
+   ],
+   "q": "Una organización necesita que la instrucción indique el objetivo, el formato de salida y las restricciones. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un prompt claro y estructurado",
+    "Un prompt vacío",
+    "Un cambio de región",
+    "Una política de red"
+   ],
+   "e": "Las instrucciones claras reducen ambigüedad y facilitan respuestas consistentes.",
+   "w": [
+    "No satisface el requisito principal: un prompt vacío.",
+    "No es la opción adecuada porque un cambio de región.",
+    "No resuelve el escenario descrito: una política de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-2",
+   "d": "D3",
+   "r": [
+    "prompt-eng"
+   ],
+   "q": "Durante el diseño de una solución se establece que la instrucción indique el objetivo, el formato de salida y las restricciones. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un prompt claro y estructurado",
+    "Un prompt vacío",
+    "Un cambio de región",
+    "Una política de red"
+   ],
+   "e": "Las instrucciones claras reducen ambigüedad y facilitan respuestas consistentes.",
+   "w": [
+    "No satisface el requisito principal: un prompt vacío.",
+    "No es la opción adecuada porque un cambio de región.",
+    "No resuelve el escenario descrito: una política de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-3",
+   "d": "D3",
+   "r": [
+    "prompt-eng"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que la instrucción indique el objetivo, el formato de salida y las restricciones. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un prompt claro y estructurado",
+    "Un prompt vacío",
+    "Un cambio de región",
+    "Una política de red"
+   ],
+   "e": "Las instrucciones claras reducen ambigüedad y facilitan respuestas consistentes.",
+   "w": [
+    "No satisface el requisito principal: un prompt vacío.",
+    "No es la opción adecuada porque un cambio de región.",
+    "No resuelve el escenario descrito: una política de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-4",
+   "d": "D3",
+   "r": [
+    "prompt-eng"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que la instrucción indique el objetivo, el formato de salida y las restricciones. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un prompt claro y estructurado",
+    "Un prompt vacío",
+    "Un cambio de región",
+    "Una política de red"
+   ],
+   "e": "Las instrucciones claras reducen ambigüedad y facilitan respuestas consistentes.",
+   "w": [
+    "No satisface el requisito principal: un prompt vacío.",
+    "No es la opción adecuada porque un cambio de región.",
+    "No resuelve el escenario descrito: una política de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-1",
+   "d": "D3",
+   "r": [
+    "rag"
+   ],
+   "q": "Una organización necesita que las respuestas utilicen documentos actualizados sin reentrenar el modelo cada vez que cambian. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Generación aumentada por recuperación (RAG)",
+    "Reentrenamiento completo después de cada cambio",
+    "Aumentar la temperatura",
+    "Eliminar la fuente documental"
+   ],
+   "e": "RAG recupera contexto relevante y lo incluye en la solicitud al modelo.",
+   "w": [
+    "No satisface el requisito principal: reentrenamiento completo después de cada cambio.",
+    "No es la opción adecuada porque aumentar la temperatura.",
+    "No resuelve el escenario descrito: eliminar la fuente documental."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-2",
+   "d": "D3",
+   "r": [
+    "rag"
+   ],
+   "q": "Durante el diseño de una solución se establece que las respuestas utilicen documentos actualizados sin reentrenar el modelo cada vez que cambian. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Generación aumentada por recuperación (RAG)",
+    "Reentrenamiento completo después de cada cambio",
+    "Aumentar la temperatura",
+    "Eliminar la fuente documental"
+   ],
+   "e": "RAG recupera contexto relevante y lo incluye en la solicitud al modelo.",
+   "w": [
+    "No satisface el requisito principal: reentrenamiento completo después de cada cambio.",
+    "No es la opción adecuada porque aumentar la temperatura.",
+    "No resuelve el escenario descrito: eliminar la fuente documental."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-3",
+   "d": "D3",
+   "r": [
+    "rag"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las respuestas utilicen documentos actualizados sin reentrenar el modelo cada vez que cambian. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Generación aumentada por recuperación (RAG)",
+    "Reentrenamiento completo después de cada cambio",
+    "Aumentar la temperatura",
+    "Eliminar la fuente documental"
+   ],
+   "e": "RAG recupera contexto relevante y lo incluye en la solicitud al modelo.",
+   "w": [
+    "No satisface el requisito principal: reentrenamiento completo después de cada cambio.",
+    "No es la opción adecuada porque aumentar la temperatura.",
+    "No resuelve el escenario descrito: eliminar la fuente documental."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-4",
+   "d": "D3",
+   "r": [
+    "rag"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las respuestas utilicen documentos actualizados sin reentrenar el modelo cada vez que cambian. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Generación aumentada por recuperación (RAG)",
+    "Reentrenamiento completo después de cada cambio",
+    "Aumentar la temperatura",
+    "Eliminar la fuente documental"
+   ],
+   "e": "RAG recupera contexto relevante y lo incluye en la solicitud al modelo.",
+   "w": [
+    "No satisface el requisito principal: reentrenamiento completo después de cada cambio.",
+    "No es la opción adecuada porque aumentar la temperatura.",
+    "No resuelve el escenario descrito: eliminar la fuente documental."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-1",
+   "d": "D3",
+   "r": [
+    "bedrock-kb"
+   ],
+   "q": "Una organización necesita que los documentos largos se dividan en fragmentos manejables antes de crear embeddings. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Fragmentación (chunking)",
+    "Rotación de claves",
+    "Replicación de zonas",
+    "Compresión de facturas"
+   ],
+   "e": "La fragmentación facilita recuperar pasajes relevantes dentro de documentos extensos.",
+   "w": [
+    "No satisface el requisito principal: rotación de claves.",
+    "No es la opción adecuada porque replicación de zonas.",
+    "No resuelve el escenario descrito: compresión de facturas."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-2",
+   "d": "D3",
+   "r": [
+    "bedrock-kb"
+   ],
+   "q": "Durante el diseño de una solución se establece que los documentos largos se dividan en fragmentos manejables antes de crear embeddings. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Fragmentación (chunking)",
+    "Rotación de claves",
+    "Replicación de zonas",
+    "Compresión de facturas"
+   ],
+   "e": "La fragmentación facilita recuperar pasajes relevantes dentro de documentos extensos.",
+   "w": [
+    "No satisface el requisito principal: rotación de claves.",
+    "No es la opción adecuada porque replicación de zonas.",
+    "No resuelve el escenario descrito: compresión de facturas."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-3",
+   "d": "D3",
+   "r": [
+    "bedrock-kb"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los documentos largos se dividan en fragmentos manejables antes de crear embeddings. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Fragmentación (chunking)",
+    "Rotación de claves",
+    "Replicación de zonas",
+    "Compresión de facturas"
+   ],
+   "e": "La fragmentación facilita recuperar pasajes relevantes dentro de documentos extensos.",
+   "w": [
+    "No satisface el requisito principal: rotación de claves.",
+    "No es la opción adecuada porque replicación de zonas.",
+    "No resuelve el escenario descrito: compresión de facturas."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-4",
+   "d": "D3",
+   "r": [
+    "bedrock-kb"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los documentos largos se dividan en fragmentos manejables antes de crear embeddings. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Fragmentación (chunking)",
+    "Rotación de claves",
+    "Replicación de zonas",
+    "Compresión de facturas"
+   ],
+   "e": "La fragmentación facilita recuperar pasajes relevantes dentro de documentos extensos.",
+   "w": [
+    "No satisface el requisito principal: rotación de claves.",
+    "No es la opción adecuada porque replicación de zonas.",
+    "No resuelve el escenario descrito: compresión de facturas."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-1",
+   "d": "D3",
+   "r": [
+    "embeddings"
+   ],
+   "q": "Una organización necesita que una consulta se compare con documentos por cercanía en un espacio vectorial. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Búsqueda por similitud vectorial",
+    "Búsqueda solo por nombre de archivo",
+    "Búsqueda por dirección IP",
+    "Búsqueda por fecha de creación exclusivamente"
+   ],
+   "e": "La similitud vectorial compara la representación de la consulta con la de los documentos.",
+   "w": [
+    "No satisface el requisito principal: búsqueda solo por nombre de archivo.",
+    "No es la opción adecuada porque búsqueda por dirección ip.",
+    "No resuelve el escenario descrito: búsqueda por fecha de creación exclusivamente."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-2",
+   "d": "D3",
+   "r": [
+    "embeddings"
+   ],
+   "q": "Durante el diseño de una solución se establece que una consulta se compare con documentos por cercanía en un espacio vectorial. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Búsqueda por similitud vectorial",
+    "Búsqueda solo por nombre de archivo",
+    "Búsqueda por dirección IP",
+    "Búsqueda por fecha de creación exclusivamente"
+   ],
+   "e": "La similitud vectorial compara la representación de la consulta con la de los documentos.",
+   "w": [
+    "No satisface el requisito principal: búsqueda solo por nombre de archivo.",
+    "No es la opción adecuada porque búsqueda por dirección ip.",
+    "No resuelve el escenario descrito: búsqueda por fecha de creación exclusivamente."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-3",
+   "d": "D3",
+   "r": [
+    "embeddings"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una consulta se compare con documentos por cercanía en un espacio vectorial. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Búsqueda por similitud vectorial",
+    "Búsqueda solo por nombre de archivo",
+    "Búsqueda por dirección IP",
+    "Búsqueda por fecha de creación exclusivamente"
+   ],
+   "e": "La similitud vectorial compara la representación de la consulta con la de los documentos.",
+   "w": [
+    "No satisface el requisito principal: búsqueda solo por nombre de archivo.",
+    "No es la opción adecuada porque búsqueda por dirección ip.",
+    "No resuelve el escenario descrito: búsqueda por fecha de creación exclusivamente."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-4",
+   "d": "D3",
+   "r": [
+    "embeddings"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una consulta se compare con documentos por cercanía en un espacio vectorial. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Búsqueda por similitud vectorial",
+    "Búsqueda solo por nombre de archivo",
+    "Búsqueda por dirección IP",
+    "Búsqueda por fecha de creación exclusivamente"
+   ],
+   "e": "La similitud vectorial compara la representación de la consulta con la de los documentos.",
+   "w": [
+    "No satisface el requisito principal: búsqueda solo por nombre de archivo.",
+    "No es la opción adecuada porque búsqueda por dirección ip.",
+    "No resuelve el escenario descrito: búsqueda por fecha de creación exclusivamente."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-1",
+   "d": "D3",
+   "r": [
+    "foundation-models"
+   ],
+   "q": "Una organización necesita que un modelo se adapte con ejemplos propios de un dominio mediante entrenamiento adicional. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Ajuste fino (fine-tuning)",
+    "Cambiar la temperatura",
+    "Usar una etiqueta HTML",
+    "Crear una subred pública"
+   ],
+   "e": "El ajuste fino actualiza el modelo con datos específicos para una tarea o dominio.",
+   "w": [
+    "No satisface el requisito principal: cambiar la temperatura.",
+    "No es la opción adecuada porque usar una etiqueta html.",
+    "No resuelve el escenario descrito: crear una subred pública."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-2",
+   "d": "D3",
+   "r": [
+    "foundation-models"
+   ],
+   "q": "Durante el diseño de una solución se establece que un modelo se adapte con ejemplos propios de un dominio mediante entrenamiento adicional. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Ajuste fino (fine-tuning)",
+    "Cambiar la temperatura",
+    "Usar una etiqueta HTML",
+    "Crear una subred pública"
+   ],
+   "e": "El ajuste fino actualiza el modelo con datos específicos para una tarea o dominio.",
+   "w": [
+    "No satisface el requisito principal: cambiar la temperatura.",
+    "No es la opción adecuada porque usar una etiqueta html.",
+    "No resuelve el escenario descrito: crear una subred pública."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-3",
+   "d": "D3",
+   "r": [
+    "foundation-models"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un modelo se adapte con ejemplos propios de un dominio mediante entrenamiento adicional. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Ajuste fino (fine-tuning)",
+    "Cambiar la temperatura",
+    "Usar una etiqueta HTML",
+    "Crear una subred pública"
+   ],
+   "e": "El ajuste fino actualiza el modelo con datos específicos para una tarea o dominio.",
+   "w": [
+    "No satisface el requisito principal: cambiar la temperatura.",
+    "No es la opción adecuada porque usar una etiqueta html.",
+    "No resuelve el escenario descrito: crear una subred pública."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-4",
+   "d": "D3",
+   "r": [
+    "foundation-models"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un modelo se adapte con ejemplos propios de un dominio mediante entrenamiento adicional. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Ajuste fino (fine-tuning)",
+    "Cambiar la temperatura",
+    "Usar una etiqueta HTML",
+    "Crear una subred pública"
+   ],
+   "e": "El ajuste fino actualiza el modelo con datos específicos para una tarea o dominio.",
+   "w": [
+    "No satisface el requisito principal: cambiar la temperatura.",
+    "No es la opción adecuada porque usar una etiqueta html.",
+    "No resuelve el escenario descrito: crear una subred pública."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-1",
+   "d": "D3",
+   "r": [
+    "bedrock-agents"
+   ],
+   "q": "Una organización necesita que el sistema razone sobre varios pasos y llame APIs para completar una tarea. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Agentes de Amazon Bedrock",
+    "AWS Budgets",
+    "Amazon Route 53",
+    "Amazon EBS"
+   ],
+   "e": "Los agentes orquestan pasos, fuentes y acciones para responder a objetivos complejos.",
+   "w": [
+    "No satisface el requisito principal: aws budgets.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-2",
+   "d": "D3",
+   "r": [
+    "bedrock-agents"
+   ],
+   "q": "Durante el diseño de una solución se establece que el sistema razone sobre varios pasos y llame APIs para completar una tarea. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Agentes de Amazon Bedrock",
+    "AWS Budgets",
+    "Amazon Route 53",
+    "Amazon EBS"
+   ],
+   "e": "Los agentes orquestan pasos, fuentes y acciones para responder a objetivos complejos.",
+   "w": [
+    "No satisface el requisito principal: aws budgets.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-3",
+   "d": "D3",
+   "r": [
+    "bedrock-agents"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el sistema razone sobre varios pasos y llame APIs para completar una tarea. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Agentes de Amazon Bedrock",
+    "AWS Budgets",
+    "Amazon Route 53",
+    "Amazon EBS"
+   ],
+   "e": "Los agentes orquestan pasos, fuentes y acciones para responder a objetivos complejos.",
+   "w": [
+    "No satisface el requisito principal: aws budgets.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-4",
+   "d": "D3",
+   "r": [
+    "bedrock-agents"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el sistema razone sobre varios pasos y llame APIs para completar una tarea. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Agentes de Amazon Bedrock",
+    "AWS Budgets",
+    "Amazon Route 53",
+    "Amazon EBS"
+   ],
+   "e": "Los agentes orquestan pasos, fuentes y acciones para responder a objetivos complejos.",
+   "w": [
+    "No satisface el requisito principal: aws budgets.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-1",
+   "d": "D4",
+   "r": [
+    "responsible-ai"
+   ],
+   "q": "Una organización necesita que el rendimiento de un modelo sea desigual entre grupos por datos poco representativos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Sesgo y falta de equidad",
+    "Mayor disponibilidad",
+    "Compresión de modelo",
+    "Escalado de red"
+   ],
+   "e": "La representatividad de datos y la evaluación por grupos son parte de la equidad del modelo.",
+   "w": [
+    "No satisface el requisito principal: mayor disponibilidad.",
+    "No es la opción adecuada porque compresión de modelo.",
+    "No resuelve el escenario descrito: escalado de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-2",
+   "d": "D4",
+   "r": [
+    "responsible-ai"
+   ],
+   "q": "Durante el diseño de una solución se establece que el rendimiento de un modelo sea desigual entre grupos por datos poco representativos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Sesgo y falta de equidad",
+    "Mayor disponibilidad",
+    "Compresión de modelo",
+    "Escalado de red"
+   ],
+   "e": "La representatividad de datos y la evaluación por grupos son parte de la equidad del modelo.",
+   "w": [
+    "No satisface el requisito principal: mayor disponibilidad.",
+    "No es la opción adecuada porque compresión de modelo.",
+    "No resuelve el escenario descrito: escalado de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-3",
+   "d": "D4",
+   "r": [
+    "responsible-ai"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el rendimiento de un modelo sea desigual entre grupos por datos poco representativos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Sesgo y falta de equidad",
+    "Mayor disponibilidad",
+    "Compresión de modelo",
+    "Escalado de red"
+   ],
+   "e": "La representatividad de datos y la evaluación por grupos son parte de la equidad del modelo.",
+   "w": [
+    "No satisface el requisito principal: mayor disponibilidad.",
+    "No es la opción adecuada porque compresión de modelo.",
+    "No resuelve el escenario descrito: escalado de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-4",
+   "d": "D4",
+   "r": [
+    "responsible-ai"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el rendimiento de un modelo sea desigual entre grupos por datos poco representativos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Sesgo y falta de equidad",
+    "Mayor disponibilidad",
+    "Compresión de modelo",
+    "Escalado de red"
+   ],
+   "e": "La representatividad de datos y la evaluación por grupos son parte de la equidad del modelo.",
+   "w": [
+    "No satisface el requisito principal: mayor disponibilidad.",
+    "No es la opción adecuada porque compresión de modelo.",
+    "No resuelve el escenario descrito: escalado de red."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-1",
+   "d": "D4",
+   "r": [
+    "clarify"
+   ],
+   "q": "Una organización necesita que se midan posibles sesgos y se expliquen las características que influyen en una predicción. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon SageMaker Clarify",
+    "Amazon CloudFront",
+    "AWS Direct Connect",
+    "AWS Backup"
+   ],
+   "e": "SageMaker Clarify ayuda a analizar sesgos y explicar predicciones.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudfront.",
+    "No es la opción adecuada porque aws direct connect.",
+    "No resuelve el escenario descrito: aws backup."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-2",
+   "d": "D4",
+   "r": [
+    "clarify"
+   ],
+   "q": "Durante el diseño de una solución se establece que se midan posibles sesgos y se expliquen las características que influyen en una predicción. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon SageMaker Clarify",
+    "Amazon CloudFront",
+    "AWS Direct Connect",
+    "AWS Backup"
+   ],
+   "e": "SageMaker Clarify ayuda a analizar sesgos y explicar predicciones.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudfront.",
+    "No es la opción adecuada porque aws direct connect.",
+    "No resuelve el escenario descrito: aws backup."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-3",
+   "d": "D4",
+   "r": [
+    "clarify"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se midan posibles sesgos y se expliquen las características que influyen en una predicción. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon SageMaker Clarify",
+    "Amazon CloudFront",
+    "AWS Direct Connect",
+    "AWS Backup"
+   ],
+   "e": "SageMaker Clarify ayuda a analizar sesgos y explicar predicciones.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudfront.",
+    "No es la opción adecuada porque aws direct connect.",
+    "No resuelve el escenario descrito: aws backup."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-4",
+   "d": "D4",
+   "r": [
+    "clarify"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se midan posibles sesgos y se expliquen las características que influyen en una predicción. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon SageMaker Clarify",
+    "Amazon CloudFront",
+    "AWS Direct Connect",
+    "AWS Backup"
+   ],
+   "e": "SageMaker Clarify ayuda a analizar sesgos y explicar predicciones.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudfront.",
+    "No es la opción adecuada porque aws direct connect.",
+    "No resuelve el escenario descrito: aws backup."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-1",
+   "d": "D4",
+   "r": [
+    "a2i"
+   ],
+   "q": "Una organización necesita que las predicciones de baja confianza sean revisadas por una persona antes de una decisión. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon Augmented AI (A2I)",
+    "Amazon Route 53",
+    "AWS Artifact",
+    "Amazon S3 Glacier"
+   ],
+   "e": "A2I integra revisión humana en flujos de aprendizaje automático.",
+   "w": [
+    "No satisface el requisito principal: amazon route 53.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon s3 glacier."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-2",
+   "d": "D4",
+   "r": [
+    "a2i"
+   ],
+   "q": "Durante el diseño de una solución se establece que las predicciones de baja confianza sean revisadas por una persona antes de una decisión. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon Augmented AI (A2I)",
+    "Amazon Route 53",
+    "AWS Artifact",
+    "Amazon S3 Glacier"
+   ],
+   "e": "A2I integra revisión humana en flujos de aprendizaje automático.",
+   "w": [
+    "No satisface el requisito principal: amazon route 53.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon s3 glacier."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-3",
+   "d": "D4",
+   "r": [
+    "a2i"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las predicciones de baja confianza sean revisadas por una persona antes de una decisión. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon Augmented AI (A2I)",
+    "Amazon Route 53",
+    "AWS Artifact",
+    "Amazon S3 Glacier"
+   ],
+   "e": "A2I integra revisión humana en flujos de aprendizaje automático.",
+   "w": [
+    "No satisface el requisito principal: amazon route 53.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon s3 glacier."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-4",
+   "d": "D4",
+   "r": [
+    "a2i"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las predicciones de baja confianza sean revisadas por una persona antes de una decisión. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon Augmented AI (A2I)",
+    "Amazon Route 53",
+    "AWS Artifact",
+    "Amazon S3 Glacier"
+   ],
+   "e": "A2I integra revisión humana en flujos de aprendizaje automático.",
+   "w": [
+    "No satisface el requisito principal: amazon route 53.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon s3 glacier."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-1",
+   "d": "D4",
+   "r": [
+    "model-cards"
+   ],
+   "q": "Una organización necesita que se documenten propósito, datos, métricas, limitaciones y uso previsto de un modelo. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "SageMaker Model Cards",
+    "AWS Snowball",
+    "Amazon SQS",
+    "AWS WAF"
+   ],
+   "e": "Las tarjetas de modelo documentan información relevante para gobernanza y uso responsable.",
+   "w": [
+    "No satisface el requisito principal: aws snowball.",
+    "No es la opción adecuada porque amazon sqs.",
+    "No resuelve el escenario descrito: aws waf."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-2",
+   "d": "D4",
+   "r": [
+    "model-cards"
+   ],
+   "q": "Durante el diseño de una solución se establece que se documenten propósito, datos, métricas, limitaciones y uso previsto de un modelo. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "SageMaker Model Cards",
+    "AWS Snowball",
+    "Amazon SQS",
+    "AWS WAF"
+   ],
+   "e": "Las tarjetas de modelo documentan información relevante para gobernanza y uso responsable.",
+   "w": [
+    "No satisface el requisito principal: aws snowball.",
+    "No es la opción adecuada porque amazon sqs.",
+    "No resuelve el escenario descrito: aws waf."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-3",
+   "d": "D4",
+   "r": [
+    "model-cards"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se documenten propósito, datos, métricas, limitaciones y uso previsto de un modelo. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "SageMaker Model Cards",
+    "AWS Snowball",
+    "Amazon SQS",
+    "AWS WAF"
+   ],
+   "e": "Las tarjetas de modelo documentan información relevante para gobernanza y uso responsable.",
+   "w": [
+    "No satisface el requisito principal: aws snowball.",
+    "No es la opción adecuada porque amazon sqs.",
+    "No resuelve el escenario descrito: aws waf."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-4",
+   "d": "D4",
+   "r": [
+    "model-cards"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se documenten propósito, datos, métricas, limitaciones y uso previsto de un modelo. ¿Qué opción es la más adecuada?",
+   "o": [
+    "SageMaker Model Cards",
+    "AWS Snowball",
+    "Amazon SQS",
+    "AWS WAF"
+   ],
+   "e": "Las tarjetas de modelo documentan información relevante para gobernanza y uso responsable.",
+   "w": [
+    "No satisface el requisito principal: aws snowball.",
+    "No es la opción adecuada porque amazon sqs.",
+    "No resuelve el escenario descrito: aws waf."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-1",
+   "d": "D5",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Una organización necesita que solo determinados roles puedan invocar modelos o modificar recursos de IA. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Políticas IAM de privilegio mínimo",
+    "Acceso administrador para todos",
+    "Credenciales compartidas",
+    "Permisos públicos"
+   ],
+   "e": "IAM limita las acciones de cada identidad a las necesarias.",
+   "w": [
+    "No satisface el requisito principal: acceso administrador para todos.",
+    "No es la opción adecuada porque credenciales compartidas.",
+    "No resuelve el escenario descrito: permisos públicos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-2",
+   "d": "D5",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Durante el diseño de una solución se establece que solo determinados roles puedan invocar modelos o modificar recursos de IA. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Políticas IAM de privilegio mínimo",
+    "Acceso administrador para todos",
+    "Credenciales compartidas",
+    "Permisos públicos"
+   ],
+   "e": "IAM limita las acciones de cada identidad a las necesarias.",
+   "w": [
+    "No satisface el requisito principal: acceso administrador para todos.",
+    "No es la opción adecuada porque credenciales compartidas.",
+    "No resuelve el escenario descrito: permisos públicos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-3",
+   "d": "D5",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que solo determinados roles puedan invocar modelos o modificar recursos de IA. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Políticas IAM de privilegio mínimo",
+    "Acceso administrador para todos",
+    "Credenciales compartidas",
+    "Permisos públicos"
+   ],
+   "e": "IAM limita las acciones de cada identidad a las necesarias.",
+   "w": [
+    "No satisface el requisito principal: acceso administrador para todos.",
+    "No es la opción adecuada porque credenciales compartidas.",
+    "No resuelve el escenario descrito: permisos públicos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-4",
+   "d": "D5",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que solo determinados roles puedan invocar modelos o modificar recursos de IA. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Políticas IAM de privilegio mínimo",
+    "Acceso administrador para todos",
+    "Credenciales compartidas",
+    "Permisos públicos"
+   ],
+   "e": "IAM limita las acciones de cada identidad a las necesarias.",
+   "w": [
+    "No satisface el requisito principal: acceso administrador para todos.",
+    "No es la opción adecuada porque credenciales compartidas.",
+    "No resuelve el escenario descrito: permisos públicos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-1",
+   "d": "D5",
+   "r": [
+    "macie"
+   ],
+   "q": "Una organización necesita que se descubra información personal sensible en objetos de S3 antes de usarlos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon Macie",
+    "Amazon Polly",
+    "Amazon Route 53",
+    "Amazon CloudFront"
+   ],
+   "e": "Macie identifica y ayuda a proteger datos sensibles almacenados en S3.",
+   "w": [
+    "No satisface el requisito principal: amazon polly.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon cloudfront."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-2",
+   "d": "D5",
+   "r": [
+    "macie"
+   ],
+   "q": "Durante el diseño de una solución se establece que se descubra información personal sensible en objetos de S3 antes de usarlos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon Macie",
+    "Amazon Polly",
+    "Amazon Route 53",
+    "Amazon CloudFront"
+   ],
+   "e": "Macie identifica y ayuda a proteger datos sensibles almacenados en S3.",
+   "w": [
+    "No satisface el requisito principal: amazon polly.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon cloudfront."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-3",
+   "d": "D5",
+   "r": [
+    "macie"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se descubra información personal sensible en objetos de S3 antes de usarlos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon Macie",
+    "Amazon Polly",
+    "Amazon Route 53",
+    "Amazon CloudFront"
+   ],
+   "e": "Macie identifica y ayuda a proteger datos sensibles almacenados en S3.",
+   "w": [
+    "No satisface el requisito principal: amazon polly.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon cloudfront."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-4",
+   "d": "D5",
+   "r": [
+    "macie"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se descubra información personal sensible en objetos de S3 antes de usarlos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon Macie",
+    "Amazon Polly",
+    "Amazon Route 53",
+    "Amazon CloudFront"
+   ],
+   "e": "Macie identifica y ayuda a proteger datos sensibles almacenados en S3.",
+   "w": [
+    "No satisface el requisito principal: amazon polly.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon cloudfront."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-1",
+   "d": "D5",
+   "r": [
+    "bedrock-vpc"
+   ],
+   "q": "Una organización necesita que el tráfico hacia Bedrock permanezca en la red de AWS sin usar Internet pública. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un punto de enlace de VPC de interfaz",
+    "Un Internet gateway público",
+    "Un bucket S3 público",
+    "Una clave de acceso incrustada"
+   ],
+   "e": "PrivateLink permite conectar de forma privada desde una VPC a servicios compatibles.",
+   "w": [
+    "No satisface el requisito principal: un internet gateway público.",
+    "No es la opción adecuada porque un bucket s3 público.",
+    "No resuelve el escenario descrito: una clave de acceso incrustada."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-2",
+   "d": "D5",
+   "r": [
+    "bedrock-vpc"
+   ],
+   "q": "Durante el diseño de una solución se establece que el tráfico hacia Bedrock permanezca en la red de AWS sin usar Internet pública. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un punto de enlace de VPC de interfaz",
+    "Un Internet gateway público",
+    "Un bucket S3 público",
+    "Una clave de acceso incrustada"
+   ],
+   "e": "PrivateLink permite conectar de forma privada desde una VPC a servicios compatibles.",
+   "w": [
+    "No satisface el requisito principal: un internet gateway público.",
+    "No es la opción adecuada porque un bucket s3 público.",
+    "No resuelve el escenario descrito: una clave de acceso incrustada."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-3",
+   "d": "D5",
+   "r": [
+    "bedrock-vpc"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el tráfico hacia Bedrock permanezca en la red de AWS sin usar Internet pública. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un punto de enlace de VPC de interfaz",
+    "Un Internet gateway público",
+    "Un bucket S3 público",
+    "Una clave de acceso incrustada"
+   ],
+   "e": "PrivateLink permite conectar de forma privada desde una VPC a servicios compatibles.",
+   "w": [
+    "No satisface el requisito principal: un internet gateway público.",
+    "No es la opción adecuada porque un bucket s3 público.",
+    "No resuelve el escenario descrito: una clave de acceso incrustada."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-4",
+   "d": "D5",
+   "r": [
+    "bedrock-vpc"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el tráfico hacia Bedrock permanezca en la red de AWS sin usar Internet pública. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un punto de enlace de VPC de interfaz",
+    "Un Internet gateway público",
+    "Un bucket S3 público",
+    "Una clave de acceso incrustada"
+   ],
+   "e": "PrivateLink permite conectar de forma privada desde una VPC a servicios compatibles.",
+   "w": [
+    "No satisface el requisito principal: un internet gateway público.",
+    "No es la opción adecuada porque un bucket s3 público.",
+    "No resuelve el escenario descrito: una clave de acceso incrustada."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-1",
+   "d": "D5",
+   "r": [
+    "bedrock-data"
+   ],
+   "q": "Una organización necesita que los prompts y las respuestas del cliente no se usen para entrenar modelos base. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Protección de datos del cliente en Amazon Bedrock",
+    "Compartir automáticamente los prompts entre clientes",
+    "Publicar las respuestas en un repositorio",
+    "Enviar siempre los datos a terceros"
+   ],
+   "e": "La documentación de Bedrock describe que los datos de cliente no se usan para entrenar los modelos base.",
+   "w": [
+    "No satisface el requisito principal: compartir automáticamente los prompts entre clientes.",
+    "No es la opción adecuada porque publicar las respuestas en un repositorio.",
+    "No resuelve el escenario descrito: enviar siempre los datos a terceros."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-2",
+   "d": "D5",
+   "r": [
+    "bedrock-data"
+   ],
+   "q": "Durante el diseño de una solución se establece que los prompts y las respuestas del cliente no se usen para entrenar modelos base. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Protección de datos del cliente en Amazon Bedrock",
+    "Compartir automáticamente los prompts entre clientes",
+    "Publicar las respuestas en un repositorio",
+    "Enviar siempre los datos a terceros"
+   ],
+   "e": "La documentación de Bedrock describe que los datos de cliente no se usan para entrenar los modelos base.",
+   "w": [
+    "No satisface el requisito principal: compartir automáticamente los prompts entre clientes.",
+    "No es la opción adecuada porque publicar las respuestas en un repositorio.",
+    "No resuelve el escenario descrito: enviar siempre los datos a terceros."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-3",
+   "d": "D5",
+   "r": [
+    "bedrock-data"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los prompts y las respuestas del cliente no se usen para entrenar modelos base. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Protección de datos del cliente en Amazon Bedrock",
+    "Compartir automáticamente los prompts entre clientes",
+    "Publicar las respuestas en un repositorio",
+    "Enviar siempre los datos a terceros"
+   ],
+   "e": "La documentación de Bedrock describe que los datos de cliente no se usan para entrenar los modelos base.",
+   "w": [
+    "No satisface el requisito principal: compartir automáticamente los prompts entre clientes.",
+    "No es la opción adecuada porque publicar las respuestas en un repositorio.",
+    "No resuelve el escenario descrito: enviar siempre los datos a terceros."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-4",
+   "d": "D5",
+   "r": [
+    "bedrock-data"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los prompts y las respuestas del cliente no se usen para entrenar modelos base. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Protección de datos del cliente en Amazon Bedrock",
+    "Compartir automáticamente los prompts entre clientes",
+    "Publicar las respuestas en un repositorio",
+    "Enviar siempre los datos a terceros"
+   ],
+   "e": "La documentación de Bedrock describe que los datos de cliente no se usan para entrenar los modelos base.",
+   "w": [
+    "No satisface el requisito principal: compartir automáticamente los prompts entre clientes.",
+    "No es la opción adecuada porque publicar las respuestas en un repositorio.",
+    "No resuelve el escenario descrito: enviar siempre los datos a terceros."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-1",
+   "d": "D5",
+   "r": [
+    "artifact"
+   ],
+   "q": "Una organización necesita que la organización consulte informes de cumplimiento de los servicios de AWS antes de una auditoría. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "Amazon Polly",
+    "Amazon Route 53"
+   ],
+   "e": "AWS Artifact ofrece informes de seguridad y cumplimiento bajo demanda.",
+   "w": [
+    "No satisface el requisito principal: amazon guardduty.",
+    "No es la opción adecuada porque amazon polly.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-2",
+   "d": "D5",
+   "r": [
+    "artifact"
+   ],
+   "q": "Durante el diseño de una solución se establece que la organización consulte informes de cumplimiento de los servicios de AWS antes de una auditoría. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "Amazon Polly",
+    "Amazon Route 53"
+   ],
+   "e": "AWS Artifact ofrece informes de seguridad y cumplimiento bajo demanda.",
+   "w": [
+    "No satisface el requisito principal: amazon guardduty.",
+    "No es la opción adecuada porque amazon polly.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-3",
+   "d": "D5",
+   "r": [
+    "artifact"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que la organización consulte informes de cumplimiento de los servicios de AWS antes de una auditoría. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "Amazon Polly",
+    "Amazon Route 53"
+   ],
+   "e": "AWS Artifact ofrece informes de seguridad y cumplimiento bajo demanda.",
+   "w": [
+    "No satisface el requisito principal: amazon guardduty.",
+    "No es la opción adecuada porque amazon polly.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-4",
+   "d": "D5",
+   "r": [
+    "artifact"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que la organización consulte informes de cumplimiento de los servicios de AWS antes de una auditoría. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "Amazon Polly",
+    "Amazon Route 53"
+   ],
+   "e": "AWS Artifact ofrece informes de seguridad y cumplimiento bajo demanda.",
+   "w": [
+    "No satisface el requisito principal: amazon guardduty.",
+    "No es la opción adecuada porque amazon polly.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  }
+ ]
+}

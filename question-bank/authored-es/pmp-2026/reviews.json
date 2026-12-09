@@ -189,6 +189,1056 @@
    "answersChecked": true,
    "distractorsChecked": true,
    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "mass-001-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-001-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-001-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-001-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-002-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-002-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-002-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-002-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-003-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-003-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-003-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-003-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-004-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-004-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-004-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-004-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-005-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-005-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-005-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-005-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-006-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-006-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-006-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-006-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-007-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-007-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-007-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-007-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-008-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-008-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-008-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-008-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-009-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-009-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-009-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-009-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-010-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-010-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-010-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-010-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-011-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-011-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-011-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-011-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-012-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-012-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-012-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-012-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-013-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-013-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-013-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-013-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-014-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-014-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-014-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-014-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-015-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-015-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-015-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-015-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-016-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-016-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-016-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-016-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-017-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-017-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-017-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-017-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-018-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-018-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-018-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-018-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-019-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-019-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-019-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-019-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-020-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-020-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-020-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-020-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-021-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-021-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-021-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-021-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-022-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-022-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-022-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-022-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-023-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-023-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-023-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-023-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-024-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-024-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-024-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-024-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-025-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-025-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-025-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-025-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-026-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-026-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-026-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-026-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-027-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-027-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-027-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-027-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-028-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-028-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-028-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-028-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-029-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-029-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-029-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-029-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-030-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-030-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-030-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-030-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-031-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-031-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-031-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-031-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-032-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-032-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-032-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-032-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-033-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-033-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-033-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-033-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-034-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-034-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-034-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-034-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-035-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-035-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-035-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-035-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-036-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-036-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-036-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-036-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-037-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-037-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-037-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-037-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-038-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-038-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-038-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-038-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-039-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-039-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-039-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-039-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-040-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-040-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-040-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-040-4": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-041-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-041-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-041-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-042-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-042-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-042-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-043-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-043-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-043-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-044-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-044-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-044-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-045-1": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-045-2": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "mass-045-3": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
   }
  }
 }

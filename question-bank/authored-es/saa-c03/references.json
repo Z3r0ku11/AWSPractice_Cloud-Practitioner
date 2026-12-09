@@ -14,7 +14,7 @@
     "rds-multi-az": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html",
     "rds-replicas": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html",
     "dr-whitepaper": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
-    "sqs": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
+    "sqs": "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html",
     "s3-crr": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html",
     "s3-cloudfront": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistS3AndCustomOrigins.html",
     "route53-failover": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover.html",
@@ -30,6 +30,15 @@
     "spot": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html",
     "savings-plans": "https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html",
     "s3-lifecycle": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html",
-    "compute-optimizer": "https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html"
+    "compute-optimizer": "https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html",
+    "route-table": "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html",
+    "internet-gateway": "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html",
+    "aurora": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html",
+    "s3-versioning": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html",
+    "ddb-capacity": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.ReadWriteCapacityMode.html",
+    "lambda": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+    "data-transfer": "https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/",
+    "vpc": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+    "efs": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html"
   }
 }
