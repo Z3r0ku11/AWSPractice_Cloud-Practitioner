@@ -148,11 +148,16 @@ describe('parseCatalogCounts', () => {
   })
 })
 
-describe('generated public data (repo state: no active bank)', () => {
+describe('generated public data (active Spanish banks only)', () => {
   const counts = parseCatalogCounts(readData('catalog-counts'))
-  it.each(['clf-c02', 'aif-c01', 'saa-c03', 'pmp-2026'])('%s has 0 active questions and no active bank', (id) => {
-    expect(counts.certifications[id].total).toBe(0)
-    expect(counts.certifications[id].banks).toEqual([])
+  it.each(['clf-c02', 'aif-c01', 'saa-c03', 'pmp-2026'])('%s counts only active Spanish banks', (id) => {
+    const banks = counts.certifications[id].banks
+    expect(counts.certifications[id].total).toBe(banks.reduce((n, b) => n + b.total, 0))
+    for (const b of banks) {
+      expect(b.lifecycle).toBe('ACTIVE')
+      expect(b.language).toBe('es')
+      expect(b.bankId).not.toBe(id)
+    }
   })
   it('does not publish legacy bank files', () => {
     for (const id of ['clf-c02', 'aif-c01', 'saa-c03', 'pmp-2026']) {

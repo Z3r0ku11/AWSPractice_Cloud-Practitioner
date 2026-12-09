@@ -56,6 +56,17 @@
       "deactivatedAt": "2026-12-08",
       "questionCount": 125,
       "path": "question-bank/i18n/es-419/pmp-2026"
+    },
+    {
+      "bankId": "clf-c02-es-1.0.0",
+      "certificationId": "clf-c02",
+      "language": "es",
+      "version": "1.0.0",
+      "lifecycle": "ACTIVE",
+      "reason": "spanish-first-original-bank",
+      "deactivatedAt": null,
+      "questionCount": 48,
+      "path": "question-bank/aws/clf-c02/es/1.0.0/bank.json"
     }
   ]
 }

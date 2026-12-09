@@ -7,10 +7,26 @@
       "banks": []
     },
     "clf-c02": {
-      "total": 0,
-      "byDomain": {},
-      "byType": {},
-      "banks": []
+      "total": 48,
+      "byDomain": {
+        "D1": 10,
+        "D2": 13,
+        "D3": 17,
+        "D4": 8
+      },
+      "byType": {
+        "multiple": 2,
+        "single": 46
+      },
+      "banks": [
+        {
+          "bankId": "clf-c02-es-1.0.0",
+          "language": "es",
+          "version": "1.0.0",
+          "lifecycle": "ACTIVE",
+          "total": 48
+        }
+      ]
     },
     "pmp-2026": {
       "total": 0,

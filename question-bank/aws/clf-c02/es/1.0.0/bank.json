@@ -1,0 +1,3807 @@
+{
+ "certificationId": "clf-c02",
+ "contentVersion": "1.0.0",
+ "language": "es",
+ "count": 48,
+ "questions": [
+  {
+   "questionId": "clf-c02-ai-original-es-d1-01",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa pequeña descubre que, al usar AWS, el precio por unidad de servicio es menor que el que lograría comprando su propio hardware. ¿Qué ventaja de la nube explica esto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Capacidad ilimitada gratuita: AWS no cobra por el uso de recursos"
+    },
+    {
+     "id": "B",
+     "text": "Seguridad física: la empresa deja de necesitar un centro de datos"
+    },
+    {
+     "id": "C",
+     "text": "Contratos de compromiso obligatorio: el precio baja al firmar a 5 años"
+    },
+    {
+     "id": "D",
+     "text": "Economías de escala: AWS agrega el uso de muchos clientes y obtiene costos variables más bajos"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Economías de escala: AWS agrega el uso de muchos clientes y obtiene costos variables más bajos\nAl agregar el uso de cientos de miles de clientes, AWS alcanza economías de escala y traslada costos variables más bajos a los clientes.\nPor qué las otras opciones son incorrectas:\n- Seguridad física: la empresa deja de necesitar un centro de datos: La seguridad física es otra ventaja y no determina el precio por unidad.\n- Capacidad ilimitada gratuita: AWS no cobra por el uso de recursos: AWS cobra por el uso; la capacidad no es gratuita.\n- Contratos de compromiso obligatorio: el precio baja al firmar a 5 años: El precio menor viene de la agregación de uso, no de un contrato obligatorio de 5 años.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-01",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-02",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una startup prefiere no invertir en servidores por adelantado y pagar solo por lo que consume cada mes. ¿Qué cambio ilustra esto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cambiar gasto de capital (CapEx) por gasto variable (OpEx)"
+    },
+    {
+     "id": "B",
+     "text": "Pasar de pago por uso a licencias perpetuas"
+    },
+    {
+     "id": "C",
+     "text": "Cambiar gasto variable por gasto de capital"
+    },
+    {
+     "id": "D",
+     "text": "Pasar de infraestructura compartida a hardware dedicado propio"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Cambiar gasto de capital (CapEx) por gasto variable (OpEx)\nLa nube permite sustituir grandes inversiones iniciales (CapEx) por costos variables según el consumo (OpEx).\nPor qué las otras opciones son incorrectas:\n- Cambiar gasto variable por gasto de capital: Es el sentido contrario: la nube reduce el CapEx.\n- Pasar de pago por uso a licencias perpetuas: Las licencias perpetuas son un modelo de inversión inicial, no de consumo.\n- Pasar de infraestructura compartida a hardware dedicado propio: Comprar hardware propio implica CapEx, justo lo que la empresa quiere evitar.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-02",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-03",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una tienda en línea tiene picos de tráfico en fechas promocionales y poco uso el resto del año. Quiere que los recursos crezcan y se reduzcan según la demanda. ¿Qué característica de la nube cubre esta necesidad?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aislamiento físico"
+    },
+    {
+     "id": "B",
+     "text": "Elasticidad"
+    },
+    {
+     "id": "C",
+     "text": "Compromiso de capacidad fija"
+    },
+    {
+     "id": "D",
+     "text": "Replicación manual de servidores"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Elasticidad\nLa elasticidad permite aprovisionar y liberar recursos automáticamente según la demanda, de modo que se paga por lo necesario.\nPor qué las otras opciones son incorrectas:\n- Aislamiento físico: El aislamiento físico no ajusta capacidad a la demanda.\n- Replicación manual de servidores: La replicación manual no escala de forma automática ni se reduce sola.\n- Compromiso de capacidad fija: Una capacidad fija obliga a dimensionar para el pico y pagar de más el resto del año.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-03",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-04",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo revisa su carga de trabajo para asegurar que pueda recuperarse de fallos de infraestructura y cumplir con la demanda. ¿Qué pilar del AWS Well-Architected Framework evalúa esto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Optimización de costos"
+    },
+    {
+     "id": "B",
+     "text": "Excelencia operativa"
+    },
+    {
+     "id": "C",
+     "text": "Sostenibilidad"
+    },
+    {
+     "id": "D",
+     "text": "Fiabilidad"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Fiabilidad\nEl pilar de Fiabilidad trata de la capacidad de una carga de trabajo para realizar su función correctamente y recuperarse de interrupciones.\nPor qué las otras opciones son incorrectas:\n- Optimización de costos: Se centra en gastar de forma eficiente, no en recuperarse de fallos.\n- Sostenibilidad: Se centra en minimizar el impacto ambiental de las cargas de trabajo.\n- Excelencia operativa: Se centra en ejecutar, monitorear y mejorar las operaciones y procedimientos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-04",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-05",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere reducir la energía y los recursos que consumen sus aplicaciones en la nube para disminuir su impacto ambiental. ¿Qué pilar del AWS Well-Architected Framework aborda esto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sostenibilidad"
+    },
+    {
+     "id": "B",
+     "text": "Fiabilidad"
+    },
+    {
+     "id": "C",
+     "text": "Seguridad"
+    },
+    {
+     "id": "D",
+     "text": "Rendimiento eficiente"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Sostenibilidad\nEl pilar de Sostenibilidad se enfoca en minimizar el impacto ambiental de ejecutar cargas de trabajo en la nube.\nPor qué las otras opciones son incorrectas:\n- Seguridad: Seguridad protege datos y sistemas, no mide el impacto ambiental.\n- Rendimiento eficiente: Rendimiento eficiente trata de usar recursos de cómputo de forma eficaz para los requisitos, no del impacto ambiental.\n- Fiabilidad: Fiabilidad trata de la recuperación ante fallos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-05",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-06",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa necesita migrar rápidamente una aplicación a AWS sin cambiar su código ni su arquitectura. ¿Qué estrategia de migración debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Rehospedar (lift and shift)"
+    },
+    {
+     "id": "B",
+     "text": "Rediseñar (refactor) la aplicación como microservicios"
+    },
+    {
+     "id": "C",
+     "text": "Recomprar un producto SaaS equivalente"
+    },
+    {
+     "id": "D",
+     "text": "Retirar la aplicación"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Rehospedar (lift and shift)\nRehospedar mueve la aplicación tal cual a AWS con cambios mínimos, por lo que es la estrategia más rápida.\nPor qué las otras opciones son incorrectas:\n- Rediseñar (refactor) la aplicación como microservicios: Refactorizar exige cambiar el código y la arquitectura.\n- Retirar la aplicación: Retirar significa apagar la aplicación, no migrarla.\n- Recomprar un producto SaaS equivalente: Recomprar implica reemplazar la aplicación por otro producto, lo que no mantiene la actual.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-06",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-07",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa decide abandonar su sistema de CRM instalado localmente y contratar un CRM como servicio (SaaS) gestionado por un proveedor. ¿Qué estrategia de migración describe esto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Recomprar (repurchase)"
+    },
+    {
+     "id": "B",
+     "text": "Retener (retain)"
+    },
+    {
+     "id": "C",
+     "text": "Reubicar (relocate)"
+    },
+    {
+     "id": "D",
+     "text": "Rehospedar (rehost)"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Recomprar (repurchase)\nRecomprar es reemplazar una aplicación existente por un producto distinto, normalmente SaaS.\nPor qué las otras opciones son incorrectas:\n- Rehospedar (rehost): Rehospedar mueve la aplicación existente a AWS, no la reemplaza por un SaaS.\n- Retener (retain): Retener significa dejar la aplicación donde está.\n- Reubicar (relocate): Reubicar mueve infraestructura (por ejemplo VMware) a la nube sin cambios de aplicación.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-07",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-08",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una organización va a adoptar la nube y necesita planificar la capacitación del personal y el cambio cultural. ¿Qué perspectiva del AWS Cloud Adoption Framework (CAF) cubre este aspecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Personas"
+    },
+    {
+     "id": "B",
+     "text": "Plataforma"
+    },
+    {
+     "id": "C",
+     "text": "Gobernanza"
+    },
+    {
+     "id": "D",
+     "text": "Operaciones"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Personas\nLa perspectiva Personas se ocupa de la cultura, la estructura organizativa y el desarrollo de habilidades para la adopción de la nube.\nPor qué las otras opciones son incorrectas:\n- Plataforma: Plataforma trata de la arquitectura y las soluciones técnicas.\n- Operaciones: Operaciones trata de ejecutar y mantener los servicios.\n- Gobernanza: Gobernanza trata de alinear la estrategia con la gestión de riesgo y cumplimiento.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-08",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-09",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa mantiene sus bases de datos en su centro de datos y ejecuta su sitio web en AWS, conectados entre sí. ¿Qué modelo de implementación describe esto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nube híbrida"
+    },
+    {
+     "id": "B",
+     "text": "Nube pública únicamente"
+    },
+    {
+     "id": "C",
+     "text": "Nube privada sin conexión a AWS"
+    },
+    {
+     "id": "D",
+     "text": "Solo infraestructura local (on-premises)"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Nube híbrida\nUna implementación híbrida conecta infraestructura local con recursos en la nube.\nPor qué las otras opciones son incorrectas:\n- Nube pública únicamente: No toda la carga está en la nube: parte permanece en el centro de datos.\n- Solo infraestructura local (on-premises): Parte de la carga permanece on-premises.\n- Nube privada sin conexión a AWS: Hay recursos en AWS, así que no es solo on-premises.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-09",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d1-10",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuáles DOS son ventajas de la computación en la nube según AWS?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tener que mantener sus propios centros de datos"
+    },
+    {
+     "id": "B",
+     "text": "Implementarse globalmente en minutos"
+    },
+    {
+     "id": "C",
+     "text": "Dejar de adivinar la capacidad necesaria"
+    },
+    {
+     "id": "D",
+     "text": "Pagar por capacidad ociosa para estar preparado ante picos"
+    }
+   ],
+   "correctAnswers": [
+    "B",
+    "C"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Implementarse globalmente en minutos; Dejar de adivinar la capacidad necesaria\nLa nube permite desplegar en múltiples regiones en minutos y ajustar la capacidad a la demanda real en lugar de estimarla.\nPor qué las otras opciones son incorrectas:\n- Tener que mantener sus propios centros de datos: Mantener centros de datos es parte del modelo tradicional, no una ventaja de la nube.\n- Pagar por capacidad ociosa para estar preparado ante picos: Pagar por capacidad ociosa es lo que la elasticidad ayuda a evitar.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-10",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-01",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Según el modelo de responsabilidad compartida de AWS, ¿cuál es una responsabilidad del cliente cuando usa instancias de Amazon EC2?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Proteger físicamente los centros de datos"
+    },
+    {
+     "id": "B",
+     "text": "Mantener el hardware donde se ejecutan las instancias"
+    },
+    {
+     "id": "C",
+     "text": "Mantener la infraestructura de red global de AWS"
+    },
+    {
+     "id": "D",
+     "text": "Aplicar parches al sistema operativo invitado de sus instancias"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Aplicar parches al sistema operativo invitado de sus instancias\nAWS es responsable de la seguridad «de» la nube; el cliente es responsable de la seguridad «en» la nube, incluido el sistema operativo invitado en EC2.\nPor qué las otras opciones son incorrectas:\n- Proteger físicamente los centros de datos: La seguridad física es responsabilidad de AWS.\n- Mantener el hardware donde se ejecutan las instancias: El hardware subyacente lo mantiene AWS.\n- Mantener la infraestructura de red global de AWS: La red global es parte de la infraestructura que gestiona AWS.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-01",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/compliance/shared-responsibility-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-02",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué parte de la seguridad es responsabilidad de AWS según el modelo de responsabilidad compartida?",
+   "options": [
+    {
+     "id": "A",
+     "text": "El cifrado de los datos que el cliente decide almacenar"
+    },
+    {
+     "id": "B",
+     "text": "La gestión de los permisos de usuarios IAM del cliente"
+    },
+    {
+     "id": "C",
+     "text": "La configuración de los grupos de seguridad del cliente"
+    },
+    {
+     "id": "D",
+     "text": "La seguridad física de los centros de datos"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: La seguridad física de los centros de datos\nAWS protege la infraestructura que ejecuta los servicios, incluidas las instalaciones físicas.\nPor qué las otras opciones son incorrectas:\n- La configuración de los grupos de seguridad del cliente: Los grupos de seguridad los configura el cliente.\n- La gestión de los permisos de usuarios IAM del cliente: Los permisos IAM de la cuenta son del cliente.\n- El cifrado de los datos que el cliente decide almacenar: El cliente decide si cifrar sus datos y cómo.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-02",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/compliance/shared-responsibility-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-03",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un administrador crea un usuario que solo necesita leer objetos de un bucket de S3. ¿Qué principio de seguridad debe aplicar al asignar permisos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Dar permisos sobre todos los servicios por si se necesitan después"
+    },
+    {
+     "id": "B",
+     "text": "Conceder acceso de administrador para evitar errores de permisos"
+    },
+    {
+     "id": "C",
+     "text": "Privilegio mínimo: conceder solo los permisos necesarios para la tarea"
+    },
+    {
+     "id": "D",
+     "text": "Compartir las credenciales con el resto del equipo"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Privilegio mínimo: conceder solo los permisos necesarios para la tarea\nEl principio de privilegio mínimo concede solo los permisos requeridos y se amplía solo cuando hace falta.\nPor qué las otras opciones son incorrectas:\n- Conceder acceso de administrador para evitar errores de permisos: El acceso de administrador excede lo necesario y aumenta el riesgo.\n- Compartir las credenciales con el resto del equipo: Compartir credenciales impide atribuir acciones a una persona y es mala práctica.\n- Dar permisos sobre todos los servicios por si se necesitan después: Los permisos amplios van contra el privilegio mínimo.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-03",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-04",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuál es una buena práctica de seguridad para el usuario raíz de una cuenta de AWS?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Crear claves de acceso para el usuario raíz y compartirlas con el equipo"
+    },
+    {
+     "id": "B",
+     "text": "Usarlo como cuenta principal de trabajo diario"
+    },
+    {
+     "id": "C",
+     "text": "Desactivar MFA para facilitar el acceso"
+    },
+    {
+     "id": "D",
+     "text": "Habilitar MFA y no usarlo para tareas cotidianas"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Habilitar MFA y no usarlo para tareas cotidianas\nProteja el usuario raíz con MFA y utilice usuarios o roles con permisos limitados para el trabajo diario.\nPor qué las otras opciones son incorrectas:\n- Crear claves de acceso para el usuario raíz y compartirlas con el equipo: Las claves del usuario raíz no deben crearse ni compartirse.\n- Usarlo como cuenta principal de trabajo diario: El usuario raíz solo debe usarse para tareas que lo requieren.\n- Desactivar MFA para facilitar el acceso: Desactivar MFA reduce la protección de la cuenta.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-04",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-05",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación que se ejecuta en una instancia EC2 necesita leer objetos de Amazon S3. ¿Cuál es la forma recomendada de darle acceso?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Asociar a la instancia un rol de IAM con los permisos necesarios"
+    },
+    {
+     "id": "B",
+     "text": "Hacer público el bucket de S3"
+    },
+    {
+     "id": "C",
+     "text": "Guardar las claves de acceso de un usuario IAM en el código de la aplicación"
+    },
+    {
+     "id": "D",
+     "text": "Usar las credenciales del usuario raíz en la instancia"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Asociar a la instancia un rol de IAM con los permisos necesarios\nUn rol de IAM entrega credenciales temporales a la instancia sin almacenar claves a largo plazo.\nPor qué las otras opciones son incorrectas:\n- Guardar las claves de acceso de un usuario IAM en el código de la aplicación: Incrustar claves en el código es inseguro y difícil de rotar.\n- Usar las credenciales del usuario raíz en la instancia: Las credenciales raíz nunca deben usarse en aplicaciones.\n- Hacer público el bucket de S3: Un bucket público expone los datos a cualquiera.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-05",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-06",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un auditor solicita informes de cumplimiento de AWS, como SOC o ISO. ¿Qué servicio permite descargarlos bajo demanda?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon GuardDuty"
+    },
+    {
+     "id": "B",
+     "text": "AWS Config"
+    },
+    {
+     "id": "C",
+     "text": "AWS Artifact"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Inspector"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Artifact\nAWS Artifact ofrece acceso bajo demanda a informes de seguridad y cumplimiento de AWS y a ciertos acuerdos.\nPor qué las otras opciones son incorrectas:\n- Amazon GuardDuty: GuardDuty detecta amenazas, no distribuye informes de cumplimiento.\n- AWS Config: AWS Config registra y evalúa la configuración de los recursos.\n- Amazon Inspector: Inspector busca vulnerabilidades en las cargas de trabajo.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-06",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-07",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa desea detectar de forma continua actividad maliciosa o comportamiento no autorizado en su cuenta, analizando registros como CloudTrail y VPC Flow Logs. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Shield Standard"
+    },
+    {
+     "id": "B",
+     "text": "AWS Artifact"
+    },
+    {
+     "id": "C",
+     "text": "Amazon GuardDuty"
+    },
+    {
+     "id": "D",
+     "text": "AWS Key Management Service (AWS KMS)"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon GuardDuty\nGuardDuty es un servicio de detección de amenazas que analiza fuentes de datos de la cuenta para identificar actividad sospechosa.\nPor qué las otras opciones son incorrectas:\n- AWS Artifact: Artifact distribuye informes de cumplimiento.\n- AWS Shield Standard: Shield protege contra ataques DDoS, no analiza registros de actividad.\n- AWS Key Management Service (AWS KMS): KMS gestiona claves de cifrado.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-07",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-08",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere escanear automáticamente sus instancias EC2 y funciones Lambda para encontrar vulnerabilidades de software. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Inspector"
+    },
+    {
+     "id": "B",
+     "text": "Amazon CloudFront"
+    },
+    {
+     "id": "C",
+     "text": "AWS WAF"
+    },
+    {
+     "id": "D",
+     "text": "AWS Organizations"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Inspector\nAmazon Inspector es un servicio de gestión de vulnerabilidades que detecta fallos de software y exposición de red.\nPor qué las otras opciones son incorrectas:\n- AWS WAF: WAF filtra solicitudes web, no escanea vulnerabilidades de software.\n- Amazon CloudFront: CloudFront es una red de entrega de contenido.\n- AWS Organizations: Organizations gestiona múltiples cuentas.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-08",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-09",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué protección contra ataques DDoS se aplica automáticamente a todos los clientes de AWS sin costo adicional?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Artifact"
+    },
+    {
+     "id": "B",
+     "text": "AWS Shield Advanced"
+    },
+    {
+     "id": "C",
+     "text": "AWS Shield Standard"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Macie"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Shield Standard\nAWS Shield Standard está habilitado para todos los clientes y protege contra los ataques DDoS más comunes sin cargo adicional.\nPor qué las otras opciones son incorrectas:\n- AWS Shield Advanced: Shield Advanced es una suscripción de pago con protecciones adicionales.\n- Amazon Macie: Macie descubre datos sensibles en S3.\n- AWS Artifact: Artifact proporciona informes de cumplimiento.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-09",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/waf/latest/developerguide/ddos-overview.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/waf/latest/developerguide/ddos-overview.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-10",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación web detrás de un Application Load Balancer recibe intentos de inyección SQL y cross-site scripting. ¿Qué servicio ayuda a bloquear estas solicitudes?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Config"
+    },
+    {
+     "id": "B",
+     "text": "AWS CloudTrail"
+    },
+    {
+     "id": "C",
+     "text": "AWS WAF"
+    },
+    {
+     "id": "D",
+     "text": "Amazon EBS"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS WAF\nAWS WAF es un firewall de aplicaciones web que filtra solicitudes HTTP(S) según reglas configurables.\nPor qué las otras opciones son incorrectas:\n- AWS CloudTrail: CloudTrail registra llamadas a la API; no filtra tráfico.\n- Amazon EBS: EBS es almacenamiento en bloques.\n- AWS Config: Config evalúa configuraciones y no bloquea solicitudes.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-10",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-11",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué servicio permite crear y controlar las claves de cifrado que usan otros servicios de AWS para proteger los datos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Key Management Service (AWS KMS)"
+    },
+    {
+     "id": "B",
+     "text": "Amazon SQS"
+    },
+    {
+     "id": "C",
+     "text": "AWS Lambda"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Route 53"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Key Management Service (AWS KMS)\nAWS KMS permite crear y administrar claves criptográficas y controlar su uso.\nPor qué las otras opciones son incorrectas:\n- Amazon Route 53: Route 53 es un servicio de DNS.\n- AWS Lambda: Lambda ejecuta código sin servidores.\n- Amazon SQS: SQS es un servicio de colas de mensajes.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-11",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-12",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Tras eliminarse un recurso por error, el equipo necesita saber qué usuario realizó la llamada a la API y cuándo. ¿Qué servicio registra esta información?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "B",
+     "text": "AWS Trusted Advisor"
+    },
+    {
+     "id": "C",
+     "text": "AWS CloudTrail"
+    },
+    {
+     "id": "D",
+     "text": "Amazon CloudWatch Alarms"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS CloudTrail\nCloudTrail registra la actividad de la cuenta y las llamadas a la API, incluido el usuario, el origen y la hora.\nPor qué las otras opciones son incorrectas:\n- Amazon CloudWatch Alarms: Las alarmas de CloudWatch avisan sobre métricas, no registran quién hizo cada llamada.\n- AWS Trusted Advisor: Trusted Advisor da recomendaciones de buenas prácticas.\n- Amazon Route 53: Route 53 es un servicio de DNS.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-12",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d2-13",
+   "certificationId": "clf-c02",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuáles DOS tareas son responsabilidad del cliente según el modelo de responsabilidad compartida?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Decidir si cifrar los datos almacenados en S3"
+    },
+    {
+     "id": "B",
+     "text": "Controlar el acceso físico a las instalaciones de AWS"
+    },
+    {
+     "id": "C",
+     "text": "Reemplazar discos defectuosos en los centros de datos"
+    },
+    {
+     "id": "D",
+     "text": "Mantener el software del hipervisor"
+    },
+    {
+     "id": "E",
+     "text": "Administrar los usuarios y permisos de IAM"
+    }
+   ],
+   "correctAnswers": [
+    "A",
+    "E"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Administrar los usuarios y permisos de IAM; Decidir si cifrar los datos almacenados en S3\nEl cliente gestiona identidades, permisos y la configuración de sus datos, incluido el cifrado.\nPor qué las otras opciones son incorrectas:\n- Reemplazar discos defectuosos en los centros de datos: Reemplazar hardware es tarea de AWS.\n- Controlar el acceso físico a las instalaciones de AWS: El acceso físico a las instalaciones lo controla AWS.\n- Mantener el software del hipervisor: El hipervisor forma parte de la infraestructura gestionada por AWS.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-13",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/compliance/shared-responsibility-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-01",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa necesita servidores virtuales con control sobre el sistema operativo y capacidad ajustable. ¿Qué servicio debe elegir?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Lambda"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "C",
+     "text": "Amazon EC2"
+    },
+    {
+     "id": "D",
+     "text": "Amazon S3"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon EC2\nAmazon EC2 ofrece capacidad de cómputo redimensionable en forma de instancias virtuales con control sobre el sistema operativo.\nPor qué las otras opciones son incorrectas:\n- AWS Lambda: Lambda ejecuta código sin gestionar servidores ni sistema operativo.\n- Amazon S3: S3 almacena objetos.\n- Amazon Route 53: Route 53 es un servicio de DNS.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-01",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-02",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un desarrollador quiere ejecutar código en respuesta a eventos sin aprovisionar ni administrar servidores y pagar solo por el tiempo de ejecución. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Lambda"
+    },
+    {
+     "id": "B",
+     "text": "AWS Direct Connect"
+    },
+    {
+     "id": "C",
+     "text": "Amazon EC2"
+    },
+    {
+     "id": "D",
+     "text": "Amazon EBS"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Lambda\nAWS Lambda ejecuta código sin servidores y cobra por las solicitudes y el tiempo de cómputo utilizados.\nPor qué las otras opciones son incorrectas:\n- Amazon EC2: EC2 requiere gestionar instancias.\n- Amazon EBS: EBS es almacenamiento en bloques.\n- AWS Direct Connect: Direct Connect es una conexión de red dedicada.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-02",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-03",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa necesita almacenar grandes cantidades de imágenes y vídeos como objetos con alta durabilidad y acceso por Internet. ¿Qué servicio es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon RDS"
+    },
+    {
+     "id": "B",
+     "text": "Amazon VPC"
+    },
+    {
+     "id": "C",
+     "text": "Amazon S3"
+    },
+    {
+     "id": "D",
+     "text": "Amazon EBS"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon S3\nAmazon S3 es un servicio de almacenamiento de objetos con alta durabilidad, escalabilidad y disponibilidad.\nPor qué las otras opciones son incorrectas:\n- Amazon EBS: EBS es almacenamiento en bloques ligado a instancias EC2.\n- Amazon RDS: RDS es un servicio de bases de datos relacionales.\n- Amazon VPC: VPC es una red virtual.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-03",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-04",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una instancia de EC2 necesita un disco persistente de baja latencia, que conserve los datos al detener la instancia. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon S3 Glacier"
+    },
+    {
+     "id": "B",
+     "text": "Amazon CloudFront"
+    },
+    {
+     "id": "C",
+     "text": "Amazon EBS"
+    },
+    {
+     "id": "D",
+     "text": "AWS Shield"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon EBS\nAmazon EBS ofrece volúmenes de almacenamiento en bloques persistentes para instancias EC2.\nPor qué las otras opciones son incorrectas:\n- Amazon S3 Glacier: Glacier es para archivado a largo plazo, no para discos de instancia.\n- Amazon CloudFront: CloudFront es una red de entrega de contenido.\n- AWS Shield: Shield es protección contra DDoS.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-04",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-05",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Varias instancias Linux en distintas zonas de disponibilidad deben compartir el mismo sistema de archivos. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon EBS"
+    },
+    {
+     "id": "B",
+     "text": "AWS Lambda"
+    },
+    {
+     "id": "C",
+     "text": "Amazon SNS"
+    },
+    {
+     "id": "D",
+     "text": "Amazon EFS"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon EFS\nAmazon EFS es un sistema de archivos elástico y compartido (NFS) accesible desde múltiples instancias.\nPor qué las otras opciones son incorrectas:\n- Amazon EBS: EBS ofrece almacenamiento en bloques para una instancia, no un sistema de archivos compartido entre varias.\n- AWS Lambda: Lambda no ofrece un sistema de archivos compartido para instancias.\n- Amazon SNS: SNS es un servicio de mensajería.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-05",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-06",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere una base de datos relacional administrada, con copias de seguridad automáticas y parches gestionados por AWS. ¿Qué servicio debe elegir?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon DynamoDB"
+    },
+    {
+     "id": "B",
+     "text": "Amazon RDS"
+    },
+    {
+     "id": "C",
+     "text": "Amazon S3"
+    },
+    {
+     "id": "D",
+     "text": "Amazon CloudFront"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon RDS\nAmazon RDS facilita operar bases de datos relacionales, automatizando copias de seguridad, parches y recuperación.\nPor qué las otras opciones son incorrectas:\n- Amazon DynamoDB: DynamoDB es una base de datos NoSQL, no relacional.\n- Amazon S3: S3 almacena objetos.\n- Amazon CloudFront: CloudFront distribuye contenido.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-06",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-07",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación necesita una base de datos NoSQL de clave-valor con latencia de milisegundos a cualquier escala, sin administrar servidores. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon EFS"
+    },
+    {
+     "id": "B",
+     "text": "AWS CloudFormation"
+    },
+    {
+     "id": "C",
+     "text": "Amazon DynamoDB"
+    },
+    {
+     "id": "D",
+     "text": "Amazon RDS"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon DynamoDB\nDynamoDB es una base de datos NoSQL totalmente administrada con rendimiento de milisegundos.\nPor qué las otras opciones son incorrectas:\n- Amazon RDS: RDS es una base de datos relacional que requiere elegir instancias.\n- Amazon EFS: EFS es un sistema de archivos.\n- AWS CloudFormation: CloudFormation aprovisiona recursos como código, no almacena datos de aplicación.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-07",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-08",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere definir una red virtual aislada en AWS, con sus propios rangos de direcciones IP y subredes. ¿Qué servicio permite hacerlo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon VPC"
+    },
+    {
+     "id": "B",
+     "text": "Amazon CloudFront"
+    },
+    {
+     "id": "C",
+     "text": "AWS WAF"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SQS"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon VPC\nAmazon VPC permite lanzar recursos en una red virtual lógicamente aislada que usted define.\nPor qué las otras opciones son incorrectas:\n- Amazon CloudFront: CloudFront entrega contenido desde ubicaciones perimetrales.\n- AWS WAF: WAF filtra solicitudes web.\n- Amazon SQS: SQS es un servicio de colas.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-08",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-09",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué servicio de AWS proporciona un servicio de nombres de dominio (DNS) altamente disponible?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Lambda"
+    },
+    {
+     "id": "B",
+     "text": "AWS KMS"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "D",
+     "text": "Amazon EBS"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Route 53\nAmazon Route 53 es un servicio DNS escalable que también permite registrar dominios y comprobar el estado de los recursos.\nPor qué las otras opciones son incorrectas:\n- Amazon EBS: EBS es almacenamiento en bloques.\n- AWS Lambda: Lambda ejecuta código sin servidores.\n- AWS KMS: KMS administra claves de cifrado.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-09",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-10",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Los usuarios de una empresa en varios continentes experimentan alta latencia al descargar contenido estático del sitio. ¿Qué servicio ayuda a reducirla?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Backup"
+    },
+    {
+     "id": "B",
+     "text": "Amazon CloudFront"
+    },
+    {
+     "id": "C",
+     "text": "AWS Organizations"
+    },
+    {
+     "id": "D",
+     "text": "Amazon RDS"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon CloudFront\nCloudFront es una red de entrega de contenido (CDN) que almacena en caché el contenido en ubicaciones perimetrales cercanas a los usuarios.\nPor qué las otras opciones son incorrectas:\n- AWS Backup: AWS Backup centraliza copias de seguridad.\n- Amazon RDS: RDS es una base de datos relacional.\n- AWS Organizations: Organizations administra múltiples cuentas.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-10",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-11",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación se ejecuta en varias instancias EC2 y se necesita repartir el tráfico entrante entre ellas. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Macie"
+    },
+    {
+     "id": "B",
+     "text": "AWS Artifact"
+    },
+    {
+     "id": "C",
+     "text": "AWS Config"
+    },
+    {
+     "id": "D",
+     "text": "Elastic Load Balancing"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Elastic Load Balancing\nElastic Load Balancing distribuye el tráfico entrante entre varios destinos, como instancias EC2, en una o más zonas de disponibilidad.\nPor qué las otras opciones son incorrectas:\n- AWS Config: Config evalúa configuraciones de recursos.\n- Amazon Macie: Macie descubre datos sensibles.\n- AWS Artifact: Artifact proporciona informes de cumplimiento.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-11",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-12",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere que el número de instancias EC2 aumente o disminuya automáticamente según la carga. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Direct Connect"
+    },
+    {
+     "id": "B",
+     "text": "AWS Snowball"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "D",
+     "text": "Amazon EC2 Auto Scaling"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon EC2 Auto Scaling\nEC2 Auto Scaling ajusta automáticamente la cantidad de instancias según políticas y métricas.\nPor qué las otras opciones son incorrectas:\n- AWS Direct Connect: Direct Connect es una conexión de red dedicada.\n- Amazon Route 53: Route 53 es un servicio de DNS.\n- AWS Snowball: Snowball es un dispositivo para transferir datos físicamente.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-12",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-13",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo necesita recopilar métricas de sus recursos y recibir una alerta cuando el uso de CPU supere un umbral. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon S3 Glacier"
+    },
+    {
+     "id": "B",
+     "text": "AWS Snowball"
+    },
+    {
+     "id": "C",
+     "text": "Amazon CloudWatch"
+    },
+    {
+     "id": "D",
+     "text": "AWS Artifact"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon CloudWatch\nAmazon CloudWatch recopila métricas y registros, y permite crear alarmas que reaccionan a umbrales.\nPor qué las otras opciones son incorrectas:\n- AWS Artifact: Artifact proporciona informes de cumplimiento.\n- Amazon S3 Glacier: Glacier es almacenamiento de archivado.\n- AWS Snowball: Snowball transfiere datos físicamente.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-13",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-14",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Para que una aplicación siga disponible si falla un centro de datos, ¿qué debe hacer una empresa?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Desplegar los recursos en varias zonas de disponibilidad de una región"
+    },
+    {
+     "id": "B",
+     "text": "Desplegar todos los recursos en una sola zona de disponibilidad"
+    },
+    {
+     "id": "C",
+     "text": "Usar una única instancia de mayor tamaño"
+    },
+    {
+     "id": "D",
+     "text": "Desactivar las copias de seguridad para ahorrar costos"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Desplegar los recursos en varias zonas de disponibilidad de una región\nLas zonas de disponibilidad están aisladas entre sí dentro de una región; usar varias da alta disponibilidad.\nPor qué las otras opciones son incorrectas:\n- Desplegar todos los recursos en una sola zona de disponibilidad: Una sola zona sigue siendo un único punto de fallo.\n- Usar una única instancia de mayor tamaño: Una instancia mayor no elimina el punto único de fallo.\n- Desactivar las copias de seguridad para ahorrar costos: Desactivar copias de seguridad reduce la resiliencia.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-14",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/about-aws/global-infrastructure/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/about-aws/global-infrastructure/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-15",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una arquitectura necesita desacoplar el componente que recibe pedidos del que los procesa, de modo que los mensajes no se pierdan si el procesador falla. ¿Qué servicio ayuda?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Artifact"
+    },
+    {
+     "id": "B",
+     "text": "Amazon SQS"
+    },
+    {
+     "id": "C",
+     "text": "Amazon EBS"
+    },
+    {
+     "id": "D",
+     "text": "AWS Shield"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SQS\nAmazon SQS es un servicio de colas de mensajes administrado que desacopla los componentes de una aplicación.\nPor qué las otras opciones son incorrectas:\n- AWS Shield: Shield protege contra DDoS.\n- Amazon EBS: EBS es almacenamiento en bloques.\n- AWS Artifact: Artifact distribuye informes de cumplimiento.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-15",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-16",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo quiere definir su infraestructura en plantillas y desplegarla de forma repetible. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS CloudFormation"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Inspector"
+    },
+    {
+     "id": "C",
+     "text": "AWS Budgets"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Macie"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS CloudFormation\nAWS CloudFormation permite modelar y aprovisionar recursos de AWS mediante plantillas (infraestructura como código).\nPor qué las otras opciones son incorrectas:\n- Amazon Inspector: Inspector busca vulnerabilidades.\n- AWS Budgets: Budgets controla costos.\n- Amazon Macie: Macie descubre datos sensibles.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-16",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d3-17",
+   "certificationId": "clf-c02",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa debe conservar datos de auditoría durante años, con acceso muy poco frecuente y al menor costo posible. ¿Qué opción es la más adecuada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon EBS"
+    },
+    {
+     "id": "B",
+     "text": "Amazon S3 Standard"
+    },
+    {
+     "id": "C",
+     "text": "Almacenamiento de instancia de EC2"
+    },
+    {
+     "id": "D",
+     "text": "Clases de almacenamiento S3 Glacier"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Clases de almacenamiento S3 Glacier\nLas clases S3 Glacier están diseñadas para archivado a largo plazo con costos de almacenamiento muy bajos.\nPor qué las otras opciones son incorrectas:\n- Amazon S3 Standard: S3 Standard está pensado para acceso frecuente y cuesta más.\n- Amazon EBS: EBS es almacenamiento en bloques para instancias y resulta más caro para archivado.\n- Almacenamiento de instancia de EC2: El almacenamiento de instancia es temporal.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-17",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/s3/storage-classes/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/s3/storage-classes/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d4-01",
+   "certificationId": "clf-c02",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa ejecuta procesos por lotes tolerantes a interrupciones y quiere reducir al máximo el costo de cómputo. ¿Qué opción de compra debe considerar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Instancias bajo demanda con capacidad fija"
+    },
+    {
+     "id": "B",
+     "text": "Instancias Spot de Amazon EC2"
+    },
+    {
+     "id": "C",
+     "text": "Instancias reservadas por 3 años para una carga impredecible"
+    },
+    {
+     "id": "D",
+     "text": "Hosts dedicados"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Instancias Spot de Amazon EC2\nLas instancias Spot usan capacidad sobrante con descuentos de hasta el 90 %, pero pueden interrumpirse.\nPor qué las otras opciones son incorrectas:\n- Instancias bajo demanda con capacidad fija: Bajo demanda cuesta más que Spot para cargas tolerantes a interrupciones.\n- Hosts dedicados: Los hosts dedicados son más caros y se usan por requisitos de licencias o cumplimiento.\n- Instancias reservadas por 3 años para una carga impredecible: Un compromiso de 3 años no encaja con una carga impredecible.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-01",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/ec2/pricing/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/ec2/pricing/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d4-02",
+   "certificationId": "clf-c02",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa tiene una carga estable y predecible y puede comprometerse a un uso constante durante 1 o 3 años a cambio de un descuento. ¿Qué opción debe considerar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Transferencia de datos de entrada"
+    },
+    {
+     "id": "B",
+     "text": "Savings Plans"
+    },
+    {
+     "id": "C",
+     "text": "Instancias Spot"
+    },
+    {
+     "id": "D",
+     "text": "Pago bajo demanda sin compromiso"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Savings Plans\nLos Savings Plans ofrecen precios reducidos a cambio de comprometer un nivel de uso por 1 o 3 años.\nPor qué las otras opciones son incorrectas:\n- Instancias Spot: Spot ofrece descuento pero con riesgo de interrupción, no un compromiso estable.\n- Pago bajo demanda sin compromiso: Bajo demanda no ofrece descuento por compromiso.\n- Transferencia de datos de entrada: La transferencia de datos de entrada no es una opción de ahorro por compromiso.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-02",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d4-03",
+   "certificationId": "clf-c02",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un gerente quiere visualizar y analizar los costos y el uso de AWS de los últimos meses. ¿Qué herramienta debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Cost Explorer"
+    },
+    {
+     "id": "B",
+     "text": "Amazon GuardDuty"
+    },
+    {
+     "id": "C",
+     "text": "AWS Artifact"
+    },
+    {
+     "id": "D",
+     "text": "AWS Snowball"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Cost Explorer\nAWS Cost Explorer permite visualizar, entender y gestionar los costos y el uso a lo largo del tiempo.\nPor qué las otras opciones son incorrectas:\n- AWS Artifact: Artifact proporciona informes de cumplimiento.\n- Amazon GuardDuty: GuardDuty detecta amenazas.\n- AWS Snowball: Snowball transfiere datos físicamente.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-03",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d4-04",
+   "certificationId": "clf-c02",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere recibir una alerta cuando su gasto mensual en AWS supere un umbral definido. ¿Qué servicio debe configurar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS CloudTrail"
+    },
+    {
+     "id": "B",
+     "text": "AWS Budgets"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "D",
+     "text": "AWS WAF"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Budgets\nAWS Budgets permite definir presupuestos de costo y uso y recibir alertas al superarlos.\nPor qué las otras opciones son incorrectas:\n- AWS CloudTrail: CloudTrail registra llamadas a la API.\n- Amazon Route 53: Route 53 es un servicio de DNS.\n- AWS WAF: WAF filtra solicitudes web.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-04",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d4-05",
+   "certificationId": "clf-c02",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué plan de AWS Support incluye un Technical Account Manager (TAM) asignado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Basic Support"
+    },
+    {
+     "id": "B",
+     "text": "Enterprise Support"
+    },
+    {
+     "id": "C",
+     "text": "Developer Support"
+    },
+    {
+     "id": "D",
+     "text": "Business Support"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Enterprise Support\nEl plan Enterprise Support incluye un Technical Account Manager que proporciona orientación proactiva.\nPor qué las otras opciones son incorrectas:\n- Basic Support: Basic Support no incluye un TAM.\n- Developer Support: Developer Support no incluye un TAM.\n- Business Support: Business Support no incluye un TAM asignado.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-05",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d4-06",
+   "certificationId": "clf-c02",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué herramienta de AWS ofrece recomendaciones para optimizar costos, rendimiento, seguridad y tolerancia a fallos de una cuenta?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Snowball"
+    },
+    {
+     "id": "B",
+     "text": "AWS Trusted Advisor"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "D",
+     "text": "AWS Lambda"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Trusted Advisor\nTrusted Advisor inspecciona el entorno y recomienda acciones según buenas prácticas de AWS.\nPor qué las otras opciones son incorrectas:\n- AWS Snowball: Snowball transfiere datos físicamente.\n- Amazon Route 53: Route 53 es un servicio de DNS.\n- AWS Lambda: Lambda ejecuta código sin servidores.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-06",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d4-07",
+   "certificationId": "clf-c02",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa con varias cuentas de AWS quiere recibir una sola factura y combinar el uso para obtener descuentos por volumen. ¿Qué servicio ofrece esto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon CloudFront"
+    },
+    {
+     "id": "B",
+     "text": "AWS Organizations con facturación consolidada"
+    },
+    {
+     "id": "C",
+     "text": "AWS KMS"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Inspector"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Organizations con facturación consolidada\nAWS Organizations ofrece facturación consolidada y permite que el uso combinado de las cuentas califique para descuentos por volumen.\nPor qué las otras opciones son incorrectas:\n- Amazon Inspector: Inspector busca vulnerabilidades.\n- AWS KMS: KMS administra claves de cifrado.\n- Amazon CloudFront: CloudFront es una red de entrega de contenido.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-07",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-d4-08",
+   "certificationId": "clf-c02",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Antes de desplegar una arquitectura, un equipo quiere estimar cuánto costará en AWS. ¿Qué herramienta debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Pricing Calculator"
+    },
+    {
+     "id": "B",
+     "text": "AWS Shield"
+    },
+    {
+     "id": "C",
+     "text": "AWS CloudTrail"
+    },
+    {
+     "id": "D",
+     "text": "Amazon GuardDuty"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Pricing Calculator\nAWS Pricing Calculator permite estimar el costo de servicios y arquitecturas antes de usarlos.\nPor qué las otras opciones son incorrectas:\n- AWS CloudTrail: CloudTrail registra la actividad de la cuenta.\n- Amazon GuardDuty: GuardDuty detecta amenazas.\n- AWS Shield: Shield protege contra DDoS.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-08",
+     "file": "question-bank/authored-es/clf-c02/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  }
+ ]
+}

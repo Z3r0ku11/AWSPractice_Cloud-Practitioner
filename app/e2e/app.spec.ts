@@ -3,7 +3,9 @@ import { expect, test } from '@playwright/test'
 import { answerCurrent, mockBanks, startSession } from './helpers'
 
 test.describe('catalog and navigation', () => {
-  test('with the repo data every certification shows Banco en preparación and cannot start', async ({ page }) => {
+  test('with no active bank every certification shows Banco en preparación and cannot start', async ({ page }) => {
+    // The repo now publishes a real CLF-C02 bank; this test covers the empty state with intercepted counts.
+    await mockBanks(page, [])
     await page.goto('/')
     await expect(page.getByText('Banco en preparación')).toHaveCount(4)
     await expect(page.getByText('0 preguntas activas')).toHaveCount(4)

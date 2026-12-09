@@ -26,7 +26,8 @@ def test_legacy_banks_are_inactive_with_expected_counts_and_files_exist():
     for e in entries:  # nothing was moved or deleted
         assert (REPO / e["path"]).exists(), e["bankId"]
     assert lifecycle.verify_counts(entries) == []  # counts come from the real files
-    assert lifecycle.active_banks(entries) == []
+    # Only new Spanish banks may be ACTIVE; every legacy bank stays INACTIVE.
+    assert all(e["language"] == "es" and e["bankId"].endswith("-" + e["version"]) for e in lifecycle.active_banks(entries))
 
 
 def test_unknown_or_missing_state_is_an_error(tmp_path):
@@ -103,9 +104,11 @@ def test_public_build_rejects_non_authorized_records_in_active_bank(tmp_path):
 def test_repository_public_data_has_no_legacy_or_es419_files():
     public = build_public_bank.PUBLIC_DIR
     names = sorted(p.relative_to(public).as_posix() for p in public.rglob("*") if p.is_file())
-    assert names == ["catalog-counts.json"]
+    active = lifecycle.active_banks()
+    assert names == sorted(["catalog-counts.json"] + [f"{e['bankId']}.json" for e in active])
     counts = json.loads((public / "catalog-counts.json").read_text(encoding="utf-8"))["certifications"]
-    assert {k: v["total"] for k, v in counts.items()} == {"aif-c01": 0, "clf-c02": 0, "pmp-2026": 0, "saa-c03": 0}
+    expected = {c: sum(e["questionCount"] for e in active if e["certificationId"] == c) for c in ("aif-c01", "clf-c02", "pmp-2026", "saa-c03")}
+    assert {k: v["total"] for k, v in counts.items()} == expected
 
 
 def test_governance_report_is_in_sync_and_has_counts_only():
@@ -113,6 +116,7 @@ def test_governance_report_is_in_sync_and_has_counts_only():
     report = build_governance_report.build_report(lifecycle.load_lifecycle(), source_registry.load_registry())
     on_disk = json.loads(build_governance_report.REPORT_PATH.read_text(encoding="utf-8"))
     assert report == on_disk
-    assert report["legacyOriginalQuestionsDeactivated"] == 2867 and report["activeQuestions"] == 0
+    assert report["legacyOriginalQuestionsDeactivated"] == 2867
+    assert report["activeQuestions"] == sum(e["questionCount"] for e in lifecycle.active_banks())
     assert report["sources"]["authorized"] == 0
     assert copy.deepcopy(report) == report

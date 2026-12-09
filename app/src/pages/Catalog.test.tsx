@@ -11,7 +11,7 @@ import { makeBank } from '../test/fixtures'
 // Catalog shows active counts only; every certification without an active bank is "Banco en preparación".
 const realCounts = JSON.parse(
   readFileSync(resolve(__dirname, '../../public/data/catalog-counts.json'), 'utf-8'),
-) as { certifications: Record<string, { total: number }> }
+) as { certifications: Record<string, { total: number; banks: { lifecycle: string; language: string; total: number }[] }> }
 
 function renderHome() {
   return render(
@@ -30,21 +30,28 @@ afterEach(() => {
 })
 
 describe('catalog counts', () => {
-  it('the committed catalog-counts.json has no active question', () => {
-    for (const c of Object.values(realCounts.certifications)) expect(c.total).toBe(0)
+  it('the committed catalog-counts.json counts only ACTIVE Spanish banks', () => {
+    for (const c of Object.values(realCounts.certifications)) {
+      const active = c.banks.filter((b) => b.lifecycle === 'ACTIVE')
+      expect(c.total).toBe(active.reduce((n, b) => n + b.total, 0))
+      for (const b of c.banks) expect(b.language).toBe('es')
+    }
   })
 
-  it('with the repo data every certification shows Banco en preparación and a disabled start', async () => {
+  it('with the repo data only certifications without active questions show Banco en preparación and a disabled start', async () => {
     vi.stubGlobal(
       'fetch',
       vi.fn(async () => ({ ok: true, status: 200, json: async () => realCounts })),
     )
     renderHome()
-    expect(await screen.findAllByText('Banco en preparación')).toHaveLength(4)
-    expect(screen.getAllByText('0 preguntas activas')).toHaveLength(4)
+    const empty = Object.values(realCounts.certifications).filter((c) => c.total === 0).length
+    if (empty > 0) expect(await screen.findAllByText('Banco en preparación')).toHaveLength(empty)
+    expect((await screen.findAllByText(/preguntas activas/)).length).toBeGreaterThanOrEqual(4)
     const pmp = cardFor('Project Management Professional')
-    expect(within(pmp).getByRole('button', { name: /Practicar/ })).toBeDisabled()
-    expect(within(pmp).queryByRole('link', { name: /Practicar/ })).toBeNull()
+    if (realCounts.certifications['pmp-2026'].total === 0) {
+      expect(within(pmp).getByRole('button', { name: /Practicar/ })).toBeDisabled()
+      expect(within(pmp).queryByRole('link', { name: /Practicar/ })).toBeNull()
+    }
   })
 
   it('never adds the questions of an INACTIVE bank to the count', async () => {
