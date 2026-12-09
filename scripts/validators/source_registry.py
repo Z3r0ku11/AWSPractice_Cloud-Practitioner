@@ -1,8 +1,11 @@
-"""Registry of owner-identified Spanish sources with license gating.
+"""Registry of owner-identified Spanish sources. Research and incorporation are separate.
 
-question-bank/governance/sources.json lists each source per certification. A source is authorized only when it is
-declared authorized AND records a license, a reuse authorization and an evidence reference. An unknown license
-means quarantined. Nothing is inferred: absent fields stay null.
+question-bank/governance/sources.json lists each source per certification.
+Research (inspect public files, count, evaluate technically) needs no approval and no license: any registered source
+is researchable. Incorporation and publication need documented reuse: a source is `authorized` when it records a
+license, a reuse authorization and an evidence reference. Missing or uncertain permissions leave the source
+`registered` (not blocked, not published); other sources keep going. `quarantined` is only an explicit decision
+that a source cannot be reused. Nothing is inferred: absent fields stay null.
 """
 from __future__ import annotations
 
@@ -11,7 +14,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 REGISTRY_PATH = REPO_ROOT / "question-bank" / "governance" / "sources.json"
-STATUSES = ("pending-approval", "authorized", "quarantined")
+STATUSES = ("registered", "authorized", "quarantined")
 REQUIRED_FIELDS = ("sourceId", "certificationId", "name", "url", "language", "license", "reuseAuthorization", "status", "evidenceRef")
 EVIDENCE_FIELDS = ("license", "reuseAuthorization", "evidenceRef")
 
@@ -55,16 +58,17 @@ def load_registry(path: Path = REGISTRY_PATH) -> list[dict]:
 
 
 def gate(entry: dict | None) -> str:
-    """Effective status. 'authorized' only with declared authorization plus license, reuse authorization and
-    evidence. Declared authorized without that evidence, unknown status or unregistered source: quarantined."""
-    if entry is None:
+    """Incorporation status: 'authorized' when license, reuse authorization and evidence are all recorded;
+    'quarantined' for an unregistered source, an unknown status or an explicit quarantine decision;
+    otherwise 'registered' (researchable, not publishable, no manual approval needed to keep researching)."""
+    if entry is None or entry.get("status") not in STATUSES or entry.get("status") == "quarantined":
         return "quarantined"
-    declared = entry.get("status")
-    if declared == "authorized":
-        return "authorized" if all(_present(entry.get(f)) for f in EVIDENCE_FIELDS) else "quarantined"
-    if declared == "pending-approval":
-        return "pending-approval"
-    return "quarantined"
+    return "authorized" if all(_present(entry.get(f)) for f in EVIDENCE_FIELDS) else "registered"
+
+
+def researchable(entry: dict | None) -> bool:
+    """Any registered source may be inspected, counted and evaluated, whatever its license state."""
+    return entry is not None
 
 
 def find(sources: list[dict], source_id: str) -> dict | None:

@@ -5,7 +5,7 @@ from validators.validate_schema import schema_errors
 
 AUTH = {"sourceId": "s-1", "certificationId": "clf-c02", "name": "S", "url": "https://example.test/s", "language": "es",
         "license": "CC-BY-4.0", "reuseAuthorization": "owner-email", "status": "authorized", "evidenceRef": "evidence-1"}
-PENDING = {**AUTH, "license": None, "reuseAuthorization": None, "evidenceRef": None, "status": "pending-approval"}
+PENDING = {**AUTH, "license": None, "reuseAuthorization": None, "evidenceRef": None, "status": "registered"}
 LIC = {"spdx": "CC-BY-4.0", "holder": "Autor", "notes": None}
 
 
@@ -115,3 +115,17 @@ def test_write_bank_layout_for_authorized_records(tmp_path):
     data = json.loads(path.read_text(encoding="utf-8"))
     assert data["count"] == 1 and data["language"] == "es" and data["contentVersion"] == "2026.1"
     assert nn.bank_path("pmp-2026", "v1", tmp_path).parts[-5:] == ("pmi", "pmp-2026", "es", "v1", "bank.json")
+
+
+def test_evaluate_mode_inspects_unlicensed_sources_and_writes_nothing(tmp_path):
+    no_license = raw(1)
+    no_license.pop("license")
+    bad = raw(2, question="Pregunta con respuesta inválida", correct=("Z",))
+    result = nn.normalize_batch(batch(no_license, bad, raw(3, question="Otra pregunta distinta")), [PENDING], None, evaluate=True)
+    assert result["records"] == []
+    assert result["counts"]["received"] == 3 and result["counts"]["evaluatedClean"] == 2
+    assert result["counts"]["rejectedInvalidAnswer"] == 1
+    assert "rejectedLicenseMissing" not in result["counts"] and "rejectedSourceNotAuthorized" not in result["counts"]
+    assert nn.normalize_batch(batch(raw(1), source="unregistered"), [PENDING], None, evaluate=True)["counts"]["rejectedSourceNotRegistered"] == 1
+    # incorporation is still gated by documented reuse
+    assert nn.normalize_batch(batch(raw(1)), [PENDING], None)["counts"] == {"received": 1, "rejectedSourceNotAuthorized": 1}

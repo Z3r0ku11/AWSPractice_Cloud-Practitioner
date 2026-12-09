@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "Owner-identified Spanish sources. None is authorized: content is imported only after license and reuse authorization evidence is recorded. URLs and licenses are never inferred.",
+  "description": "Owner-identified Spanish sources. Research (inspect, count, evaluate) needs no approval. Content is incorporated and published only when license, reuseAuthorization and evidenceRef are recorded; uncertain sources stay registered and the others continue. URLs and licenses are never inferred.",
   "sources": [
     {
       "sourceId": "examundo-clf-c02",
@@ -10,8 +10,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     },
     {
       "sourceId": "certifydeck-clf-c02",
@@ -21,8 +22,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     },
     {
       "sourceId": "certificatest-clf-c02",
@@ -32,8 +34,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     },
     {
       "sourceId": "dominickcg-clf-c02",
@@ -43,8 +46,13 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "quarantined",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": {
+        "inspected": "repository-metadata",
+        "licenseObservation": "none-declared",
+        "reuseDocumented": false
+      }
     },
     {
       "sourceId": "anedre-saa-c03",
@@ -54,8 +62,13 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "quarantined",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": {
+        "inspected": "repository-metadata",
+        "licenseObservation": "none-declared",
+        "reuseDocumented": false
+      }
     },
     {
       "sourceId": "l1tnzo-saa-c03",
@@ -65,8 +78,13 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "quarantined",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": {
+        "inspected": "repository-metadata",
+        "licenseObservation": "none-declared",
+        "reuseDocumented": false
+      }
     },
     {
       "sourceId": "examundo-saa-c03",
@@ -76,8 +94,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     },
     {
       "sourceId": "auladex-saa-c03",
@@ -87,8 +106,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     },
     {
       "sourceId": "the-work-gym-pmp-2026",
@@ -98,8 +118,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     },
     {
       "sourceId": "sazert-pmp-2026",
@@ -109,8 +130,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     },
     {
       "sourceId": "examundo-pmp-2026",
@@ -120,8 +142,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     },
     {
       "sourceId": "udemy-authorized-pmp-2026",
@@ -131,8 +154,9 @@
       "language": "es",
       "license": null,
       "reuseAuthorization": null,
-      "status": "pending-approval",
-      "evidenceRef": null
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
     }
   ],
   "pendingCertifications": [

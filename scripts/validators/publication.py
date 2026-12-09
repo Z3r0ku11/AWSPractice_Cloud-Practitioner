@@ -58,9 +58,9 @@ def decide(record: dict, rules: dict, registry: list[dict] | None = None) -> tup
         gated = source_registry.gate(entry)
         if gated == "authorized":
             return "authorized", None
-        if gated == "pending-approval":
-            return "pending", None
-        return "quarantined", (rule or {}).get("reason", "source-not-authorized")
+        if gated == "registered":
+            return "pending", "reuse-not-documented"
+        return "quarantined", (rule or {}).get("reason", "source-quarantined")
     if rule is None:
         return "pending", None
     if rule.get("requiresTechnicalReview") or (record.get("origin") or {}).get("type") == "ai-generated":

@@ -8,7 +8,7 @@ Este documento describe cómo se separan los bancos activos, históricos, fuente
 | --- | --- | --- |
 | Bancos activos | `question-bank/<aws\|pmi>/<cert>/es/<bankVersion>/bank.json` | `lifecycle: ACTIVE` en `question-bank/governance/lifecycle.json` |
 | Bancos históricos | `question-bank/aws/<cert>/bank.json`, `question-bank/pmi/pmp-2026/bank.json`, `question-bank/i18n/es-419/` | `INACTIVE` (bancos originales) o `ARCHIVED` (catálogo es-419 traducido) |
-| Fuentes pendientes de aprobación | `question-bank/governance/sources.json` | `status: pending-approval` |
+| Fuentes pendientes de aprobación | `question-bank/governance/sources.json` | `status: registered` (investigables; no publicables sin reutilización documentada) |
 | Contenido en cuarentena | `C:\AWSPractice\quarantine\<cert>\` (fuera del repo) y `lifecycle: QUARANTINE` | `publicationStatus: quarantined` |
 
 Los archivos históricos no se mueven ni se eliminan. Un banco desactivado sigue en `question-bank/` y en el historial de git. Solo cambia su estado en el manifiesto.
@@ -36,7 +36,7 @@ Los cuatro bancos originales suman 2.867 preguntas. El catálogo es-419 contiene
 
 ## Fuentes nuevas y autorización
 
-`question-bank/governance/sources.json` registra las fuentes indicadas por el propietario: CLF-C02 (Examundo, CertifyDeck, CertificaTest, dominickcg), SAA-C03 (Anedre, L1TnzO, Examundo, Auladex), PMP 2026 (The Work Gym, Sazert, Examundo, material autorizado de Udemy). AIF-C01 no tiene fuentes y queda en `pendingCertifications`. Todas las fuentes están en `pending-approval`, con `url`, `license`, `reuseAuthorization` y `evidenceRef` en `null`.
+`question-bank/governance/sources.json` registra las fuentes indicadas por el propietario: CLF-C02 (Examundo, CertifyDeck, CertificaTest, dominickcg), SAA-C03 (Anedre, L1TnzO, Examundo, Auladex), PMP 2026 (The Work Gym, Sazert, Examundo, material autorizado de Udemy). AIF-C01 no tiene fuentes y queda en `pendingCertifications`. Todas las fuentes están en `registered`. Investigar (inspeccionar archivos públicos, contar, evaluar con `normalize_new.py --evaluate`) no requiere aprobación ni licencia. Incorporar y publicar exige `license`, `reuseAuthorization` y `evidenceRef`; con permisos inciertos la fuente queda `registered` y el resto continúa.
 
 `source_registry.gate` devuelve `authorized` solo si la fuente se declara autorizada y registra licencia, autorización de reutilización y referencia de evidencia. Sin esos datos devuelve `quarantined`. `publication.decide` consulta ese registro: una fuente del registro nunca se publica por una regla distinta.
 

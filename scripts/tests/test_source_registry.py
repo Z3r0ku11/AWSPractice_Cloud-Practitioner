@@ -15,7 +15,7 @@ EXPECTED = {
 
 def entry(**kw):
     base = {"sourceId": "s-1", "certificationId": "clf-c02", "name": "S", "url": None, "language": "es", "license": None,
-            "reuseAuthorization": None, "status": "pending-approval", "evidenceRef": None}
+            "reuseAuthorization": None, "status": "registered", "evidenceRef": None}
     return {**base, **kw}
 
 
@@ -27,20 +27,27 @@ def test_seeded_registry_lists_owner_sources_and_authorizes_none():
     assert reg.authorized_sources(sources) == set()
     for s in sources:  # nothing invented
         assert (s["url"] is None or s["url"].startswith("https://github.com/")) and s["license"] is None and s["reuseAuthorization"] is None and s["evidenceRef"] is None
-        assert s["language"] == "es" and s["status"] in ("pending-approval", "quarantined")
-        assert reg.gate(s) != "authorized"
+        assert s["language"] == "es" and s["status"] == "registered"
+        assert reg.gate(s) == "registered" and reg.researchable(s)
 
 
-def test_unknown_license_is_never_authorized():
-    assert reg.gate(entry(status="authorized")) == "quarantined"
-    assert reg.gate(entry(status="authorized", license="CC-BY-4.0")) == "quarantined"
-    assert reg.gate(entry(status="authorized", license="CC-BY-4.0", reuseAuthorization="owner-email")) == "quarantined"
-    assert reg.gate(entry(status="authorized", license=" ", reuseAuthorization="x", evidenceRef="y")) == "quarantined"
+def test_uncertain_permissions_are_registered_not_quarantined_and_never_authorized():
+    assert reg.gate(entry()) == "registered"
+    assert reg.gate(entry(status="authorized")) == "registered"
+    assert reg.gate(entry(license="CC-BY-4.0")) == "registered"
+    assert reg.gate(entry(license="CC-BY-4.0", reuseAuthorization="owner-email")) == "registered"
+    assert reg.gate(entry(license=" ", reuseAuthorization="x", evidenceRef="y")) == "registered"
     assert reg.gate(None) == "quarantined"
     assert reg.gate(entry(status="surprise")) == "quarantined"
-    full = entry(status="authorized", license="CC-BY-4.0", reuseAuthorization="owner-email", evidenceRef="docs/ev.md")
-    assert reg.gate(full) == "authorized"
-    assert reg.gate(entry()) == "pending-approval"
+    assert reg.gate(entry(status="quarantined", license="MIT", reuseAuthorization="x", evidenceRef="y")) == "quarantined"
+    full = dict(license="CC-BY-4.0", reuseAuthorization="owner-email", evidenceRef="docs/ev.md")
+    assert reg.gate(entry(**full)) == "authorized"  # documented reuse is enough, no manual status flip
+    assert reg.gate(entry(status="authorized", **full)) == "authorized"
+
+
+def test_research_needs_no_license_or_approval():
+    assert reg.researchable(entry()) and reg.researchable(entry(status="quarantined"))
+    assert not reg.researchable(None)
 
 
 def test_validate_registry_reports_problems():
@@ -77,10 +84,10 @@ def _new_source_record(source_id):
 
 def test_new_source_records_publish_only_when_registry_says_authorized():
     rules, rec = load_rules(), _new_source_record("s-1")
-    assert decide(rec, rules, [entry()]) == ("pending", None)
-    assert decide(rec, rules, [entry(status="authorized")])[0] == "quarantined"
+    assert decide(rec, rules, [entry()]) == ("pending", "reuse-not-documented")
+    assert decide(rec, rules, [entry(status="authorized")]) == ("pending", "reuse-not-documented")
     assert decide(rec, rules, [entry(status="quarantined")])[0] == "quarantined"
-    ok = entry(status="authorized", license="CC-BY-4.0", reuseAuthorization="owner-email", evidenceRef="e")
+    ok = entry(license="CC-BY-4.0", reuseAuthorization="owner-email", evidenceRef="e")
     assert decide(rec, rules, [ok]) == ("authorized", None)
     # statuses stay separate fields: decide never edits validationStatus
     assert rec["validationStatus"] == {"structural": "valid", "technical": "unverified"}

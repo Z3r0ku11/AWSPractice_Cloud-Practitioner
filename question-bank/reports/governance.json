@@ -27,9 +27,9 @@
   "archivedTranslatedCatalogEntries": 125,
   "activeQuestions": 0,
   "sources": {
-    "pending-approval": 9,
+    "registered": 12,
     "authorized": 0,
-    "quarantined": 3
+    "quarantined": 0
   },
   "sourcesByCertification": {
     "clf-c02": 4,

@@ -5,12 +5,14 @@ Intake file (JSON, kept outside the repo by default in CPH_INTAKE_DIR or C:\\AWS
    "records": [{"id", "question", "options": [str | {"id","text"}], "correctAnswers": ["A"], "explanation"?,
                 "domainId"?, "difficulty"?, "examVersion"?, "sourceUrl"?, "license": {"spdx","holder","notes"?},
                 "language": "es"}]}
-Only records of sources the registry (question-bank/governance/sources.json) authorizes are processed; the rest are
-counted and dropped. Text fields are copied verbatim; absent fields become null. Non-es records are rejected.
+Incorporation processes only records of sources the registry (question-bank/governance/sources.json) authorizes
+(documented license and reuse); the rest are counted and dropped. Text fields are copied verbatim; absent fields become null. Non-es records are rejected.
 A stale or missing examVersion sets validationStatus.technical to needs-review (never auto-fixed) and the record is not
 written. Output goes only to question-bank/<aws|pmi>/<cert>/es/<bankVersion>/bank.json when at least one record is
 authorized; otherwise nothing is written. Reports contain counts only.
-Usage: python scripts/normalize_new.py [intake.json ...] [--dry-run]
+Research is separate from incorporation: `--evaluate` runs the same technical checks (answers, duplicates,
+contradictions, currency) on any registered source, whatever its license state, and writes nothing.
+Usage: python scripts/normalize_new.py [intake.json ...] [--dry-run] [--evaluate]
 """
 from __future__ import annotations
 
@@ -59,7 +61,7 @@ def _option_list(raw: list) -> list[dict] | None:
     return out
 
 
-def build(raw: dict, batch: dict, certification_id: str, entry: dict) -> tuple[dict | None, str | None]:
+def build(raw: dict, batch: dict, certification_id: str, entry: dict, evaluate: bool = False) -> tuple[dict | None, str | None]:
     """One normalized record, or (None, rejection code). Statement, options, answers and explanation are verbatim."""
     if (raw.get("language") or batch.get("language")) != SUPPORTED_LANGUAGE:
         return None, "language-not-es"
@@ -72,7 +74,9 @@ def build(raw: dict, batch: dict, certification_id: str, entry: dict) -> tuple[d
         return None, "malformed"
     lic = raw.get("license")
     if not isinstance(lic, dict) or not lic.get("spdx") or not lic.get("holder"):
-        return None, "license-missing"
+        if not evaluate:
+            return None, "license-missing"
+        lic = {"spdx": "unknown", "holder": "unknown"}  # evaluation only, never written
     difficulty = raw.get("difficulty")
     if difficulty is not None and difficulty not in DIFFICULTIES:
         return None, "malformed"
@@ -119,14 +123,17 @@ def _validate(rec: dict) -> None:
         rec["validationStatus"]["technical"] = "needs-review"
 
 
-def normalize_batch(batch: dict, registry: list[dict], existing: list[dict] | None = None, rules: dict | None = None) -> dict:
+def normalize_batch(batch: dict, registry: list[dict], existing: list[dict] | None = None, rules: dict | None = None, evaluate: bool = False) -> dict:
     """Return {"records": authorized records, "counts": counts}. `existing` are records of other authorized banks."""
     rules = load_rules() if rules is None else rules
     existing = existing or []
     raws = batch.get("records") if isinstance(batch.get("records"), list) else []
     counts: Counter = Counter(received=len(raws))
     entry = source_registry.find(registry, str(batch.get("sourceId")))
-    if source_registry.gate(entry) != "authorized":
+    if evaluate and not source_registry.researchable(entry):
+        counts["rejectedSourceNotRegistered"] = len(raws)
+        return {"records": [], "counts": dict(counts)}
+    if not evaluate and source_registry.gate(entry) != "authorized":
         counts["rejectedSourceNotAuthorized"] = len(raws)
         return {"records": [], "counts": dict(counts)}
     certification_id = entry["certificationId"]
@@ -136,7 +143,7 @@ def normalize_batch(batch: dict, registry: list[dict], existing: list[dict] | No
 
     built: list[dict] = []
     for raw in raws:
-        rec, rejected = build(raw if isinstance(raw, dict) else {}, batch, certification_id, entry)
+        rec, rejected = build(raw if isinstance(raw, dict) else {}, batch, certification_id, entry, evaluate)
         if rec is None:
             counts[{"language-not-es": "rejectedNotSpanish", "license-missing": "rejectedLicenseMissing"}.get(rejected, "rejectedMalformed")] += 1
             continue
@@ -172,6 +179,8 @@ def normalize_batch(batch: dict, registry: list[dict], existing: list[dict] | No
             counts["rejectedInvalidAnswer"] += 1
         elif r["validationStatus"]["technical"] == "needs-review":
             counts["needsReview"] += 1
+        elif evaluate:
+            counts["evaluatedClean"] += 1
         else:
             status, _ = decide(r, rules, registry)
             r["publicationStatus"] = status
@@ -207,7 +216,8 @@ def authorized_records(root: Path = REPO_ROOT) -> list[dict]:
 
 def main(argv: list[str] | None = None) -> int:
     args = sys.argv[1:] if argv is None else argv
-    dry = "--dry-run" in args
+    evaluate = "--evaluate" in args
+    dry = "--dry-run" in args or evaluate
     files = [Path(a) for a in args if not a.startswith("--")]
     if not files and INTAKE_DIR.is_dir():
         files = sorted(INTAKE_DIR.glob("*.json"))
@@ -217,14 +227,14 @@ def main(argv: list[str] | None = None) -> int:
     written = 0
     for f in files:
         batch = json.loads(f.read_text(encoding="utf-8"))
-        result = normalize_batch(batch, registry, existing)
+        result = normalize_batch(batch, registry, existing, evaluate=evaluate)
         total.update(result["counts"])
         existing = existing + result["records"]
         entry = source_registry.find(registry, str(batch.get("sourceId")))
         if result["records"] and not dry:
             if write_bank(entry["certificationId"], batch["bankVersion"], result["records"]):
                 written += len(result["records"])
-    report = {"sources": len(registry), "authorizedSources": len(source_registry.authorized_sources(registry)),
+    report = {"sources": len(registry), "researchableSources": len(registry), "authorizedSources": len(source_registry.authorized_sources(registry)),
               "intakeFiles": len(files), "recordsWritten": written, **{k: total[k] for k in sorted(total)}}
     print(json.dumps(report))
     return 0

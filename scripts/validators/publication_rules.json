@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "Rule-based publication authorization per source (Decision 1). Applies only to records that are structurally valid, technically not invalid and without contradiction.",
+  "description": "Rule-based publication authorization per source (Decision 1). Research of sources is not gated here, only incorporation and publication. Applies only to records that are structurally valid, technically not invalid and without contradiction.",
   "sources": {
     "original": {
       "decision": "quarantined",
@@ -40,74 +40,74 @@
     "examundo-clf-c02": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (Examundo). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Examundo). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "certifydeck-clf-c02": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (CertifyDeck). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (CertifyDeck). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "certificatest-clf-c02": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (CertificaTest). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (CertificaTest). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "dominickcg-clf-c02": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (dominickcg). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (dominickcg). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "anedre-saa-c03": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (Anedre). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Anedre). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "l1tnzo-saa-c03": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (L1TnzO). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (L1TnzO). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "examundo-saa-c03": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (Examundo). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Examundo). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "auladex-saa-c03": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (Auladex). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Auladex). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "the-work-gym-pmp-2026": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (The Work Gym). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (The Work Gym). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "sazert-pmp-2026": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (Sazert). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Sazert). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "examundo-pmp-2026": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (Examundo). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Examundo). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     },
     "udemy-authorized-pmp-2026": {
       "decision": "pending",
       "registryGoverned": true,
-      "reason": "source-not-authorized",
-      "note": "Spanish-first source (Material autorizado de Udemy). Published only when question-bank/governance/sources.json marks it authorized with license and reuse authorization evidence."
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Material autorizado de Udemy). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
     }
   }
 }
