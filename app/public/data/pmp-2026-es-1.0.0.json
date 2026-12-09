@@ -1,0 +1,2488 @@
+{
+ "certificationId": "pmp-2026",
+ "contentVersion": "1.0.0",
+ "language": "es",
+ "count": 31,
+ "questions": [
+  {
+   "questionId": "pmp-2026-ai-original-es-be-01",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t05",
+   "enablerIds": [],
+   "question": "El equipo identifica una oportunidad con alta probabilidad de materializarse y decide asegurarse de que ocurra. ¿Qué estrategia de respuesta aplica?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Evitar"
+    },
+    {
+     "id": "B",
+     "text": "Aceptar"
+    },
+    {
+     "id": "C",
+     "text": "Explotar"
+    },
+    {
+     "id": "D",
+     "text": "Transferir"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Explotar\nExplotar es la estrategia positiva para asegurar que una oportunidad se materialice.\nPor qué las otras opciones son incorrectas:\n- Transferir: Transferir se aplica a amenazas, trasladando el impacto a un tercero.\n- Aceptar: Aceptar significa no actuar proactivamente.\n- Evitar: Evitar se aplica a amenazas, eliminando la causa.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-01",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 5 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-02",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t05",
+   "enablerIds": [],
+   "question": "Para reducir el impacto financiero de un posible incendio en el centro de datos del cliente, el director contrata un seguro. ¿Qué estrategia de respuesta a una amenaza aplica?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Evitar"
+    },
+    {
+     "id": "B",
+     "text": "Aceptar activamente"
+    },
+    {
+     "id": "C",
+     "text": "Transferir"
+    },
+    {
+     "id": "D",
+     "text": "Mitigar"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Transferir\nTransferir traslada el impacto del riesgo a un tercero, por ejemplo mediante un seguro.\nPor qué las otras opciones son incorrectas:\n- Mitigar: Mitigar reduce la probabilidad o el impacto con acciones propias.\n- Evitar: Evitar elimina la amenaza cambiando el plan.\n- Aceptar activamente: Aceptar activamente reserva recursos para el caso de que ocurra.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-02",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 5 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-03",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t05",
+   "enablerIds": [],
+   "question": "Tras aplicar una respuesta a un riesgo, aparece un nuevo riesgo causado por esa misma respuesta. ¿Cómo se denomina?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Riesgo aceptado"
+    },
+    {
+     "id": "B",
+     "text": "Riesgo secundario"
+    },
+    {
+     "id": "C",
+     "text": "Riesgo latente"
+    },
+    {
+     "id": "D",
+     "text": "Riesgo residual"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Riesgo secundario\nUn riesgo secundario es el que surge como consecuencia directa de implementar una respuesta a otro riesgo.\nPor qué las otras opciones son incorrectas:\n- Riesgo residual: El residual es el riesgo que permanece tras aplicar la respuesta.\n- Riesgo latente: Latente no es la categoría usada para riesgos nuevos generados por una respuesta.\n- Riesgo aceptado: El aceptado es el que se decide no tratar.",
+   "difficulty": "hard",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-03",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 5 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-04",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t03",
+   "enablerIds": [],
+   "question": "Se recibe una solicitud de cambio. ¿Qué debe hacer el director del proyecto antes de llevarla al comité de control de cambios?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Evaluar su impacto en alcance, cronograma, costo, riesgos y calidad"
+    },
+    {
+     "id": "B",
+     "text": "Implementarla y notificarla después"
+    },
+    {
+     "id": "C",
+     "text": "Descartarla sin registrarla"
+    },
+    {
+     "id": "D",
+     "text": "Aprobarla de inmediato"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Evaluar su impacto en alcance, cronograma, costo, riesgos y calidad\nEl análisis de impacto permite que el comité decida con información completa.\nPor qué las otras opciones son incorrectas:\n- Aprobarla de inmediato: Aprobar sin evaluar elimina el control.\n- Descartarla sin registrarla: Una solicitud debe registrarse y evaluarse formalmente.\n- Implementarla y notificarla después: Implementar antes de aprobar rompe el proceso.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-04",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 3 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-05",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t01",
+   "enablerIds": [],
+   "question": "¿Qué documento autoriza formalmente la existencia de un proyecto y otorga al director la autoridad para usar los recursos de la organización?",
+   "options": [
+    {
+     "id": "A",
+     "text": "El registro de incidencias"
+    },
+    {
+     "id": "B",
+     "text": "El informe de desempeño"
+    },
+    {
+     "id": "C",
+     "text": "El acta de constitución del proyecto"
+    },
+    {
+     "id": "D",
+     "text": "El registro de lecciones aprendidas"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: El acta de constitución del proyecto\nEl acta de constitución es emitida por el patrocinador o iniciador y autoriza el proyecto y a su director.\nPor qué las otras opciones son incorrectas:\n- El registro de lecciones aprendidas: Las lecciones aprendidas documentan experiencias, no autorizan proyectos.\n- El informe de desempeño: El informe de desempeño comunica el avance.\n- El registro de incidencias: El registro de incidencias lleva el seguimiento de problemas.",
+   "difficulty": "easy",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-05",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 1 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-06",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t02",
+   "enablerIds": [],
+   "question": "Una nueva regulación aplicable al sector afecta a un entregable ya planificado. ¿Qué debe hacer el director del proyecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Eliminar el entregable sin consultar a nadie"
+    },
+    {
+     "id": "B",
+     "text": "Pedir al equipo que decida individualmente cómo cumplirla"
+    },
+    {
+     "id": "C",
+     "text": "Evaluar el impacto en el plan, actualizar los requisitos de cumplimiento y gestionar los cambios necesarios"
+    },
+    {
+     "id": "D",
+     "text": "Ignorar la regulación hasta la auditoría"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Evaluar el impacto en el plan, actualizar los requisitos de cumplimiento y gestionar los cambios necesarios\nEl cumplimiento se gestiona evaluando el impacto y actualizando el plan mediante el control de cambios.\nPor qué las otras opciones son incorrectas:\n- Ignorar la regulación hasta la auditoría: Ignorarla expone al proyecto a incumplimientos.\n- Eliminar el entregable sin consultar a nadie: Eliminar el entregable sin consultar afecta al alcance aprobado.\n- Pedir al equipo que decida individualmente cómo cumplirla: Decisiones individuales generan criterios inconsistentes.",
+   "difficulty": "medium",
+   "developmentApproach": "hybrid",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-06",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 2 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-07",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t04",
+   "enablerIds": [],
+   "question": "Un proveedor externo no entrega a tiempo y el director del proyecto ya intentó resolverlo con el proveedor sin éxito. ¿Qué debe hacer a continuación?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cancelar el proyecto"
+    },
+    {
+     "id": "B",
+     "text": "Esperar sin informar"
+    },
+    {
+     "id": "C",
+     "text": "Asumir el trabajo del proveedor sin autorización"
+    },
+    {
+     "id": "D",
+     "text": "Escalar la situación al patrocinador o a la instancia de gobierno definida"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Escalar la situación al patrocinador o a la instancia de gobierno definida\nLos impedimentos que el director no puede resolver se escalan según la estructura de gobierno.\nPor qué las otras opciones son incorrectas:\n- Esperar sin informar: Esperar sin informar oculta el problema.\n- Asumir el trabajo del proveedor sin autorización: Asumir el trabajo sin autorización puede violar el contrato y el presupuesto.\n- Cancelar el proyecto: Cancelar el proyecto es desproporcionado.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-07",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 4 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-08",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t07",
+   "enablerIds": [],
+   "question": "Los usuarios muestran resistencia al nuevo sistema que entregará el proyecto. ¿Qué acción apoya mejor el cambio organizacional?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Posponer la comunicación hasta el día del lanzamiento"
+    },
+    {
+     "id": "B",
+     "text": "Culpar a los usuarios por la resistencia"
+    },
+    {
+     "id": "C",
+     "text": "Imponer el sistema sin explicaciones"
+    },
+    {
+     "id": "D",
+     "text": "Comunicar los beneficios, involucrar a los usuarios y atender sus preocupaciones desde el inicio"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Comunicar los beneficios, involucrar a los usuarios y atender sus preocupaciones desde el inicio\nLa participación y la comunicación temprana favorecen la adopción del cambio.\nPor qué las otras opciones son incorrectas:\n- Imponer el sistema sin explicaciones: Imponer sin explicar suele aumentar la resistencia.\n- Posponer la comunicación hasta el día del lanzamiento: Comunicar tarde reduce el tiempo de adaptación.\n- Culpar a los usuarios por la resistencia: Culpar no resuelve las causas.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-08",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 7 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-09",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t06",
+   "enablerIds": [],
+   "question": "Una retrospectiva identifica una mejora del proceso de pruebas. ¿Qué debe hacer el equipo para lograr mejora continua?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aplicarla sin informar a nadie"
+    },
+    {
+     "id": "B",
+     "text": "Esperar al final del proyecto para aplicarla"
+    },
+    {
+     "id": "C",
+     "text": "Incorporar la mejora al plan y verificar su efecto en la siguiente iteración"
+    },
+    {
+     "id": "D",
+     "text": "Archivar la idea sin acción"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Incorporar la mejora al plan y verificar su efecto en la siguiente iteración\nLa mejora continua requiere convertir los aprendizajes en acciones y comprobar sus resultados.\nPor qué las otras opciones son incorrectas:\n- Archivar la idea sin acción: Sin acción no hay mejora.\n- Esperar al final del proyecto para aplicarla: Esperar al final desperdicia el beneficio durante el proyecto.\n- Aplicarla sin informar a nadie: Aplicarla sin informar impide alinear al equipo.",
+   "difficulty": "medium",
+   "developmentApproach": "adaptive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-09",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 6 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-be-10",
+   "certificationId": "pmp-2026",
+   "domainId": "business-environment",
+   "taskId": "business-environment-t08",
+   "enablerIds": [],
+   "question": "Un cambio en el mercado hace que el caso de negocio original del proyecto ya no sea válido. ¿Qué debe hacer el director del proyecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Informar al patrocinador y reevaluar con él la viabilidad y el rumbo del proyecto"
+    },
+    {
+     "id": "B",
+     "text": "Continuar sin cambios para respetar el plan original"
+    },
+    {
+     "id": "C",
+     "text": "Reducir el equipo sin informar"
+    },
+    {
+     "id": "D",
+     "text": "Ocultar el cambio hasta el cierre"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Informar al patrocinador y reevaluar con él la viabilidad y el rumbo del proyecto\nEl valor para el negocio es la razón de ser del proyecto; si el entorno cambia, se debe reevaluar con el patrocinador.\nPor qué las otras opciones son incorrectas:\n- Continuar sin cambios para respetar el plan original: Continuar sin evaluar puede entregar un producto sin valor.\n- Ocultar el cambio hasta el cierre: Ocultar el cambio impide una decisión informada.\n- Reducir el equipo sin informar: Reducir el equipo sin informar no resuelve el problema y afecta al desempeño.",
+   "difficulty": "hard",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-be-10",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain III Business Environment, Task 8 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-01",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t02",
+   "enablerIds": [],
+   "question": "Dos ingenieros senior de un proyecto predictivo discuten sobre el enfoque técnico y el desacuerdo ya retrasa las tareas del cronograma. ¿Qué debe hacer primero el director del proyecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Ignorar el desacuerdo hasta que se resuelva solo"
+    },
+    {
+     "id": "B",
+     "text": "Decidir por su cuenta el enfoque y comunicarlo sin discusión"
+    },
+    {
+     "id": "C",
+     "text": "Escalar el caso al patrocinador sin hablar antes con ellos"
+    },
+    {
+     "id": "D",
+     "text": "Reunir a ambos para entender cada postura y buscar una solución que atienda los intereses de los dos"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Reunir a ambos para entender cada postura y buscar una solución que atienda los intereses de los dos\nLa resolución colaborativa de problemas busca comprender los intereses de cada parte y llegar a una solución aceptada por ambas, y suele ser el primer paso apropiado.\nPor qué las otras opciones son incorrectas:\n- Decidir por su cuenta el enfoque y comunicarlo sin discusión: Imponer la decisión puede resolver el momento, pero deteriora el compromiso del equipo y no trata la causa.\n- Escalar el caso al patrocinador sin hablar antes con ellos: Escalar sin intentar resolver primero evita la responsabilidad de gestionar el conflicto a nivel de equipo.\n- Ignorar el desacuerdo hasta que se resuelva solo: Ignorar un conflicto que ya afecta al cronograma suele agravarlo.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-01",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 2 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-02",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t03",
+   "enablerIds": [],
+   "question": "En un equipo ágil recién formado, los miembros se sienten bloqueados por trámites ajenos al equipo. ¿Cuál es la acción más coherente con el liderazgo de servicio?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Asignar tareas individuales y supervisar cada paso"
+    },
+    {
+     "id": "B",
+     "text": "Pedir al equipo que resuelva solo cualquier trámite externo"
+    },
+    {
+     "id": "C",
+     "text": "Reducir el número de reuniones de seguimiento sin explicación"
+    },
+    {
+     "id": "D",
+     "text": "Eliminar los impedimentos del equipo para que pueda concentrarse en el trabajo"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Eliminar los impedimentos del equipo para que pueda concentrarse en el trabajo\nEl líder servicial apoya al equipo quitando obstáculos y facilitando su autoorganización.\nPor qué las otras opciones son incorrectas:\n- Asignar tareas individuales y supervisar cada paso: Asignar y supervisar cada paso es un estilo directivo, contrario al liderazgo de servicio y a la autoorganización.\n- Pedir al equipo que resuelva solo cualquier trámite externo: Dejar que el equipo resuelva solo los trámites externos no aprovecha la capacidad del líder para influir fuera del equipo.\n- Reducir el número de reuniones de seguimiento sin explicación: Reducir reuniones sin explicación no elimina los impedimentos.",
+   "difficulty": "medium",
+   "developmentApproach": "adaptive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-02",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 3 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-03",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t04",
+   "enablerIds": [],
+   "question": "Según la matriz poder/interés, ¿cómo debe gestionarse a un interesado con mucho poder y mucho interés en el proyecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Solo monitorearlo con mínimo esfuerzo"
+    },
+    {
+     "id": "B",
+     "text": "Gestionarlo de cerca, implicándolo activamente"
+    },
+    {
+     "id": "C",
+     "text": "Ignorarlo hasta el cierre"
+    },
+    {
+     "id": "D",
+     "text": "Mantenerlo informado con comunicaciones generales"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Gestionarlo de cerca, implicándolo activamente\nLos interesados con alto poder y alto interés requieren una gestión cercana y una participación activa.\nPor qué las otras opciones son incorrectas:\n- Solo monitorearlo con mínimo esfuerzo: Es la estrategia para interesados con poco poder y poco interés.\n- Mantenerlo informado con comunicaciones generales: Es la estrategia para interesados con poco poder y mucho interés.\n- Ignorarlo hasta el cierre: Ignorar a un interesado clave pone el proyecto en riesgo.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-03",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 4 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-04",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t04",
+   "enablerIds": [],
+   "question": "Un director de operaciones con mucho poder en la organización muestra poco interés en el proyecto, pero podría vetar un entregable clave. ¿Qué estrategia es la más adecuada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Gestionarlo de cerca con reuniones diarias"
+    },
+    {
+     "id": "B",
+     "text": "Excluirlo de la lista de interesados"
+    },
+    {
+     "id": "C",
+     "text": "Mantenerlo satisfecho con información relevante sin saturarlo"
+    },
+    {
+     "id": "D",
+     "text": "Solo monitorearlo sin comunicarse con él"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Mantenerlo satisfecho con información relevante sin saturarlo\nCon alto poder y bajo interés, la estrategia es mantenerlo satisfecho con la información necesaria.\nPor qué las otras opciones son incorrectas:\n- Gestionarlo de cerca con reuniones diarias: Reuniones diarias con alguien poco interesado pueden resultar contraproducentes.\n- Solo monitorearlo sin comunicarse con él: Con poder para vetar, solo monitorearlo es insuficiente.\n- Excluirlo de la lista de interesados: Excluirlo ignora su capacidad de influir en el resultado.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-04",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 4 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-05",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t08",
+   "enablerIds": [],
+   "question": "Un equipo de proyecto tiene 8 personas. ¿Cuántos canales de comunicación posibles existen entre ellas?",
+   "options": [
+    {
+     "id": "A",
+     "text": "28"
+    },
+    {
+     "id": "B",
+     "text": "56"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: 28\nEl número de canales es n(n−1)/2; con 8 personas es 8 × 7 / 2 = 28.\nPor qué las otras opciones son incorrectas:\n- 8: Es el número de personas, no de canales.\n- 16: Resulta de duplicar el número de personas, que no es la fórmula.\n- 56: Resulta de n por (n−1) sin dividir entre 2.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-05",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 8 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-06",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t07",
+   "enablerIds": [],
+   "question": "Un experto en una tecnología crítica dejará el proyecto en dos meses. ¿Qué debe hacer el director del proyecto para asegurar la continuidad?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reemplazarlo sin transferencia porque las habilidades son intercambiables"
+    },
+    {
+     "id": "B",
+     "text": "Planificar con tiempo la transferencia de conocimiento mediante documentación y sesiones de trabajo en pareja con otros miembros"
+    },
+    {
+     "id": "C",
+     "text": "Pedir al experto que extienda su permanencia indefinidamente"
+    },
+    {
+     "id": "D",
+     "text": "Esperar a su último día para pedirle un resumen"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Planificar con tiempo la transferencia de conocimiento mediante documentación y sesiones de trabajo en pareja con otros miembros\nLa transferencia planificada, con documentación y trabajo en pareja, reduce el riesgo de perder conocimiento crítico.\nPor qué las otras opciones son incorrectas:\n- Esperar a su último día para pedirle un resumen: Un resumen de última hora suele ser incompleto.\n- Reemplazarlo sin transferencia porque las habilidades son intercambiables: Las habilidades críticas no siempre son intercambiables y el conocimiento tácito se pierde.\n- Pedir al experto que extienda su permanencia indefinidamente: No se puede exigir una permanencia indefinida y no resuelve la dependencia.",
+   "difficulty": "medium",
+   "developmentApproach": "hybrid",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-06",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 7 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-07",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t01",
+   "enablerIds": [],
+   "question": "Varios miembros del equipo no entienden por qué el proyecto es importante para la organización y su motivación baja. ¿Qué acción es la más apropiada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reasignar a los miembros desmotivados sin hablar con ellos"
+    },
+    {
+     "id": "B",
+     "text": "Aumentar las horas de trabajo semanales"
+    },
+    {
+     "id": "C",
+     "text": "Enviar de nuevo la lista de tareas por correo"
+    },
+    {
+     "id": "D",
+     "text": "Conectar el trabajo del equipo con los objetivos del negocio y co-crear una visión compartida"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Conectar el trabajo del equipo con los objetivos del negocio y co-crear una visión compartida\nUna visión compartida y entendida da sentido al trabajo y mejora el compromiso del equipo.\nPor qué las otras opciones son incorrectas:\n- Enviar de nuevo la lista de tareas por correo: La lista de tareas no explica el propósito.\n- Aumentar las horas de trabajo semanales: Más horas no aborda la falta de sentido y puede empeorar la motivación.\n- Reasignar a los miembros desmotivados sin hablar con ellos: Reasignar sin diálogo evita la causa.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-07",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 1 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-08",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t05",
+   "enablerIds": [],
+   "question": "Cuando el proyecto está por empezar, el patrocinador describe un alcance mucho mayor que el acordado en el acta de constitución. ¿Qué debe hacer el director del proyecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Ignorar el comentario y seguir con el plan original"
+    },
+    {
+     "id": "B",
+     "text": "Reunirse con el patrocinador para revisar el alcance acordado y alinear las expectativas antes de continuar"
+    },
+    {
+     "id": "C",
+     "text": "Pedir al equipo que empiece a trabajar en el alcance mayor en paralelo"
+    },
+    {
+     "id": "D",
+     "text": "Aceptar el alcance mayor sin cambiar el presupuesto"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Reunirse con el patrocinador para revisar el alcance acordado y alinear las expectativas antes de continuar\nAlinear las expectativas con el patrocinador, a partir de lo acordado, evita malentendidos y cambios de alcance sin control.\nPor qué las otras opciones son incorrectas:\n- Aceptar el alcance mayor sin cambiar el presupuesto: Aceptar más alcance sin ajustar presupuesto ni plan genera sobrecostos y riesgos.\n- Ignorar el comentario y seguir con el plan original: Ignorar la expectativa no la corrige y generará conflicto más adelante.\n- Pedir al equipo que empiece a trabajar en el alcance mayor en paralelo: Trabajar en un alcance no aprobado desperdicia esfuerzo.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-08",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 5 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pe-09",
+   "certificationId": "pmp-2026",
+   "domainId": "people",
+   "taskId": "people-t03",
+   "enablerIds": [],
+   "question": "Un equipo recién formado discute con frecuencia sobre roles y formas de trabajo. Según el modelo de Tuckman, ¿en qué etapa se encuentra?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Tormenta (storming)"
+    },
+    {
+     "id": "B",
+     "text": "Desempeño (performing)"
+    },
+    {
+     "id": "C",
+     "text": "Normalización (norming)"
+    },
+    {
+     "id": "D",
+     "text": "Formación (forming)"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Tormenta (storming)\nEn la etapa de tormenta surgen conflictos por roles y métodos; el director debe facilitar la resolución.\nPor qué las otras opciones son incorrectas:\n- Formación (forming): En la formación los miembros se conocen y suelen ser cordiales.\n- Normalización (norming): En la normalización se establecen normas y la colaboración mejora.\n- Desempeño (performing): En el desempeño el equipo trabaja de forma eficiente e interdependiente.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pe-09",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain I People, Task 3 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-01",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t08",
+   "enablerIds": [],
+   "question": "Una actividad de la ruta crítica, sin holgura, se retrasa 3 días. Si no se toma ninguna acción correctiva, ¿cuál es el efecto en la fecha de fin del proyecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Se retrasa solo si hay más de una actividad crítica"
+    },
+    {
+     "id": "B",
+     "text": "Se retrasa 3 días"
+    },
+    {
+     "id": "C",
+     "text": "No cambia, porque el cronograma tiene reserva"
+    },
+    {
+     "id": "D",
+     "text": "Se adelanta 3 días"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Se retrasa 3 días\nCualquier retraso en una actividad crítica sin holgura retrasa la fecha de fin en la misma medida.\nPor qué las otras opciones son incorrectas:\n- No cambia, porque el cronograma tiene reserva: Sin acciones correctivas, el retraso afecta a la fecha final.\n- Se adelanta 3 días: Un retraso nunca adelanta la fecha de fin.\n- Se retrasa solo si hay más de una actividad crítica: El retraso de una sola actividad crítica ya afecta al fin.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-01",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 8 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-02",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t06",
+   "enablerIds": [],
+   "question": "Un proyecto tiene un valor ganado (EV) de 80 000 y un costo real (AC) de 100 000. ¿Cuál es el índice de desempeño del costo (CPI) y qué indica?",
+   "options": [
+    {
+     "id": "A",
+     "text": "0,8; el proyecto gasta más de lo planificado para el trabajo realizado"
+    },
+    {
+     "id": "B",
+     "text": "1,0; el proyecto cumple el presupuesto exactamente"
+    },
+    {
+     "id": "C",
+     "text": "1,25; el proyecto está por debajo del presupuesto"
+    },
+    {
+     "id": "D",
+     "text": "0,8; el proyecto está adelantado en el cronograma"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: 0,8; el proyecto gasta más de lo planificado para el trabajo realizado\nCPI = EV / AC = 80 000 / 100 000 = 0,8; un valor menor que 1 indica sobrecosto.\nPor qué las otras opciones son incorrectas:\n- 1,25; el proyecto está por debajo del presupuesto: Un CPI de 1,25 resultaría de AC/EV, que es la fórmula invertida.\n- 0,8; el proyecto está adelantado en el cronograma: El CPI mide costos, no el cronograma.\n- 1,0; el proyecto cumple el presupuesto exactamente: Un CPI de 1,0 requeriría EV igual a AC.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-02",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 6 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-03",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t08",
+   "enablerIds": [],
+   "question": "Un proyecto tiene EV = 90 000 y valor planificado (PV) = 100 000. ¿Cuál es el índice de desempeño del cronograma (SPI) y qué indica?",
+   "options": [
+    {
+     "id": "A",
+     "text": "0,9; el proyecto tiene sobrecosto"
+    },
+    {
+     "id": "B",
+     "text": "1,0; el proyecto va según lo planificado"
+    },
+    {
+     "id": "C",
+     "text": "0,9; el proyecto está retrasado respecto al cronograma"
+    },
+    {
+     "id": "D",
+     "text": "1,11; el proyecto está retrasado respecto al cronograma"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: 0,9; el proyecto está retrasado respecto al cronograma\nSPI = EV / PV = 90 000 / 100 000 = 0,9; un valor menor que 1 indica retraso.\nPor qué las otras opciones son incorrectas:\n- 1,11; el proyecto está retrasado respecto al cronograma: 1,11 resultaría de PV/EV, fórmula invertida, y además indicaría un adelanto.\n- 0,9; el proyecto tiene sobrecosto: El SPI mide cronograma, no costos.\n- 1,0; el proyecto va según lo planificado: Un SPI de 1,0 requeriría EV igual a PV.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-03",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 8 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-04",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t06",
+   "enablerIds": [],
+   "question": "El presupuesto hasta la conclusión (BAC) es de 500 000 y el CPI actual es 0,8. Si se espera que el desempeño actual continúe, ¿cuál es la estimación a la conclusión (EAC)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "400 000"
+    },
+    {
+     "id": "B",
+     "text": "500 000"
+    },
+    {
+     "id": "C",
+     "text": "625 000"
+    },
+    {
+     "id": "D",
+     "text": "700 000"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: 625 000\nEAC = BAC / CPI = 500 000 / 0,8 = 625 000.\nPor qué las otras opciones son incorrectas:\n- 400 000: Resulta de multiplicar BAC por CPI, que es incorrecto.\n- 500 000: Es el BAC sin ajustar por el desempeño actual.\n- 700 000: No corresponde a ninguna fórmula con estos datos.",
+   "difficulty": "hard",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-04",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 6 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-05",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t02",
+   "enablerIds": [],
+   "question": "En plena ejecución, un interesado pide de manera informal una función adicional que no estaba en el alcance. ¿Qué debe hacer el director del proyecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Evaluar el impacto y gestionar la solicitud mediante el proceso de control de cambios"
+    },
+    {
+     "id": "B",
+     "text": "Pedir al equipo que la implemente sin registrarla"
+    },
+    {
+     "id": "C",
+     "text": "Rechazar sin analizar ni documentar"
+    },
+    {
+     "id": "D",
+     "text": "Incluir la función de inmediato para mantener la relación"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Evaluar el impacto y gestionar la solicitud mediante el proceso de control de cambios\nLos cambios se evalúan en cuanto a su impacto y se aprueban o rechazan mediante el control integrado de cambios.\nPor qué las otras opciones son incorrectas:\n- Incluir la función de inmediato para mantener la relación: Añadirla sin evaluación genera crecimiento descontrolado del alcance.\n- Rechazar sin analizar ni documentar: Rechazar sin análisis ignora una solicitud que puede ser válida; debe evaluarse formalmente.\n- Pedir al equipo que la implemente sin registrarla: Trabajar sin registro rompe el control de cambios.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-05",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 2 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-06",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t03",
+   "enablerIds": [],
+   "question": "En un proyecto ágil, ¿quién prioriza normalmente el backlog del producto según el valor para el negocio?",
+   "options": [
+    {
+     "id": "A",
+     "text": "El dueño del producto (product owner)"
+    },
+    {
+     "id": "B",
+     "text": "El auditor externo"
+    },
+    {
+     "id": "C",
+     "text": "Cada desarrollador por separado"
+    },
+    {
+     "id": "D",
+     "text": "El patrocinador de forma exclusiva y sin consultar al equipo"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: El dueño del producto (product owner)\nEl dueño del producto gestiona y prioriza el backlog para maximizar el valor entregado.\nPor qué las otras opciones son incorrectas:\n- El patrocinador de forma exclusiva y sin consultar al equipo: El patrocinador puede influir, pero la priorización diaria es del dueño del producto.\n- Cada desarrollador por separado: La priorización individual descoordina al equipo.\n- El auditor externo: El auditor no prioriza el trabajo del producto.",
+   "difficulty": "medium",
+   "developmentApproach": "adaptive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-06",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 3 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-07",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t05",
+   "enablerIds": [],
+   "question": "Un comprador tiene un alcance bien definido y quiere trasladar al vendedor la mayor parte del riesgo de sobrecosto. ¿Qué tipo de contrato es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Costo más honorarios sin tope"
+    },
+    {
+     "id": "B",
+     "text": "Precio fijo cerrado (FFP)"
+    },
+    {
+     "id": "C",
+     "text": "Contrato verbal"
+    },
+    {
+     "id": "D",
+     "text": "Tiempo y materiales"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Precio fijo cerrado (FFP)\nEn un contrato de precio fijo cerrado el vendedor asume el riesgo de sobrecosto cuando el alcance está bien definido.\nPor qué las otras opciones son incorrectas:\n- Tiempo y materiales: En tiempo y materiales el comprador asume más riesgo de costo.\n- Costo más honorarios sin tope: En costo más honorarios sin tope el comprador asume el riesgo de costo.\n- Contrato verbal: Un contrato verbal no ofrece protección documentada.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-07",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 5 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-08",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t05",
+   "enablerIds": [],
+   "question": "Se contratará a un proveedor para un trabajo cuyo alcance es incierto y puede cambiar con frecuencia. ¿Qué tipo de contrato es más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Contrato sin entregables definidos ni fechas"
+    },
+    {
+     "id": "B",
+     "text": "Tiempo y materiales"
+    },
+    {
+     "id": "C",
+     "text": "Un acuerdo que prohíba cualquier cambio"
+    },
+    {
+     "id": "D",
+     "text": "Precio fijo cerrado con alcance detallado"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Tiempo y materiales\nEl contrato de tiempo y materiales ofrece flexibilidad cuando el alcance no está definido.\nPor qué las otras opciones son incorrectas:\n- Precio fijo cerrado con alcance detallado: Con alcance incierto, un precio fijo cerrado provocará disputas por cambios.\n- Contrato sin entregables definidos ni fechas: Sin entregables ni fechas no hay control posible.\n- Un acuerdo que prohíba cualquier cambio: Prohibir cambios no es realista cuando el alcance es incierto.",
+   "difficulty": "medium",
+   "developmentApproach": "hybrid",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-08",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 5 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-09",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t09",
+   "enablerIds": [],
+   "question": "Al final de cada iteración, un equipo ágil se reúne para inspeccionar cómo trabajó y acordar mejoras en su proceso. ¿Cómo se llama esta reunión?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reunión diaria"
+    },
+    {
+     "id": "B",
+     "text": "Retrospectiva"
+    },
+    {
+     "id": "C",
+     "text": "Planificación del lanzamiento"
+    },
+    {
+     "id": "D",
+     "text": "Revisión del producto con clientes únicamente"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Retrospectiva\nLa retrospectiva permite al equipo reflexionar sobre su forma de trabajar y definir acciones de mejora.\nPor qué las otras opciones son incorrectas:\n- Planificación del lanzamiento: La planificación del lanzamiento define el plan de entrega.\n- Reunión diaria: La reunión diaria coordina el trabajo del día.\n- Revisión del producto con clientes únicamente: La revisión del producto muestra el incremento y no se centra en el proceso del equipo.",
+   "difficulty": "easy",
+   "developmentApproach": "adaptive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-09",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 9 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-10",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t07",
+   "enablerIds": [],
+   "question": "Según el costo de la calidad, ¿en qué categoría entra la capacitación del equipo y el diseño de procesos para evitar defectos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Costos de falla externa"
+    },
+    {
+     "id": "B",
+     "text": "Costos de falla interna"
+    },
+    {
+     "id": "C",
+     "text": "Costos de prevención"
+    },
+    {
+     "id": "D",
+     "text": "Costos de evaluación"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Costos de prevención\nLos costos de prevención son los que evitan que aparezcan defectos, como la capacitación y el diseño de procesos.\nPor qué las otras opciones son incorrectas:\n- Costos de falla interna: Los costos de falla interna surgen de defectos detectados antes de la entrega.\n- Costos de falla externa: Los costos de falla externa surgen de defectos detectados por el cliente.\n- Costos de evaluación: Los costos de evaluación corresponden a inspecciones y pruebas.",
+   "difficulty": "medium",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-10",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 7 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-11",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t10",
+   "enablerIds": [],
+   "question": "Los entregables fueron aceptados por el cliente. ¿Cuál de estas actividades corresponde al cierre del proyecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Documentar las lecciones aprendidas, archivar la información y liberar a los recursos"
+    },
+    {
+     "id": "B",
+     "text": "Iniciar nuevos entregables sin autorización"
+    },
+    {
+     "id": "C",
+     "text": "Eliminar el registro de riesgos sin conservarlo"
+    },
+    {
+     "id": "D",
+     "text": "Ocultar los problemas encontrados"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Documentar las lecciones aprendidas, archivar la información y liberar a los recursos\nEl cierre incluye registrar las lecciones aprendidas, archivar la documentación y liberar los recursos.\nPor qué las otras opciones son incorrectas:\n- Iniciar nuevos entregables sin autorización: Iniciar entregables no autorizados es contrario a la gestión del alcance.\n- Eliminar el registro de riesgos sin conservarlo: Los registros deben conservarse para referencia futura.\n- Ocultar los problemas encontrados: Ocultar problemas impide aprender.",
+   "difficulty": "medium",
+   "developmentApproach": "hybrid",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-11",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 10 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "pmp-2026-ai-original-es-pr-12",
+   "certificationId": "pmp-2026",
+   "domainId": "process",
+   "taskId": "process-t04",
+   "enablerIds": [],
+   "question": "Una persona clave está asignada a dos actividades en paralelo y no puede hacerlas al mismo tiempo. ¿Qué técnica ajusta el cronograma según la disponibilidad de recursos, aunque pueda extender la duración?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Compresión por ejecución rápida (fast tracking)"
+    },
+    {
+     "id": "B",
+     "text": "Nivelación de recursos"
+    },
+    {
+     "id": "C",
+     "text": "Estimación análoga"
+    },
+    {
+     "id": "D",
+     "text": "Análisis de Monte Carlo"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Nivelación de recursos\nLa nivelación de recursos ajusta el cronograma a las restricciones de disponibilidad, y puede alargar la duración del proyecto.\nPor qué las otras opciones son incorrectas:\n- Compresión por ejecución rápida (fast tracking): El fast tracking superpone actividades y puede aumentar riesgos, no resuelve la sobreasignación.\n- Análisis de Monte Carlo: Monte Carlo es una simulación de riesgo del cronograma.\n- Estimación análoga: La estimación análoga estima duraciones a partir de proyectos similares.",
+   "difficulty": "hard",
+   "developmentApproach": "predictive",
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-pr-12",
+     "file": "question-bank/authored-es/pmp-2026/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "PMP 2026",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf",
+     "Project Management Institute, PMP Examination Content Outline (July 2026), Domain II Process, Task 4 (public document: https://www.pmi.org/-/media/pmi/documents/public/pdf/microsites/announcements/pmp-examination-content-outline-2026.pdf). Used for task and enabler mapping only; no ECO text is reproduced."
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  }
+ ]
+}

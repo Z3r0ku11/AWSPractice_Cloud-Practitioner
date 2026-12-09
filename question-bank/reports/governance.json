@@ -1,8 +1,8 @@
 {
   "lifecycle": {
     "ACTIVE": {
-      "banks": 1,
-      "questions": 48
+      "banks": 4,
+      "questions": 140
     },
     "INACTIVE": {
       "banks": 4,
@@ -25,7 +25,7 @@
     "pmp-2026": 500
   },
   "archivedTranslatedCatalogEntries": 125,
-  "activeQuestions": 48,
+  "activeQuestions": 140,
   "sources": {
     "registered": 12,
     "authorized": 0,

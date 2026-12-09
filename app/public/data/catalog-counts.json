@@ -1,10 +1,26 @@
 {
   "certifications": {
     "aif-c01": {
-      "total": 0,
-      "byDomain": {},
-      "byType": {},
-      "banks": []
+      "total": 30,
+      "byDomain": {
+        "D1": 9,
+        "D2": 6,
+        "D3": 5,
+        "D4": 4,
+        "D5": 6
+      },
+      "byType": {
+        "single": 30
+      },
+      "banks": [
+        {
+          "bankId": "aif-c01-es-1.0.0",
+          "language": "es",
+          "version": "1.0.0",
+          "lifecycle": "ACTIVE",
+          "total": 30
+        }
+      ]
     },
     "clf-c02": {
       "total": 48,
@@ -29,17 +45,51 @@
       ]
     },
     "pmp-2026": {
-      "total": 0,
-      "byDomain": {},
-      "byType": {},
-      "banks": [],
-      "byApproach": {}
+      "total": 31,
+      "byDomain": {
+        "business-environment": 10,
+        "people": 9,
+        "process": 12
+      },
+      "byType": {
+        "single": 31
+      },
+      "banks": [
+        {
+          "bankId": "pmp-2026-es-1.0.0",
+          "language": "es",
+          "version": "1.0.0",
+          "lifecycle": "ACTIVE",
+          "total": 31
+        }
+      ],
+      "byApproach": {
+        "adaptive": 4,
+        "hybrid": 4,
+        "predictive": 23
+      }
     },
     "saa-c03": {
-      "total": 0,
-      "byDomain": {},
-      "byType": {},
-      "banks": []
+      "total": 31,
+      "byDomain": {
+        "D1": 9,
+        "D2": 9,
+        "D3": 7,
+        "D4": 6
+      },
+      "byType": {
+        "multiple": 1,
+        "single": 30
+      },
+      "banks": [
+        {
+          "bankId": "saa-c03-es-1.0.0",
+          "language": "es",
+          "version": "1.0.0",
+          "lifecycle": "ACTIVE",
+          "total": 31
+        }
+      ]
     }
   }
 }

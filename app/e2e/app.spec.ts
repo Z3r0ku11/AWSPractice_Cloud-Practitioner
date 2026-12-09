@@ -195,7 +195,7 @@ test.describe('layout and theme', () => {
 test.describe('accessibility smoke (axe)', () => {
   test('Inicio has no detectable violations', async ({ page }) => {
     await page.goto('/')
-    await expect(page.getByText('Banco en preparación').first()).toBeVisible()
+    await expect(page.getByRole('article').first()).toBeVisible()
     const results = await new AxeBuilder({ page }).analyze()
     expect(results.violations).toEqual([])
   })

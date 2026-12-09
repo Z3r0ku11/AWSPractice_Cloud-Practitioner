@@ -1,0 +1,2459 @@
+{
+ "certificationId": "saa-c03",
+ "contentVersion": "1.0.0",
+ "language": "es",
+ "count": 31,
+ "questions": [
+  {
+   "questionId": "saa-c03-ai-original-es-d1-01",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Instancias EC2 en subredes privadas deben acceder a un bucket de S3 sin que el tráfico salga a Internet. Además, el bucket solo debe aceptar solicitudes desde esa VPC. ¿Qué solución cumple ambos requisitos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Hacer público el bucket y confiar en los grupos de seguridad de las instancias"
+    },
+    {
+     "id": "B",
+     "text": "Crear un punto de enlace de VPC de tipo gateway para S3 y una política de bucket que restrinja el acceso a ese punto de enlace"
+    },
+    {
+     "id": "C",
+     "text": "Crear una NAT gateway y permitir en el bucket las IP públicas de la NAT gateway"
+    },
+    {
+     "id": "D",
+     "text": "Crear una conexión VPN a S3 y usar ACL de objeto"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Crear un punto de enlace de VPC de tipo gateway para S3 y una política de bucket que restrinja el acceso a ese punto de enlace\nEl punto de enlace de tipo gateway mantiene el tráfico dentro de la red de AWS, y una política de bucket con la condición aws:SourceVpce limita el acceso a ese punto de enlace.\nPor qué las otras opciones son incorrectas:\n- Crear una NAT gateway y permitir en el bucket las IP públicas de la NAT gateway: Una NAT gateway envía el tráfico a Internet y las IP públicas son una restricción más débil.\n- Hacer público el bucket y confiar en los grupos de seguridad de las instancias: Un bucket público no restringe el acceso a la VPC; los grupos de seguridad no se aplican al bucket.\n- Crear una conexión VPN a S3 y usar ACL de objeto: S3 no se conecta mediante una VPN y las ACL de objeto no restringen por VPC.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-01",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d1-02",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación en la cuenta A necesita leer datos de un bucket de la cuenta B sin compartir credenciales de larga duración. ¿Cuál es la mejor solución?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Crear en la cuenta B un rol de IAM con los permisos necesarios y permitir que la cuenta A lo asuma"
+    },
+    {
+     "id": "B",
+     "text": "Copiar manualmente los datos a la cuenta A cada día"
+    },
+    {
+     "id": "C",
+     "text": "Compartir la contraseña del usuario raíz de la cuenta B"
+    },
+    {
+     "id": "D",
+     "text": "Crear un usuario IAM en la cuenta B y compartir sus claves de acceso con la cuenta A"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Crear en la cuenta B un rol de IAM con los permisos necesarios y permitir que la cuenta A lo asuma\nUn rol entre cuentas entrega credenciales temporales mediante AWS STS, sin claves de larga duración.\nPor qué las otras opciones son incorrectas:\n- Crear un usuario IAM en la cuenta B y compartir sus claves de acceso con la cuenta A: Compartir claves de acceso crea credenciales de larga duración que deben rotarse y protegerse.\n- Copiar manualmente los datos a la cuenta A cada día: La copia manual añade trabajo y latencia, y no ofrece acceso directo a los datos actuales.\n- Compartir la contraseña del usuario raíz de la cuenta B: Compartir la contraseña del usuario raíz es una práctica insegura.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-02",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-roles.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-roles.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d1-03",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una política de cumplimiento exige que las claves de cifrado administradas por el cliente se roten cada año con el menor esfuerzo operativo. ¿Qué debe hacer el arquitecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Desactivar el cifrado y depender de los controles de red"
+    },
+    {
+     "id": "B",
+     "text": "Programar una función Lambda que cree una clave nueva y vuelva a cifrar todos los datos cada año"
+    },
+    {
+     "id": "C",
+     "text": "Habilitar la rotación automática de la clave de AWS KMS administrada por el cliente"
+    },
+    {
+     "id": "D",
+     "text": "Exportar el material de la clave y almacenarlo en un bucket de S3"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Habilitar la rotación automática de la clave de AWS KMS administrada por el cliente\nLa rotación automática de KMS genera nuevo material de clave cada año y conserva el anterior para descifrar datos existentes.\nPor qué las otras opciones son incorrectas:\n- Programar una función Lambda que cree una clave nueva y vuelva a cifrar todos los datos cada año: Es posible, pero implica más trabajo operativo que la rotación automática.\n- Exportar el material de la clave y almacenarlo en un bucket de S3: Almacenar material de claves en S3 reduce la seguridad y no rota la clave.\n- Desactivar el cifrado y depender de los controles de red: Desactivar el cifrado incumple el requisito de seguridad.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-03",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d1-04",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Las instancias EC2 de una subred privada deben descargar parches desde Internet, pero no deben recibir conexiones iniciadas desde Internet. ¿Qué componente debe usar el arquitecto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un grupo de seguridad que permita todo el tráfico entrante"
+    },
+    {
+     "id": "B",
+     "text": "Una NAT gateway en una subred pública"
+    },
+    {
+     "id": "C",
+     "text": "Un punto de enlace de VPC de tipo gateway para S3"
+    },
+    {
+     "id": "D",
+     "text": "Un Internet gateway asociado directamente a la subred privada con IP públicas en las instancias"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Una NAT gateway en una subred pública\nLa NAT gateway permite conexiones salientes desde subredes privadas hacia Internet y bloquea las conexiones iniciadas desde fuera.\nPor qué las otras opciones son incorrectas:\n- Un Internet gateway asociado directamente a la subred privada con IP públicas en las instancias: Asignar IP públicas y una ruta al Internet gateway hace la subred pública y expone las instancias.\n- Un grupo de seguridad que permita todo el tráfico entrante: Permitir todo el tráfico entrante contradice el requisito.\n- Un punto de enlace de VPC de tipo gateway para S3: El punto de enlace de S3 solo da acceso a S3, no a Internet.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-04",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d1-05",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación web detrás de un Application Load Balancer recibe intentos de inyección SQL. ¿Qué servicio debe asociarse al balanceador para bloquearlos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS CloudTrail"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Inspector"
+    },
+    {
+     "id": "C",
+     "text": "AWS WAF"
+    },
+    {
+     "id": "D",
+     "text": "AWS Shield Standard únicamente"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS WAF\nAWS WAF permite crear reglas que bloquean patrones como inyección SQL en solicitudes HTTP(S) que llegan a un ALB.\nPor qué las otras opciones son incorrectas:\n- AWS Shield Standard únicamente: Shield Standard mitiga ataques DDoS de red y transporte, no filtra patrones de inyección SQL.\n- Amazon Inspector: Inspector evalúa vulnerabilidades, no bloquea solicitudes.\n- AWS CloudTrail: CloudTrail registra llamadas a la API y no filtra tráfico.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-05",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d1-06",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación necesita credenciales de base de datos que se roten automáticamente sin cambiar el código. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un bucket de S3 público con el archivo de credenciales"
+    },
+    {
+     "id": "B",
+     "text": "Variables de entorno en texto plano en la plantilla de CloudFormation"
+    },
+    {
+     "id": "C",
+     "text": "AWS Secrets Manager"
+    },
+    {
+     "id": "D",
+     "text": "Archivos de configuración en una instancia EC2"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Secrets Manager\nSecrets Manager almacena secretos cifrados y puede rotarlos automáticamente, por ejemplo para bases de datos de Amazon RDS.\nPor qué las otras opciones son incorrectas:\n- Archivos de configuración en una instancia EC2: Los archivos locales no rotan las credenciales automáticamente y son difíciles de proteger.\n- Variables de entorno en texto plano en la plantilla de CloudFormation: Las variables en texto plano exponen el secreto y no rotan.\n- Un bucket de S3 público con el archivo de credenciales: Un bucket público expone las credenciales a cualquiera.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-06",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d1-07",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una organización con muchas cuentas necesita impedir que cualquier cuenta de los equipos de desarrollo desactive AWS CloudTrail, incluso a administradores de esas cuentas. ¿Qué debe aplicar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Una lista de control de acceso de red (NACL)"
+    },
+    {
+     "id": "B",
+     "text": "Un grupo de seguridad en cada VPC"
+    },
+    {
+     "id": "C",
+     "text": "Una política de IAM adjunta solo al usuario raíz de la cuenta de administración"
+    },
+    {
+     "id": "D",
+     "text": "Una política de control de servicios (SCP) de AWS Organizations que deniegue las acciones que detienen CloudTrail"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Una política de control de servicios (SCP) de AWS Organizations que deniegue las acciones que detienen CloudTrail\nLas SCP establecen los permisos máximos de las cuentas de una organización y limitan incluso a los administradores de esas cuentas.\nPor qué las otras opciones son incorrectas:\n- Una política de IAM adjunta solo al usuario raíz de la cuenta de administración: Una política de IAM en un solo usuario no limita a todos los administradores de las cuentas miembro.\n- Un grupo de seguridad en cada VPC: Los grupos de seguridad controlan tráfico de red, no acciones de API.\n- Una lista de control de acceso de red (NACL): Las NACL controlan tráfico de red de subredes, no acciones de API.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-07",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d1-08",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación móvil debe permitir que los usuarios suban fotos directamente a S3 usando credenciales temporales con permisos limitados, sin incrustar claves en la aplicación. ¿Qué servicio ayuda a lograrlo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Snowball"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Cognito (grupos de identidades)"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "D",
+     "text": "AWS Artifact"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Cognito (grupos de identidades)\nLos grupos de identidades de Cognito entregan credenciales temporales de AWS a usuarios autenticados o invitados con un rol de IAM limitado.\nPor qué las otras opciones son incorrectas:\n- AWS Artifact: Artifact distribuye informes de cumplimiento.\n- Amazon Route 53: Route 53 gestiona DNS.\n- AWS Snowball: Snowball transfiere datos físicamente.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-08",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d1-09",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuáles DOS afirmaciones sobre grupos de seguridad y listas de control de acceso de red (NACL) en una VPC son correctas?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Las NACL son sin estado: hay que permitir explícitamente el tráfico de ida y de vuelta"
+    },
+    {
+     "id": "B",
+     "text": "Los grupos de seguridad son con estado: si se permite el tráfico de entrada, la respuesta se permite automáticamente"
+    },
+    {
+     "id": "C",
+     "text": "Los grupos de seguridad admiten reglas de denegación explícita"
+    },
+    {
+     "id": "D",
+     "text": "Las NACL se asocian a instancias individuales"
+    }
+   ],
+   "correctAnswers": [
+    "A",
+    "B"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Los grupos de seguridad son con estado: si se permite el tráfico de entrada, la respuesta se permite automáticamente; Las NACL son sin estado: hay que permitir explícitamente el tráfico de ida y de vuelta\nLos grupos de seguridad son con estado y solo permiten; las NACL son sin estado, se aplican a nivel de subred y admiten reglas de permiso y denegación.\nPor qué las otras opciones son incorrectas:\n- Los grupos de seguridad admiten reglas de denegación explícita: Los grupos de seguridad solo tienen reglas de permiso, no de denegación explícita.\n- Las NACL se asocian a instancias individuales: Las NACL se asocian a subredes, no a instancias individuales.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-09",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-01",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación web debe seguir disponible si falla una zona de disponibilidad completa. ¿Qué arquitectura es la más adecuada para la capa web?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un Application Load Balancer y un grupo de Auto Scaling con instancias en al menos dos zonas de disponibilidad"
+    },
+    {
+     "id": "B",
+     "text": "Una sola instancia EC2 muy grande en una zona de disponibilidad"
+    },
+    {
+     "id": "C",
+     "text": "Instancias en una zona con copias de seguridad diarias en S3"
+    },
+    {
+     "id": "D",
+     "text": "Un Network Load Balancer con todas las instancias en una única zona"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Un Application Load Balancer y un grupo de Auto Scaling con instancias en al menos dos zonas de disponibilidad\nDistribuir las instancias en varias zonas detrás de un balanceador y con Auto Scaling mantiene la disponibilidad si una zona falla.\nPor qué las otras opciones son incorrectas:\n- Una sola instancia EC2 muy grande en una zona de disponibilidad: Una sola instancia es un punto único de fallo.\n- Instancias en una zona con copias de seguridad diarias en S3: Las copias de seguridad ayudan a recuperar datos, pero no mantienen la disponibilidad durante el fallo.\n- Un Network Load Balancer con todas las instancias en una única zona: Si todas las instancias están en una zona, un fallo de zona deja la aplicación sin servicio.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-01",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/autoscaling-load-balancer.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/autoscaling/ec2/userguide/autoscaling-load-balancer.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-02",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una base de datos de Amazon RDS debe conmutar por error automáticamente a otra zona de disponibilidad si falla la instancia principal. ¿Qué configuración debe habilitarse?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Una réplica de lectura en la misma zona"
+    },
+    {
+     "id": "B",
+     "text": "Un volumen EBS adicional de tipo magnético"
+    },
+    {
+     "id": "C",
+     "text": "Copias de seguridad manuales semanales"
+    },
+    {
+     "id": "D",
+     "text": "Implementación Multi-AZ"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Implementación Multi-AZ\nEn una implementación Multi-AZ, RDS mantiene una réplica en espera en otra zona y conmuta automáticamente en caso de fallo.\nPor qué las otras opciones son incorrectas:\n- Una réplica de lectura en la misma zona: Una réplica de lectura sirve lecturas y la promoción no es el mecanismo de conmutación automática estándar.\n- Copias de seguridad manuales semanales: Las copias de seguridad semanales permiten restaurar, pero no hacen una conmutación automática.\n- Un volumen EBS adicional de tipo magnético: Un volumen adicional no ofrece conmutación entre zonas.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-02",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-03",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación de informes realiza muchas consultas de solo lectura que ralentizan la base de datos principal de Amazon RDS. ¿Cuál es la forma de descargar esas lecturas?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aumentar solo el tamaño de las copias de seguridad automáticas"
+    },
+    {
+     "id": "B",
+     "text": "Desactivar el cifrado de la instancia"
+    },
+    {
+     "id": "C",
+     "text": "Crear una o más réplicas de lectura y dirigir las consultas de informes a ellas"
+    },
+    {
+     "id": "D",
+     "text": "Convertir la base de datos a un bucket de S3"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Crear una o más réplicas de lectura y dirigir las consultas de informes a ellas\nLas réplicas de lectura de RDS replican de forma asíncrona y permiten escalar las lecturas fuera de la instancia principal.\nPor qué las otras opciones son incorrectas:\n- Aumentar solo el tamaño de las copias de seguridad automáticas: El tamaño de las copias de seguridad no reduce la carga de lecturas.\n- Convertir la base de datos a un bucket de S3: Un bucket de S3 no es una base de datos relacional.\n- Desactivar el cifrado de la instancia: El cifrado no es la causa y desactivarlo reduce la seguridad.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-03",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-04",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa acepta un tiempo de recuperación de varias horas ante un desastre y quiere la estrategia de recuperación de menor costo. ¿Cuál debe elegir?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Copia de seguridad y restauración"
+    },
+    {
+     "id": "B",
+     "text": "Espera en caliente (warm standby) con capacidad reducida siempre en ejecución"
+    },
+    {
+     "id": "C",
+     "text": "Activo-activo en varias regiones"
+    },
+    {
+     "id": "D",
+     "text": "Un entorno completo duplicado ejecutándose continuamente"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Copia de seguridad y restauración\nCopia de seguridad y restauración es la opción de menor costo, con tiempos de recuperación más largos que las demás estrategias.\nPor qué las otras opciones son incorrectas:\n- Activo-activo en varias regiones: Activo-activo ofrece la mejor recuperación pero es la opción más cara.\n- Espera en caliente (warm standby) con capacidad reducida siempre en ejecución: La espera en caliente mantiene recursos en ejecución y cuesta más que una restauración.\n- Un entorno completo duplicado ejecutándose continuamente: Un entorno duplicado en ejecución es costoso.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-04",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-05",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un front-end recibe pedidos a un ritmo variable y el procesamiento posterior es más lento, por lo que se pierden pedidos en los picos. ¿Qué solución desacopla ambas capas y evita perder mensajes?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Llamar directamente a los procesadores de forma síncrona"
+    },
+    {
+     "id": "B",
+     "text": "Aumentar el tamaño de la instancia del front-end únicamente"
+    },
+    {
+     "id": "C",
+     "text": "Guardar los pedidos solo en la memoria del front-end"
+    },
+    {
+     "id": "D",
+     "text": "Colocar una cola de Amazon SQS entre el front-end y los procesadores"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Colocar una cola de Amazon SQS entre el front-end y los procesadores\nSQS almacena los mensajes de forma duradera hasta que los consumidores los procesan y permite escalar cada capa por separado.\nPor qué las otras opciones son incorrectas:\n- Llamar directamente a los procesadores de forma síncrona: Las llamadas síncronas pierden pedidos si el procesador está saturado o falla.\n- Aumentar el tamaño de la instancia del front-end únicamente: Una instancia mayor no desacopla ni garantiza la entrega.\n- Guardar los pedidos solo en la memoria del front-end: La memoria del front-end se pierde si la instancia falla.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-05",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-06",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Por requisitos de recuperación ante desastres, los objetos nuevos de un bucket de S3 deben copiarse automáticamente a un bucket en otra región. ¿Qué característica debe habilitarse?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Clase de almacenamiento S3 Glacier Deep Archive"
+    },
+    {
+     "id": "B",
+     "text": "S3 Transfer Acceleration"
+    },
+    {
+     "id": "C",
+     "text": "Replicación entre regiones (CRR) de S3"
+    },
+    {
+     "id": "D",
+     "text": "Un punto de enlace de VPC para S3"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Replicación entre regiones (CRR) de S3\nLa replicación entre regiones copia de forma asíncrona los objetos nuevos a un bucket de destino en otra región.\nPor qué las otras opciones son incorrectas:\n- S3 Transfer Acceleration: Transfer Acceleration acelera las cargas, pero no replica objetos.\n- Clase de almacenamiento S3 Glacier Deep Archive: Deep Archive es una clase de almacenamiento de archivado, no replica entre regiones.\n- Un punto de enlace de VPC para S3: El punto de enlace de VPC controla la ruta de red, no replica datos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-06",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-07",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un sitio web estático alojado en S3 debe entregarse con baja latencia a usuarios de todo el mundo. ¿Qué servicio debe colocarse delante del bucket?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon RDS"
+    },
+    {
+     "id": "B",
+     "text": "AWS Direct Connect"
+    },
+    {
+     "id": "C",
+     "text": "Amazon CloudFront"
+    },
+    {
+     "id": "D",
+     "text": "AWS Snowball"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon CloudFront\nCloudFront almacena en caché el contenido en ubicaciones perimetrales cercanas a los usuarios.\nPor qué las otras opciones son incorrectas:\n- AWS Direct Connect: Direct Connect es una conexión de red dedicada hacia AWS, no una CDN.\n- Amazon RDS: RDS es una base de datos relacional.\n- AWS Snowball: Snowball transfiere datos físicamente.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-07",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistS3AndCustomOrigins.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistS3AndCustomOrigins.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-08",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación tiene un sitio principal y un sitio de recuperación en otra región. El tráfico DNS debe pasar automáticamente al sitio de recuperación si el principal deja de responder. ¿Qué configuración de Amazon Route 53 debe usarse?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Política de enrutamiento simple con un único registro"
+    },
+    {
+     "id": "B",
+     "text": "Registros de alias sin comprobaciones de estado"
+    },
+    {
+     "id": "C",
+     "text": "Política de enrutamiento de conmutación por error con comprobaciones de estado"
+    },
+    {
+     "id": "D",
+     "text": "Política de enrutamiento ponderada con peso 0 en ambos registros"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Política de enrutamiento de conmutación por error con comprobaciones de estado\nEl enrutamiento de conmutación por error usa comprobaciones de estado para responder con el registro secundario cuando el principal no está disponible.\nPor qué las otras opciones son incorrectas:\n- Política de enrutamiento simple con un único registro: Un único registro no puede dirigir el tráfico a otro sitio al fallar el principal.\n- Política de enrutamiento ponderada con peso 0 en ambos registros: Con peso 0 en ambos no se enruta tráfico de forma útil.\n- Registros de alias sin comprobaciones de estado: Sin comprobaciones de estado Route 53 no detecta el fallo del sitio principal.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-08",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d2-09",
+   "certificationId": "saa-c03",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación global necesita una base de datos NoSQL con escrituras locales en varias regiones y replicación automática entre ellas. ¿Qué solución cumple el requisito?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Una réplica de lectura de RDS en cada región"
+    },
+    {
+     "id": "B",
+     "text": "Un volumen EBS compartido entre regiones"
+    },
+    {
+     "id": "C",
+     "text": "Un bucket de S3 con versionado"
+    },
+    {
+     "id": "D",
+     "text": "Tablas globales de Amazon DynamoDB"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Tablas globales de Amazon DynamoDB\nLas tablas globales de DynamoDB replican datos entre regiones y permiten escribir en cualquiera de ellas.\nPor qué las otras opciones son incorrectas:\n- Una réplica de lectura de RDS en cada región: Las réplicas de lectura de RDS atienden lecturas y las escrituras van a la instancia principal.\n- Un volumen EBS compartido entre regiones: Un volumen EBS no se comparte entre regiones.\n- Un bucket de S3 con versionado: S3 es almacenamiento de objetos, no una base de datos NoSQL.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-09",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GlobalTables.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GlobalTables.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d3-01",
+   "certificationId": "saa-c03",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación lee repetidamente los mismos datos de una base de datos relacional y la latencia es alta. ¿Qué servicio ayuda a reducirla y a descargar la base de datos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Backup"
+    },
+    {
+     "id": "B",
+     "text": "Amazon ElastiCache"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Glacier"
+    },
+    {
+     "id": "D",
+     "text": "AWS Artifact"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon ElastiCache\nElastiCache mantiene datos de acceso frecuente en memoria, con latencias de submilisegundos, y reduce la carga de la base de datos.\nPor qué las otras opciones son incorrectas:\n- AWS Backup: AWS Backup centraliza copias de seguridad, no acelera las lecturas.\n- AWS Artifact: Artifact proporciona informes de cumplimiento.\n- Amazon Glacier: Glacier está pensado para archivado, con recuperaciones lentas.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-01",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d3-02",
+   "certificationId": "saa-c03",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una base de datos transaccional crítica necesita un rendimiento de IOPS alto y constante en EBS. ¿Qué tipo de volumen es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "HDD en frío (sc1)"
+    },
+    {
+     "id": "B",
+     "text": "Volumen magnético de generación anterior"
+    },
+    {
+     "id": "C",
+     "text": "HDD optimizado para rendimiento (st1)"
+    },
+    {
+     "id": "D",
+     "text": "SSD de IOPS aprovisionadas (io2)"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: SSD de IOPS aprovisionadas (io2)\nLos volúmenes io2 ofrecen IOPS aprovisionadas altas y constantes para bases de datos con requisitos exigentes.\nPor qué las otras opciones son incorrectas:\n- HDD optimizado para rendimiento (st1): st1 está pensado para cargas secuenciales de alto rendimiento, no para IOPS altos y aleatorios.\n- HDD en frío (sc1): sc1 es de bajo costo para datos de acceso poco frecuente.\n- Volumen magnético de generación anterior: El magnético anterior ofrece un rendimiento bajo.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-02",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d3-03",
+   "certificationId": "saa-c03",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una carga de computación de alto rendimiento en Linux necesita un sistema de archivos con latencia muy baja y alto rendimiento, integrado con S3. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "B",
+     "text": "Amazon FSx for Lustre"
+    },
+    {
+     "id": "C",
+     "text": "Amazon S3 Glacier"
+    },
+    {
+     "id": "D",
+     "text": "Amazon FSx for Windows File Server"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon FSx for Lustre\nFSx for Lustre está diseñado para cargas de alto rendimiento y puede vincularse a buckets de S3.\nPor qué las otras opciones son incorrectas:\n- Amazon FSx for Windows File Server: FSx for Windows File Server ofrece recursos compartidos SMB para Windows.\n- Amazon S3 Glacier: Glacier es archivado de datos.\n- Amazon Route 53: Route 53 es DNS.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-03",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d3-04",
+   "certificationId": "saa-c03",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación con usuarios en todo el mundo necesita direcciones IP estáticas de entrada y enrutar el tráfico TCP o UDP por la red global de AWS, con conmutación rápida ante fallos de endpoints. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Snowball"
+    },
+    {
+     "id": "B",
+     "text": "Amazon CloudFront únicamente"
+    },
+    {
+     "id": "C",
+     "text": "Amazon S3 Transfer Acceleration"
+    },
+    {
+     "id": "D",
+     "text": "AWS Global Accelerator"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Global Accelerator\nGlobal Accelerator ofrece dos direcciones IP anycast estáticas y dirige el tráfico al endpoint sano más cercano.\nPor qué las otras opciones son incorrectas:\n- Amazon CloudFront únicamente: CloudFront está orientado a contenido HTTP en caché y no ofrece IP anycast estáticas para TCP/UDP genérico.\n- Amazon S3 Transfer Acceleration: Transfer Acceleration acelera cargas hacia S3.\n- AWS Snowball: Snowball transfiere datos físicamente.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-04",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d3-05",
+   "certificationId": "saa-c03",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa migra aplicaciones Windows que usan recursos compartidos SMB y Active Directory. ¿Qué servicio de almacenamiento administrado es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon EBS conectado a una sola instancia"
+    },
+    {
+     "id": "B",
+     "text": "Amazon S3 Glacier"
+    },
+    {
+     "id": "C",
+     "text": "Amazon FSx for Windows File Server"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SQS"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon FSx for Windows File Server\nFSx for Windows File Server proporciona recursos compartidos SMB totalmente administrados con integración de Active Directory.\nPor qué las otras opciones son incorrectas:\n- Amazon EBS conectado a una sola instancia: EBS no es un recurso compartido SMB administrado accesible por varias instancias.\n- Amazon S3 Glacier: Glacier es archivado.\n- Amazon SQS: SQS es un servicio de colas de mensajes.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-05",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/fsx/latest/WindowsGuide/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/fsx/latest/WindowsGuide/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d3-06",
+   "certificationId": "saa-c03",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo quiere ejecutar consultas SQL ad hoc sobre archivos almacenados en S3 sin aprovisionar servidores ni cargar los datos. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon ElastiCache"
+    },
+    {
+     "id": "B",
+     "text": "AWS Direct Connect"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Athena"
+    },
+    {
+     "id": "D",
+     "text": "Amazon RDS"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Athena\nAthena es un servicio de consultas interactivo sin servidores que analiza datos directamente en S3 con SQL estándar.\nPor qué las otras opciones son incorrectas:\n- Amazon RDS: RDS requiere cargar los datos en una base de datos administrada.\n- Amazon ElastiCache: ElastiCache es una caché en memoria.\n- AWS Direct Connect: Direct Connect es una conexión de red.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-06",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/athena/latest/ug/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/athena/latest/ug/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d3-07",
+   "certificationId": "saa-c03",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación debe ingerir en tiempo real millones de eventos de clics por segundo para procesarlos de inmediato. ¿Qué servicio es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon S3 Glacier"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Kinesis Data Streams"
+    },
+    {
+     "id": "C",
+     "text": "AWS Backup"
+    },
+    {
+     "id": "D",
+     "text": "AWS Config"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Kinesis Data Streams\nKinesis Data Streams captura y almacena datos de streaming a gran escala para procesarlos en tiempo real.\nPor qué las otras opciones son incorrectas:\n- AWS Backup: AWS Backup gestiona copias de seguridad.\n- Amazon S3 Glacier: Glacier es archivado.\n- AWS Config: Config evalúa configuraciones de recursos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-07",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/streams/latest/dev/introduction.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/streams/latest/dev/introduction.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d4-01",
+   "certificationId": "saa-c03",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa almacena objetos en S3 cuyos patrones de acceso son impredecibles y quiere optimizar costos automáticamente sin afectar al rendimiento. ¿Qué clase debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "S3 One Zone-IA para todos los objetos críticos"
+    },
+    {
+     "id": "B",
+     "text": "Mantener todo en S3 Standard"
+    },
+    {
+     "id": "C",
+     "text": "S3 Intelligent-Tiering"
+    },
+    {
+     "id": "D",
+     "text": "S3 Glacier Deep Archive"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: S3 Intelligent-Tiering\nIntelligent-Tiering mueve objetos entre niveles de acceso según el uso, sin cargos de recuperación.\nPor qué las otras opciones son incorrectas:\n- S3 Glacier Deep Archive: Deep Archive tiene tiempos de recuperación largos y no es adecuada para acceso impredecible.\n- S3 One Zone-IA para todos los objetos críticos: One Zone-IA guarda los datos en una sola zona, lo que reduce la resiliencia de datos críticos.\n- Mantener todo en S3 Standard: S3 Standard no reduce el costo de objetos poco accedidos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-01",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/intelligent-tiering.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonS3/latest/userguide/intelligent-tiering.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d4-02",
+   "certificationId": "saa-c03",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una carga de procesamiento por lotes es tolerante a fallos y puede reiniciarse si se interrumpe. ¿Qué opción de compra de EC2 reduce más el costo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Instancias bajo demanda"
+    },
+    {
+     "id": "B",
+     "text": "Hosts dedicados"
+    },
+    {
+     "id": "C",
+     "text": "Instancias Spot"
+    },
+    {
+     "id": "D",
+     "text": "Savings Plans con compromiso de 3 años para una carga puntual"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Instancias Spot\nSpot ofrece descuentos importantes sobre la capacidad sobrante de EC2 y es adecuada para cargas que toleran interrupciones.\nPor qué las otras opciones son incorrectas:\n- Instancias bajo demanda: Bajo demanda cuesta más que Spot para cargas tolerantes a interrupciones.\n- Hosts dedicados: Los hosts dedicados son más caros.\n- Savings Plans con compromiso de 3 años para una carga puntual: Un compromiso de 3 años no encaja con una carga puntual.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-02",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d4-03",
+   "certificationId": "saa-c03",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa ejecuta una carga estable 24/7 y quiere ahorrar con un compromiso de 1 año que se aplique aunque cambie la familia de instancias, el tamaño o la región. ¿Qué opción debe elegir?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Facturación bajo demanda"
+    },
+    {
+     "id": "B",
+     "text": "Instancias Spot"
+    },
+    {
+     "id": "C",
+     "text": "Compute Savings Plans"
+    },
+    {
+     "id": "D",
+     "text": "Instancias reservadas estándar de una familia y región fijas"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Compute Savings Plans\nLos Compute Savings Plans aplican el descuento a distintas familias, tamaños y regiones a cambio de un compromiso de gasto por hora.\nPor qué las otras opciones son incorrectas:\n- Instancias reservadas estándar de una familia y región fijas: Las reservadas estándar están ligadas a una configuración concreta y ofrecen menos flexibilidad.\n- Instancias Spot: Spot puede interrumpirse y no encaja con una carga estable 24/7.\n- Facturación bajo demanda: Bajo demanda no ofrece descuento por compromiso.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-03",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d4-04",
+   "certificationId": "saa-c03",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Los registros de una aplicación se consultan durante 30 días y después solo se conservan por auditoría. ¿Cómo puede reducirse el costo de almacenamiento automáticamente?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Configurar reglas de ciclo de vida de S3 para mover los objetos a una clase de archivado"
+    },
+    {
+     "id": "B",
+     "text": "Duplicar los objetos en otro bucket de clase Standard"
+    },
+    {
+     "id": "C",
+     "text": "Mover los objetos manualmente cada mes"
+    },
+    {
+     "id": "D",
+     "text": "Cambiar el bucket a una instancia EC2"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Configurar reglas de ciclo de vida de S3 para mover los objetos a una clase de archivado\nLas reglas de ciclo de vida de S3 transicionan o eliminan objetos automáticamente según su antigüedad.\nPor qué las otras opciones son incorrectas:\n- Mover los objetos manualmente cada mes: La acción manual es propensa a errores y requiere trabajo recurrente.\n- Duplicar los objetos en otro bucket de clase Standard: Duplicar en Standard aumenta el costo.\n- Cambiar el bucket a una instancia EC2: Una instancia EC2 no sustituye al almacenamiento de objetos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-04",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d4-05",
+   "certificationId": "saa-c03",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Instancias en subredes privadas transfieren grandes volúmenes de datos hacia S3 a través de una NAT gateway y los cargos de procesamiento de datos son elevados. ¿Cómo puede reducirse el costo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Usar un punto de enlace de VPC de tipo gateway para S3"
+    },
+    {
+     "id": "B",
+     "text": "Usar una conexión VPN hacia S3"
+    },
+    {
+     "id": "C",
+     "text": "Cambiar a instancias de mayor tamaño"
+    },
+    {
+     "id": "D",
+     "text": "Aumentar el número de NAT gateways"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Usar un punto de enlace de VPC de tipo gateway para S3\nEl punto de enlace de tipo gateway para S3 no tiene cargo por hora ni por procesamiento de datos, y evita pasar por la NAT gateway.\nPor qué las otras opciones son incorrectas:\n- Aumentar el número de NAT gateways: Más NAT gateways aumentan el costo y el volumen procesado se mantiene.\n- Cambiar a instancias de mayor tamaño: Instancias mayores no reducen los cargos de procesamiento de la NAT.\n- Usar una conexión VPN hacia S3: S3 no se accede mediante VPN y no reduciría el costo.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-05",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html",
+     "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-d4-06",
+   "certificationId": "saa-c03",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo sospecha que sus instancias EC2 están sobredimensionadas y quiere recomendaciones basadas en métricas de uso. ¿Qué servicio debe consultar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "B",
+     "text": "AWS Artifact"
+    },
+    {
+     "id": "C",
+     "text": "AWS KMS"
+    },
+    {
+     "id": "D",
+     "text": "AWS Compute Optimizer"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Compute Optimizer\nAWS Compute Optimizer analiza métricas de uso y recomienda tamaños de instancia óptimos.\nPor qué las otras opciones son incorrectas:\n- AWS Artifact: Artifact proporciona informes de cumplimiento.\n- Amazon Route 53: Route 53 es DNS.\n- AWS KMS: KMS gestiona claves de cifrado.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-06",
+     "file": "question-bank/authored-es/saa-c03/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  }
+ ]
+}

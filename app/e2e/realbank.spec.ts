@@ -58,7 +58,7 @@ for (const [certId, cert] of active) {
 
     test('domain exam, flashcards and the catalog use the real active count', async ({ page }) => {
       await page.goto('/#/certificaciones')
-      await expect(page.getByRole('article').filter({ hasText: certId.toUpperCase() }).getByRole('definition').first()).toHaveText(String(cert.total))
+      await expect(page.getByRole('article').filter({ hasText: certId.toUpperCase().replace('PMP-2026', 'PMP 2026') }).getByRole('definition').first()).toHaveText(String(cert.total))
       await page.goto(`/#/flashcards?cert=${certId}`)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
       await expect(page.getByText('Banco en preparación')).toHaveCount(0)

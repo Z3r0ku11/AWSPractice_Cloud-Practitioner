@@ -1,0 +1,32 @@
+{
+  "description": "Public official AWS pages used as grounding for original Spanish AIF-C01 questions.",
+  "references": {
+    "what-is-ml": "https://aws.amazon.com/what-is/machine-learning/",
+    "overfitting": "https://aws.amazon.com/what-is/overfitting/",
+    "sagemaker": "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html",
+    "rekognition": "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html",
+    "comprehend": "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html",
+    "textract": "https://docs.aws.amazon.com/textract/latest/dg/what-is.html",
+    "transcribe": "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html",
+    "polly": "https://docs.aws.amazon.com/polly/latest/dg/what-is.html",
+    "foundation-models": "https://aws.amazon.com/what-is/foundation-models/",
+    "llm": "https://aws.amazon.com/what-is/large-language-model/",
+    "embeddings": "https://aws.amazon.com/what-is/embeddings-in-machine-learning/",
+    "bedrock": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
+    "prompt-eng": "https://aws.amazon.com/what-is/prompt-engineering/",
+    "rag": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+    "bedrock-kb": "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html",
+    "bedrock-agents": "https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html",
+    "bedrock-guardrails": "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html",
+    "bedrock-data": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html",
+    "bedrock-vpc": "https://docs.aws.amazon.com/bedrock/latest/userguide/usingVPC.html",
+    "responsible-ai": "https://aws.amazon.com/ai/responsible-ai/",
+    "clarify": "https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-fairness-and-explainability.html",
+    "a2i": "https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html",
+    "model-cards": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html",
+    "macie": "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html",
+    "iam-bp": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "srm": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+    "artifact": "https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html"
+  }
+}

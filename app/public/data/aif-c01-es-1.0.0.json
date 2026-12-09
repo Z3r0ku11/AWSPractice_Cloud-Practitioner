@@ -1,0 +1,2379 @@
+{
+ "certificationId": "aif-c01",
+ "contentVersion": "1.0.0",
+ "language": "es",
+ "count": 30,
+ "questions": [
+  {
+   "questionId": "aif-c01-ai-original-es-d1-01",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo entrena un modelo con datos históricos donde cada ejemplo incluye la respuesta correcta conocida (etiqueta). ¿Qué tipo de aprendizaje automático es este?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aprendizaje no supervisado"
+    },
+    {
+     "id": "B",
+     "text": "Aprendizaje sin datos"
+    },
+    {
+     "id": "C",
+     "text": "Aprendizaje supervisado"
+    },
+    {
+     "id": "D",
+     "text": "Aprendizaje por refuerzo sin recompensas"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Aprendizaje supervisado\nEn el aprendizaje supervisado el modelo aprende de ejemplos etiquetados para predecir la etiqueta de datos nuevos.\nPor qué las otras opciones son incorrectas:\n- Aprendizaje no supervisado: El no supervisado trabaja con datos sin etiquetas.\n- Aprendizaje por refuerzo sin recompensas: El aprendizaje por refuerzo se guía por recompensas de un entorno, no por ejemplos etiquetados.\n- Aprendizaje sin datos: Todo modelo de aprendizaje necesita datos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-01",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/machine-learning/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/machine-learning/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d1-02",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere agrupar a sus clientes en segmentos similares sin tener etiquetas previas. ¿Qué enfoque es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reglas fijas escritas a mano únicamente"
+    },
+    {
+     "id": "B",
+     "text": "Clasificación supervisada con etiquetas"
+    },
+    {
+     "id": "C",
+     "text": "Aprendizaje no supervisado (agrupamiento)"
+    },
+    {
+     "id": "D",
+     "text": "Regresión supervisada"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Aprendizaje no supervisado (agrupamiento)\nEl agrupamiento es una técnica no supervisada que encuentra patrones y grupos en datos sin etiquetar.\nPor qué las otras opciones son incorrectas:\n- Regresión supervisada: La regresión predice un valor numérico a partir de datos etiquetados.\n- Clasificación supervisada con etiquetas: La clasificación supervisada necesita etiquetas previas, que no existen.\n- Reglas fijas escritas a mano únicamente: Las reglas fijas no descubren segmentos a partir de los datos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-02",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/machine-learning/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/machine-learning/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d1-03",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Se quiere predecir el precio de venta de una vivienda, un valor numérico continuo, a partir de sus características. ¿Qué tipo de problema es?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Regresión"
+    },
+    {
+     "id": "B",
+     "text": "Detección de anomalías con etiquetas de categoría"
+    },
+    {
+     "id": "C",
+     "text": "Clasificación binaria"
+    },
+    {
+     "id": "D",
+     "text": "Agrupamiento"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Regresión\nLa regresión predice valores numéricos continuos, como un precio.\nPor qué las otras opciones son incorrectas:\n- Clasificación binaria: La clasificación binaria predice una de dos clases, no un valor continuo.\n- Agrupamiento: El agrupamiento agrupa datos sin etiquetas y no predice un valor.\n- Detección de anomalías con etiquetas de categoría: La detección de anomalías identifica casos atípicos, no estima un precio.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-03",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/machine-learning/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/machine-learning/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d1-04",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un modelo obtiene una precisión muy alta con los datos de entrenamiento, pero mucho más baja con datos nuevos que no vio. ¿Qué problema indica esto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sobreajuste (overfitting)"
+    },
+    {
+     "id": "B",
+     "text": "Un exceso de generalización"
+    },
+    {
+     "id": "C",
+     "text": "Falta de etiquetas en la producción"
+    },
+    {
+     "id": "D",
+     "text": "Subajuste (underfitting)"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Sobreajuste (overfitting)\nEl sobreajuste ocurre cuando el modelo memoriza el entrenamiento y generaliza mal a datos nuevos.\nPor qué las otras opciones son incorrectas:\n- Subajuste (underfitting): El subajuste se manifiesta con un mal rendimiento incluso en los datos de entrenamiento.\n- Falta de etiquetas en la producción: La falta de etiquetas no explica la diferencia entre entrenamiento y validación.\n- Un exceso de generalización: El problema es lo contrario: el modelo generaliza mal.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-04",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/overfitting/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/overfitting/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d1-05",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo de ciencia de datos quiere un servicio administrado para construir, entrenar e implementar modelos de aprendizaje automático. ¿Qué servicio de AWS debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS CloudTrail"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "C",
+     "text": "Amazon SageMaker"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SQS"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SageMaker\nAmazon SageMaker es un servicio administrado para preparar datos y construir, entrenar e implementar modelos de ML.\nPor qué las otras opciones son incorrectas:\n- Amazon Route 53: Route 53 es un servicio de DNS.\n- AWS CloudTrail: CloudTrail registra la actividad de la cuenta.\n- Amazon SQS: SQS es un servicio de colas de mensajes.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-05",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d1-06",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación debe identificar objetos y rostros en imágenes sin que el equipo entrene un modelo propio. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Polly"
+    },
+    {
+     "id": "B",
+     "text": "AWS Glue"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Transcribe"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Rekognition"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Rekognition\nAmazon Rekognition ofrece análisis de imágenes y vídeos mediante modelos preentrenados.\nPor qué las otras opciones son incorrectas:\n- Amazon Polly: Polly convierte texto en voz.\n- Amazon Transcribe: Transcribe convierte voz en texto.\n- AWS Glue: Glue es un servicio de integración de datos (ETL).",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-06",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d1-07",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere analizar el sentimiento (positivo, negativo o neutro) de comentarios de clientes escritos en texto. ¿Qué servicio es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Comprehend"
+    },
+    {
+     "id": "B",
+     "text": "AWS Direct Connect"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Rekognition"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Polly"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Comprehend\nAmazon Comprehend es un servicio de procesamiento de lenguaje natural que detecta sentimiento, entidades y temas en texto.\nPor qué las otras opciones son incorrectas:\n- Amazon Rekognition: Rekognition analiza imágenes y vídeo.\n- Amazon Polly: Polly convierte texto en voz.\n- AWS Direct Connect: Direct Connect es una conexión de red dedicada.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-07",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d1-08",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa necesita extraer texto y datos de formularios y facturas escaneadas. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Textract"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Lex"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Transcribe"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Polly"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Textract\nAmazon Textract extrae texto, tablas y campos de formularios de documentos escaneados.\nPor qué las otras opciones son incorrectas:\n- Amazon Transcribe: Transcribe convierte audio en texto.\n- Amazon Polly: Polly convierte texto en voz.\n- Amazon Lex: Lex crea interfaces conversacionales como chatbots.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-08",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/textract/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/textract/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d1-09",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un centro de atención al cliente quiere convertir grabaciones de llamadas en texto. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Textract"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Comprehend"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Polly"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Transcribe"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Transcribe\nAmazon Transcribe convierte voz en texto mediante reconocimiento automático del habla.\nPor qué las otras opciones son incorrectas:\n- Amazon Polly: Polly hace lo contrario: convierte texto en voz.\n- Amazon Textract: Textract extrae texto de documentos e imágenes, no de audio.\n- Amazon Comprehend: Comprehend analiza texto ya escrito, no transcribe audio.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d1-09",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d2-01",
+   "certificationId": "aif-c01",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué es un modelo fundacional (foundation model)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un modelo de gran tamaño preentrenado con grandes volúmenes de datos que puede adaptarse a muchas tareas"
+    },
+    {
+     "id": "B",
+     "text": "Un servicio de red para conectar centros de datos"
+    },
+    {
+     "id": "C",
+     "text": "Una base de datos relacional para guardar modelos"
+    },
+    {
+     "id": "D",
+     "text": "Un modelo que solo clasifica imágenes y no se puede adaptar"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Un modelo de gran tamaño preentrenado con grandes volúmenes de datos que puede adaptarse a muchas tareas\nLos modelos fundacionales se preentrenan con datos amplios y se adaptan a distintas tareas, por ejemplo mediante ingeniería de prompts o ajuste fino.\nPor qué las otras opciones son incorrectas:\n- Una base de datos relacional para guardar modelos: Un modelo no es una base de datos.\n- Un modelo que solo clasifica imágenes y no se puede adaptar: Los modelos fundacionales se adaptan a múltiples tareas y no se limitan a clasificar imágenes.\n- Un servicio de red para conectar centros de datos: Describe un servicio de conectividad, no un modelo.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-01",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/foundation-models/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/foundation-models/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d2-02",
+   "certificationId": "aif-c01",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "En un modelo de lenguaje de gran tamaño (LLM), ¿qué es un token?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un tipo de instancia de cómputo"
+    },
+    {
+     "id": "B",
+     "text": "Una clave de acceso de IAM"
+    },
+    {
+     "id": "C",
+     "text": "Una regla de facturación mensual"
+    },
+    {
+     "id": "D",
+     "text": "Una unidad de texto, como una palabra o parte de ella, que el modelo procesa"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Una unidad de texto, como una palabra o parte de ella, que el modelo procesa\nLos LLM dividen el texto en tokens, que son las unidades de entrada y salida que procesa el modelo.\nPor qué las otras opciones son incorrectas:\n- Una clave de acceso de IAM: No se refiere a credenciales.\n- Un tipo de instancia de cómputo: No es un tipo de recurso de cómputo.\n- Una regla de facturación mensual: No es una regla de facturación, aunque el uso suele medirse en tokens.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-02",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/large-language-model/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/large-language-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d2-03",
+   "certificationId": "aif-c01",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué son los embeddings en el contexto de la IA generativa?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reglas de filtrado de contenido"
+    },
+    {
+     "id": "B",
+     "text": "Copias de seguridad de un modelo"
+    },
+    {
+     "id": "C",
+     "text": "Representaciones numéricas (vectores) que capturan el significado de un texto u otros datos"
+    },
+    {
+     "id": "D",
+     "text": "Contratos de licencia de un modelo"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Representaciones numéricas (vectores) que capturan el significado de un texto u otros datos\nLos embeddings convierten datos en vectores donde los elementos con significado similar quedan próximos, lo que permite búsquedas por similitud.\nPor qué las otras opciones son incorrectas:\n- Copias de seguridad de un modelo: Las copias de seguridad no representan significado.\n- Reglas de filtrado de contenido: Los filtros de contenido son otra función, por ejemplo los guardrails.\n- Contratos de licencia de un modelo: Una licencia no es una representación numérica de datos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-03",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/embeddings-in-machine-learning/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/embeddings-in-machine-learning/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d2-04",
+   "certificationId": "aif-c01",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un modelo generativo afirma con seguridad un dato que parece plausible pero es falso. ¿Cómo se denomina este fenómeno?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sobremuestreo"
+    },
+    {
+     "id": "B",
+     "text": "Cifrado de datos"
+    },
+    {
+     "id": "C",
+     "text": "Escalado horizontal"
+    },
+    {
+     "id": "D",
+     "text": "Alucinación"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Alucinación\nUna alucinación es una respuesta generada que parece correcta pero contiene información inventada o incorrecta.\nPor qué las otras opciones son incorrectas:\n- Sobremuestreo: El sobremuestreo es una técnica para equilibrar clases en los datos.\n- Cifrado de datos: El cifrado protege la confidencialidad de los datos.\n- Escalado horizontal: El escalado horizontal añade instancias de cómputo.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-04",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/large-language-model/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/large-language-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d2-05",
+   "certificationId": "aif-c01",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Al aumentar el parámetro de temperatura de un modelo generativo, ¿qué efecto se espera normalmente en las respuestas?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un menor número de tokens en la entrada"
+    },
+    {
+     "id": "B",
+     "text": "Un cifrado más fuerte de la respuesta"
+    },
+    {
+     "id": "C",
+     "text": "Respuestas siempre idénticas"
+    },
+    {
+     "id": "D",
+     "text": "Respuestas más variables y creativas"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Respuestas más variables y creativas\nUna temperatura mayor aumenta la aleatoriedad en la selección de tokens y genera salidas más diversas.\nPor qué las otras opciones son incorrectas:\n- Respuestas siempre idénticas: Una temperatura baja produce respuestas más deterministas, no una más alta.\n- Un cifrado más fuerte de la respuesta: La temperatura no afecta al cifrado.\n- Un menor número de tokens en la entrada: La temperatura no cambia la cantidad de tokens de entrada.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-05",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/large-language-model/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/large-language-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d2-06",
+   "certificationId": "aif-c01",
+   "domainId": "D2",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué ofrece Amazon Bedrock?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Acceso mediante API a modelos fundacionales de varios proveedores como servicio administrado"
+    },
+    {
+     "id": "B",
+     "text": "Un servicio de copia de seguridad de volúmenes"
+    },
+    {
+     "id": "C",
+     "text": "Una base de datos de series temporales"
+    },
+    {
+     "id": "D",
+     "text": "Una red de entrega de contenido"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Acceso mediante API a modelos fundacionales de varios proveedores como servicio administrado\nAmazon Bedrock es un servicio administrado que ofrece modelos fundacionales mediante una API única.\nPor qué las otras opciones son incorrectas:\n- Una red de entrega de contenido: Esa descripción corresponde a CloudFront.\n- Una base de datos de series temporales: No es una base de datos.\n- Un servicio de copia de seguridad de volúmenes: No es un servicio de copias de seguridad.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d2-06",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d3-01",
+   "certificationId": "aif-c01",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo quiere mejorar las respuestas de un modelo fundacional incluyendo en el prompt unos pocos ejemplos del formato deseado, sin volver a entrenar el modelo. ¿Qué técnica usa?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aprendizaje con pocos ejemplos (few-shot prompting)"
+    },
+    {
+     "id": "B",
+     "text": "Preentrenamiento desde cero"
+    },
+    {
+     "id": "C",
+     "text": "Compresión del modelo"
+    },
+    {
+     "id": "D",
+     "text": "Ajuste fino con un nuevo conjunto de datos"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Aprendizaje con pocos ejemplos (few-shot prompting)\nEl few-shot prompting incluye ejemplos en el prompt para guiar el formato y el estilo sin cambiar los pesos del modelo.\nPor qué las otras opciones son incorrectas:\n- Ajuste fino con un nuevo conjunto de datos: El ajuste fino modifica el modelo mediante un entrenamiento adicional.\n- Preentrenamiento desde cero: El preentrenamiento desde cero es un proceso costoso que no es necesario aquí.\n- Compresión del modelo: La compresión reduce el tamaño del modelo, no mejora el formato de las respuestas.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-01",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/prompt-engineering/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/prompt-engineering/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d3-02",
+   "certificationId": "aif-c01",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere que un asistente responda usando sus documentos internos más recientes, sin volver a entrenar el modelo cada vez que cambian. ¿Qué enfoque es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Preentrenar un modelo nuevo cada semana"
+    },
+    {
+     "id": "B",
+     "text": "Ajustar los parámetros de red de la VPC"
+    },
+    {
+     "id": "C",
+     "text": "Generación aumentada por recuperación (RAG)"
+    },
+    {
+     "id": "D",
+     "text": "Eliminar los documentos y confiar solo en el modelo"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Generación aumentada por recuperación (RAG)\nRAG recupera fragmentos relevantes de una fuente de datos y los añade al prompt, de modo que las respuestas se basan en información actualizada.\nPor qué las otras opciones son incorrectas:\n- Preentrenar un modelo nuevo cada semana: Preentrenar cada semana es muy costoso y lento.\n- Eliminar los documentos y confiar solo en el modelo: Sin los documentos el modelo no conocería la información interna.\n- Ajustar los parámetros de red de la VPC: Los parámetros de red no influyen en el conocimiento del modelo.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-02",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+     "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d3-03",
+   "certificationId": "aif-c01",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa dispone de un conjunto grande de ejemplos etiquetados de su dominio y quiere adaptar un modelo fundacional para que rinda mejor en esa tarea concreta. ¿Qué técnica debe considerar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Cambiar el nombre del modelo"
+    },
+    {
+     "id": "B",
+     "text": "Ajuste fino (fine-tuning)"
+    },
+    {
+     "id": "C",
+     "text": "Desactivar los filtros de contenido"
+    },
+    {
+     "id": "D",
+     "text": "Aumentar solo la temperatura"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Ajuste fino (fine-tuning)\nEl ajuste fino entrena de nuevo un modelo con datos específicos del dominio para mejorar su rendimiento en una tarea.\nPor qué las otras opciones son incorrectas:\n- Aumentar solo la temperatura: La temperatura cambia la variabilidad, no adapta el modelo al dominio.\n- Cambiar el nombre del modelo: Renombrar el modelo no cambia su comportamiento.\n- Desactivar los filtros de contenido: Los filtros de contenido no mejoran el rendimiento en la tarea.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-03",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/foundation-models/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/foundation-models/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d3-04",
+   "certificationId": "aif-c01",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Se necesita una solución que descomponga una solicitud en varios pasos, llame a APIs de la empresa y consulte fuentes de datos para completar una tarea. ¿Qué capacidad de Amazon Bedrock ayuda?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Route 53"
+    },
+    {
+     "id": "B",
+     "text": "AWS Artifact"
+    },
+    {
+     "id": "C",
+     "text": "Agentes de Amazon Bedrock"
+    },
+    {
+     "id": "D",
+     "text": "AWS Snowball"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Agentes de Amazon Bedrock\nLos agentes de Bedrock orquestan tareas de varios pasos, invocando APIs y bases de conocimiento.\nPor qué las otras opciones son incorrectas:\n- AWS Artifact: Artifact proporciona informes de cumplimiento.\n- Amazon Route 53: Route 53 es DNS.\n- AWS Snowball: Snowball transfiere datos físicamente.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-04",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d3-05",
+   "certificationId": "aif-c01",
+   "domainId": "D3",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Para implementar búsqueda semántica sobre documentos, ¿qué necesita almacenarse y consultarse?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Solo los nombres de los archivos"
+    },
+    {
+     "id": "B",
+     "text": "Vectores de embeddings en un almacén que admita búsqueda por similitud"
+    },
+    {
+     "id": "C",
+     "text": "Únicamente las contraseñas de los usuarios"
+    },
+    {
+     "id": "D",
+     "text": "Copias del modelo en cada consulta"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Vectores de embeddings en un almacén que admita búsqueda por similitud\nLa búsqueda semántica compara el embedding de la consulta con los embeddings de los documentos mediante similitud vectorial.\nPor qué las otras opciones son incorrectas:\n- Solo los nombres de los archivos: Los nombres de archivo no capturan el significado del contenido.\n- Únicamente las contraseñas de los usuarios: Las contraseñas no tienen relación con la búsqueda semántica.\n- Copias del modelo en cada consulta: No hace falta duplicar el modelo en cada consulta.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d3-05",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/embeddings-in-machine-learning/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/embeddings-in-machine-learning/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d4-01",
+   "certificationId": "aif-c01",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un modelo de aprobación de créditos rinde peor para un grupo demográfico porque ese grupo estaba poco representado en los datos de entrenamiento. ¿Qué problema se presenta y cómo se mitiga?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Sobreajuste; se mitiga con menos datos"
+    },
+    {
+     "id": "B",
+     "text": "Sesgo en los datos; se mitiga con datos de entrenamiento más representativos y evaluación por grupos"
+    },
+    {
+     "id": "C",
+     "text": "Falta de cifrado; se mitiga con una clave más larga"
+    },
+    {
+     "id": "D",
+     "text": "Latencia alta; se mitiga con más memoria"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Sesgo en los datos; se mitiga con datos de entrenamiento más representativos y evaluación por grupos\nLos datos no representativos producen resultados sesgados; mejorar la representatividad y evaluar el rendimiento por grupo ayuda a mitigarlo.\nPor qué las otras opciones son incorrectas:\n- Sobreajuste; se mitiga con menos datos: El sobreajuste es una cuestión distinta y reducir datos agravaría la falta de representación.\n- Falta de cifrado; se mitiga con una clave más larga: El cifrado no corrige un resultado desigual.\n- Latencia alta; se mitiga con más memoria: La latencia es un problema de rendimiento, no de equidad.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-01",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/ai/responsible-ai/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/ai/responsible-ai/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d4-02",
+   "certificationId": "aif-c01",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo quiere detectar posibles sesgos en sus datos y modelos y explicar qué características influyen en las predicciones. ¿Qué capacidad de AWS debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Direct Connect"
+    },
+    {
+     "id": "B",
+     "text": "Amazon SageMaker Clarify"
+    },
+    {
+     "id": "C",
+     "text": "Amazon CloudFront"
+    },
+    {
+     "id": "D",
+     "text": "AWS Backup"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SageMaker Clarify\nSageMaker Clarify ayuda a detectar sesgos y a explicar las predicciones de los modelos.\nPor qué las otras opciones son incorrectas:\n- Amazon CloudFront: CloudFront es una red de entrega de contenido.\n- AWS Direct Connect: Direct Connect es una conexión de red.\n- AWS Backup: AWS Backup gestiona copias de seguridad.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-02",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-fairness-and-explainability.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-fairness-and-explainability.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d4-03",
+   "certificationId": "aif-c01",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere que personas revisen las predicciones de baja confianza de un modelo antes de tomar una decisión. ¿Qué servicio facilita este flujo de revisión humana?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Augmented AI (Amazon A2I)"
+    },
+    {
+     "id": "B",
+     "text": "AWS Shield"
+    },
+    {
+     "id": "C",
+     "text": "AWS Config"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Route 53"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Augmented AI (Amazon A2I)\nAmazon A2I permite incorporar revisión humana en flujos de trabajo de ML.\nPor qué las otras opciones son incorrectas:\n- AWS Shield: Shield protege contra DDoS.\n- Amazon Route 53: Route 53 es DNS.\n- AWS Config: Config evalúa configuraciones de recursos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-03",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d4-04",
+   "certificationId": "aif-c01",
+   "domainId": "D4",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación generativa debe bloquear respuestas con contenido dañino y evitar ciertos temas definidos por la empresa. ¿Qué capacidad de Amazon Bedrock ayuda?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon S3 Glacier"
+    },
+    {
+     "id": "B",
+     "text": "AWS Snowball"
+    },
+    {
+     "id": "C",
+     "text": "Guardrails de Amazon Bedrock"
+    },
+    {
+     "id": "D",
+     "text": "Amazon EC2 Spot"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Guardrails de Amazon Bedrock\nLos guardrails permiten configurar filtros de contenido y temas denegados para entradas y salidas del modelo.\nPor qué las otras opciones son incorrectas:\n- Amazon S3 Glacier: Glacier es almacenamiento de archivado.\n- AWS Snowball: Snowball transfiere datos físicamente.\n- Amazon EC2 Spot: Spot es una opción de compra de cómputo.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d4-04",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d5-01",
+   "certificationId": "aif-c01",
+   "domainId": "D5",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa se pregunta si los prompts y las respuestas que envía a Amazon Bedrock se usan para entrenar los modelos base. ¿Cuál es la afirmación correcta?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Los datos de los clientes siempre se envían a los proveedores de los modelos para su entrenamiento"
+    },
+    {
+     "id": "B",
+     "text": "Los prompts se comparten con otros clientes por defecto"
+    },
+    {
+     "id": "C",
+     "text": "Bedrock no utiliza las entradas ni salidas de los clientes para entrenar los modelos base"
+    },
+    {
+     "id": "D",
+     "text": "Bedrock publica los prompts de los clientes para mejorar los modelos"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Bedrock no utiliza las entradas ni salidas de los clientes para entrenar los modelos base\nSegún la documentación de protección de datos de Bedrock, los prompts y las respuestas no se usan para entrenar los modelos base ni se comparten con terceros.\nPor qué las otras opciones son incorrectas:\n- Bedrock publica los prompts de los clientes para mejorar los modelos: Los datos de los clientes no se publican.\n- Los prompts se comparten con otros clientes por defecto: No se comparten con otros clientes por defecto.\n- Los datos de los clientes siempre se envían a los proveedores de los modelos para su entrenamiento: AWS documenta que los datos no se comparten con los proveedores de modelos para su entrenamiento.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d5-01",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d5-02",
+   "certificationId": "aif-c01",
+   "domainId": "D5",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una organización quiere que solo ciertos equipos puedan invocar modelos fundacionales y administrar sus recursos de IA. ¿Qué principio y mecanismo debe aplicar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Compartir una única credencial entre equipos"
+    },
+    {
+     "id": "B",
+     "text": "Permisos públicos en los recursos"
+    },
+    {
+     "id": "C",
+     "text": "Privilegio mínimo mediante políticas de IAM"
+    },
+    {
+     "id": "D",
+     "text": "Acceso de administrador para todos los usuarios"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Privilegio mínimo mediante políticas de IAM\nEl privilegio mínimo concede solo los permisos requeridos mediante políticas de IAM.\nPor qué las otras opciones son incorrectas:\n- Acceso de administrador para todos los usuarios: Conceder administrador a todos excede lo necesario.\n- Compartir una única credencial entre equipos: Compartir credenciales impide atribuir acciones.\n- Permisos públicos en los recursos: Los permisos públicos exponen los recursos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d5-02",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d5-03",
+   "certificationId": "aif-c01",
+   "domainId": "D5",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa quiere que el tráfico entre su VPC y Amazon Bedrock no pase por la Internet pública. ¿Qué debe configurar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un punto de enlace de VPC de interfaz (AWS PrivateLink)"
+    },
+    {
+     "id": "B",
+     "text": "Un Internet gateway con IP públicas"
+    },
+    {
+     "id": "C",
+     "text": "Un bucket de S3 público"
+    },
+    {
+     "id": "D",
+     "text": "Una regla que permita todo el tráfico entrante"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Un punto de enlace de VPC de interfaz (AWS PrivateLink)\nAWS PrivateLink permite acceder a Bedrock desde la VPC mediante conexiones privadas dentro de la red de AWS.\nPor qué las otras opciones son incorrectas:\n- Un Internet gateway con IP públicas: El Internet gateway enruta por Internet.\n- Una regla que permita todo el tráfico entrante: Permitir todo el tráfico entrante reduce la seguridad.\n- Un bucket de S3 público: Un bucket público no aporta conectividad privada a Bedrock.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d5-03",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/usingVPC.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/bedrock/latest/userguide/usingVPC.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d5-04",
+   "certificationId": "aif-c01",
+   "domainId": "D5",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Antes de usar datos almacenados en S3 para entrenar un modelo, una empresa quiere descubrir si contienen datos personales sensibles. ¿Qué servicio ayuda?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Polly"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Macie"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Rekognition"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Route 53"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Macie\nAmazon Macie descubre y protege datos sensibles, como información personal, en buckets de S3.\nPor qué las otras opciones son incorrectas:\n- Amazon Polly: Polly convierte texto en voz.\n- Amazon Rekognition: Rekognition analiza imágenes y vídeo, no descubre datos personales en buckets de S3.\n- Amazon Route 53: Route 53 es DNS.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d5-04",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d5-05",
+   "certificationId": "aif-c01",
+   "domainId": "D5",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Para la gobernanza, un equipo quiere documentar el uso previsto, los datos de entrenamiento y las métricas de evaluación de un modelo. ¿Qué capacidad de SageMaker puede usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon SageMaker Model Cards"
+    },
+    {
+     "id": "B",
+     "text": "AWS Snowball"
+    },
+    {
+     "id": "C",
+     "text": "Amazon CloudFront"
+    },
+    {
+     "id": "D",
+     "text": "AWS Direct Connect"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SageMaker Model Cards\nLas Model Cards centralizan la documentación de un modelo, incluidos su propósito, datos y evaluación.\nPor qué las otras opciones son incorrectas:\n- AWS Snowball: Snowball transfiere datos físicamente.\n- Amazon CloudFront: CloudFront es una red de entrega de contenido.\n- AWS Direct Connect: Direct Connect es una conexión de red.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d5-05",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-d5-06",
+   "certificationId": "aif-c01",
+   "domainId": "D5",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "En el modelo de responsabilidad compartida de AWS, al usar un servicio de IA administrado, ¿qué sigue siendo responsabilidad del cliente?",
+   "options": [
+    {
+     "id": "A",
+     "text": "El mantenimiento del hardware que ejecuta el servicio"
+    },
+    {
+     "id": "B",
+     "text": "Los datos que envía y la gestión de accesos a esos datos"
+    },
+    {
+     "id": "C",
+     "text": "La red global de AWS"
+    },
+    {
+     "id": "D",
+     "text": "La seguridad física de los centros de datos"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Los datos que envía y la gestión de accesos a esos datos\nAWS protege la infraestructura del servicio; el cliente es responsable de sus datos, identidades y permisos.\nPor qué las otras opciones son incorrectas:\n- La seguridad física de los centros de datos: La seguridad física es responsabilidad de AWS.\n- El mantenimiento del hardware que ejecuta el servicio: El hardware subyacente lo mantiene AWS.\n- La red global de AWS: La red global es infraestructura de AWS.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-d5-06",
+     "file": "question-bank/authored-es/aif-c01/items-01.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/compliance/shared-responsibility-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-agent-review-pass",
+    "reviewedAt": "2026-12-08",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+   }
+  }
+ ]
+}

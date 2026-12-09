@@ -1,0 +1,194 @@
+{
+ "reviewer": "kiro-agent-review-pass",
+ "reviewedAt": "2026-12-08",
+ "generatedAt": "2026-12-08",
+ "description": "Segunda pasada de revision por IA (no verificacion humana): respuesta correcta y distractores contrastados con la practica de direccion de proyectos y el ECO publico.",
+ "decisions": {
+  "pe-01": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pe-02": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pe-03": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pe-04": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pe-05": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pe-06": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pe-07": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pe-08": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pe-09": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-01": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-02": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-03": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-04": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-05": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-06": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-07": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-08": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-09": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-10": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-11": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "pr-12": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-01": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-02": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-03": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-04": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-05": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-06": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-07": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-08": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-09": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  },
+  "be-10": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Respuesta unica sin ambiguedad frente a los distractores; revision por IA, no experta humana."
+  }
+ }
+}

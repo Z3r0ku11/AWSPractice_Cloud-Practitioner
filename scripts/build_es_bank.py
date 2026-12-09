@@ -25,6 +25,7 @@ from importers.common import REPO_ROOT, build_record, letter  # noqa: E402
 from validators import lifecycle  # noqa: E402
 from validators.contradictions import exact_contradiction_keys  # noqa: E402
 from validators.publication import decide, load_rules  # noqa: E402
+APPROACH = {"p": "predictive", "a": "adaptive", "h": "hybrid"}
 GENERATOR = "kiro-agent-authoring-pass"
 AUTHORED_ES = REPO_ROOT / "question-bank" / "authored-es"
 EXAM = {"clf-c02": "CLF-C02", "aif-c01": "AIF-C01", "saa-c03": "SAA-C03", "pmp-2026": "PMP 2026"}
@@ -42,10 +43,11 @@ def convert(cert: str, item: dict, refs: dict, review: dict | None, reviewer: st
     correct = sorted(letter(pos) for pos, i in enumerate(order) if i < m)
     rec = build_record(certification_id=cert, source=SOURCE, orig_id=f"es-{item['id']}", question=item["q"], options=options,
                        correct_letters=correct, question_type="multiple" if m > 1 else "single",
-                       explanation=explanation(item, m), domain_id=item["d"], difficulty=DIFFICULTY.get(item.get("df")),
+                       explanation=explanation(item, m), domain_id=item["d"], task_id=item.get("t"), difficulty=DIFFICULTY.get(item.get("df")),
                        services=item.get("s") or [], file=file_label)
     rec["license"]["notes"] = ("Pregunta original en español redactada para este proyecto a partir de documentación oficial pública "
                                "(solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario.")
+    rec["developmentApproach"] = APPROACH.get(item.get("a"))
     rec.update({"language": "es", "examVersion": EXAM[cert], "bankVersion": version, "contentVersion": version,
                 "sourceUrl": refs[item["r"][0]], "lifecycle": "ACTIVE"})
     rec["origin"] = {"type": "ai-generated", "generator": GENERATOR, "generatedAt": generated_at,
