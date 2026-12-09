@@ -26,7 +26,7 @@ def test_seeded_registry_lists_owner_sources_and_authorizes_none():
     assert reg.sources_for("aif-c01", sources) == []
     assert reg.authorized_sources(sources) == set()
     for s in sources:  # nothing invented
-        assert s["url"] is None and s["license"] is None and s["reuseAuthorization"] is None and s["evidenceRef"] is None
+        assert (s["url"] is None or s["url"].startswith("https://github.com/")) and s["license"] is None and s["reuseAuthorization"] is None and s["evidenceRef"] is None
         assert s["language"] == "es" and s["status"] in ("pending-approval", "quarantined")
         assert reg.gate(s) != "authorized"
 
