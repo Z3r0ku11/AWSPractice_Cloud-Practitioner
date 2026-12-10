@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "description": "Rule-based publication authorization per source (Decision 1). Research of sources is not gated here, only incorporation and publication. Applies only to records that are structurally valid, technically not invalid and without contradiction.",
+  "sources": {
+    "original": {
+      "decision": "quarantined",
+      "reason": "provenance-not-documented",
+      "unlessRecordHasField": "documentedSource",
+      "licenseBasis": "Repository MIT license (c) 2022 kananinirav",
+      "note": "README heading 'Practice Exams (dumps)' and undocumented question provenance. Quarantined until the owner documents the source per record (Stage deployment governance, requirement 2)."
+    },
+    "cloudcertprep": {
+      "decision": "authorized",
+      "licenseBasis": "MIT (c) 2026 Alex Santonastaso, notice preserved in question-bank/licenses",
+      "note": "No declared third-party adaptation."
+    },
+    "aws-ccp-trainer": {
+      "decision": "authorized",
+      "licenseBasis": "MIT (c) 2026 Sem Aslier, notice preserved in question-bank/licenses",
+      "note": "No declared third-party adaptation."
+    },
+    "awsPractice": {
+      "decision": "quarantined",
+      "reason": "provenance-not-documented",
+      "unlessRecordHasField": "documentedSource",
+      "licenseBasis": "MIT (c) 2025 yiannis88",
+      "note": "Upstream README declares questions adapted or inspired by public resources and records carry no per-record credit."
+    },
+    "ai-original": {
+      "decision": "authorized",
+      "requiresTechnicalReview": true,
+      "licenseBasis": "Original educational content generated with AI for this project, grounded in public official documentation",
+      "note": "Authorized only with origin.type ai-generated, groundingReferences, validationStatus.technical ai-reviewed (AI read-through plus rule checks, not human SME verification) and a technicalReview approved by a reviewer distinct from the generator. Otherwise pending."
+    },
+    "pmp-candidates": {
+      "decision": "quarantined",
+      "reason": "not-imported-sprint-01",
+      "note": "Third-party PMP candidates were evaluated in Sprint 02 and none is imported (see question-bank/reports/pmp-sources.json). Authored PMP questions use the ai-original rule."
+    },
+    "examundo-clf-c02": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Examundo). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "certifydeck-clf-c02": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (CertifyDeck). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "certificatest-clf-c02": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (CertificaTest). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "dominickcg-clf-c02": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (dominickcg). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "anedre-saa-c03": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Anedre). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "l1tnzo-saa-c03": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (L1TnzO). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "examundo-saa-c03": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Examundo). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "auladex-saa-c03": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Auladex). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "the-work-gym-pmp-2026": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (The Work Gym). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "sazert-pmp-2026": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Sazert). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "examundo-pmp-2026": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Examundo). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    },
+    "udemy-authorized-pmp-2026": {
+      "decision": "pending",
+      "registryGoverned": true,
+      "reason": "reuse-not-documented",
+      "note": "Spanish-first source (Material autorizado de Udemy). Researchable at any time. Published only when question-bank/governance/sources.json records license, reuse authorization and evidence; otherwise it stays pending."
+    }
+  }
+}

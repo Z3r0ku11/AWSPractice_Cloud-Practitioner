@@ -1,0 +1,96 @@
+# DRAFT, NOT RUNNABLE. GitHub only runs *.yml and *.yaml files in this folder, so the .draft extension keeps
+# this workflow inactive. Do not rename it until the user authorizes publication to STAGE and the placeholders
+# below are filled in. There is no push, pull_request or schedule trigger and there is no PROD job.
+#
+# STAGE identifiers are read-only reference values from the project governance rules.
+name: Deploy STAGE (draft)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write # GitHub OIDC. No permanent AWS keys are used or stored.
+  contents: read
+
+concurrency:
+  group: deploy-stage
+  cancel-in-progress: false
+
+env:
+  AWS_REGION: us-east-1
+  STAGE_BUCKET: awspractice-clf-c02-stage-664858858204
+  STAGE_DISTRIBUTION_ID: E2BHNNKBSF6E1Q
+  STAGE_URL: https://d30flk7k96ucdd.cloudfront.net
+  ARTIFACT_NAME: cph-app-dist-${{ github.sha }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26 # local development uses Node 26.3.1; confirm the runner provides it
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - name: Stamp the build with the commit
+        run: printf '{"commit":"%s"}\n' "${{ github.sha }}" > dist/version.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.ARTIFACT_NAME }}
+          path: app/dist
+          if-no-files-found: error
+
+  deploy-stage:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: stage # configure required reviewers on this environment for a manual approval gate
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ env.ARTIFACT_NAME }}
+          path: dist
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::664858858204:role/REPLACE_WITH_STAGE_GITHUB_OIDC_ROLE # placeholder, not created
+          aws-region: ${{ env.AWS_REGION }}
+      # No --delete anywhere: S3 versioning plus additive uploads keep the previous release recoverable.
+      - name: Upload hashed assets (long cache)
+        run: >
+          aws s3 sync dist/assets "s3://${STAGE_BUCKET}/assets"
+          --cache-control "public,max-age=31536000,immutable"
+      - name: Upload data and other files (short cache)
+        run: >
+          aws s3 sync dist "s3://${STAGE_BUCKET}"
+          --exclude "assets/*" --exclude "index.html" --exclude "version.json"
+          --cache-control "public,max-age=300"
+      - name: Upload entry files last (no cache)
+        run: |
+          aws s3 cp dist/index.html "s3://${STAGE_BUCKET}/index.html" --cache-control "no-cache"
+          aws s3 cp dist/version.json "s3://${STAGE_BUCKET}/version.json" --cache-control "no-cache"
+      - name: Invalidate CloudFront
+        run: >
+          aws cloudfront create-invalidation
+          --distribution-id "${STAGE_DISTRIBUTION_ID}"
+          --paths "/index.html" "/version.json" "/data/*"
+      - name: Verify HTTPS and deployed version
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            deployed="$(curl -fsS --proto '=https' "${STAGE_URL}/version.json" | sed -n 's/.*"commit":"\([^"]*\)".*/\1/p')"
+            if [ "${deployed}" = "${{ github.sha }}" ]; then
+              curl -fsS --proto '=https' -o /dev/null -w '%{http_code}\n' "${STAGE_URL}/"
+              echo "STAGE serves ${deployed}"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "STAGE does not serve ${{ github.sha }} (found: ${deployed:-none})" >&2
+          exit 1

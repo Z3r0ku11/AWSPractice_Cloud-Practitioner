@@ -1,0 +1,1642 @@
+{
+  "certificationId": "aif-c01",
+  "count": 409,
+  "records": [
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q001",
+      "sha256": "993081b8113010f25e07848ce9f7b8b5d9b5eefc5e6d13489f1338da428b0e14"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q002",
+      "sha256": "a7a3ab06b8a46fb995b81ee126bfa938fb9f56ea89e487dc8f424e04f673b4c2"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q003",
+      "sha256": "d0675d3c792ee2465bc9f4bd1b16bf08455a3ff92d258f9d013dcbf75b931ff4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q004",
+      "sha256": "c0ecd6811fc6556fc3febede5c19d2bb6030d7f3d082f0889cce6d54ee9bd6b5"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q005",
+      "sha256": "20c97a05e1fed57e302c350a28e55d67489a097670482096ada34cbe1811b007"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q006",
+      "sha256": "e604862f4f4e4a5443d6140f5577173ab66fb2df6fd83b87d374c00d6c702d5e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q007",
+      "sha256": "6cef70aa155505270054612d257c485f65cb5651b88b95fbd2043dd17b13625d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q008",
+      "sha256": "81e763ce6772466ca9587e5a7cc6d52635073d834f1e186c8592860434720344"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q009",
+      "sha256": "310299cc8ab77c88f232cdac513ae835a084a44cc8972e2567436db247e77c73"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q010",
+      "sha256": "41dd06b6aca647590b1b0e1bc3696829221c9200deb35244f22c710958bb9135"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q011",
+      "sha256": "bc7bab7fdd463313c4eb1e1354f4e86379457f02fa56c4f1ed07b42fbabc56fd"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q012",
+      "sha256": "7e7f3c02e89fec0d786fd4de40e4c38d0a206deb5a1cd15ac0d29c78f030ecb8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q013",
+      "sha256": "cebedffa871199b8c5cadad8e76c1e7b1d2807de0f8f67d58df872370be5b58f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q014",
+      "sha256": "352af098e0fb57f6775830e0d732cb67862dc83a6567fcd2e5e3e903cccea633"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q015",
+      "sha256": "32b955697684b323f0e0aa601c982b417942c36913ca85b7b4f2f8bb61acce4d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q016",
+      "sha256": "0f3027e9cc897a53814f40c3ff783745bc4edfa0e373f413f83c40af2a4173ee"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q017",
+      "sha256": "4480a21a9da8915ae38e5c17ebf32385a4bfca8ff45701fc3d443b4b9ffec734"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q018",
+      "sha256": "9031270fcc4693fb6378b7469991793975a541a3fbb5f1e93ff5f0a326942c1a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q019",
+      "sha256": "5849fc614fff514ce8a01fcec40613a632235c18ef5803f2440e8b9928a18024"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q020",
+      "sha256": "9311aceed116f678cbb3e68c3bef331d10bdd9930c4db3ff1363e7d1e54e6795"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q021",
+      "sha256": "f28b3e8b3e6e1d171539db66391cb7d2bbbb7e15d39388046660a6e1c1090832"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q022",
+      "sha256": "b38308fc99efdcf784f150b8479f0b7d9ab4f6dec3c882be0b8869d5560263bf"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q023",
+      "sha256": "8cccc35a7c51ad68f0ba86611194f0b0efb7e521b413970c7a4f6429be17de9f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q024",
+      "sha256": "b46c299fa7b88e202a5b565679bb1c98779e398869dac00bdf1ea52858152b49"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q025",
+      "sha256": "d6e222f5cde822eb0a5bf4b1469a5a734c02c582e0b1b4a6f8682641d246bfcc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q026",
+      "sha256": "c6d7ac28448a69d864f893ff6d6104d4e2e912915276b3847505f15b9658b490"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q027",
+      "sha256": "7e32a33abc34a5ca97b0a9a288579008c29d00547b0fded00697642832f9ffe4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q028",
+      "sha256": "eb22c5292bd8c1370824f6c483d2383da4fbe3fa6601f4e4ba27a6e9d3c00bbd"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q029",
+      "sha256": "ac72f06ed2ad3e009d4a1b1e614d2476aa545d6842a1664eb60795373f8d1087"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q030",
+      "sha256": "c7ee5ec768b233c54c6ead1dd9f52bc18d2451e08c7b537e085693961cdc0d2f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q031",
+      "sha256": "de2bbe203a70b2d044325c955c2944f0f9734ab5ee2250471dad2962523c5786"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q032",
+      "sha256": "533bfeb03a4f9b1979649cca1a516ef09cf6d1b476425323937b373c1d649166"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q033",
+      "sha256": "dbf16d4f243e34d34bed062acb41086cfb8e31f99ad62751aacc9076e621ff02"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q034",
+      "sha256": "2581d67bcbaa5c7770edb831302f050ccc136ae6d3a146e1bdbf41a8d4fa0097"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q035",
+      "sha256": "1890a2c1ce28a8b689e71604b81e315ded28737fb151fceda70a38105fdd175b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q036",
+      "sha256": "17e6979c3f855897cb3e87951091cbd4b783c7249f9cd0ddc4a073c2dbf2cf01"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q037",
+      "sha256": "a794403f833ae9fd21eb2baa2e02672454801c101a37f1fa9f8bef543a3b9c2b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q038",
+      "sha256": "70d4899315ca6ac7bc26c9ab54f5046ded356d14fe073daab50d9f4c8efcbd44"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q039",
+      "sha256": "9ea505c442875dbc7e6c7e1471b5cb0e4e26eee1f565b613b034151de85f64c8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q040",
+      "sha256": "d9cf6d9d85b2ae60d6c407327c7fa30ac53b69755461c7938773be8073d74b66"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q041",
+      "sha256": "462aa04d20ddf22bf3408daada57adc4484a1aeaf15493957d46a5540ea144bb"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q042",
+      "sha256": "5ba67f8219535187d0e5f0dc1267b0f89499bf82a8bfea3891177f0089179144"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q044",
+      "sha256": "6dd08d260c30ffa569ecf1ca0f3bd58d774d3467fa2d48a730ab1bf2840ae8f9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q045",
+      "sha256": "c041931fefdddd7a08ffce53fd47328a4104342947104406c360cc21000a89ee"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q046",
+      "sha256": "bdfb8eb42a12d2ad91d13da8daa453fc832ed788a322a0e4a7a42432d4429958"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q047",
+      "sha256": "4220ce940d8e79a5af7b4f49932fac17344fdcb0daf92aaebf085a09c0c59efa"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q048",
+      "sha256": "b7ccb8122c08dd96b98dda6019ac2c1ccdc18e0076ea9e6f60f771d8d650293d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q049",
+      "sha256": "06f753c435a148f192f63c150c2ef81575f40891c881aedca6d3a94c6db19e35"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q050",
+      "sha256": "c4a3054a65e10e79c27b6916cb1fd25ad7ac77090a4e176605410563e731be70"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q051",
+      "sha256": "876a7274a79bd64f01b522229085bd8e8eabcc08c8a1af406431f018e736eeff"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q052",
+      "sha256": "6d4cee4492e19beebf429c7690781fe7722e3a006e87a14d6ef65f9f6631d8b4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q053",
+      "sha256": "3ca924886b52d7ea7e371f3129acb3b0384b82113f3a8afb29763ec89251ccd1"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q054",
+      "sha256": "155a53c037e1b92341f13c60ddf10f8549a180fbf7c71669158b03b636dfc0dd"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q055",
+      "sha256": "e895b9b04e299225b31cac24d19ea4de180729ccc94306d127e1f26bf5764684"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q056",
+      "sha256": "ad85dd76edceeb9c75752fef88407647e356f89e86b905b2d94dd3f1a71da617"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q057",
+      "sha256": "8d7537b7a85a4eddd12d28039617a791d567afb788ec8835f20eec7abf37f6b4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q058",
+      "sha256": "c722573e25c008bf7d115b3c76160d1058a95a204e3e302064e109bc16a85761"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q059",
+      "sha256": "5f5b836900574b76b227fe099b9b052a7de6739c177e4149dd6715917ee1ae0f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q060",
+      "sha256": "faf502fa91801e646703f89426840f0686d786c9d4bf7811b809a27b8db46b55"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q061",
+      "sha256": "b0511b1ae6bf359dcc508513970ff5c923633dee10e7b4273f14347a1e53dc44"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q062",
+      "sha256": "48e14bf06784672331abe30a2f193a0340f7ed278b1a0cfee675995712c90275"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q063",
+      "sha256": "64492dc1afa4c35b92760a6155874fbd24cf263de6545e6b56db7f9c2b79c035"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q064",
+      "sha256": "9d4c8a7f2cfa118fb62a8ef4db4bd627c7dfe9a52580e308c9fea4817a5ad002"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q065",
+      "sha256": "6cb4fe51e711ab439ced28474a6321b2ee961b8fb083dad41c502acd85f2e289"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q066",
+      "sha256": "a3699a893551b22748e1a94510619f96a422fd8e6087f1f6e977c8b511554f15"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q067",
+      "sha256": "37629d106e6fd63c63d082ae23d121283473fdf38ad9f466ca98fbd844ac32ec"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q068",
+      "sha256": "a316cfc60ac779f817543e4c895087ecf5d173f908f8b5cad1198d40b2e2bcc1"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q069",
+      "sha256": "5fcc7fea1e30120f5c085f764e89b0fbe08c26442e0507236bfd40faa5ac39ea"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q070",
+      "sha256": "c9e9e6a26bd5441965f88c9b493825377e5d3f10248044b2eb15a990b5ff1518"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q071",
+      "sha256": "fc5fa1f8cc325ab77ea5385f6919dee2784e42235410f5a467f09b16bb1d6a02"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q072",
+      "sha256": "82b1eee4e79afb9bcc23d6b4a5c610e482ceb5311567807f3d4bdca0047694aa"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q073",
+      "sha256": "8cfdfe5cc962adb3f9d980bffd03e501115e9849b0f915549dbd005542d8202a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q074",
+      "sha256": "b494c4f3add29f622c05e0d3264982b0192c3411b6f123564d31a1d179287d10"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q075",
+      "sha256": "a1d66ea6131fdf89b2324bc0ef61a980b428b032471e563f495f7baadeb91d2e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q076",
+      "sha256": "e16f81b7d13f401e0e0867c6bec770df8c0df27083471499c583a4892af6d60c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q077",
+      "sha256": "536c4cbd06c5bc2ec122034e2bf7ad0e567a9fafc0a217d3ddad39c884aa6c07"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q078",
+      "sha256": "a84cce68669009b254d4546c872895a67cf041d0b89bfa88bc2a824581284365"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q079",
+      "sha256": "b7fcdb5d0296368fd5b6664807d28f52135aa6f5d19fc704c866b196e22e2ddc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q080",
+      "sha256": "1b0a1ac3cbb1932fbddbbed2c6b396efdb6033ae824005d94b40a1d11758c01e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q081",
+      "sha256": "613928675212d21c5b2f70a066a626071d40783d6da1c1b6a7ec8d9d9976b5eb"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q082",
+      "sha256": "958e90b8e51aaa138c6d6405bd692f1c9c3c9e52c2755b581fbb9b00424a2251"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q083",
+      "sha256": "ef7277231de27480808ef0939373fc30890043758538f90873c9e102cfd89700"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q084",
+      "sha256": "a5397a265c7ffc7b5593879b0cf5ca76a17e54d740fefe35b29d2f4cfd330191"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q085",
+      "sha256": "c9cd54e46a65c281aa58facd96fcf806df9d5248bb5ba88eb98d0d465be12df2"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q086",
+      "sha256": "eefb99afa33cb19be0a483bca0d7feb8c7c84c4f5192dbdc04bca9d830fd4fde"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q087",
+      "sha256": "d4070f7fa5140f1351267a2737c50b76d0d5fd7ba3682dd2ce091add10ed867d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q088",
+      "sha256": "c228718123bbf11e661032bdb70bfa79e7e2270dbfc9e365f71b51ee6ea99ba0"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q089",
+      "sha256": "e0e50ed9007f60f5c0e44d7ddc7b4162ffbf23bc699e7f25c3e7eb96d8b06883"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q090",
+      "sha256": "48bf196f80904e5a3bd078e6af3043c2ec2cd9b59e8d33327ca2062d4f37a022"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q091",
+      "sha256": "8346b7d334a174e1b74a0d12ed2c8f74a202fa40876ea732eca053b7d4cc42bd"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q092",
+      "sha256": "b71ed22eab04e36a2815e2ea14624c93baccc933a7e6571da26e396199bc376e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q093",
+      "sha256": "3e180e04ead55c87a0ac7815eac01c93cb1e24d36c81aa18ea18a30a8154cef2"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q094",
+      "sha256": "f3c2723269689f789311e2b581a19a992f4e63bbf5f23a8b26a32c44d68a15f0"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q095",
+      "sha256": "6086438daecd9c23d844ecd83b3bf733569cd1c2ebaf0dd6431acfd4cd670dce"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q096",
+      "sha256": "4aca81094f136a009daadf7f2b2a6f2dc3c07dd64bdc62cdb9b1be8de709e9ce"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q097",
+      "sha256": "c1dde925fc82c4b6fe82d59d3a7731ece33abd1d83d046e14b38f8e75f7802b5"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q098",
+      "sha256": "cfdc110e89b6e4eea622211509c685d6ba8042941fcad31de26acbd13eac7534"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q099",
+      "sha256": "406092535f684dcfe6fcddc860c04c94383452b2f0c3147101ebb99085a27318"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q100",
+      "sha256": "52948e9699803a4a30fd1bfd0ba0f6dd193912a4d92c4ca3fe0d1b7bd31ef486"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q101",
+      "sha256": "36169eb744e22bd82e494048951456689fd77e09e94fa4187b1b31dc0c2d3f95"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q102",
+      "sha256": "262f184207b88f2fc330cf160c8f1ca12ca934e185d8b794542d4ccd927cde1a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q103",
+      "sha256": "3acb45b10714eb5eb086619ecdd5eb61bb2f3e1930a1604d1c5045615a8d9a94"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q104",
+      "sha256": "d8ad98fa48c5b8e22a6982b3807b34a816bcd5f60810ef2573291234b7929721"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q105",
+      "sha256": "23ba9d951ebc6c3d81fa96abd67f303c6ca213f0ed19a8a7c767cb1d7e9f0931"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q106",
+      "sha256": "b83fec1aaa1d463fbf28f4eab51ed8c6af035f37dc0289a07015435c6955b350"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q107",
+      "sha256": "d4031a96631d5e099ec862cc95902940a4ff8c64272f7407e99ea97d59640a4d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q108",
+      "sha256": "153ca6d6c4a18d0e2117fd92e1771e302042c117af68fec62d96954bb986bae0"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q109",
+      "sha256": "eee11d9088a19b3d731fde726e9f8c1438d2b55303da34728517ac70089424f0"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q110",
+      "sha256": "638b62dc5937934a1c9f50c805d2266eafe5d988b2f99b3e80b32e3e2c838dd8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q111",
+      "sha256": "2b60130e17f8f4a873c004ec91e4328051afd02d53cd03f65442aaa13285989e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q112",
+      "sha256": "3aa7bf80df85d31a491958a09d37db62e3fbc77156a7f51c137b0f265f9cc621"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q113",
+      "sha256": "6055ae540e5f2e3bac140eef9867ac428432493902afda65187ad2e77f9d618f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q114",
+      "sha256": "211096b4ca911b26e7f9b74280c4d98589d6d995cee352a8d439cddb7cc2716f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q115",
+      "sha256": "0b5300951ca644c25cb0e90ac6fb5c5daea4b77baced01eb39dead7ec5b4a6fe"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q116",
+      "sha256": "96cbc13c6944d9cc87aba28bbeac0f0f6f744e0c26ca785f3a65a809a3e7cdba"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q117",
+      "sha256": "3b4c4903524fcf8b0e2307fb7fb8075b7724041366baa6aa353a753368f95a8a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q118",
+      "sha256": "f1594795ec894364c552b7b04c8c4ca0ea596a83619f8ce4b32b1647c422ba8e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q119",
+      "sha256": "c2ad24321e896f2de0fba87ee79e72d49ff5a4992b1d926a48f5869cc65598c1"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q120",
+      "sha256": "a91803ef1e02687329246e269ad6a4997c08d4b93f912afd4e5f833a0457ae8d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q121",
+      "sha256": "f6ea38e759b5d0f0a7d72c2c041382a6254bc93263f159fd8f7b1c52c7b9f736"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q122",
+      "sha256": "7d28439fff8bf950df894830713eec7aa10ca4739a1df98fa3e0b1444021fbc7"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q123",
+      "sha256": "18051b46af083145329e16c2a4168fcc60e3d835659f8c4e6aab8d7489f93806"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q124",
+      "sha256": "0bc6b384fd68f943ae21cc79781e2fc668a1a1e1122741108a471ad318a48803"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q125",
+      "sha256": "f765959dddf86504509c3ce54371fe5a8c300d7698f92bd3b793377f31025e2f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q126",
+      "sha256": "0b4bb7b01725b75038d7d528f9312a9d5ee3fe2a1f2569bd16f56152489797bc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q127",
+      "sha256": "a22a16f0c6181d61c2d672f505b63e45431f1512d240633f353f4ff57343ce6c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q128",
+      "sha256": "c8088d86344af5a7498e7f44eff371e4b3720562dd92a12013656ac102e30d35"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q129",
+      "sha256": "cd56d285fb224d76665772089406989a6d3de27b5253e9b163abea19b6f68ca5"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q130",
+      "sha256": "95abf2c597912f94c352c8e6eafd94c4559ff387e8c38a95e717eaf13f0ac3f9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q131",
+      "sha256": "0c6912d1f7577fd2b33b0df94eb9c305ee093da3878ca5415a0a0088dae226e9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q132",
+      "sha256": "dadfd9c75b5daa09c92cba678dc0101e4c4916dedd5750742f9d551df933f654"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q133",
+      "sha256": "8b54921c844b3b9d979f09433654acfdc8073e36606ea50b8c333611d29ae684"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q134",
+      "sha256": "cb0610ef28011d251a3d9988c4fdfb808a272109919f156f458b9c043b136cc5"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q135",
+      "sha256": "7dc18e0ea8e47062a130675fa59f573dafe325c6edb18d6973a5cde1c1669256"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q136",
+      "sha256": "6f63794077ae28869c5a84afc2d22774d060ac539cf3554fbe58ff8cd9c97c25"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q137",
+      "sha256": "85a7a7404805cd65090248af2ee7220b2d0e2768e6a66ce8325390209ab2f1ea"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q138",
+      "sha256": "2d574ea0bfaa2d88e8bed910b027b77a16ade493a8b035d10e5d18528eb0d6fc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q139",
+      "sha256": "758ae4ec36e37c144a4fb0aeeed818185618742e181fd29282ac47256ff6f257"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q140",
+      "sha256": "4e2b836aac6c41c645cc86cd5c1a08606bc584f19083eb752502bf7892992119"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q141",
+      "sha256": "4b08903f30e704cc6e39fe28dbfd78bbb7b528ba4306fe5023ac82cfd7861e53"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q142",
+      "sha256": "f627966e9cd8d432cd40ad7d93ce6a7958bdd88953af2f6a27231d64b8b6ac65"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q143",
+      "sha256": "91e3a537b7e93295db769f39986f4c983055fabca9db45f4910894cbbf2f8108"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q144",
+      "sha256": "7d6f431b1f8eab4596446dbac46a7217566f539853f28bc741293d24f3db065b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q145",
+      "sha256": "971f23140bef9b32d29d3bf569fda89ca005772ddb866afa35bef53d40d1b680"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q146",
+      "sha256": "835b1ea5d441bc7b9ff66d8df82bb867f483150aa55f1c35a85fc1ca9936cbc7"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q147",
+      "sha256": "e083f7b271b8e7be5193307735d1a3f183c26fdb0824fd35816d9939c7be3114"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q148",
+      "sha256": "2b8d35fa904bf6e6f9bb7f990a1fe2ff6ab8825ce35c0a83fc7afac27a156e18"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q149",
+      "sha256": "c12a149ceddd26e783d97ed6b6cb97a5e916c031bc19c42dbd2b29f08ed1fb7f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q150",
+      "sha256": "3ebcc1a10fe5d3fac0ce8c0de8b414f5d68af24c3ffc0a1662c535b346dee691"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q151",
+      "sha256": "36975b4ba00d0e974bb83ea320623a82df2a155e6b3f3d5933a0d42d075ca502"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q152",
+      "sha256": "d1eeedfd098f794f36b55a7c2e73225c4d03daf4507044b2657663a08f3e1bca"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q153",
+      "sha256": "fd7fbffd824e05c8d43fdab2bde63becd10163f71f67f983003b8535e92e31cc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q155",
+      "sha256": "d433cca90270076ef6ffaa42a58bf77bd35f688ab539cffa69d9bb52d2a72f21"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q156",
+      "sha256": "3d226f20e2b8c6a24d5971d099861930ceb1f4c620f038e24c1416355e82748d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q158",
+      "sha256": "dc5c01b3137a9972ccf635e7e6741e76505878d0fc28d47825a6d20b1265b9d7"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q159",
+      "sha256": "2e8de2601d5aa8e57c07d387d9a34713379ff122e0a2fab1ad61ef7c8792a0a8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q160",
+      "sha256": "c9cb2067ec832238b6eb085d4825d328e927e9086a689ffc1565ca4ccbe38154"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q161",
+      "sha256": "66feec4fcc8b606eb2ee82de2d557e014f021e1be89d64845b8f7d780026d2d1"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q162",
+      "sha256": "d38b6268dc45716869f5a09430bbe87768911516ca1b1a9eb635a05866451c57"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q163",
+      "sha256": "34f6731a0d90d4b2689af3b45767130d3b70f9498ea8585b0d26c44ff3b7a51e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q164",
+      "sha256": "95ad1d9e0d28fef11f063544dd77bb3a218a9a554ee799e177674fdf69228001"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q165",
+      "sha256": "88a7f45b207a1fe63b9d68422f5cf8e3d56272da5601f7f20657b887c734a472"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q166",
+      "sha256": "da70f5fbc7732451dd00b52819ccb47f6c97d3f0961fa3e7190b426bd085bbfc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q167",
+      "sha256": "9d5e140046b82f0379a870e59f5174b007974c3e654a24b0ec727e0dedab0cba"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q168",
+      "sha256": "b232b61b3cc470a149326583bb8ffb3843a456d7c4082dacc3e9738491d6aeda"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q169",
+      "sha256": "ce1ebea6a67a6577a5ea95dd745ce4ca23206a722e6526520d0489d934c7e983"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q170",
+      "sha256": "3ce5ae20d444385bac07b7d5836cbb2e8156ffaefd13dc36cf5517e8ea604cbd"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q171",
+      "sha256": "9ac0a31c129d2d36e317f3442b865ad928ffca2a4a4d9ce09a368c7cb9d325d0"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q172",
+      "sha256": "efe40fb7815e9d26c3ba99a807a14fa1d335878cd7b8a6c31d82050c8f70249d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q173",
+      "sha256": "d29843f70f303de7abaf80b34f5e8fb939278f29cc1e8cab2d7b4a90fe53108c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q174",
+      "sha256": "55a02584c60a91f6a0a3ee92cd9ffcd5838e96a10fc1177fef7b1cdf1762c303"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q175",
+      "sha256": "eb5dc87f400889c570192fb85463a07fbf6e299d6dd661f918cbd4b69e76d0be"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q176",
+      "sha256": "e5d14727fb623effbf977a5e1fb205f4ff040917fd648f5be7bd464c8b4b4830"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q177",
+      "sha256": "d6bc6d4a8a3061c1d25b070e27a11aceea5a7b0b74e15728ede797c933298be5"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q178",
+      "sha256": "7e94d4b91bec0dee6040482e5ac4b488ba1ae7ba458e4e22e6631426c186aa3f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q179",
+      "sha256": "9349d2ee18f975f7e4b37f193b73dda85f77bd8fbc794bad31a0e0db3bf1d1bd"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q180",
+      "sha256": "09bc4284884273d6ab8e4657fc5efb183c2c2f9972a76e635f301b32e7331ff4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q181",
+      "sha256": "2f55b81a42546a0549748186b50efa1f57b3740d0d3ccb74d80bcef79b4cda0b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q182",
+      "sha256": "5d80a948e0c6f182db079418299bb6b6f7f63c092bc0c7d61d0df3f0f387bfa3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q183",
+      "sha256": "5ee776841ab55e6e21263231ed346c1c94986f298838a651700685e94ad3ae6a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q184",
+      "sha256": "0c593d7f54d075ff6573a74ccb32cb1eb88a4d13cb9ba3f8f83a579f921b5b99"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q185",
+      "sha256": "503203615fa60c95748df5cec4288553cd7a71bdf4555efa8c008d000d14d0bc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q186",
+      "sha256": "8e61ca7cd5c317fac12fb58301316f1488dbe1cad9c8ce5e5586f55e8b28e49e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q187",
+      "sha256": "c352f4a437a273815d22cdde7bd8bd0b3d34461f549e32fa224b33783d184d87"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q188",
+      "sha256": "37dd4f0679610d58efc1f54914b678b053d6192f424e4b85f2733be7f2915fde"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q189",
+      "sha256": "136bc304bda8f66a8f0202497d566d75ae24de1e7fecba3ea265275cf8ff26a3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q190",
+      "sha256": "3d5070bd71b70c309c40ce2ed8aa41d4fe59d66a0685af74088f1ba14702a030"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q191",
+      "sha256": "a2d78a4efdf1b147c1ef444bb3056ecbb51aa7c9e63338ccdd7aae3cadcd16ee"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q192",
+      "sha256": "520296cab2c80e01d2b63540c9060283149aa81843ddd0d8ffbeb681f2003153"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q193",
+      "sha256": "3c635674e86495bd7b3c77b21cc16e9ea6ce325d4f999e15edebfa45d77f040f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q194",
+      "sha256": "d2e5997ce679aec27833100a20be4d19528ceb28e95b6487768adb4fa61d928b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q195",
+      "sha256": "559ce9653dba5c52cf31f8cdadecd930a2c0a7a51432128437397bb709f725c4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q196",
+      "sha256": "cc1009fc2a53bc838f349430fdf2d96e2a1f942f03aa1b4aa20fe0fa4afe9142"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q197",
+      "sha256": "c8ec73eb326166de385846c63fef08d8d9afa3f8ecb3e49ce7f4406980b005db"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q198",
+      "sha256": "2562416cfa80e36482c0f7bae284e6505cd8a37220892872b0f1f3b5acf2537a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q199",
+      "sha256": "d196294a6e477ab6fc0c4d531112299af04a9141bf6f32db149cc5ce79a85b50"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q200",
+      "sha256": "6622478e1ec85bd78003b9ebbd1ea489ca261af9d26fa2a66f1dfdd5b3c49670"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q201",
+      "sha256": "f201299600112b879bc9fecdcb16d1f419d98cb780bcd0ce1faa2457a86f1613"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q202",
+      "sha256": "ca875e49c296253af2b40e6054f6f96fe651bb513562b8fba09206ecd07a5475"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q203",
+      "sha256": "9e47873b39629208113db962f38fbba1d2ff9db61ac126962dbe6e8fb288fb5d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q204",
+      "sha256": "a49bf6d11318c4f4d25028c88a39d36fc432fd2d78a0cb633f9d56f271984220"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q205",
+      "sha256": "c4b30e5dee4cbad9fa4a2541acad6c3abf84650d6381bd038659a3d8266fb3dd"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q206",
+      "sha256": "00a28615d1d59842a1aacf6bdee970e2af6682e630a495468c34af8f7118d9a7"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q207",
+      "sha256": "6a1915d08b6462d430658b007d4ad5a7374c5f61357bc77262f7c23d40443dca"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q208",
+      "sha256": "340585bc906648bf0575a9b5904d1327c01284e54caca6473e08dae1c71dbcae"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q209",
+      "sha256": "a5a1f894eed0d140c38056aa83db84a91469b7347306ad613a0650149e1041f5"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q210",
+      "sha256": "5a22ade1be9047f0b49c73411f67010476325eb18c50711b04f7a8c1dbda68ab"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q212",
+      "sha256": "408cb699ac3f2ce21a7bd2e701d9e9869af5431ba710f9f858125a6c8c2cbaaa"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q213",
+      "sha256": "2b667c8ed4ed77cc91ad2015454c2873437b8a10eed9b1cd02b1e283fdd69988"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q214",
+      "sha256": "b75b6ee31563aa726b045eba221f6245388c85949d668ddcbfd11dc8ef6a1510"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q215",
+      "sha256": "f9dc9a55e0c26fa398f608cdd9df2eb79d7ef458ee103536b7e67e3e1b011760"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q216",
+      "sha256": "2b22703276fae694e7b96e8ef007ff1ab112749ea56c372fabf5101e78d33127"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q217",
+      "sha256": "0cc4a8730c75e79a36535e17a77289cd4cd206e448d439c6dddcc003f4ee6ac6"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q218",
+      "sha256": "eb6a92c89f6eb209d9cf9583b44a63eb9de8cd89980b7a808c67d8f980a97305"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q219",
+      "sha256": "bd9be2c2e8b034a33c3f925c56521f83928d865336a7de8adefe667f49f21243"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q220",
+      "sha256": "86bdab27106529595ff168ef395b80c01f2ac46ed851d015f6d876a7d73e94d7"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q221",
+      "sha256": "594bca2cb7018b5a7ea0a9cc06c8dc2364978ae94959700c9338c361b12c50ec"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q222",
+      "sha256": "35e2071a4d1ba24e479173c28d2b42b69021adf9f32fa9a1d08d49748be0633f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q223",
+      "sha256": "7be5268d652631bdbba6bdad79ae1c9049d5a6a47188a3315dba7298f2761aab"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q224",
+      "sha256": "00d07ad0ca964a5f49050b8f2bea6292df2cef2fa6a4c224349c2b18c6dbca49"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q225",
+      "sha256": "affc8b95ffe91a01e49f4da10afb2bde6bb8ff034a393cb3e8dae524e627bbf9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q226",
+      "sha256": "b813d4fb243a557b74005be819a00d11ece8385f239f7ab1546ee819cafae461"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q227",
+      "sha256": "8208f7ab0dcd28305eca85953819156cad31c4ab5ef64ca348148a55fe174d26"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q228",
+      "sha256": "b142bb47cb54b12c468a1306721cff3a2b1e7667759b0bbe195ae178f5ebc415"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q229",
+      "sha256": "089e269984cdace27be0e0d23c9def5d9baed65ae3947adb5f43dd0f5bedb7d2"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q230",
+      "sha256": "53f6414985bde63d059300dfa1825eeb2bfd63e80cf736bd49be0b56f945bf87"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q231",
+      "sha256": "4bf4b4e7c340c5da711467ab121b42e9cfd652f1dac8084744e4e4377f8d61e9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q232",
+      "sha256": "093a227b0421e23d352e3d56c099ba570a0d75c05264ba11420ad6f4e1b8d790"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q233",
+      "sha256": "28fddbc9c5784dff2b471132ce863cba897686da5b6a7d81042f0099fa20fffd"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q234",
+      "sha256": "f306dbfc4d099cc85f17b9aecbebd28aa86b0658ede6b3f78bdffabd49ed7dea"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q235",
+      "sha256": "d8189d287efdc038303228bf4e967d54f155bb3a517fe5a838da3ed47453969b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q236",
+      "sha256": "af96fb5e1a4c3c9830b72d94cd4317a2a81d129731b7a31b2d9430af71746417"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q237",
+      "sha256": "12850f27c1bf0bccdccc9946dc1b8cbea730e9270497feb96d0625baf1cb6470"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q238",
+      "sha256": "7137a2c73daca3b757c6411944bf73fc55a9a70485f6076e1c2813d6ddbe2167"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q239",
+      "sha256": "d6a53a470ebd5928f4a3a1d51de6c7e27a5836f53f1e0b63b8a4a4c489f6c232"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q240",
+      "sha256": "60a0d388b84909b2bc77fc01892d3c6025d4f393ebc85bf5b1516264157c2d80"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q241",
+      "sha256": "3a61b27b0be8689882e54cdecbd79302e8b7d63d6e8a76f98e51a308c2264574"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q242",
+      "sha256": "1517a7eef4e7e2d7e921ef2a12e439d68c7862645db73f41cd097b67b28e2404"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q243",
+      "sha256": "420dbdf5662327eb086851e6b6ae4eb59a5c2c665749726334f25285b741c5e9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q244",
+      "sha256": "9353502ce67424c5a2d8107b5b294766fe8e1dfd4aea7432b4350742763f5414"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q245",
+      "sha256": "f4554ffd5e3d95a04a44eb96b4053a7bb896dd83bbdf8071d846e9b1abf8e28c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q246",
+      "sha256": "80d9d00563628d740182c3cf356971970367294c4a8cab0110be3b9e292ecd72"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q247",
+      "sha256": "faeb8d6a9e4818d72e49a28c2b9e71f205aef7202edefd18012d9649d9067ab0"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q248",
+      "sha256": "d69b0a11bd0f41db35358092b779ecee737d356cdc9bfad1720665100125a926"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q249",
+      "sha256": "037f398fdc9cde87d1264c39dc934e9394ec18a85b43a476a9c9bc61a5734b79"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q250",
+      "sha256": "126abd417fcf013b284eabaaa1e3268660cd4532324e1313bf15fe7973287fcc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q251",
+      "sha256": "8536dee83b30dbd9963df5fd6672dc344bfc4474ef716a85a71e218a57b1a466"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q252",
+      "sha256": "1b1df05f84e8dc4a47a49a02cd58650594df5249b795e5a7fd34d99871137e6e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q253",
+      "sha256": "e3d949f2e362edb896f6217b38c880da62511ed8871604f50789d47f09bd13bb"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q254",
+      "sha256": "b8df4abea8232ce77578399e426c507e1bd7a3d50b46a95bd2478c3ff1f708d9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q255",
+      "sha256": "7fb02f6ba5e8923d5efb5b1ed4a3757fcde4d51e8161c9a46d278c4c94625973"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q256",
+      "sha256": "36509c491cb173618f00f3c1f7b46681b551e43da7d8c9940d2d03cccfd7f9be"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q257",
+      "sha256": "cba6a2a1f36fb0175941c086169183429785ac600219b9e4ab7185355061e6a3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q258",
+      "sha256": "5819956d8bef4627b9dc08944b353479943af7136f22aaeccfc8380f4deaa605"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q259",
+      "sha256": "40ab20f30601cc877cadf684cf98350e562b4dddfb166988efed45e6b68f2e1f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q260",
+      "sha256": "326a49cae984ee33b1894989f742b09ad29eebae9c9e551a91ee8e1d1a356c78"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q261",
+      "sha256": "6065904e70f5794ec23cba54885ab259eeb2b219e727694d1765f0ff5502ea93"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q262",
+      "sha256": "3fd48aab2a2617456da189dae018f755060a34b94b340dca20d60896dfab850c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q263",
+      "sha256": "fe76149db48c1b3788590fff47cebfb89f4d77e578a4a79525ea8a43cc7f8333"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q264",
+      "sha256": "ac4bac103ad8d16da04709195943520a97cefa5c8fe9b86500bd3a583ab3a16d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q265",
+      "sha256": "b657ee66869d7a6318d7f831defa56eb4e5a1aa0fdbf728567b20f8e874f45b7"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q266",
+      "sha256": "4dd24d3ad110adb8cbfdef9930e5d7f2720012cc7a678762264d708d84ea09f8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q267",
+      "sha256": "fb271065af05ae7e211eba47480a1f428915cb0b3cd08135cf9f64ec6fdf82fc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q268",
+      "sha256": "3545e0a8ddcbc909d2d0baca2ec10338e5d0d3b037e21d22bcfa2c578c398bc9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q269",
+      "sha256": "da6d0f0a8c9d623e836ffaa601ce1a975be6eaf23b890745ceb86d783f2de609"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q270",
+      "sha256": "7fae5a9f1513ad40cde1dac5f00c40f61c38efb6ee77612c08f11652fd5fd016"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q271",
+      "sha256": "267941e02ec98eae8e9a91b2f64860d70e63e25df4c6e8763450d9b743230d68"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q272",
+      "sha256": "9ec33c23f83d42975c8af787b4e18e31ddbe3bd739cd31fb1a189923adb8ed99"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q273",
+      "sha256": "cd35398f24718380fefdc7b0e71d83a42aa78e375ac59af5b4cd225892caedd3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q274",
+      "sha256": "a3adb97801ab076381706bad2ea6df4ac7c437af6bfa8293b535d97e254aec4e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q275",
+      "sha256": "6b4ec802ca890785aff5800c6e89a1d638e53fa2f5bd9cb99f10d77de9760817"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q276",
+      "sha256": "4bdfea984b403be4babe0da5a19f4428201de4270eb947f4cbfaedcab4cccf1a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q277",
+      "sha256": "47469360ad89f3f6934dadc0403ad8ffcdc28ee3e406733af5639e6b2094500a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q278",
+      "sha256": "1a03ce7f18128ab3e7978a9c26bbb50047ae6e4498a7b956f51e4afe3108a19f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q279",
+      "sha256": "5df0b9291a6eb2cf9b86a1af77d986c35757cebe33cb2f3f4f210bca1edca5b8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q280",
+      "sha256": "fe2999f56a97308f2a89201764e7891a05ade37d329e556972e6035439736ea2"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q281",
+      "sha256": "b9ed6353b7b09e59bf0a9b9ae7f2dfc71f3c2529198e151e1f93bdd959cbcb9a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q282",
+      "sha256": "f67f30fdec7e405e6af32a2f2c8f4f74c0157ed4894be473a03007f13b77f4c8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q283",
+      "sha256": "896c75702b071e4509022f3e31165db0ba0b7dcb4ce7a06c8aeb778b3ab72c62"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q284",
+      "sha256": "a1f799804213ac01237a5cb46b71c23baffafa20dd76fd460b60c75c2150987c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q285",
+      "sha256": "1faed7454e994319f108e1e41a5f65fefff860c0d0a86109294a0ddc7f33780b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q286",
+      "sha256": "bbf4c97a9d90a6912050f3d270722e0580e1f38c3c789ab15457b51098d11678"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q287",
+      "sha256": "07b460a7f14ae2117eb96d02da25696a0a304732f199bba579187e5098dbd455"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q288",
+      "sha256": "b3474b434494c49cda6481b1eaec9c8c9cdaa93743193a13bc1cf7537fa77cb1"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q289",
+      "sha256": "fc6607034f19d3d42dcec09b97a75b95d021a9483faec5f82a5ea00f7427e65a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q290",
+      "sha256": "ee46c6bc8c8c046ddccb57717a0fdcd9aa571d1acb7daa183eef379fa11233cf"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q292",
+      "sha256": "aab155cf04a041662b0b501e172b5675bb2a370298b288332363f474f86b211a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q293",
+      "sha256": "b6fd014c1584517bdbd405059a12840662eb8c10a1b981e9ca76a3b8094a2e34"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q294",
+      "sha256": "4b022d6070154d887bbe0c8b648fcefb3af24c07416769bb18e762dbfc4d7dad"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q295",
+      "sha256": "235c8b58bf0864a6f300dde5f73fb9b250bd551779ebb995e4d80663f80edf11"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q296",
+      "sha256": "7da556d0c5b054ebbdff7b46a5f2d5bcd04ffbed489c61d145c53dd25f23013a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q297",
+      "sha256": "f99b8518ccc0f87eb1a4266b7a141c927acdde814b0e8600ff05d9175f59ba7b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q298",
+      "sha256": "0ecb7fd436cd6696a80d5962f0990c5a2a3f0f40feb82b136d6d459f3367d14a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q299",
+      "sha256": "1b06f749345e7ffd47795a6fbffec8cdfeabe224406a268317a52c69fe150b5a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q300",
+      "sha256": "7e829207de5bfac8d14a5ad1e96400852d6503a8e13118618317a1b50e091590"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q301",
+      "sha256": "41b43dacac8b712e47b9158105e8830838b88f39c8e0f63c174f4f0e075e56ff"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q302",
+      "sha256": "7183451946634d023b3007c9b29332debffc46608baa5680cae03742f9241a78"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q303",
+      "sha256": "a9c1d1f4578985095f644dc4dec0d4c31cd7ac9067206a58fe5d476c6edf5cf3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q304",
+      "sha256": "5715d991697d3902d2dbaabf7f199023f525fa4cc2c2a7117d841a6586e88948"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q305",
+      "sha256": "e048b643c0ed8d4a7d9d410bf8e845be669f1cbdae343ac5540ebb0549d92613"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q306",
+      "sha256": "c67ef54f8836b91f1a8569fd99bae6d89eec4a84cd683fb0d2a7ad0e6cf01400"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q307",
+      "sha256": "fb675950d42cd7bc8ec56a856070d4f863ef2e05eb9784ef028d55eb69076f17"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q308",
+      "sha256": "e196541053c1c4f504ed68404d419990a3ba0edddf82435c039549247a2f769c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q309",
+      "sha256": "23f4920c5297425eac7ebf430466e3aa7b795a6b97927f611a4ac17745d90c98"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q310",
+      "sha256": "9ab09acd03477395f1d74baae01137855887d75cc41444ba258e1eadd1bcf72c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q311",
+      "sha256": "fec628634dedcc7690c38a0cd4501b3e0893d20f35b1f482204c3b95499ac1b8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q312",
+      "sha256": "094dea17696703641520b5c87da0d2ad7cdd89ac67eef1a6c92797a384ed699f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q313",
+      "sha256": "79f14e44d438aa75f8d57ae8b205cbbd496049bfd1fa3f634e78ecfc968d66d6"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q314",
+      "sha256": "3a121935819db244dced565445bd903f3f8af2e4b27d1cdd441bbd350b0f25ed"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q315",
+      "sha256": "03c98e4070af4eb36a4d7942fec75b2aa6b536a9b9fa61972356f556a7c434b5"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q316",
+      "sha256": "9bc4d64ade0f155d16dec65c301ecd9eb7c4ec4b6f35155936e66f1f814f5705"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q317",
+      "sha256": "278b41a1dfd82425f9fe4acde46c6c5a94b4941b4bbb0d6b69074ed192e10aa9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q318",
+      "sha256": "f7fad2c5cf308263ecb7c2457fea12cc33c32e4e66a348ed192f0b7913e9a8f9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q319",
+      "sha256": "9c215374f56f15986a33f81fe24e17214d4d5fab1a28edc1d9f8136fa0c2f618"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q320",
+      "sha256": "dd41dde76159b3ef8323fc30ac43e896edfa4a2d0f2468b9188235abb72a27ae"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q321",
+      "sha256": "2dc06ecf2b6f27975cd01df16840f6f8cad1aea5a3670c15de5963fac45a606c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q322",
+      "sha256": "1bb87fafbec9d1be0794dedccc075f34fe06fa6a8047c83c01d4f22efc06425d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q323",
+      "sha256": "8ef3c25c1c0b01f79b2c68d7090a6ea0a68c3152e5065c3bdba08f45e2596e74"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q324",
+      "sha256": "4be4cddb74248463e885c93438cf570eb9b7c89210da63a68c3f41cb7fb14d05"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q325",
+      "sha256": "b49a0830866a4b08509efa7bc812b7689176b13990fb9b596d3d36237ac7c09f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q326",
+      "sha256": "f421029a767f75f4c5a12b834babf244fb7762782dd747ae4f2faeae7def427c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q327",
+      "sha256": "1fd6cd23008cb0afe7606d26b37bc352c8a0d3f1e3915c5377285a91dcdbfa9e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q328",
+      "sha256": "952afbd43dc15a1756bcf3d5a9d4ba7ec21b49fb69f92630c032107d1bf7fc49"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q329",
+      "sha256": "b58fc7b8adc7831d7590b6bc1566e4dfefef9c52de7c795542648c9996f12b12"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q330",
+      "sha256": "8d8c4d22f3182be9bd313c31c09908092748276d123fa3564d474db2c6f7ad98"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q331",
+      "sha256": "f050b365bbecb50b867781b36bc3590fff4eab035d45c54749dde33d2d198b39"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q332",
+      "sha256": "7715fc4c6d7c0a06241b2076351650fe33eae3d3136abb99c97cbee696718098"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q333",
+      "sha256": "12013d7f7456fb047e5c174f0fb63e65c2cc735c2b27cffb413ffcb5e504a4b2"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q334",
+      "sha256": "a7a815c082e43c3dfb19492858c9936477b65d7990862095998e291d1fa2cd5d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q336",
+      "sha256": "8c0e0bb164b474924986c09e14ea9f83f62b57f825a900c8a068909ad907baa6"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q337",
+      "sha256": "8c5836a8057822d7f593bcd5ac018cefc9e5024dffeb91c6b0e69ced6a348ba4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q338",
+      "sha256": "a45d73bc547881b1e91296da274847c9403b423f19a206585a22297d680e4509"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q339",
+      "sha256": "7ca63a83d510c8673fcc6676743feb547e200cc371e56f5e89fb0fc6b12f579d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q340",
+      "sha256": "21bdaa3dd00443fa89d874f97d11fd2dac387e5343ee647a1f79041e447e35df"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q341",
+      "sha256": "95bc0252823b30e64f589ee237278dd33c11ab0a2669e5075cc8e7f318de6a3f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q342",
+      "sha256": "3df4d052bd024c9e5f13fbf00bfcc6e92db1a98810652f1e432251d25447a09a"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q343",
+      "sha256": "bfe448b8d1d09fb664430c7bc61aae345beab85289c0f6f76b9ad9154517b272"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q344",
+      "sha256": "c8f7f41765dc606670f11305667c1116e763adbf0da0e9a2caefe6b40a5dbabe"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q345",
+      "sha256": "79d7036ccd0be3e8685dbe0376dd7f9f51182e1f151a7398a42c831c837f84e3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q346",
+      "sha256": "3007b8179d56f1e9d46ed63417febe8af141744bba63e8d375f79e80485e9e24"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q347",
+      "sha256": "ac51d1dc6a6e435e17e26d9dc604b945d360bc0d726da81f7ae8607752657f2f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q348",
+      "sha256": "11e53281f2798a6cf876745442dcea70bbc2c045a2c13cde53db0bf8334c54b3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q349",
+      "sha256": "6beeff060ad41ea2293d0027ce93adc660cb3407239246350e9259e5ed9e52c3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q350",
+      "sha256": "2c75ea9ea90fbb546b198786c259b516fa4ef18aca455952b2f10ee62b6888ac"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q351",
+      "sha256": "3181ddc63d03589f1cbca709f3d7303be836f424293e398f380da59448cb95d6"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q352",
+      "sha256": "992564c26b2782198d55717122cec002a7d48666baec575652e9366a82ac3d95"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q353",
+      "sha256": "e84c00074fd8a05400cff506461c7443cf84bee97d767b08bb1005a911fbea47"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q354",
+      "sha256": "0be7b5bb99183fb4d4f28f4b67c051ca6f70d24ff9cd29c125e9d62fba8ee1fc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q355",
+      "sha256": "f26c3f97c93f07e4685e24f16925b7e6baefbc22bc30e2ce64adbdb641569d62"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q356",
+      "sha256": "c80c8a5cb3693291d099e42d5683213717bdfc20a94a1a444108ba29a3a691c1"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q357",
+      "sha256": "60e22019ed5354ef075b2f2d9883743262c6c794b66aa59705740d1467e8b448"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q358",
+      "sha256": "fc83131be5cebbb5ce553c898a910346a5a002fd9d5a452f18438e92e9768db9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q359",
+      "sha256": "988586937ea2d965cb152b7599699065351dc5e3d43d5877ed59ed6f1dfd85a6"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q360",
+      "sha256": "92af56de8c4e91eb4d607eb768d5cf9a6e191283ac98da96cc78d14d5e1be4ec"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q361",
+      "sha256": "62a6c347a8fbf162209f97ec034f152b5b692136f21435699f9763677420678d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q362",
+      "sha256": "9b1deb893a6a685a927f1e14436dd9af28bacad902ec128c24d3f2f07dd79021"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q363",
+      "sha256": "43e077964ae1bf99a0f00c546423c75c0ee768480bc55b630be8e3858900e0a3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q364",
+      "sha256": "b3c94cd13dd7654e48f240dbd1bb65fc72001b2d853792f705ce48d073cde00d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q365",
+      "sha256": "d3cc2a7b8e0ee9ee94e18ea8d3e7641f5573f00bc0b43a32181761f6eace54e1"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q366",
+      "sha256": "e92135bdbe39d84621f75274788c7b9643ea6a4763672be9701c39529623ddfc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q367",
+      "sha256": "6e40471b0806e8cf4adb85bd16ae932019a2418d688612b7e8ce58ed6aa15b85"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q368",
+      "sha256": "7d304f8f6067d43a49230c5b1d16cede7ab7026ba93d42cf2d4ee4493ec00586"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q369",
+      "sha256": "fcea53965bf0314a663cfc732971104256c8d2009012ad146f3da859e9c735af"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q370",
+      "sha256": "2dc48effdc0bdd3314c0dc9dd45749d90c8478c536771429d190eeaeed953841"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q371",
+      "sha256": "09a22d3e7f87fe3e31f382de3f49dfdfa64f39ce77199f29586c4b8647eb2fac"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q375",
+      "sha256": "cbd61d92fa6515abe4ad1b2484749a4aa88daa3dae717fad78a6503e6647565e"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q376",
+      "sha256": "fbdc3e9a25a2b12d36f4c8f23b16a6d564fc283ca46effe36eadec3530ed0d12"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q377",
+      "sha256": "2f3f0010c2d9bfbb27b847962b0a6d7f63a66d657cea3c5967db2b1c31d946e9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q378",
+      "sha256": "ba168c6bc446bb7c40a9c620e2b576f87240d8db043d5f25ea40e128d3e05ca3"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q379",
+      "sha256": "69cb14bbe3ab3fa7ffba5e5c4305c61da61832d965311bfefb90e863888d5fea"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q380",
+      "sha256": "f2d64fe3db6161c3cf44997289f976855ae40f5b99114716053f0f14e419b11c"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q381",
+      "sha256": "e8ec2a5fdcd0e412d4fc64e113f61ef41f155afa73fff0717bcecd328774cf08"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q382",
+      "sha256": "443bb24bcc5e0fc189b8ed4611ba6f7c33ff1fa4ce0ece33fd91d1d1532ce679"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q383",
+      "sha256": "3480884f4a8bacd863c1c1b9e0316d5244bcc84950dc1f1a16c712f066c107b7"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q384",
+      "sha256": "758c1dd75330403655f379abbf84761470a4d499295be53a1523fce0965ef9f1"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q385",
+      "sha256": "c3b06eabff60df5be0de351e8c48c8e838ea2e7efcab6ce09073b98130d48db4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q386",
+      "sha256": "36050a09936df3dffe0f3dc57d12e09809d8aecbd1bbc9bd530b8985c28fd8cf"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q387",
+      "sha256": "d755af57e8f1325bf6e27a9245dff26ed5ba54716f8e7296074f3c0e3780bd2f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q388",
+      "sha256": "ba98d5331619e8845def9048740ee8fce433f4ad9cae9b67052aa823444c2858"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q389",
+      "sha256": "9532c75b57d233bf62138a2e73875eba5298ac20a77508102ecc8d01154d741d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q390",
+      "sha256": "11069d4bbeb1da38c6239b7ce6bc3bfb2b75d1265860affe93200e9754b4b184"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q391",
+      "sha256": "83efac9080a80bef51b3478eb7d5c950f2cdb04130784203cc0e83f3ae843b21"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q392",
+      "sha256": "ec326ea00813d07a7793c7d2dc39034d1895f21b916356ce1d45b69d5a118c6f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q393",
+      "sha256": "3a5ddf0b4f885c7a66a7d069df97031bd5d2faaa39f58de72c1455c4c0de5bbc"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q394",
+      "sha256": "d97169d8656708035536f500155e09b7b60e36f680523e62018783dd33cc99b5"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q395",
+      "sha256": "3b36afdbcaea602639574998c402babbf7a8ba3b0c7ade501ec983a6bfd9b4c2"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q396",
+      "sha256": "b6b9482fea07a75d4e668640d9642eddef04e53d736818a41b88065580044571"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q397",
+      "sha256": "d67809c3a00f1d71960dd16837fb4239d80a887e173d0810315af099bad39728"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q436",
+      "sha256": "64289db7ca285f7e03b49d981c1d06f1b27ff226674c6bc3213ee73524d2b79d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q437",
+      "sha256": "5e665ac5b68709317f2057eebeda6ec62654f808e4daabcdf1995ef5a818d042"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q438",
+      "sha256": "f0b150b91b3c2cb872290d47e771a0e84d0385fa1f4ca9a745738d8a8483adba"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q439",
+      "sha256": "0f8ba0dedf83bbc41ce38c8f4cd51bf8a635b9cbf541ef18402fc3171b88b5c4"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q440",
+      "sha256": "433c44ae9776186ba4bfbff951a527fb88735a3e733929371d145f2db43ba75d"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q441",
+      "sha256": "4dae791a7be5b98fd112cfd9a43a5da834aab66351a888733d5ce0c806f6fa58"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q442",
+      "sha256": "67fc7b80a5005ce93fa88aa2bda83e248dbb78d621606cdd1f9a5603962383d9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q443",
+      "sha256": "963f1cc15bcf8bd6fbb9c72066477d5dd57ecd8f665c032f36c3ff06be4883ed"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q444",
+      "sha256": "fceb2e18419a400c7f4e87806bb0321d11cd565f87cd2f30edf8580eedf1046f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q445",
+      "sha256": "3a8328ff22082e939784b63b2d1da184da691d3fee0e0fb6499216d6bdc81f0b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q446",
+      "sha256": "82b0890e9e7b74e1835e9abe37e9074043d4bdf6f1e15323d8fa95a8d145659f"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q447",
+      "sha256": "77fa08352f7223d24fd2911ae5d4adbfb36468b7f21a56814dc1fb9c80c09840"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q448",
+      "sha256": "f2f91121fb953a912abd2bf1265f95ed5c0c75f7ad09f0be99ff0b2293061445"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q449",
+      "sha256": "fe2220fcad1b683086ad6c00962d1266bd6b80b5fcfbd56f3cc4a6b2fe4173d9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q450",
+      "sha256": "545f28c02750f29ff0eecadd3b934b1832b6dc92eb3f1c077dab62de0dcff568"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q451",
+      "sha256": "3d2b2fb83165678d8eb0ea8664686c7f4f39cbfadb8ed54b022d391ecc4754b8"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q452",
+      "sha256": "2c881d18f32fb733bd47dbf5c7e99b2fd3d622048ceb62ecb594581e0c32e506"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q453",
+      "sha256": "19b0998f9abec8ad32496927a2b2fa11d2b4dd5f599ecad5ce7ff68528a0cde9"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q454",
+      "sha256": "98deceb203af7ee5b42f376dbe8598f193eb7156987a3ff499d43e7e3daf55c7"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q455",
+      "sha256": "ead59d2bb850103f98a764d037be340573cb022a7e03c2a437f04f74c8bb4d8b"
+    },
+    {
+      "questionId": "aif-c01-cloudcertprep-aif-q456",
+      "sha256": "37b1e1e246dbc9c97b5fef26945b8a7b856bae4ae4482a14f8e7b1d25e9453e7"
+    }
+  ]
+}

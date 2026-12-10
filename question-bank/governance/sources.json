@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "description": "Owner-identified Spanish sources. Research (inspect, count, evaluate) needs no approval. Content is incorporated and published only when license, reuseAuthorization and evidenceRef are recorded; uncertain sources stay registered and the others continue. URLs and licenses are never inferred.",
+  "sources": [
+    {
+      "sourceId": "examundo-clf-c02",
+      "certificationId": "clf-c02",
+      "name": "Examundo",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    },
+    {
+      "sourceId": "certifydeck-clf-c02",
+      "certificationId": "clf-c02",
+      "name": "CertifyDeck",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    },
+    {
+      "sourceId": "certificatest-clf-c02",
+      "certificationId": "clf-c02",
+      "name": "CertificaTest",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    },
+    {
+      "sourceId": "dominickcg-clf-c02",
+      "certificationId": "clf-c02",
+      "name": "dominickcg",
+      "url": "https://github.com/dominickcg/aws-bootcamp-cloud-practitioner",
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": {
+        "inspected": "repository-metadata",
+        "licenseObservation": "none-declared",
+        "reuseDocumented": false
+      }
+    },
+    {
+      "sourceId": "anedre-saa-c03",
+      "certificationId": "saa-c03",
+      "name": "Anedre",
+      "url": "https://github.com/Anedre/ruta-saa-c03",
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": {
+        "inspected": "repository-metadata",
+        "licenseObservation": "none-declared",
+        "reuseDocumented": false
+      }
+    },
+    {
+      "sourceId": "l1tnzo-saa-c03",
+      "certificationId": "saa-c03",
+      "name": "L1TnzO",
+      "url": "https://github.com/enzo-loren/aws-saa-c03",
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": {
+        "inspected": "repository-metadata",
+        "licenseObservation": "none-declared",
+        "reuseDocumented": false
+      }
+    },
+    {
+      "sourceId": "examundo-saa-c03",
+      "certificationId": "saa-c03",
+      "name": "Examundo",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    },
+    {
+      "sourceId": "auladex-saa-c03",
+      "certificationId": "saa-c03",
+      "name": "Auladex",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    },
+    {
+      "sourceId": "the-work-gym-pmp-2026",
+      "certificationId": "pmp-2026",
+      "name": "The Work Gym",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    },
+    {
+      "sourceId": "sazert-pmp-2026",
+      "certificationId": "pmp-2026",
+      "name": "Sazert",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    },
+    {
+      "sourceId": "examundo-pmp-2026",
+      "certificationId": "pmp-2026",
+      "name": "Examundo",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    },
+    {
+      "sourceId": "udemy-authorized-pmp-2026",
+      "certificationId": "pmp-2026",
+      "name": "Material autorizado de Udemy",
+      "url": null,
+      "language": "es",
+      "license": null,
+      "reuseAuthorization": null,
+      "status": "registered",
+      "evidenceRef": null,
+      "research": null
+    }
+  ],
+  "pendingCertifications": [
+    {
+      "certificationId": "aif-c01",
+      "reason": "pending-new-spanish-sources"
+    }
+  ]
+}

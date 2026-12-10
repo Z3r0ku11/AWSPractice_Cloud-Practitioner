@@ -1,0 +1,94 @@
+/* Design tokens. Light is the default; dark applies with data-theme="dark" or, when no theme is
+   chosen, with the system preference. */
+:root {
+  --color-navy: #232f3e;
+  --color-orange: #ff9900;
+  --color-pmp-violet: #6d28d9;
+
+  /* Action orange: button text uses --color-navy, contrast about 6.6:1 (needs >= 4.5:1). */
+  --color-action: #ff9900;
+  --color-action-hover: #ffad33;
+  --color-on-action: #232f3e;
+
+  --color-bg: #f4f6f8;
+  --color-surface: #ffffff;
+  --color-surface-alt: #eaeef3;
+  --color-text: #1b2430;
+  --color-text-muted: #455063;
+  --color-border: #c3ccd8;
+  --color-link: #0a58b5;
+  --color-focus: #0a58b5;
+  --color-accent-aws: #232f3e;
+  --color-accent-pmp: #6d28d9;
+  --color-bar: #0a58b5;
+  --color-bar-track: #dde3ea;
+  --color-ok-bg: #d6f0e0;
+  --color-ok-fg: #0b4a24;
+  --color-warn-bg: #fff0cc;
+  --color-warn-fg: #5c3b00;
+  --color-bad-bg: #fbdcdc;
+  --color-bad-fg: #7a1111;
+  --color-info-bg: #e3ecf8;
+  --color-info-fg: #123a6b;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --radius: 0.5rem;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --shadow: 0 1px 2px rgb(0 0 0 / 12%);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #0f151c;
+  --color-surface: #1a232e;
+  --color-surface-alt: #243140;
+  --color-text: #eef1f5;
+  --color-text-muted: #b7c2cf;
+  --color-border: #3d4b5c;
+  --color-link: #8fc2ff;
+  --color-focus: #ffbf4d;
+  --color-accent-aws: #ff9900;
+  --color-accent-pmp: #a78bfa;
+  --color-bar: #6fb1ff;
+  --color-bar-track: #2f3d4e;
+  --color-ok-bg: #12351f;
+  --color-ok-fg: #b9efce;
+  --color-warn-bg: #4a3606;
+  --color-warn-fg: #ffe2a3;
+  --color-bad-bg: #4a1717;
+  --color-bad-fg: #ffc9c9;
+  --color-info-bg: #1b3556;
+  --color-info-fg: #cfe2fb;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']):not([data-theme='dark']) {
+    --color-bg: #0f151c;
+    --color-surface: #1a232e;
+    --color-surface-alt: #243140;
+    --color-text: #eef1f5;
+    --color-text-muted: #b7c2cf;
+    --color-border: #3d4b5c;
+    --color-link: #8fc2ff;
+    --color-focus: #ffbf4d;
+    --color-accent-aws: #ff9900;
+    --color-accent-pmp: #a78bfa;
+    --color-bar: #6fb1ff;
+    --color-bar-track: #2f3d4e;
+    --color-ok-bg: #12351f;
+    --color-ok-fg: #b9efce;
+    --color-warn-bg: #4a3606;
+    --color-warn-fg: #ffe2a3;
+    --color-bad-bg: #4a1717;
+    --color-bad-fg: #ffc9c9;
+    --color-info-bg: #1b3556;
+    --color-info-fg: #cfe2fb;
+    color-scheme: dark;
+  }
+}
