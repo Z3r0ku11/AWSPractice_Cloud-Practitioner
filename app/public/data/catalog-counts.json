@@ -1,16 +1,17 @@
 {
   "certifications": {
     "aif-c01": {
-      "total": 150,
+      "total": 180,
       "byDomain": {
-        "D1": 41,
+        "D1": 71,
         "D2": 34,
         "D3": 29,
         "D4": 20,
         "D5": 26
       },
       "byType": {
-        "single": 150
+        "multiple": 1,
+        "single": 179
       },
       "banks": [
         {
@@ -18,21 +19,21 @@
           "language": "es",
           "version": "1.0.0",
           "lifecycle": "ACTIVE",
-          "total": 150
+          "total": 180
         }
       ]
     },
     "clf-c02": {
-      "total": 200,
+      "total": 236,
       "byDomain": {
-        "D1": 50,
+        "D1": 86,
         "D2": 53,
         "D3": 77,
         "D4": 20
       },
       "byType": {
-        "multiple": 2,
-        "single": 198
+        "multiple": 3,
+        "single": 233
       },
       "banks": [
         {
@@ -40,19 +41,19 @@
           "language": "es",
           "version": "1.0.0",
           "lifecycle": "ACTIVE",
-          "total": 200
+          "total": 236
         }
       ]
     },
     "pmp-2026": {
-      "total": 200,
+      "total": 912,
       "byDomain": {
-        "business-environment": 43,
-        "people": 65,
-        "process": 92
+        "business-environment": 234,
+        "people": 303,
+        "process": 375
       },
       "byType": {
-        "single": 200
+        "single": 912
       },
       "banks": [
         {
@@ -60,26 +61,26 @@
           "language": "es",
           "version": "1.0.0",
           "lifecycle": "ACTIVE",
-          "total": 200
+          "total": 912
         }
       ],
       "byApproach": {
-        "adaptive": 40,
-        "hybrid": 8,
-        "predictive": 152
+        "adaptive": 352,
+        "hybrid": 178,
+        "predictive": 382
       }
     },
     "saa-c03": {
-      "total": 200,
+      "total": 237,
       "byDomain": {
-        "D1": 57,
+        "D1": 94,
         "D2": 53,
         "D3": 51,
         "D4": 39
       },
       "byType": {
-        "multiple": 1,
-        "single": 199
+        "multiple": 5,
+        "single": 232
       },
       "banks": [
         {
@@ -87,7 +88,7 @@
           "language": "es",
           "version": "1.0.0",
           "lifecycle": "ACTIVE",
-          "total": 200
+          "total": 237
         }
       ]
     }

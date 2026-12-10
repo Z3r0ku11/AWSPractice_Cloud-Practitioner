@@ -2,8 +2,2873 @@
  "certificationId": "clf-c02",
  "contentVersion": "1.0.0",
  "language": "es",
- "count": 200,
+ "count": 236,
  "questions": [
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-001",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "El equipo financiero de una empresa nota que, tras migrar a AWS, las compras de servidores que antes se registraban como inversión de capital ahora aparecen como un gasto mensual que varía según el consumo. ¿Qué ventaja de la nube describe este cambio?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aumentar la velocidad y la agilidad del negocio"
+    },
+    {
+     "id": "B",
+     "text": "Alcanzar presencia global en pocos minutos"
+    },
+    {
+     "id": "C",
+     "text": "Cambiar gasto fijo por gasto variable"
+    },
+    {
+     "id": "D",
+     "text": "Beneficiarse de economías de escala masivas"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Cambiar gasto fijo por gasto variable\nAWS describe como ventaja el reemplazo de grandes inversiones iniciales en centros de datos y servidores por el pago de lo que realmente se consume. Esto convierte un costo fijo (CapEx) en un costo variable (OpEx) que sube o baja con el uso, sin comprometer capital por adelantado.\nPor qué las otras opciones son incorrectas:\n- Beneficiarse de economías de escala masivas: Las economías de escala explican por qué el precio por unidad es menor, pero no el paso de una inversión de capital a un pago según el consumo.\n- Aumentar la velocidad y la agilidad del negocio: La agilidad se refiere a reducir de semanas a minutos el tiempo para obtener recursos, no a la forma contable en que se paga la infraestructura.\n- Alcanzar presencia global en pocos minutos: La presencia global trata de desplegar en varias Regiones para reducir la latencia; no cambia el tipo de gasto que registra el área financiera.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-001",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta y distractores falsos, con explicación coherente sobre el paso de CapEx a OpEx; refs[0] trata las seis ventajas de AWS."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-002",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuál de las siguientes definiciones describe correctamente la elasticidad de una arquitectura en la nube?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Seguir funcionando sin interrupción perceptible aunque falle uno de los componentes de la aplicación"
+    },
+    {
+     "id": "B",
+     "text": "Mantener copias de los datos en otra Región para restaurar el servicio después de un desastre mayor"
+    },
+    {
+     "id": "C",
+     "text": "Aumentar y reducir los recursos de forma automática para ajustarse a la demanda actual"
+    },
+    {
+     "id": "D",
+     "text": "Distribuir la aplicación en varias Zonas de Disponibilidad para reducir el tiempo de inactividad"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Aumentar y reducir los recursos de forma automática para ajustarse a la demanda actual\nLa elasticidad es la capacidad de adquirir recursos cuando se necesitan y liberarlos cuando ya no hacen falta, normalmente de forma automática, por ejemplo con Amazon EC2 Auto Scaling. Se distingue de la alta disponibilidad, la tolerancia a fallos y la recuperación ante desastres, que persiguen resiliencia y no el ajuste de capacidad.\nPor qué las otras opciones son incorrectas:\n- Seguir funcionando sin interrupción perceptible aunque falle uno de los componentes de la aplicación: Esa es la definición de tolerancia a fallos, que busca continuidad ante la falla de componentes y no ajustar la capacidad a la demanda.\n- Mantener copias de los datos en otra Región para restaurar el servicio después de un desastre mayor: Replicar datos en otra Región es una estrategia de recuperación ante desastres; no cambia la capacidad según la carga.\n- Distribuir la aplicación en varias Zonas de Disponibilidad para reducir el tiempo de inactividad: Usar varias Zonas de Disponibilidad es un patrón de alta disponibilidad; mejora la resiliencia, pero no aumenta ni reduce los recursos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-002",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta sobre ajuste automático a la demanda, con distractores de alta disponibilidad, tolerancia a fallos y DR; refs[0] trata Auto Scaling."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-003",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuál es la lista correcta de los seis pilares del AWS Well-Architected Framework?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Excelencia operativa, seguridad, confiabilidad, eficiencia del rendimiento, optimización de costos y cumplimiento normativo"
+    },
+    {
+     "id": "B",
+     "text": "Seguridad, confiabilidad, escalabilidad, eficiencia del rendimiento, optimización de costos y sostenibilidad"
+    },
+    {
+     "id": "C",
+     "text": "Excelencia operativa, seguridad, confiabilidad, eficiencia del rendimiento, optimización de costos y sostenibilidad"
+    },
+    {
+     "id": "D",
+     "text": "Excelencia operativa, seguridad, disponibilidad, rendimiento, gobernanza de datos y sostenibilidad"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Excelencia operativa, seguridad, confiabilidad, eficiencia del rendimiento, optimización de costos y sostenibilidad\nEl Framework organiza sus mejores prácticas en seis pilares: excelencia operativa, seguridad, confiabilidad, eficiencia del rendimiento, optimización de costos y sostenibilidad. Cada pilar incluye principios de diseño y preguntas para evaluar una carga de trabajo.\nPor qué las otras opciones son incorrectas:\n- Excelencia operativa, seguridad, confiabilidad, eficiencia del rendimiento, optimización de costos y cumplimiento normativo: El cumplimiento normativo no es un pilar; el sexto pilar es la sostenibilidad, que se enfoca en reducir el impacto ambiental de las cargas de trabajo.\n- Seguridad, confiabilidad, escalabilidad, eficiencia del rendimiento, optimización de costos y sostenibilidad: La escalabilidad no es un pilar propio y falta la excelencia operativa; el ajuste de capacidad se trata dentro de confiabilidad y eficiencia del rendimiento.\n- Excelencia operativa, seguridad, disponibilidad, rendimiento, gobernanza de datos y sostenibilidad: Disponibilidad y gobernanza de datos no son pilares; el Framework usa confiabilidad y optimización de costos como pilares.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-003",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta con los seis pilares oficiales y distractores con escalabilidad, disponibilidad o cumplimiento, que no son pilares; refs[0] es la página del Framework."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-004",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué perspectivas conforman el AWS Cloud Adoption Framework (AWS CAF)?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Estrategia, personas, gobernanza, arquitectura, seguridad y costos"
+    },
+    {
+     "id": "B",
+     "text": "Negocio, tecnología, gobernanza, plataforma, seguridad y soporte"
+    },
+    {
+     "id": "C",
+     "text": "Negocio, personas, procesos, plataforma, cumplimiento y operaciones"
+    },
+    {
+     "id": "D",
+     "text": "Negocio, personas, gobernanza, plataforma, seguridad y operaciones"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Negocio, personas, gobernanza, plataforma, seguridad y operaciones\nAWS CAF agrupa sus capacidades en seis perspectivas: negocio, personas, gobernanza, plataforma, seguridad y operaciones. Cada perspectiva reúne las capacidades que gestionan partes interesadas funcionalmente relacionadas durante la transformación hacia la nube.\nPor qué las otras opciones son incorrectas:\n- Negocio, personas, procesos, plataforma, cumplimiento y operaciones: Procesos y cumplimiento no son perspectivas del CAF; las seis son negocio, personas, gobernanza, plataforma, seguridad y operaciones.\n- Estrategia, personas, gobernanza, arquitectura, seguridad y costos: Estrategia, arquitectura y costos no son perspectivas; la administración de la estrategia, la arquitectura y las finanzas son capacidades dentro de otras perspectivas.\n- Negocio, tecnología, gobernanza, plataforma, seguridad y soporte: Tecnología y soporte no son perspectivas; los temas técnicos se agrupan en plataforma, seguridad y operaciones.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-004",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta con las seis perspectivas del CAF y distractores que mezclan conceptos ajenos al CAF; refs[0] es la página del CAF."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-005",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Durante una evaluación de portafolio, una empresa descubre que una aplicación interna no ha recibido conexiones de usuarios en los últimos 90 días y que sus servidores consumen presupuesto. ¿Qué estrategia de migración corresponde aplicar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Retire (retirar), apagando los servidores de esa aplicación"
+    },
+    {
+     "id": "B",
+     "text": "Retain (retener) la aplicación para migrarla en una fase posterior"
+    },
+    {
+     "id": "C",
+     "text": "Repurchase (recomprar) una versión SaaS equivalente"
+    },
+    {
+     "id": "D",
+     "text": "Rehost (mover sin cambios) a instancias de Amazon EC2"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Retire (retirar), apagando los servidores de esa aplicación\nLa estrategia Retire se aplica a las aplicaciones que se desea desmantelar o archivar, por ejemplo las que no tienen valor de negocio o no reciben conexiones entrantes durante 90 días. Retirarlas reduce costos y riesgos de seguridad antes de migrar el resto del portafolio.\nPor qué las otras opciones son incorrectas:\n- Rehost (mover sin cambios) a instancias de Amazon EC2: Rehost traslada la aplicación tal cual a AWS; migrar algo que nadie usa solo llevaría ese costo a la nube.\n- Retain (retener) la aplicación para migrarla en una fase posterior: Retain aplica cuando hay motivos para conservarla en el origen, como dependencias, cumplimiento o riesgo; aquí no hay valor de negocio que justifique conservarla.\n- Repurchase (recomprar) una versión SaaS equivalente: Repurchase sustituye una aplicación que sigue en uso por un producto de proveedor; en este caso no hay usuarios que necesiten el reemplazo.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-005",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave Retire coherente con una aplicación sin uso, la cifra de 90 días es ilustrativa y refs[0] describe las seis estrategias de migración."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-006",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa mediana compara el costo por hora de cómputo que podría lograr en su propio centro de datos con el de AWS. ¿Por qué AWS puede ofrecer un costo variable por unidad más bajo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Porque los clientes aceptan interrupciones frecuentes del servicio a cambio de precios menores"
+    },
+    {
+     "id": "B",
+     "text": "Porque asigna a cada cliente un servidor físico dedicado que adquiere una sola vez para él"
+    },
+    {
+     "id": "C",
+     "text": "Porque cobra una cuota inicial que cubre por adelantado todo el consumo futuro del cliente"
+    },
+    {
+     "id": "D",
+     "text": "Porque agrega el uso de cientos de miles de clientes y alcanza mayores economías de escala"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Porque agrega el uso de cientos de miles de clientes y alcanza mayores economías de escala\nAl reunir la demanda de cientos de miles de clientes, AWS compra hardware, energía y capacidad de red en gran volumen y reparte los costos fijos entre muchos usuarios. Esa eficiencia se traslada a precios de pago por uso más bajos de los que una empresa lograría por su cuenta.\nPor qué las otras opciones son incorrectas:\n- Porque asigna a cada cliente un servidor físico dedicado que adquiere una sola vez para él: En el modelo estándar de AWS los recursos se ofrecen sobre infraestructura agregada y compartida; el precio bajo no proviene de hardware dedicado por cliente.\n- Porque cobra una cuota inicial que cubre por adelantado todo el consumo futuro del cliente: AWS aplica pago por uso sin cuota inicial obligatoria; el precio bajo se debe a la escala y no a un pago anticipado.\n- Porque los clientes aceptan interrupciones frecuentes del servicio a cambio de precios menores: Los precios bajos no se logran sacrificando la disponibilidad; AWS diseña sus Regiones con varias Zonas de Disponibilidad.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-006",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta por economías de escala y distractores falsos sobre interrupciones, cuota inicial y hardware dedicado; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-007",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa de venta de entradas calculó sus servidores para 10 000 visitantes, pero un concierto atrajo a 80 000 y el sitio dejó de responder. Al año siguiente sobredimensionó la capacidad y los servidores quedaron ociosos casi todo el año. ¿Qué ventaja de la nube resuelve este dilema?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Dejar de adivinar la capacidad necesaria"
+    },
+    {
+     "id": "B",
+     "text": "Alcanzar presencia global en minutos"
+    },
+    {
+     "id": "C",
+     "text": "Dejar de gastar dinero en ejecutar y mantener centros de datos"
+    },
+    {
+     "id": "D",
+     "text": "Beneficiarse de economías de escala masivas"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Dejar de adivinar la capacidad necesaria\nCon la nube se puede obtener tanta o tan poca capacidad como se necesite y escalar hacia arriba o hacia abajo con pocos minutos de aviso. Así se evita tanto la caída por falta de recursos como el gasto en recursos ociosos por sobreaprovisionar.\nPor qué las otras opciones son incorrectas:\n- Dejar de gastar dinero en ejecutar y mantener centros de datos: Aun sin centro de datos propio se puede errar en el dimensionamiento; esa ventaja trata de la infraestructura física y no del ajuste a la demanda.\n- Beneficiarse de economías de escala masivas: Las economías de escala reducen el precio por unidad, pero no resuelven la escasez ni el exceso de capacidad.\n- Alcanzar presencia global en minutos: Desplegar en varias Regiones acerca la aplicación a los usuarios, pero no ajusta la capacidad al volumen de visitantes.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-007",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta sobre dejar de adivinar la capacidad, con distractores que son ventajas reales pero no resuelven el dimensionamiento; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-008",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación web corre en una sola instancia de Amazon EC2. Para soportar más usuarios, el equipo lanza tres instancias idénticas adicionales y reparte las solicitudes con un Elastic Load Balancing. ¿Qué tipo de escalado se aplicó?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Escalado vertical, al aumentar el tamaño de la instancia original"
+    },
+    {
+     "id": "B",
+     "text": "Escalado predictivo, al anticipar la demanda mediante aprendizaje automático"
+    },
+    {
+     "id": "C",
+     "text": "Escalado programado, al cambiar la capacidad en horarios definidos de antemano"
+    },
+    {
+     "id": "D",
+     "text": "Escalado horizontal, al agregar más instancias que comparten la carga"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Escalado horizontal, al agregar más instancias que comparten la carga\nEl escalado horizontal (scale out) agrega más recursos del mismo tipo y reparte la carga entre ellos, a diferencia del escalado vertical, que aumenta el tamaño de un solo recurso. Además de sumar capacidad, el modelo horizontal reduce el impacto de que falle una sola instancia.\nPor qué las otras opciones son incorrectas:\n- Escalado vertical, al aumentar el tamaño de la instancia original: El tamaño de la instancia original no cambió; se agregaron instancias, que es lo opuesto al escalado vertical.\n- Escalado predictivo, al anticipar la demanda mediante aprendizaje automático: El escenario no menciona pronósticos ni una política de Amazon EC2 Auto Scaling; las instancias se lanzaron directamente para repartir la carga.\n- Escalado programado, al cambiar la capacidad en horarios definidos de antemano: No hay un calendario de cambios de capacidad; el aumento fue puntual y no depende de un horario.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-008",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
+     "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de escalado horizontal y distractores programado, predictivo y vertical que no encajan en el escenario; refs[0] trata Auto Scaling."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-012",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "La dirección de una aseguradora quiere definir su estrategia de nube, administrar la innovación y los productos digitales y evaluar cómo monetizar sus datos. ¿Qué perspectiva del AWS CAF agrupa principalmente estas capacidades?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Gobernanza"
+    },
+    {
+     "id": "B",
+     "text": "Plataforma"
+    },
+    {
+     "id": "C",
+     "text": "Operaciones"
+    },
+    {
+     "id": "D",
+     "text": "Negocio"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Negocio\nLa perspectiva de Negocio busca que las inversiones en la nube aceleren las ambiciones de transformación digital y los resultados de negocio. Sus capacidades incluyen administración de la estrategia, del portafolio, de la innovación y de los productos, además de monetización de datos y analítica de negocio.\nPor qué las otras opciones son incorrectas:\n- Gobernanza: Gobernanza orquesta las iniciativas y minimiza los riesgos de la transformación (programas, riesgos, beneficios y finanzas), no define estrategia, innovación ni monetización.\n- Plataforma: Plataforma cubre arquitectura, ingeniería y entrega continua del entorno técnico; no la estrategia ni la monetización de datos.\n- Operaciones: Operaciones se centra en entregar los servicios de nube al nivel que necesita el negocio, con observabilidad, incidentes y cambios, y no en la estrategia comercial.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-012",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de Negocio por estrategia, innovación, productos y monetización de datos, con distractores de otras perspectivas; refs[0] es la página del CAF."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-013",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa debe trasladar a AWS 300 servidores físicos y virtuales sin cambiar sus aplicaciones y con una ventana de corte de pocos minutos. ¿Qué servicio automatiza la replicación continua a nivel de bloque y el lanzamiento de esos servidores en AWS?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Database Migration Service (AWS DMS)"
+    },
+    {
+     "id": "B",
+     "text": "AWS DataSync"
+    },
+    {
+     "id": "C",
+     "text": "AWS Application Migration Service (MGN)"
+    },
+    {
+     "id": "D",
+     "text": "AWS Direct Connect"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Application Migration Service (MGN)\nAWS Application Migration Service (MGN) realiza replicación continua a nivel de bloque desde servidores físicos, virtuales o de otras nubes y los convierte para lanzarlos en AWS con ventanas de corte de minutos. Es el servicio recomendado para migraciones rehost (lift and shift); la documentación actual lo presenta como AWS Transform MGN.\nPor qué las otras opciones son incorrectas:\n- AWS Database Migration Service (AWS DMS): AWS DMS migra datos de bases de datos y almacenes de datos; no replica servidores completos con su sistema operativo.\n- AWS DataSync: AWS DataSync transfiere archivos y objetos entre sistemas de almacenamiento; no convierte ni lanza servidores en Amazon EC2.\n- AWS Direct Connect: AWS Direct Connect provee un enlace de red dedicado hacia AWS, pero no replica ni lanza servidores por sí mismo.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-013",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/mgn/latest/ug/what-is-application-migration-service.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/mgn/latest/ug/what-is-application-migration-service.html",
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta: MGN replica de forma continua a nivel de bloque y lanza servidores en AWS con cortes de minutos; refs[0] lo presenta como AWS Transform MGN."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-014",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una planta de manufactura ejecuta una aplicación que controla maquinaria con hardware especializado sin equivalente en la nube. La empresa decide mantenerla donde está por ahora y reevaluarla más adelante. ¿Qué estrategia de migración aplica?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Repurchase (recomprar)"
+    },
+    {
+     "id": "B",
+     "text": "Retain (retener)"
+    },
+    {
+     "id": "C",
+     "text": "Retire (retirar)"
+    },
+    {
+     "id": "D",
+     "text": "Relocate (reubicar)"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Retain (retener)\nRetain es la estrategia para las aplicaciones que se mantienen en el entorno de origen porque aún no están listas para migrar, por ejemplo por dependencias de hardware especializado, requisitos de residencia de datos o alto riesgo. Pueden evaluarse de nuevo en una fase posterior.\nPor qué las otras opciones son incorrectas:\n- Retire (retirar): Retire se usa cuando la aplicación se apaga por falta de valor; aquí sigue siendo necesaria para operar la planta.\n- Relocate (reubicar): Relocate mueve cargas a una versión en la nube de la misma plataforma o entre VPC o cuentas; el hardware especializado impide trasladarla.\n- Repurchase (recomprar): Repurchase reemplaza la aplicación por un producto de proveedor; el escenario conserva la aplicación actual sin sustituirla.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-014",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave Retain coherente con hardware especializado sin equivalente en la nube, y distractores Relocate, Repurchase y Retire que no encajan; refs[0] describe las estrategias."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-015",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo de desarrollo esperaba semanas para que el área de TI le entregara servidores en cada experimento. Ahora crea sus entornos de prueba en minutos desde la consola de administración. ¿Qué ventaja de la nube ilustra principalmente este cambio?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Dejar de gastar dinero en ejecutar y mantener centros de datos"
+    },
+    {
+     "id": "B",
+     "text": "Aumentar la velocidad y la agilidad"
+    },
+    {
+     "id": "C",
+     "text": "Dejar de adivinar la capacidad necesaria"
+    },
+    {
+     "id": "D",
+     "text": "Cambiar gasto fijo por gasto variable"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Aumentar la velocidad y la agilidad\nEn la nube los recursos de TI están a un clic de distancia, lo que reduce de semanas a minutos el tiempo para ponerlos a disposición de los desarrolladores. Experimentar cuesta menos y es más rápido, y eso aumenta la agilidad de toda la organización.\nPor qué las otras opciones son incorrectas:\n- Cambiar gasto fijo por gasto variable: El escenario no habla de cómo se paga, sino de cuánto se tarda en obtener la infraestructura; el gasto variable se refiere al modelo de pago por consumo.\n- Dejar de gastar dinero en ejecutar y mantener centros de datos: Dejar de gastar en centros de datos trata de liberarse del montaje y el mantenimiento físico; el cambio central aquí es el tiempo de obtención de recursos.\n- Dejar de adivinar la capacidad necesaria: Dejar de adivinar la capacidad trata de ajustar los recursos a la demanda, y el escenario no menciona variaciones de carga.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-015",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de agilidad por pasar de semanas a minutos, con distractores que corresponden a otras ventajas; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-016",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuál de las siguientes opciones NO es una de las seis ventajas de la computación en la nube que describe AWS?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aumentar la velocidad y la agilidad de los equipos que desarrollan aplicaciones"
+    },
+    {
+     "id": "B",
+     "text": "Desplegar aplicaciones en varias Regiones del mundo en cuestión de minutos"
+    },
+    {
+     "id": "C",
+     "text": "Dejar de invertir tiempo y dinero en ejecutar y mantener centros de datos propios"
+    },
+    {
+     "id": "D",
+     "text": "Disponer de acceso físico exclusivo a los servidores del proveedor"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Disponer de acceso físico exclusivo a los servidores del proveedor\nAWS describe seis ventajas: cambiar gasto fijo por variable, aprovechar economías de escala, dejar de adivinar la capacidad, aumentar la velocidad y la agilidad, dejar de gastar en centros de datos y alcanzar presencia global en minutos. El acceso físico exclusivo a servidores no figura entre ellas, porque AWS opera la infraestructura física.\nPor qué las otras opciones son incorrectas:\n- Dejar de invertir tiempo y dinero en ejecutar y mantener centros de datos propios: Sí es una ventaja: el cliente se libera del montaje, la energía y el mantenimiento de servidores y se enfoca en lo que diferencia a su negocio.\n- Aumentar la velocidad y la agilidad de los equipos que desarrollan aplicaciones: Sí es una ventaja: los recursos están a un clic de distancia, lo que baja de semanas a minutos el tiempo para obtenerlos.\n- Desplegar aplicaciones en varias Regiones del mundo en cuestión de minutos: Sí es una ventaja: permite ofrecer menor latencia a clientes de distintos países con unos pocos clics.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-016",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Pregunta negativa bien planteada: el acceso físico exclusivo no figura entre las seis ventajas y las otras tres opciones sí lo son; refs[0] las enumera."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-018",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuál afirmación distingue correctamente la ventaja 'dejar de adivinar la capacidad' de la ventaja 'cambiar gasto fijo por gasto variable'?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Ambas significan lo mismo en la práctica, porque en la nube la capacidad solo puede ajustarse cuando el cliente compra antes un compromiso de uso a largo plazo"
+    },
+    {
+     "id": "B",
+     "text": "La primera busca ajustar los recursos a la demanda real; la segunda busca pagar solo el consumo en lugar de invertir capital por adelantado"
+    },
+    {
+     "id": "C",
+     "text": "La primera busca pagar solo el consumo en lugar de invertir capital por adelantado; la segunda busca ajustar los recursos a la demanda real y esperada"
+    },
+    {
+     "id": "D",
+     "text": "La primera elimina la necesidad de monitorear la demanda; la segunda garantiza que la factura mensual sea siempre exactamente la misma"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: La primera busca ajustar los recursos a la demanda real; la segunda busca pagar solo el consumo en lugar de invertir capital por adelantado\n'Dejar de adivinar la capacidad' evita decidir por adelantado cuántos recursos habrá que tener, porque se pueden ampliar o reducir en minutos según la demanda. 'Gasto variable' se refiere al modelo de pago: se paga por lo consumido y no se compromete capital inicial. Una trata de dimensionamiento y la otra de cómo se paga.\nPor qué las otras opciones son incorrectas:\n- La primera busca pagar solo el consumo en lugar de invertir capital por adelantado; la segunda busca ajustar los recursos a la demanda real y esperada: Invierte las definiciones: ajustar los recursos a la demanda es dejar de adivinar la capacidad, y pagar por consumo es el gasto variable.\n- Ambas significan lo mismo en la práctica, porque en la nube la capacidad solo puede ajustarse cuando el cliente compra antes un compromiso de uso a largo plazo: No son lo mismo y no exigen compromisos de largo plazo; la capacidad se ajusta en minutos y el pago es por uso.\n- La primera elimina la necesidad de monitorear la demanda; la segunda garantiza que la factura mensual sea siempre exactamente la misma: El gasto variable cambia con el consumo, así que la factura no es constante, y la demanda debe seguir monitoreándose para ajustar los recursos.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-018",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta que ajusta a la demanda frente a pagar por consumo, con distractores que invierten conceptos o afirman que son lo mismo; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-019",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una base de datos de Amazon RDS con despliegue Multi-AZ falla en su instancia principal. El servicio conmuta automáticamente a la instancia en espera y se restablece en uno o dos minutos, con una breve interrupción de conexiones. ¿Qué concepto describe mejor este comportamiento?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Escalabilidad vertical: la base de datos pasa a una clase de instancia de mayor tamaño"
+    },
+    {
+     "id": "B",
+     "text": "Alta disponibilidad: el sistema se recupera con rapidez, aunque puede haber una breve interrupción"
+    },
+    {
+     "id": "C",
+     "text": "Tolerancia a fallos: el sistema sigue operando sin ninguna interrupción perceptible"
+    },
+    {
+     "id": "D",
+     "text": "Elasticidad: los recursos crecen o se reducen automáticamente según la demanda"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Alta disponibilidad: el sistema se recupera con rapidez, aunque puede haber una breve interrupción\nLa alta disponibilidad busca minimizar el tiempo de inactividad mediante redundancia y recuperación rápida: en Multi-AZ, Amazon RDS conmuta automáticamente a la instancia en espera ubicada en otra Zona de Disponibilidad. La tolerancia a fallos es un objetivo más estricto, porque exige que el servicio continúe sin interrupción aun cuando un componente falle.\nPor qué las otras opciones son incorrectas:\n- Tolerancia a fallos: el sistema sigue operando sin ninguna interrupción perceptible: La tolerancia a fallos exige continuidad sin interrupción; aquí hay una breve pérdida de conexiones durante la conmutación.\n- Elasticidad: los recursos crecen o se reducen automáticamente según la demanda: La elasticidad ajusta la capacidad a la demanda; la conmutación por falla no cambia la capacidad disponible.\n- Escalabilidad vertical: la base de datos pasa a una clase de instancia de mayor tamaño: El escalado vertical cambia el tamaño de la instancia; la conmutación activa una instancia en espera y no modifica el tamaño.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-019",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html",
+     "https://aws.amazon.com/about-aws/global-infrastructure/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de alta disponibilidad por conmutación Multi-AZ, con distractores de elasticidad, escalado vertical y tolerancia a fallos no aplicables; refs[0] es la guía de RDS."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-022",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "En su transformación en la nube, una organización identifica brechas de capacidades y dependencias entre áreas, define estrategias para mejorar su preparación y planifica actividades de gestión del cambio. ¿Con qué fase iterativa del AWS CAF se corresponde esta actividad?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Launch (lanzar)"
+    },
+    {
+     "id": "B",
+     "text": "Align (alinear)"
+    },
+    {
+     "id": "C",
+     "text": "Scale (escalar)"
+    },
+    {
+     "id": "D",
+     "text": "Envision (visualizar)"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Align (alinear)\nAWS CAF describe cuatro fases iterativas: Envision, Align, Launch y Scale. En Align se identifican brechas de capacidades y dependencias entre áreas, se crean estrategias para mejorar la preparación para la nube, se asegura la alineación de las partes interesadas y se facilitan actividades de gestión del cambio.\nPor qué las otras opciones son incorrectas:\n- Envision (visualizar): Envision identifica y prioriza oportunidades de transformación y las vincula con resultados de negocio medibles; todavía no analiza brechas de capacidades.\n- Launch (lanzar): Launch ejecuta pilotos en producción para demostrar valor incremental; ocurre después de identificar las brechas y alinear a las partes interesadas.\n- Scale (escalar): Scale expande los pilotos exitosos y sostiene los beneficios; supone que las brechas de preparación ya fueron atendidas.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-022",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave Align correcta para brechas, estrategias de preparación y gestión del cambio, con distractores que son otras fases del CAF; refs[0] es la página del CAF."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-023",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa planea migrar 400 aplicaciones en menos de un año y algunos equipos proponen rediseñar cada una como microservicios durante el traslado. ¿Qué recomendación de AWS aplica a una migración de gran escala?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Retener todas las aplicaciones en el centro de datos hasta que cada una pueda refactorizarse por completo"
+    },
+    {
+     "id": "B",
+     "text": "Migrar primero con rehost, replatform o relocate y modernizar las aplicaciones al terminar la migración"
+    },
+    {
+     "id": "C",
+     "text": "Rediseñar cada aplicación durante el traslado, porque refactor es la estrategia más sencilla de administrar a escala"
+    },
+    {
+     "id": "D",
+     "text": "Retirar todas las aplicaciones antiguas y recomprar versiones SaaS equivalentes antes de comenzar la migración"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Migrar primero con rehost, replatform o relocate y modernizar las aplicaciones al terminar la migración\nPara migraciones grandes, AWS recomienda estrategias de menor complejidad (rehost, replatform, relocate y retire) y modernizar después de migrar. Refactor es la más compleja y costosa porque rediseña componentes centrales, y administrarla para muchas aplicaciones a la vez agrega riesgo y retrasos.\nPor qué las otras opciones son incorrectas:\n- Rediseñar cada aplicación durante el traslado, porque refactor es la estrategia más sencilla de administrar a escala: Refactor es la estrategia más compleja y costosa; en migraciones grandes se recomienda usarla solo si las demás no son aceptables.\n- Retirar todas las aplicaciones antiguas y recomprar versiones SaaS equivalentes antes de comenzar la migración: Retirar y recomprar todo no es viable: solo se retiran las aplicaciones sin valor y solo se recompran las que tienen una alternativa SaaS adecuada.\n- Retener todas las aplicaciones en el centro de datos hasta que cada una pueda refactorizarse por completo: Retener todo hasta refactorizar pospone indefinidamente la migración y retrasa los beneficios; retain es para casos con motivos específicos.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-023",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de rehost, replatform o relocate para migraciones grandes, con distractores refactor, retener todo y retirar todo que son inadecuados; refs[0] es el blog de estrategias."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-024",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa migrará una base de datos Oracle local a Amazon Aurora PostgreSQL y necesita mantener la base de origen sincronizada hasta el momento del corte para minimizar la interrupción. ¿Qué combinación de herramientas de AWS es la adecuada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Application Migration Service para replicar el servidor Oracle completo hacia instancias de Amazon EC2"
+    },
+    {
+     "id": "B",
+     "text": "AWS DMS para replicar los datos y DMS Schema Conversion (o AWS SCT) para convertir el esquema"
+    },
+    {
+     "id": "C",
+     "text": "AWS DataSync para copiar los archivos físicos de la base de datos y luego restaurarlos en Aurora"
+    },
+    {
+     "id": "D",
+     "text": "AWS Direct Connect para convertir el esquema y sincronizar las tablas de origen con Aurora"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS DMS para replicar los datos y DMS Schema Conversion (o AWS SCT) para convertir el esquema\nAWS DMS soporta migraciones heterogéneas entre motores y puede replicar cambios continuos para mantener sincronizados origen y destino hasta el corte. Para cambiar de motor, el esquema y el código de la base se convierten con DMS Schema Conversion o con AWS Schema Conversion Tool antes de migrar los datos.\nPor qué las otras opciones son incorrectas:\n- AWS DataSync para copiar los archivos físicos de la base de datos y luego restaurarlos en Aurora: DataSync mueve archivos entre sistemas de almacenamiento; los archivos de Oracle no se pueden restaurar en un motor distinto como PostgreSQL.\n- AWS Application Migration Service para replicar el servidor Oracle completo hacia instancias de Amazon EC2: Application Migration Service replica el servidor completo a EC2 y mantendría Oracle; el objetivo es cambiar de motor a Aurora PostgreSQL.\n- AWS Direct Connect para convertir el esquema y sincronizar las tablas de origen con Aurora: Direct Connect es solo conectividad de red privada; no convierte esquemas ni replica tablas.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-024",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta con DMS para replicar y DMS Schema Conversion o SCT para el esquema, con distractores que no realizan esas tareas; refs[0] es la guía de DMS."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-026",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una plataforma de cursos en línea tiene estudiantes en Chile, España y Japón y quiere desplegar la misma aplicación cerca de cada grupo para mejorar la experiencia. ¿Qué ventaja de la nube respalda esta decisión?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Beneficiarse de economías de escala masivas"
+    },
+    {
+     "id": "B",
+     "text": "Alcanzar presencia global en minutos"
+    },
+    {
+     "id": "C",
+     "text": "Dejar de adivinar la capacidad necesaria"
+    },
+    {
+     "id": "D",
+     "text": "Cambiar gasto fijo por gasto variable"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Alcanzar presencia global en minutos\nCon Regiones de AWS repartidas por el mundo, se puede desplegar una aplicación en varias ubicaciones con unos pocos clics. Así se ofrece menor latencia y mejor experiencia a los clientes sin construir ni operar centros de datos propios en cada país.\nPor qué las otras opciones son incorrectas:\n- Cambiar gasto fijo por gasto variable: El gasto variable trata de pagar según el consumo; no resuelve el acercar la aplicación a usuarios de distintos países.\n- Dejar de adivinar la capacidad necesaria: Dejar de adivinar la capacidad ajusta los recursos a la demanda; no cambia la distancia entre los usuarios y la aplicación.\n- Beneficiarse de economías de escala masivas: Las economías de escala reducen el precio unitario, pero la latencia depende de dónde se despliega la aplicación.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-026",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+     "https://aws.amazon.com/about-aws/global-infrastructure/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de presencia global en minutos para reducir la latencia en varios países, con distractores que no resuelven la ubicación; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-028",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué función cumple AWS Well-Architected Tool en una organización que usa AWS?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Analiza automáticamente las instancias de Amazon EC2 y las imágenes de contenedor en busca de vulnerabilidades de software conocidas"
+    },
+    {
+     "id": "B",
+     "text": "Registra las llamadas a la API que se realizan en la cuenta para auditar quién hizo cada cambio"
+    },
+    {
+     "id": "C",
+     "text": "Estima el costo mensual de una arquitectura propuesta antes de implementarla en la cuenta de la organización"
+    },
+    {
+     "id": "D",
+     "text": "Ayuda a revisar y medir las cargas de trabajo frente a las mejores prácticas mediante preguntas por pilar"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Ayuda a revisar y medir las cargas de trabajo frente a las mejores prácticas mediante preguntas por pilar\nAWS Well-Architected Tool es un servicio de la consola, sin cargo, que ofrece un proceso consistente para documentar y medir una carga de trabajo frente a las mejores prácticas del Framework. Al responder las preguntas por pilar identifica riesgos de nivel alto y medio y genera un plan de mejora.\nPor qué las otras opciones son incorrectas:\n- Analiza automáticamente las instancias de Amazon EC2 y las imágenes de contenedor en busca de vulnerabilidades de software conocidas: Eso describe Amazon Inspector, que busca vulnerabilidades; Well-Architected Tool revisa decisiones de arquitectura mediante cuestionarios.\n- Estima el costo mensual de una arquitectura propuesta antes de implementarla en la cuenta de la organización: Estimar costos antes de implementar es función de AWS Pricing Calculator; la herramienta de revisión evalúa riesgos frente al Framework.\n- Registra las llamadas a la API que se realizan en la cuenta para auditar quién hizo cada cambio: El registro de llamadas a la API lo hace AWS CloudTrail; Well-Architected Tool no audita la actividad de la cuenta.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-028",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html",
+     "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de revisión frente a mejores prácticas por pilares, con distractores que describen CloudTrail, Inspector y Pricing Calculator; refs[0] es la guía de la WA Tool."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-029",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una organización quiere asegurar la confidencialidad, integridad y disponibilidad de sus datos y cargas de trabajo en la nube, con el director de seguridad de la información (CISO) como interesado habitual. ¿Qué perspectiva del AWS CAF se enfoca en ese objetivo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Gobernanza"
+    },
+    {
+     "id": "B",
+     "text": "Personas"
+    },
+    {
+     "id": "C",
+     "text": "Seguridad"
+    },
+    {
+     "id": "D",
+     "text": "Operaciones"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Seguridad\nLa perspectiva de Seguridad ayuda a lograr la confidencialidad, integridad y disponibilidad de los datos y las cargas de trabajo en la nube. Entre sus interesados comunes están el CISO, el director de cumplimiento, los líderes de auditoría interna y los arquitectos e ingenieros de seguridad.\nPor qué las otras opciones son incorrectas:\n- Gobernanza: Gobernanza orquesta las iniciativas de nube para maximizar beneficios y minimizar riesgos de la transformación; proteger los datos corresponde a seguridad.\n- Personas: Personas se enfoca en cultura, estructura organizacional, liderazgo y fuerza laboral, no en la protección de los datos.\n- Operaciones: Operaciones busca que los servicios de nube se entreguen al nivel que necesita el negocio; no es la perspectiva centrada en confidencialidad e integridad.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-029",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de Seguridad por confidencialidad, integridad y disponibilidad, con distractores de otras perspectivas del CAF; refs[0] es la página del CAF."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-030",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un laboratorio debe copiar periódicamente grandes volúmenes de datos desde un servidor NFS local hacia Amazon S3 por la red, con cifrado, validación de integridad y tareas programadas. ¿Qué servicio es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Application Migration Service (MGN)"
+    },
+    {
+     "id": "B",
+     "text": "AWS Database Migration Service (AWS DMS)"
+    },
+    {
+     "id": "C",
+     "text": "AWS DataSync"
+    },
+    {
+     "id": "D",
+     "text": "AWS Direct Connect"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS DataSync\nAWS DataSync transfiere datos de archivos y objetos por la red entre almacenamiento local (NFS, SMB, HDFS, almacenamiento de objetos) y servicios de almacenamiento de AWS como Amazon S3. Incluye cifrado, validación de integridad y programación de tareas, y puede usar VPC endpoints para no recorrer la internet pública.\nPor qué las otras opciones son incorrectas:\n- AWS Database Migration Service (AWS DMS): AWS DMS migra y replica bases de datos; no está pensado para copiar archivos desde un servidor NFS.\n- AWS Application Migration Service (MGN): Application Migration Service replica servidores completos hacia Amazon EC2; no transfiere archivos hacia Amazon S3.\n- AWS Direct Connect: Direct Connect aporta un enlace de red dedicado, pero por sí solo no automatiza, programa ni valida la transferencia de archivos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-030",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/datasync/latest/userguide/what-is-datasync.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/datasync/latest/userguide/what-is-datasync.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de DataSync para transferir archivos NFS a S3 con cifrado, verificación y programación, con distractores que no realizan esa función; refs[0] es la guía de DataSync."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-031",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa reemplaza su centro de datos propio por AWS. Seleccione DOS ventajas que obtiene con este cambio.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Deja de dedicar esfuerzo y presupuesto al montaje, la energía y el mantenimiento de servidores físicos"
+    },
+    {
+     "id": "B",
+     "text": "Puede aumentar o reducir la capacidad con solo unos minutos de aviso según la demanda real"
+    },
+    {
+     "id": "C",
+     "text": "Debe comprometerse por adelantado con la capacidad máxima que necesitará durante varios años"
+    },
+    {
+     "id": "D",
+     "text": "Queda libre de toda responsabilidad de seguridad sobre sus datos y configuraciones en la nube"
+    },
+    {
+     "id": "E",
+     "text": "Obtiene automáticamente tolerancia a fallos en cualquier aplicación sin tomar decisiones de diseño"
+    }
+   ],
+   "correctAnswers": [
+    "A",
+    "B"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Deja de dedicar esfuerzo y presupuesto al montaje, la energía y el mantenimiento de servidores físicos; Puede aumentar o reducir la capacidad con solo unos minutos de aviso según la demanda real\nDos de las seis ventajas aplican: dejar de gastar en ejecutar y mantener centros de datos (montaje, energía, refrigeración) y dejar de adivinar la capacidad, porque se puede escalar hacia arriba o abajo en minutos. La seguridad se rige por el modelo de responsabilidad compartida y la tolerancia a fallos requiere diseño.\nPor qué las otras opciones son incorrectas:\n- Queda libre de toda responsabilidad de seguridad sobre sus datos y configuraciones en la nube: En el modelo de responsabilidad compartida, el cliente sigue siendo responsable de sus datos, identidades y configuración.\n- Obtiene automáticamente tolerancia a fallos en cualquier aplicación sin tomar decisiones de diseño: La tolerancia a fallos depende del diseño del cliente, con redundancia y varias Zonas de Disponibilidad; AWS no la aplica automáticamente a cualquier aplicación.\n- Debe comprometerse por adelantado con la capacidad máxima que necesitará durante varios años: La nube permite pagar por uso sin comprometer por adelantado la capacidad máxima; precisamente evita ese dimensionamiento anticipado.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-031",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+     "https://aws.amazon.com/compliance/shared-responsibility-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Pregunta de dos respuestas bien resuelta: capacidad bajo demanda y fin del gasto en centros de datos son correctas, y las otras tres son falsas; refs[0] corresponde."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-032",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Durante un proyecto de migración, la directora de TI explica que los costos de energía, refrigeración y guardias del centro de datos desaparecerán y que sus ingenieros se enfocarán en funciones que diferencian al producto. ¿Qué ventaja de la nube destaca?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Dejar de gastar dinero en ejecutar y mantener centros de datos"
+    },
+    {
+     "id": "B",
+     "text": "Beneficiarse de economías de escala masivas"
+    },
+    {
+     "id": "C",
+     "text": "Cambiar gasto fijo por gasto variable"
+    },
+    {
+     "id": "D",
+     "text": "Aumentar la velocidad y la agilidad de los equipos"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Dejar de gastar dinero en ejecutar y mantener centros de datos\nEsta ventaja consiste en enfocarse en los clientes y en los proyectos que diferencian al negocio, en lugar de en el trabajo pesado de montar, apilar y alimentar servidores. AWS asume la operación de la infraestructura física, incluidos energía, refrigeración y mantenimiento del hardware.\nPor qué las otras opciones son incorrectas:\n- Aumentar la velocidad y la agilidad de los equipos: La agilidad trata de obtener recursos en minutos y acelerar la experimentación; el escenario habla de eliminar costos y tareas de infraestructura física.\n- Cambiar gasto fijo por gasto variable: El gasto variable se refiere al modelo de pago por consumo; la directora menciona dejar de operar infraestructura física.\n- Beneficiarse de economías de escala masivas: Las economías de escala explican precios unitarios menores, no que el cliente deje de operar su propia infraestructura física.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-032",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de dejar de gastar en centros de datos, que describe el escenario, con distractores de escala, agilidad y gasto variable que no lo describen; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-033",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una directora debe explicar a su junta directiva qué es la computación en la nube según AWS. ¿Qué descripción es la más precisa?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Modelo en el que el cliente conserva la propiedad de los equipos y un tercero los opera dentro de su propio centro de datos"
+    },
+    {
+     "id": "B",
+     "text": "Software con licencia perpetua que se instala en las computadoras de cada empleado y se actualiza una vez al año por contrato"
+    },
+    {
+     "id": "C",
+     "text": "Alquiler de servidores físicos dedicados con una capacidad fija que se contrata por varios años y se administra en el sitio del cliente"
+    },
+    {
+     "id": "D",
+     "text": "Entrega bajo demanda de recursos de TI, como cómputo, almacenamiento y bases de datos, por internet con pago por uso"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Entrega bajo demanda de recursos de TI, como cómputo, almacenamiento y bases de datos, por internet con pago por uso\nAWS define la computación en la nube como la entrega bajo demanda de recursos de TI a través de internet con precios de pago por uso. En lugar de comprar y mantener centros de datos y servidores, el cliente accede a tecnología como cómputo, almacenamiento y bases de datos cuando la necesita.\nPor qué las otras opciones son incorrectas:\n- Alquiler de servidores físicos dedicados con una capacidad fija que se contrata por varios años y se administra en el sitio del cliente: Una capacidad fija contratada por años es lo contrario de la capacidad bajo demanda y del pago por uso que caracterizan a la nube.\n- Modelo en el que el cliente conserva la propiedad de los equipos y un tercero los opera dentro de su propio centro de datos: Equipos propios operados por un tercero en el centro de datos del cliente es una modalidad de tercerización, no una entrega bajo demanda por internet.\n- Software con licencia perpetua que se instala en las computadoras de cada empleado y se actualiza una vez al año por contrato: El software de licencia perpetua instalado localmente no es computación en la nube; no ofrece recursos de TI bajo demanda ni pago por uso.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-033",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/types-of-cloud-computing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta con la definición de AWS de entrega bajo demanda con pago por uso, y distractores que describen modelos distintos; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-034",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo quiere aprovechar la ventaja de alcanzar presencia global en minutos para lanzar su aplicación en una Región nueva, cercana a sus clientes. ¿Qué enfoque aprovecha esa ventaja con menos esfuerzo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Esperar a que AWS replique automáticamente todos los datos de la cuenta a cada Región disponible del mundo"
+    },
+    {
+     "id": "B",
+     "text": "Desplegar la misma arquitectura en la nueva Región con plantillas de infraestructura como código, como AWS CloudFormation"
+    },
+    {
+     "id": "C",
+     "text": "Contratar un proveedor local de colocación para instalar servidores propios en el país donde viven los clientes"
+    },
+    {
+     "id": "D",
+     "text": "Comprar enlaces dedicados propios hacia cada país antes de poner la aplicación en producción en la nueva ubicación"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Desplegar la misma arquitectura en la nueva Región con plantillas de infraestructura como código, como AWS CloudFormation\nLas Regiones de AWS son independientes y el cliente elige dónde desplegar. Con plantillas de infraestructura como código, como AWS CloudFormation, la misma arquitectura puede crearse en otra Región de forma repetible en minutos, lo que acerca la aplicación a los usuarios sin construir infraestructura física.\nPor qué las otras opciones son incorrectas:\n- Contratar un proveedor local de colocación para instalar servidores propios en el país donde viven los clientes: Instalar servidores propios en colocación contradice la ventaja: exige comprar y operar hardware, con plazos de semanas o meses.\n- Esperar a que AWS replique automáticamente todos los datos de la cuenta a cada Región disponible del mundo: AWS no replica los datos del cliente entre Regiones por sí solo; el cliente decide en qué Regiones almacena y despliega.\n- Comprar enlaces dedicados propios hacia cada país antes de poner la aplicación en producción en la nueva ubicación: Comprar enlaces propios antes del lanzamiento retrasa el proyecto; la ventaja se obtiene desplegando sobre la infraestructura global existente.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-034",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+     "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html",
+     "https://aws.amazon.com/about-aws/global-infrastructure/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de desplegar con IaC en otra Región como enfoque de menor esfuerzo, con distractores que exigen hardware o enlaces propios; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-036",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación corre en dos instancias de Amazon EC2 ubicadas en la misma Zona de Disponibilidad. Un corte de energía en esa zona deja el servicio caído. ¿Qué cambio aumenta la disponibilidad con el menor esfuerzo operativo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aumentar el tamaño del volumen de Amazon EBS que usan las instancias para mejorar la durabilidad"
+    },
+    {
+     "id": "B",
+     "text": "Crear una segunda cuenta de AWS y duplicar manualmente la configuración cada semana"
+    },
+    {
+     "id": "C",
+     "text": "Distribuir las instancias en al menos dos Zonas de Disponibilidad detrás de un Elastic Load Balancing"
+    },
+    {
+     "id": "D",
+     "text": "Cambiar las instancias por un tipo de mayor tamaño dentro de la misma Zona de Disponibilidad"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Distribuir las instancias en al menos dos Zonas de Disponibilidad detrás de un Elastic Load Balancing\nCada Zona de Disponibilidad está aislada, con energía, red y refrigeración independientes dentro de una Región. Al repartir las instancias entre varias zonas y balancear la carga, la aplicación sigue atendiendo solicitudes si una zona falla, lo que elimina el punto único de falla.\nPor qué las otras opciones son incorrectas:\n- Cambiar las instancias por un tipo de mayor tamaño dentro de la misma Zona de Disponibilidad: Una instancia más grande en la misma zona mantiene el punto único de falla: el corte de energía la afecta igual.\n- Aumentar el tamaño del volumen de Amazon EBS que usan las instancias para mejorar la durabilidad: Un volumen EBS más grande aumenta el almacenamiento, pero no protege contra la caída completa de la zona.\n- Crear una segunda cuenta de AWS y duplicar manualmente la configuración cada semana: Duplicar la configuración en otra cuenta de forma manual agrega mucho trabajo operativo y no distribuye el tráfico entre zonas aisladas de la misma Región.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-036",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/about-aws/global-infrastructure/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/about-aws/global-infrastructure/",
+     "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de repartir instancias en dos zonas detrás de ELB, con distractores que no cubren la caída de una zona; refs[0] describe la infraestructura global de AWS."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-039",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo observa que dos servidores funcionan al 30 % de utilización y decide consolidarlos en uno que trabaje al 60 %, porque así se aprovecha mejor la energía del hardware. ¿Qué principio del pilar de sostenibilidad aplica?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Entender su impacto"
+    },
+    {
+     "id": "B",
+     "text": "Establecer metas de sostenibilidad"
+    },
+    {
+     "id": "C",
+     "text": "Reducir el impacto descendente de las cargas de trabajo"
+    },
+    {
+     "id": "D",
+     "text": "Maximizar la utilización"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Maximizar la utilización\nEl principio de maximizar la utilización recomienda dimensionar correctamente las cargas y eliminar recursos ociosos, porque dos hosts al 30 % consumen más energía total que uno al 60 % debido al consumo base de cada host. Una utilización alta hace más eficiente el uso del hardware subyacente.\nPor qué las otras opciones son incorrectas:\n- Establecer metas de sostenibilidad: Establecer metas fija objetivos de largo plazo, como menos recursos por transacción; aquí se ejecuta una acción concreta de consolidación.\n- Entender su impacto: Entender su impacto implica medir y modelar el impacto de la carga de trabajo; el escenario ya actúa sobre la eficiencia del hardware.\n- Reducir el impacto descendente de las cargas de trabajo: Reducir el impacto descendente busca disminuir la energía o los dispositivos que necesitan los usuarios, no la utilización de los servidores propios.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-039",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sustainability-pillar.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sustainability-pillar.html",
+     "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de maximizar la utilización como principio de sostenibilidad, con distractores que pertenecen a otros principios; refs[0] es el pilar de sostenibilidad."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-040",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo de infraestructura trabaja en observabilidad, administración de eventos, administración de cambios y lanzamientos, y planificación de capacidad y rendimiento de los servicios en la nube. ¿A qué perspectiva del AWS CAF pertenecen principalmente estas capacidades?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Operaciones"
+    },
+    {
+     "id": "B",
+     "text": "Plataforma"
+    },
+    {
+     "id": "C",
+     "text": "Seguridad"
+    },
+    {
+     "id": "D",
+     "text": "Gobernanza"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Operaciones\nLa perspectiva de Operaciones ayuda a que los servicios de nube se entreguen al nivel que necesita el negocio. Sus capacidades incluyen observabilidad, administración de eventos, de incidentes y problemas, de cambios y lanzamientos, de rendimiento y capacidad, de configuración, de parches y de disponibilidad y continuidad.\nPor qué las otras opciones son incorrectas:\n- Plataforma: Plataforma cubre arquitectura, ingeniería, aprovisionamiento y desarrollo de aplicaciones modernas; la operación cotidiana de los servicios pertenece a operaciones.\n- Gobernanza: Gobernanza se ocupa de programas, riesgos, beneficios y gestión financiera; no de operar y observar los servicios en producción.\n- Seguridad: Seguridad agrupa gobierno, identidad, detección de amenazas y protección de datos; no la observabilidad ni la gestión de cambios.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-040",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de Operaciones por observabilidad, incidentes y cambios, con distractores de otras perspectivas del CAF; refs[0] es la página del CAF."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-041",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un grupo de arquitectos e ingenieros define la arquitectura de la plataforma, trabaja en ingeniería de datos y de plataforma, y establece prácticas de desarrollo moderno de aplicaciones y entrega continua. ¿Qué perspectiva del AWS CAF agrupa principalmente estas capacidades?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Negocio"
+    },
+    {
+     "id": "B",
+     "text": "Plataforma"
+    },
+    {
+     "id": "C",
+     "text": "Personas"
+    },
+    {
+     "id": "D",
+     "text": "Operaciones"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Plataforma\nLa perspectiva de Plataforma ayuda a construir una plataforma en la nube escalable y de nivel empresarial, modernizar las cargas de trabajo existentes e implementar soluciones nativas de la nube. Incluye capacidades como arquitectura de plataforma y de datos, ingeniería de plataforma y de datos, aprovisionamiento y orquestación, desarrollo moderno de aplicaciones y CI/CD.\nPor qué las otras opciones son incorrectas:\n- Operaciones: Operaciones se centra en entregar y sostener los servicios en producción, como observabilidad e incidentes; no en construir la plataforma.\n- Negocio: Negocio trata de estrategia, innovación y resultados comerciales; no de arquitectura técnica ni de entrega continua.\n- Personas: Personas trata de cultura, liderazgo y fuerza laboral; no de la arquitectura e ingeniería de la plataforma.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-041",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de Plataforma por arquitectura, ingeniería de datos y CI/CD, con distractores de otras perspectivas del CAF; refs[0] es la página del CAF."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-042",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa traslada su aplicación web a AWS y, durante el cambio, sustituye su base de datos autoadministrada por Amazon RDS y su balanceador instalado por Elastic Load Balancing, sin tocar la arquitectura central ni reescribir el código. ¿Qué estrategia de migración aplica?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Rehost (mover sin cambios)"
+    },
+    {
+     "id": "B",
+     "text": "Repurchase (reemplazar por un producto)"
+    },
+    {
+     "id": "C",
+     "text": "Replatform (adaptar la plataforma)"
+    },
+    {
+     "id": "D",
+     "text": "Refactor (rediseñar la arquitectura)"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Replatform (adaptar la plataforma)\nReplatform, también llamada 'lift, tinker and shift', traslada la aplicación con algunas optimizaciones para aprovechar la nube, como usar una base de datos administrada, sin cambiar su arquitectura central. Reduce el esfuerzo operativo y los costos sin el gasto ni la complejidad de un rediseño.\nPor qué las otras opciones son incorrectas:\n- Rehost (mover sin cambios): Rehost traslada la aplicación sin ninguna optimización; aquí se reemplazan componentes por servicios administrados, que ya es una optimización.\n- Refactor (rediseñar la arquitectura): Refactor rediseña la arquitectura para aprovechar funciones nativas de la nube; el escenario mantiene la arquitectura central y el código.\n- Repurchase (reemplazar por un producto): Repurchase sustituye la aplicación completa por un producto de proveedor, por ejemplo SaaS; aquí se conserva la aplicación propia.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-042",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de Replatform por sustituir la base de datos y el balanceador sin rediseñar, con distractores que no encajan con el escenario; refs[0] es el blog de estrategias."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-044",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un gerente afirma que, al migrar a AWS, la empresa nunca más tendrá que planificar la capacidad. ¿Cuál es la lectura más precisa de la ventaja 'dejar de adivinar la capacidad'?",
+   "options": [
+    {
+     "id": "A",
+     "text": "La capacidad debe reservarse siempre por tres años, de modo que la planificación se hace una sola vez al comenzar"
+    },
+    {
+     "id": "B",
+     "text": "Se puede ajustar la capacidad en minutos según la demanda, pero se deben diseñar el escalado y vigilar las cuotas de servicio"
+    },
+    {
+     "id": "C",
+     "text": "AWS aprovisiona automáticamente cualquier cantidad de recursos sin configuración alguna y sin límites de servicio para el cliente"
+    },
+    {
+     "id": "D",
+     "text": "AWS garantiza por contrato que ninguna aplicación del cliente tendrá jamás un problema de capacidad en producción"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Se puede ajustar la capacidad en minutos según la demanda, pero se deben diseñar el escalado y vigilar las cuotas de servicio\nLa ventaja elimina la necesidad de adivinar con años de anticipación, porque la capacidad puede crecer o reducirse en minutos. Aun así, el cliente debe diseñar el escalado (por ejemplo con Auto Scaling), monitorear la demanda y considerar las cuotas de servicio, que pueden limitar la cantidad de recursos disponibles.\nPor qué las otras opciones son incorrectas:\n- AWS aprovisiona automáticamente cualquier cantidad de recursos sin configuración alguna y sin límites de servicio para el cliente: Los recursos no se crean solos sin configuración; el cliente define políticas de escalado y existen cuotas de servicio que pueden limitar el crecimiento.\n- AWS garantiza por contrato que ninguna aplicación del cliente tendrá jamás un problema de capacidad en producción: AWS no ofrece una garantía así: el cliente es responsable de dimensionar y diseñar su carga de trabajo, y los acuerdos de nivel de servicio no cubren eso.\n- La capacidad debe reservarse siempre por tres años, de modo que la planificación se hace una sola vez al comenzar: La capacidad bajo demanda no exige reservas de tres años; los compromisos son opciones de descuento y no un requisito.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-044",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
+     "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta: la capacidad se ajusta en minutos pero exige diseñar el escalado y vigilar cuotas, con distractores que son garantías falsas; refs[0] trata las seis ventajas."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-045",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una política de Amazon EC2 Auto Scaling agrega instancias cuando la utilización promedio de CPU supera 70 % y las termina cuando baja de 30 %. ¿Qué característica demuestra esta aplicación que no demostraría si un administrador agregara instancias manualmente cada vez?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Recuperación ante desastres, porque los datos se copian automáticamente a otra Región"
+    },
+    {
+     "id": "B",
+     "text": "Escalabilidad horizontal, porque es posible agregar más instancias para atender la carga"
+    },
+    {
+     "id": "C",
+     "text": "Tolerancia a fallos, porque la aplicación nunca sufre interrupciones de servicio"
+    },
+    {
+     "id": "D",
+     "text": "Elasticidad, porque la capacidad se ajusta sola en ambos sentidos según la demanda"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Elasticidad, porque la capacidad se ajusta sola en ambos sentidos según la demanda\nLa escalabilidad es la capacidad de un sistema de crecer para atender más carga, y puede lograrse manualmente. La elasticidad añade el ajuste automático y bidireccional: los recursos aumentan con la demanda y se liberan cuando esta baja, de modo que solo se paga lo necesario. Amazon EC2 Auto Scaling ofrece esta capacidad.\nPor qué las otras opciones son incorrectas:\n- Escalabilidad horizontal, porque es posible agregar más instancias para atender la carga: La escalabilidad horizontal también se logra agregando instancias a mano; no es lo que distingue a la política automática.\n- Tolerancia a fallos, porque la aplicación nunca sufre interrupciones de servicio: La política no garantiza ausencia de interrupciones; ajusta la cantidad de instancias y no cubre por sí sola la falla de componentes.\n- Recuperación ante desastres, porque los datos se copian automáticamente a otra Región: Copiar datos a otra Región es recuperación ante desastres; la política solo cambia la cantidad de instancias de una carga de trabajo.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-045",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de elasticidad por ajuste automático en ambos sentidos, con distractores que no describen esa característica; refs[0] es la guía de Auto Scaling."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-047",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un director de TI pregunta cuál es la diferencia principal entre el AWS Cloud Adoption Framework (AWS CAF) y el AWS Well-Architected Framework. ¿Cuál es la respuesta correcta?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS CAF evalúa la arquitectura de cargas de trabajo concretas frente a seis pilares; Well-Architected orienta la preparación organizacional hacia la nube"
+    },
+    {
+     "id": "B",
+     "text": "AWS CAF orienta la preparación organizacional hacia la nube; Well-Architected evalúa la arquitectura de cargas de trabajo frente a seis pilares"
+    },
+    {
+     "id": "C",
+     "text": "AWS CAF se aplica únicamente a cargas de trabajo ubicadas en centros de datos propios; Well-Architected se aplica únicamente a cargas de trabajo ubicadas en AWS"
+    },
+    {
+     "id": "D",
+     "text": "AWS CAF reemplaza a Well-Architected en las organizaciones que ya completaron su migración, y ambos comparten exactamente las mismas seis perspectivas"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS CAF orienta la preparación organizacional hacia la nube; Well-Architected evalúa la arquitectura de cargas de trabajo frente a seis pilares\nAWS CAF se enfoca en la organización: identifica capacidades agrupadas en seis perspectivas (negocio, personas, gobernanza, plataforma, seguridad y operaciones) para evaluar la preparación y planificar la transformación. El Well-Architected Framework revisa cómo se diseña y opera una carga de trabajo mediante seis pilares y sus preguntas.\nPor qué las otras opciones son incorrectas:\n- AWS CAF evalúa la arquitectura de cargas de trabajo concretas frente a seis pilares; Well-Architected orienta la preparación organizacional hacia la nube: Invierte los roles: las perspectivas y capacidades del CAF guían la transformación organizacional, mientras que los pilares evalúan la arquitectura.\n- AWS CAF reemplaza a Well-Architected en las organizaciones que ya completaron su migración, y ambos comparten exactamente las mismas seis perspectivas: No se reemplazan, se complementan, y las perspectivas del CAF son distintas de los pilares de Well-Architected.\n- AWS CAF se aplica únicamente a cargas de trabajo ubicadas en centros de datos propios; Well-Architected se aplica únicamente a cargas de trabajo ubicadas en AWS: Ambos marcos se usan en el contexto de AWS; CAF no se limita a centros de datos propios ni Well-Architected excluye a organizaciones en transformación.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-047",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/",
+     "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta: el CAF orienta la preparación organizacional y el Well-Architected evalúa cargas por pilares, con distractores que invierten o igualan los marcos; refs[0] es el CAF."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-048",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un comité necesita coordinar los programas y proyectos de la migración, gestionar los riesgos de la transformación, medir los beneficios obtenidos y controlar el gasto en la nube. ¿Qué perspectiva del AWS CAF agrupa principalmente estas capacidades?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Negocio"
+    },
+    {
+     "id": "B",
+     "text": "Personas"
+    },
+    {
+     "id": "C",
+     "text": "Gobernanza"
+    },
+    {
+     "id": "D",
+     "text": "Operaciones"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Gobernanza\nLa perspectiva de Gobernanza ayuda a orquestar las iniciativas de nube maximizando los beneficios y minimizando los riesgos de la transformación. Sus capacidades incluyen administración de programas y proyectos, de beneficios, de riesgos, financiera de la nube y del portafolio de aplicaciones, además de gobierno y curaduría de datos.\nPor qué las otras opciones son incorrectas:\n- Negocio: Negocio trata de estrategia, innovación, productos y monetización de datos; los programas, riesgos, beneficios y finanzas pertenecen a gobernanza.\n- Operaciones: Operaciones se enfoca en observabilidad, incidentes, cambios y capacidad; no en la administración de programas, riesgos ni beneficios.\n- Personas: Personas trata de cultura, liderazgo y organización; no de la gestión de programas ni del gasto en la nube.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-048",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/cloud-adoption-framework/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/cloud-adoption-framework/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta de Gobernanza por programas, riesgos, beneficios y finanzas, con distractores de otras perspectivas del CAF; refs[0] es la página del CAF."
+   }
+  },
+  {
+   "questionId": "clf-c02-ai-original-es-cl01-050",
+   "certificationId": "clf-c02",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa migrará tres componentes: servidores de aplicaciones sin cambios, una base de datos que cambiará de motor y un repositorio de archivos NFS hacia Amazon S3. ¿Qué asignación de servicios de AWS es la correcta?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Application Migration Service para los servidores, AWS DMS para la base de datos y AWS DataSync para los archivos"
+    },
+    {
+     "id": "B",
+     "text": "AWS DMS para los servidores, AWS DataSync para la base de datos y Application Migration Service para los archivos"
+    },
+    {
+     "id": "C",
+     "text": "AWS Direct Connect para replicar los servidores como medio principal, AWS DMS para la base de datos y AWS DataSync para los archivos"
+    },
+    {
+     "id": "D",
+     "text": "AWS DataSync para los servidores, Application Migration Service para la base de datos y AWS DMS para los archivos"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Application Migration Service para los servidores, AWS DMS para la base de datos y AWS DataSync para los archivos\nApplication Migration Service replica servidores completos para lanzarlos en AWS con cambios mínimos (rehost). AWS DMS migra bases de datos, incluso entre motores distintos. AWS DataSync transfiere archivos y objetos por la red desde almacenamiento NFS, SMB, HDFS u objetos hacia servicios como Amazon S3.\nPor qué las otras opciones son incorrectas:\n- AWS DMS para los servidores, AWS DataSync para la base de datos y Application Migration Service para los archivos: Intercambia los roles: DMS migra bases de datos y no servidores, y DataSync transfiere archivos, no replica bases de datos.\n- AWS DataSync para los servidores, Application Migration Service para la base de datos y AWS DMS para los archivos: DataSync no replica servidores ni Application Migration Service copia archivos; la asignación está en un orden incorrecto.\n- AWS Direct Connect para replicar los servidores como medio principal, AWS DMS para la base de datos y AWS DataSync para los archivos: Direct Connect es un enlace de red dedicado y no replica servidores; DMS y DataSync están bien asignados, pero el primer servicio no.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-cl01-050",
+     "file": "question-bank/authored-es/clf-c02/items-cl01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "CLF-C02",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/mgn/latest/ug/what-is-application-migration-service.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/mgn/latest/ug/what-is-application-migration-service.html",
+     "https://docs.aws.amazon.com/dms/latest/userguide/Welcome.html",
+     "https://docs.aws.amazon.com/datasync/latest/userguide/what-is-datasync.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B01",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave correcta con MGN para servidores, DMS para bases de datos y DataSync para archivos, con distractores que intercambian roles o usan Direct Connect; refs[0] es la guía de MGN."
+   }
+  },
   {
    "questionId": "clf-c02-ai-original-es-d1-01",
    "certificationId": "clf-c02",
@@ -302,14 +3167,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html"
+     "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
     ]
    },
    "technicalReview": {
@@ -381,14 +3246,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html"
+     "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
     ]
    },
    "technicalReview": {
@@ -460,14 +3325,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -539,14 +3404,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -6391,14 +9256,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -6470,14 +9335,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -6549,14 +9414,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -6628,14 +9493,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -6707,14 +9572,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -6786,14 +9651,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -6865,14 +9730,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {
@@ -6944,14 +9809,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "CLF-C02",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html",
+   "sourceUrl": "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migrations/migration-strategies.html"
+     "https://aws.amazon.com/blogs/enterprise-strategy/6-strategies-for-migrating-applications-to-the-cloud/"
     ]
    },
    "technicalReview": {

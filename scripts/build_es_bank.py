@@ -53,7 +53,7 @@ def convert(cert: str, item: dict, refs: dict, review: dict | None, reviewer: st
     rec["origin"] = {"type": "ai-generated", "generator": GENERATOR, "generatedAt": generated_at,
                      "groundingReferences": [refs[k] for k in item["r"]]}
     if review and review.get("status") in ("approved", "rejected"):
-        rec["technicalReview"] = {"status": review["status"], "reviewer": reviewer, "reviewedAt": reviewed_at,
+        rec["technicalReview"] = {"status": review["status"], "reviewer": review.get("reviewer", reviewer), "reviewedAt": review.get("reviewedAt", reviewed_at),
                                   "answersChecked": bool(review.get("answersChecked")),
                                   "distractorsChecked": bool(review.get("distractorsChecked")), "notes": review.get("notes")}
         if review["status"] == "approved" and review.get("answersChecked") and review.get("distractorsChecked"):

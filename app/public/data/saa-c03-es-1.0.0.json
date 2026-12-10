@@ -2,7 +2,7 @@
  "certificationId": "saa-c03",
  "contentVersion": "1.0.0",
  "language": "es",
- "count": 200,
+ "count": 237,
  "questions": [
   {
    "questionId": "saa-c03-ai-original-es-d1-01",
@@ -1092,14 +1092,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "SAA-C03",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html"
+     "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
     ]
    },
    "technicalReview": {
@@ -8835,14 +8835,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "SAA-C03",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html"
+     "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
     ]
    },
    "technicalReview": {
@@ -8914,14 +8914,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "SAA-C03",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html"
+     "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
     ]
    },
    "technicalReview": {
@@ -8993,14 +8993,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "SAA-C03",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html"
+     "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
     ]
    },
    "technicalReview": {
@@ -9072,14 +9072,14 @@
    "contentVersion": "1.0.0",
    "examVersion": "SAA-C03",
    "bankVersion": "1.0.0",
-   "sourceUrl": "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html",
+   "sourceUrl": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html",
    "lifecycle": "ACTIVE",
    "origin": {
     "type": "ai-generated",
     "generator": "kiro-agent-authoring-pass",
     "generatedAt": "2026-12-08",
     "groundingReferences": [
-     "https://docs.aws.amazon.com/AmazonSQS/latest/SQSDeveloperGuide/welcome.html"
+     "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
     ]
    },
    "technicalReview": {
@@ -15804,6 +15804,2962 @@
     "answersChecked": true,
     "distractorsChecked": true,
     "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-001",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "En una cuenta de AWS apareció un rol de IAM llamado AWSServiceRoleForElasticLoadBalancing que ningún administrador creó manualmente. ¿Qué tipo de rol es y qué lo caracteriza?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un límite de permisos que AWS adjunta de forma automática a todos los roles nuevos para restringir sus políticas de identidad"
+    },
+    {
+     "id": "B",
+     "text": "Un rol vinculado a servicio: lo define el propio servicio con los permisos que necesita y solo ese servicio puede asumirlo"
+    },
+    {
+     "id": "C",
+     "text": "Un rol de federación SAML que permite a los usuarios del directorio corporativo iniciar sesión en la consola de administración"
+    },
+    {
+     "id": "D",
+     "text": "Un rol de acceso entre cuentas que AWS Organizations crea para que la cuenta de administración gestione las cuentas miembro"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Un rol vinculado a servicio: lo define el propio servicio con los permisos que necesita y solo ese servicio puede asumirlo\nUn rol vinculado a servicio es un tipo de rol de servicio que queda ligado a un servicio de AWS. El servicio define su política de confianza y sus permisos, por lo que un administrador puede verlo pero no editar sus permisos, y el servicio lo usa para actuar en la cuenta.\nPor qué las otras opciones son incorrectas:\n- Un rol de federación SAML que permite a los usuarios del directorio corporativo iniciar sesión en la consola de administración: Un rol de federación SAML lo crea un administrador al configurar un proveedor de identidad; el prefijo AWSServiceRoleFor indica un rol propiedad de un servicio de AWS.\n- Un rol de acceso entre cuentas que AWS Organizations crea para que la cuenta de administración gestione las cuentas miembro: El rol de acceso entre cuentas de Organizations (OrganizationAccountAccessRole) tiene otro nombre y confía en la cuenta de administración, no en Elastic Load Balancing.\n- Un límite de permisos que AWS adjunta de forma automática a todos los roles nuevos para restringir sus políticas de identidad: Un límite de permisos es una política que se asocia a un usuario o rol, no un tipo de rol, y AWS no lo adjunta automáticamente a los roles nuevos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-001",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave de rol vinculado a servicio correcta; los motivos son exactos y la referencia de roles de IAM corresponde al tema."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-002",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un administrador quiere que los líderes de cada equipo creen roles de IAM para sus aplicaciones, pero ningún rol nuevo debe superar los permisos de una política aprobada llamada AppBoundary. ¿Cómo debe configurar los permisos de los líderes?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Adjuntar AppBoundary como política de identidad a cada líder, de modo que todos los roles que cree hereden la restricción de esa política"
+    },
+    {
+     "id": "B",
+     "text": "Permitir iam:CreateRole solo si la solicitud indica AppBoundary como límite de permisos, con la condición iam:PermissionsBoundary"
+    },
+    {
+     "id": "C",
+     "text": "Pedir a los líderes que asocien AppBoundary a mano al crear cada rol y revisar los roles cada semana con IAM Access Analyzer"
+    },
+    {
+     "id": "D",
+     "text": "Crear una SCP en la OU que permita iam:CreateRole solo cuando el nombre del rol empiece con el prefijo asignado a cada equipo"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Permitir iam:CreateRole solo si la solicitud indica AppBoundary como límite de permisos, con la condición iam:PermissionsBoundary\nPara delegar la creación de roles de forma segura, la política del delegado debe exigir con la clave de condición iam:PermissionsBoundary que cada rol nuevo lleve el límite aprobado, y evitar que lo quiten con acciones como iam:DeleteRolePermissionsBoundary. Así los permisos efectivos de cada rol son la intersección entre su política de identidad y AppBoundary.\nPor qué las otras opciones son incorrectas:\n- Adjuntar AppBoundary como política de identidad a cada líder, de modo que todos los roles que cree hereden la restricción de esa política: Una política de identidad concede permisos a quien la tiene; los roles que esa persona cree no la heredan, así que quedarían sin ningún límite.\n- Crear una SCP en la OU que permita iam:CreateRole solo cuando el nombre del rol empiece con el prefijo asignado a cada equipo: Una condición sobre el nombre del rol no obliga a asociar AppBoundary; un rol con un nombre válido podría crearse sin límite y con permisos excesivos.\n- Pedir a los líderes que asocien AppBoundary a mano al crear cada rol y revisar los roles cada semana con IAM Access Analyzer: Depende de que cada líder lo recuerde y solo detecta el problema después de crear el rol; no previene la creación de roles sin el límite aprobado.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-002",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "La condición iam:PermissionsBoundary sobre iam:CreateRole es la clave correcta; los motivos de los distractores son exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-003",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "En una misma cuenta, el usuario de IAM mario tiene un límite de permisos que solo permite acciones de Amazon S3 y una política de identidad que no menciona AWS Secrets Manager. La política de recursos de un secreto concede secretsmanager:GetSecretValue al ARN del usuario mario. No hay SCP ni denegaciones explícitas. ¿Qué ocurre cuando mario intenta leer el secreto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Se deniega: la política de identidad de mario también debe permitir la acción para que la intersección sea válida"
+    },
+    {
+     "id": "B",
+     "text": "Se deniega: las políticas de recursos solo sirven para principales de otras cuentas, no para usuarios de la misma cuenta"
+    },
+    {
+     "id": "C",
+     "text": "Se deniega: el límite de permisos fija el máximo y Secrets Manager no está incluido en él"
+    },
+    {
+     "id": "D",
+     "text": "Se permite: la política de recursos nombra el ARN del usuario y, en la misma cuenta, el límite de permisos no la restringe"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Se permite: la política de recursos nombra el ARN del usuario y, en la misma cuenta, el límite de permisos no la restringe\nEn la evaluación de políticas, dentro de una misma cuenta, una política de recursos que concede permisos al ARN de un usuario de IAM no queda limitada por una denegación implícita del límite de permisos ni de la política de identidad. Una denegación explícita sí prevalecería, y si el principal fuera un rol, el límite sí restringiría esa concesión.\nPor qué las otras opciones son incorrectas:\n- Se deniega: el límite de permisos fija el máximo y Secrets Manager no está incluido en él: El límite de permisos solo filtra lo que conceden las políticas de identidad; su denegación implícita no limita una política de recursos que nombra el ARN del usuario en la misma cuenta.\n- Se deniega: la política de identidad de mario también debe permitir la acción para que la intersección sea válida: La intersección con el límite aplica a los permisos de identidad; la política de recursos que nombra al usuario concede el acceso sin requerir permiso en su política de identidad.\n- Se deniega: las políticas de recursos solo sirven para principales de otras cuentas, no para usuarios de la misma cuenta: Las políticas de recursos también pueden conceder acceso a principales de la misma cuenta; solo el acceso entre cuentas exige además permiso en la cuenta del solicitante.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-003",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html",
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Verificado en la referencia: una política de recursos que nombra un usuario no queda limitada por el límite, y con roles sí; explicación correcta."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-004",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "A un grupo de IAM se le adjuntó la política administrada AmazonS3FullAccess. Otra política del mismo grupo contiene una instrucción Deny incondicional para s3:DeleteObject sobre el bucket de auditoría. Un miembro del grupo intenta eliminar un objeto de ese bucket. ¿Cuál es el resultado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Se deniega, porque una denegación explícita prevalece sobre cualquier permiso concedido"
+    },
+    {
+     "id": "B",
+     "text": "Depende del orden en que se adjuntaron las políticas al grupo: prevalece la última que se asoció"
+    },
+    {
+     "id": "C",
+     "text": "Se deniega solo si el usuario no tiene MFA, porque las denegaciones requieren siempre una condición"
+    },
+    {
+     "id": "D",
+     "text": "Se permite, porque AmazonS3FullAccess concede s3:* y la política administrada por AWS tiene prioridad"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Se deniega, porque una denegación explícita prevalece sobre cualquier permiso concedido\nIAM parte de una denegación implícita; un Allow explícito concede acceso, pero cualquier Deny explícito aplicable en cualquiera de las políticas evaluadas anula todos los Allow. Ni el orden de asociación ni el tipo de política (administrada por AWS o del cliente) cambian esa lógica.\nPor qué las otras opciones son incorrectas:\n- Se permite, porque AmazonS3FullAccess concede s3:* y la política administrada por AWS tiene prioridad: AmazonS3FullAccess es un Allow; ninguna política administrada por AWS tiene prioridad sobre una instrucción Deny aplicable de otra política del mismo grupo.\n- Depende del orden en que se adjuntaron las políticas al grupo: prevalece la última que se asoció: IAM no evalúa las políticas por orden de asociación ni la última reemplaza a las demás; se combinan todas y cualquier Deny aplicable invalida los Allow.\n- Se deniega solo si el usuario no tiene MFA, porque las denegaciones requieren siempre una condición: Un Deny sin condiciones se aplica siempre; MFA solo importaría si la instrucción tuviera una condición como aws:MultiFactorAuthPresent, y aquí no la tiene.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-004",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Un Deny explícito prevalece sobre cualquier Allow, también sobre una política administrada por AWS; motivos exactos y referencia adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-010",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa acaba de crear una cuenta de AWS y quiere proteger el usuario raíz siguiendo las mejores prácticas. ¿Cuáles DOS acciones debe realizar? Seleccione DOS.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Crear claves de acceso del usuario raíz y guardarlas en AWS Secrets Manager para las aplicaciones de producción"
+    },
+    {
+     "id": "B",
+     "text": "No crear claves de acceso para el usuario raíz y reservarlo para las pocas tareas que exigen su uso"
+    },
+    {
+     "id": "C",
+     "text": "Activar la autenticación multifactor (MFA) en el usuario raíz"
+    },
+    {
+     "id": "D",
+     "text": "Usar el usuario raíz en la administración diaria y cambiar su contraseña cada trimestre"
+    },
+    {
+     "id": "E",
+     "text": "Compartir la contraseña del usuario raíz con el equipo de operaciones para garantizar continuidad en emergencias"
+    }
+   ],
+   "correctAnswers": [
+    "B",
+    "C"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Activar la autenticación multifactor (MFA) en el usuario raíz; No crear claves de acceso para el usuario raíz y reservarlo para las pocas tareas que exigen su uso\nEl usuario raíz tiene acceso irrestricto que no se limita con políticas de IAM. Se recomienda protegerlo con MFA, no crear claves de acceso para él y reservarlo para las pocas tareas que exigen la raíz; la administración diaria debe hacerse con identidades de IAM Identity Center o roles con permisos mínimos.\nPor qué las otras opciones son incorrectas:\n- Compartir la contraseña del usuario raíz con el equipo de operaciones para garantizar continuidad en emergencias: Compartir la contraseña del usuario raíz elimina la trazabilidad individual y amplía el riesgo; el acceso de emergencia debe resolverse con identidades propias y controles, no con la raíz compartida.\n- Crear claves de acceso del usuario raíz y guardarlas en AWS Secrets Manager para las aplicaciones de producción: Las claves de acceso del usuario raíz dan acceso irrestricto y no deben crearse; las aplicaciones deben usar roles de IAM con credenciales temporales y permisos mínimos.\n- Usar el usuario raíz en la administración diaria y cambiar su contraseña cada trimestre: La raíz no debe usarse en la administración diaria; rotar su contraseña no compensa la exposición, y las tareas cotidianas deben hacerse con identidades de permisos mínimos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-010",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Las dos claves (MFA en la raíz y no crear claves de acceso raíz) son correctas; los motivos son exactos y la referencia de seguridad corresponde."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-011",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa con 40 cuentas en AWS Organizations usa Microsoft Entra ID como proveedor de identidad corporativo. Quiere que sus empleados inicien sesión una sola vez, vean un portal con las cuentas y los roles que les corresponden, y que las altas y bajas de usuarios se sincronicen automáticamente. ¿Qué solución requiere el menor esfuerzo operativo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Crear un usuario de IAM con contraseña en cada una de las 40 cuentas y sincronizarlos con un script programado"
+    },
+    {
+     "id": "B",
+     "text": "Crear un grupo de identidades de Amazon Cognito que asigne a todos los empleados un único rol de administrador en una cuenta central"
+    },
+    {
+     "id": "C",
+     "text": "Configurar un proveedor de identidad SAML y un rol de IAM distinto en cada cuenta, y mantenerlos de forma manual"
+    },
+    {
+     "id": "D",
+     "text": "Habilitar AWS IAM Identity Center, conectarlo al proveedor externo mediante SAML 2.0 y aprovisionar usuarios y grupos con SCIM"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Habilitar AWS IAM Identity Center, conectarlo al proveedor externo mediante SAML 2.0 y aprovisionar usuarios y grupos con SCIM\nIAM Identity Center centraliza el acceso de la fuerza laboral a múltiples cuentas de AWS Organizations: se integra con un proveedor externo mediante SAML 2.0, sincroniza usuarios y grupos con SCIM y asigna conjuntos de permisos que crean roles con credenciales temporales en cada cuenta, sin administrar usuarios de IAM ni proveedores por cuenta.\nPor qué las otras opciones son incorrectas:\n- Crear un usuario de IAM con contraseña en cada una de las 40 cuentas y sincronizarlos con un script programado: Obliga a administrar contraseñas y usuarios en 40 cuentas con scripts propios, sin portal unificado ni sesión única, lo que aumenta el esfuerzo y el riesgo.\n- Configurar un proveedor de identidad SAML y un rol de IAM distinto en cada cuenta, y mantenerlos de forma manual: Funciona, pero cada cuenta requiere su propio proveedor y roles mantenidos manualmente, sin portal central ni sincronización automática de altas y bajas.\n- Crear un grupo de identidades de Amazon Cognito que asigne a todos los empleados un único rol de administrador en una cuenta central: Cognito está pensado para usuarios de aplicaciones y un rol único de administrador viola el mínimo privilegio; no ofrece un portal de acceso a múltiples cuentas.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-011",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Identity Center con SAML 2.0 y SCIM es la solución de menor esfuerzo; motivos correctos y referencia del servicio adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-012",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "En AWS IAM Identity Center, el grupo Ingeniería necesita acceso de solo lectura a la cuenta de producción y permisos de administrador en la cuenta de desarrollo. ¿Cómo se configura?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Crear un único conjunto de permisos con ambos niveles de acceso y asignarlo al grupo en las dos cuentas"
+    },
+    {
+     "id": "B",
+     "text": "Crear dos conjuntos de permisos y asignar al grupo cada uno en la cuenta que le corresponde"
+    },
+    {
+     "id": "C",
+     "text": "Asignar un único conjunto de permisos de solo lectura al grupo y conceder la administración con una SCP en desarrollo"
+    },
+    {
+     "id": "D",
+     "text": "Crear en cada cuenta un usuario de IAM para cada integrante y agruparlos con la política que corresponda"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Crear dos conjuntos de permisos y asignar al grupo cada uno en la cuenta que le corresponde\nUn conjunto de permisos es una plantilla de permisos; al asignarlo a un usuario o grupo en una cuenta, Identity Center crea en esa cuenta un rol de IAM correspondiente. Para dar niveles distintos por cuenta, se asignan conjuntos de permisos diferentes al mismo grupo en cada cuenta.\nPor qué las otras opciones son incorrectas:\n- Crear un único conjunto de permisos con ambos niveles de acceso y asignarlo al grupo en las dos cuentas: Un solo conjunto con ambos niveles concedería administrador también en producción; los permisos se diferencian por cuenta con conjuntos distintos.\n- Crear en cada cuenta un usuario de IAM para cada integrante y agruparlos con la política que corresponda: Crear usuarios de IAM por cuenta evita Identity Center y obliga a administrar credenciales de larga duración, lo contrario del acceso centralizado temporal.\n- Asignar un único conjunto de permisos de solo lectura al grupo y conceder la administración con una SCP en desarrollo: Las SCP no conceden permisos, solo limitan el máximo; la administración en desarrollo debe venir de un conjunto de permisos asignado.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-012",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Dos conjuntos de permisos asignados por cuenta son la forma correcta; motivos exactos y referencia de Identity Center adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-013",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo diseña la autenticación de una aplicación web. ¿Qué afirmación describe correctamente la diferencia entre los grupos de usuarios (user pools) y los grupos de identidades (identity pools) de Amazon Cognito?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Los grupos de identidades emiten los tokens JWT de ID y de acceso tras el inicio de sesión; los grupos de usuarios solo sirven para usuarios invitados"
+    },
+    {
+     "id": "B",
+     "text": "Los grupos de usuarios entregan credenciales temporales de AWS a la aplicación; los grupos de identidades guardan los usuarios, sus contraseñas y atributos"
+    },
+    {
+     "id": "C",
+     "text": "Los grupos de usuarios autentican y emiten tokens JWT; los de identidades canjean identidades autenticadas por credenciales temporales de AWS"
+    },
+    {
+     "id": "D",
+     "text": "Ambos servicios emiten tokens JWT, pero los grupos de identidades solo admiten proveedores de identidad sociales y no directorios propios"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Los grupos de usuarios autentican y emiten tokens JWT; los de identidades canjean identidades autenticadas por credenciales temporales de AWS\nUn grupo de usuarios es un directorio con registro, inicio de sesión, MFA y emisión de tokens JWT (ID, acceso y actualización), y puede federar con proveedores sociales, SAML u OIDC. Un grupo de identidades no almacena usuarios: toma identidades autenticadas por un grupo de usuarios u otro proveedor, o invitadas, y las canjea por credenciales temporales de IAM.\nPor qué las otras opciones son incorrectas:\n- Los grupos de usuarios entregan credenciales temporales de AWS a la aplicación; los grupos de identidades guardan los usuarios, sus contraseñas y atributos: Está invertido: el directorio de usuarios y el inicio de sesión viven en el grupo de usuarios, y las credenciales temporales de IAM las entrega el grupo de identidades.\n- Los grupos de identidades emiten los tokens JWT de ID y de acceso tras el inicio de sesión; los grupos de usuarios solo sirven para usuarios invitados: Los tokens JWT los emite el grupo de usuarios; el grupo de identidades no almacena usuarios ni emite tokens de ID, solo canjea identidades por credenciales de AWS.\n- Ambos servicios emiten tokens JWT, pero los grupos de identidades solo admiten proveedores de identidad sociales y no directorios propios: Solo el grupo de usuarios emite los tokens JWT; el grupo de identidades acepta varias fuentes (grupos de usuarios, proveedores sociales, SAML, OIDC) además de invitados.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-013",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "La diferencia entre grupos de usuarios y grupos de identidades está bien descrita; motivos correctos y español natural."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-014",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Los ingenieros de una cuenta ya tienen una política que permite ec2:* sobre todos los recursos. La empresa quiere exigir MFA solo para ec2:TerminateInstances, sin quitar el resto de los permisos de EC2. ¿Qué cambio lo logra?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Agregar una instrucción Deny para ec2:TerminateInstances con la condición BoolIfExists aws:MultiFactorAuthPresent igual a false"
+    },
+    {
+     "id": "B",
+     "text": "Activar MFA en todos los usuarios, porque AWS lo exige automáticamente para las acciones destructivas de EC2"
+    },
+    {
+     "id": "C",
+     "text": "Agregar una instrucción Allow para ec2:TerminateInstances con la condición Bool aws:MultiFactorAuthPresent igual a true, dentro de la misma política"
+    },
+    {
+     "id": "D",
+     "text": "Agregar a la política la condición aws:SourceIp para que ec2:TerminateInstances solo se ejecute desde la red corporativa"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Agregar una instrucción Deny para ec2:TerminateInstances con la condición BoolIfExists aws:MultiFactorAuthPresent igual a false\nComo el Allow existente ya concede la acción, agregar otro Allow condicionado no la restringe; hay que usar un Deny. BoolIfExists con false cubre tanto las solicitudes cuya clave aws:MultiFactorAuthPresent es false como las que no la incluyen, por ejemplo las hechas con claves de acceso de larga duración, y así exige MFA para ese permiso.\nPor qué las otras opciones son incorrectas:\n- Agregar una instrucción Allow para ec2:TerminateInstances con la condición Bool aws:MultiFactorAuthPresent igual a true, dentro de la misma política: El Allow existente de ec2:* ya concede la acción sin MFA; un segundo Allow condicionado no la restringe porque los permisos de las políticas se suman.\n- Activar MFA en todos los usuarios, porque AWS lo exige automáticamente para las acciones destructivas de EC2: Tener MFA activo no obliga a usarlo; AWS no lo exige de forma automática y solo se evalúa si una política incluye una condición sobre aws:MultiFactorAuthPresent.\n- Agregar a la política la condición aws:SourceIp para que ec2:TerminateInstances solo se ejecute desde la red corporativa: Restringir por IP controla el origen de la solicitud, no la autenticación multifactor; el requisito pide exigir MFA para esa acción.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-014",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html",
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "El Deny con BoolIfExists sobre aws:MultiFactorAuthPresent es el patrón correcto; motivos exactos y referencia de evaluación pertinente."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-016",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una arquitectura de tres capas tiene instancias de aplicación en un Auto Scaling group y una base de datos MySQL en una subred privada. Las instancias de aplicación se crean y eliminan constantemente, por lo que sus direcciones IP cambian. ¿Cómo debe configurarse la regla de entrada del grupo de seguridad de la base de datos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Permitir el puerto 3306 desde 0.0.0.0/0 y proteger el acceso solo con las credenciales de la base de datos"
+    },
+    {
+     "id": "B",
+     "text": "Crear una regla por cada IP privada de las instancias de aplicación y actualizarlas con un script cuando cambien"
+    },
+    {
+     "id": "C",
+     "text": "Permitir todo el tráfico TCP desde el CIDR de la VPC para cubrir cualquier dirección IP nueva de las instancias"
+    },
+    {
+     "id": "D",
+     "text": "Permitir el puerto 3306 con el ID del grupo de seguridad de la capa de aplicación como origen"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Permitir el puerto 3306 con el ID del grupo de seguridad de la capa de aplicación como origen\nUn grupo de seguridad puede usar otro grupo de seguridad como origen: la regla se aplica a las instancias que pertenecen a ese grupo sin importar su dirección IP privada. Así se mantiene el mínimo privilegio, con solo el puerto necesario y solo la capa de aplicación, sin administrar direcciones.\nPor qué las otras opciones son incorrectas:\n- Permitir el puerto 3306 desde 0.0.0.0/0 y proteger el acceso solo con las credenciales de la base de datos: Abrir el puerto a toda Internet expone la base de datos y viola el mínimo privilegio; las credenciales no sustituyen el control de red.\n- Permitir todo el tráfico TCP desde el CIDR de la VPC para cubrir cualquier dirección IP nueva de las instancias: Permitir todo TCP desde la VPC concede acceso a puertos y orígenes que la aplicación no necesita, lo que amplía la superficie de ataque más de lo requerido.\n- Crear una regla por cada IP privada de las instancias de aplicación y actualizarlas con un script cuando cambien: Funcionaría, pero es frágil y costoso de operar con instancias que se crean y eliminan; los grupos de seguridad ya permiten referenciar a otro grupo.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-016",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Referenciar el grupo de seguridad de la capa de aplicación es la práctica correcta; la opción con IP fijas funciona, pero no encaja con instancias efímeras."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-017",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación en una subred pública recibe tráfico abusivo desde la dirección 198.51.100.7. La NACL de la subred tiene la regla 100 que permite todo el tráfico de entrada y la regla predeterminada * que lo deniega. ¿Cómo se bloquea esa dirección?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Agregar a la NACL una regla de entrada que deniegue 198.51.100.7/32 con un número mayor que 100, ubicada después de la regla que permite todo"
+    },
+    {
+     "id": "B",
+     "text": "Agregar a la NACL una regla de entrada que deniegue 198.51.100.7/32 con un número menor que 100"
+    },
+    {
+     "id": "C",
+     "text": "Quitar de la tabla de rutas de la subred la ruta hacia el internet gateway para esa dirección"
+    },
+    {
+     "id": "D",
+     "text": "Agregar al grupo de seguridad de la instancia una regla de denegación para 198.51.100.7/32"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Agregar a la NACL una regla de entrada que deniegue 198.51.100.7/32 con un número menor que 100\nLas NACL evalúan las reglas en orden numérico ascendente y aplican la primera que coincide, por lo que una denegación debe tener un número menor que la regla que permite todo. Los grupos de seguridad solo admiten reglas de permitir y las tablas de rutas no filtran por dirección de origen.\nPor qué las otras opciones son incorrectas:\n- Agregar a la NACL una regla de entrada que deniegue 198.51.100.7/32 con un número mayor que 100, ubicada después de la regla que permite todo: La NACL aplica la primera regla que coincide en orden numérico; la regla 100 ya permite el tráfico, así que una denegación con número mayor nunca se evaluaría.\n- Agregar al grupo de seguridad de la instancia una regla de denegación para 198.51.100.7/32: Los grupos de seguridad solo admiten reglas de permitir, por lo que no pueden denegar una dirección específica.\n- Quitar de la tabla de rutas de la subred la ruta hacia el internet gateway para esa dirección: Las rutas se definen por destino, no por origen, y quitar la ruta al internet gateway dejaría sin Internet a toda la subred, no solo a esa dirección.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-017",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Las NACL evalúan en orden numérico, así que solo un Deny con número menor que 100 sirve; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-018",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Los registros de flujo de VPC muestran, para las conexiones de un cliente al puerto 443 de un servidor web, un registro ACCEPT en el tráfico de entrada y un registro REJECT en el tráfico de respuesta hacia el cliente. El grupo de seguridad del servidor permite el puerto 443 de entrada. ¿Cuál es la causa más probable?",
+   "options": [
+    {
+     "id": "A",
+     "text": "La NACL de la subred no permite en salida los puertos efímeros hacia el cliente, porque las NACL no mantienen estado"
+    },
+    {
+     "id": "B",
+     "text": "El grupo de seguridad del servidor no tiene una regla de salida para el puerto de origen del cliente, que es un puerto efímero alto"
+    },
+    {
+     "id": "C",
+     "text": "El firewall del sistema operativo del servidor bloquea la respuesta antes de que salga por la interfaz de red"
+    },
+    {
+     "id": "D",
+     "text": "La tabla de rutas de la subred no tiene una ruta de retorno hacia la dirección del cliente"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: La NACL de la subred no permite en salida los puertos efímeros hacia el cliente, porque las NACL no mantienen estado\nLos grupos de seguridad tienen estado y dejan salir automáticamente la respuesta a una conexión permitida; las NACL no, y necesitan una regla de salida explícita para los puertos efímeros (un intervalo habitual es 1024-65535) hacia el cliente. Un ACCEPT en la entrada seguido de un REJECT en la salida apunta a la NACL.\nPor qué las otras opciones son incorrectas:\n- El grupo de seguridad del servidor no tiene una regla de salida para el puerto de origen del cliente, que es un puerto efímero alto: Los grupos de seguridad tienen estado: la respuesta a una conexión de entrada permitida sale automáticamente sin una regla de salida específica.\n- La tabla de rutas de la subred no tiene una ruta de retorno hacia la dirección del cliente: Un problema de rutas no genera un REJECT en los registros de flujo; ese registro lo producen las reglas de grupo de seguridad o de NACL.\n- El firewall del sistema operativo del servidor bloquea la respuesta antes de que salga por la interfaz de red: Un firewall del sistema operativo no aparece como REJECT en los registros de flujo, que solo reflejan el filtrado de grupos de seguridad y NACL.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-018",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html",
+     "https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Las NACL no tienen estado y necesitan salida explícita para los puertos efímeros; motivos correctos y referencia de registros de flujo adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-019",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa conectó su centro de datos a una VPC con AWS Direct Connect. Las aplicaciones locales deben leer y escribir en un bucket de S3 usando solo direcciones IP privadas, sin recorrer Internet público. La VPC ya tiene un endpoint de gateway de S3, pero las aplicaciones locales no logran usarlo. ¿Qué debe hacer?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Agregar en el enrutador local una ruta hacia la lista de prefijos del endpoint de gateway para llegar a S3 por Direct Connect"
+    },
+    {
+     "id": "B",
+     "text": "Crear un endpoint de interfaz de S3 y hacer que la red local resuelva el nombre del servicio a las IP privadas del endpoint"
+    },
+    {
+     "id": "C",
+     "text": "Colocar un NAT gateway en la VPC y enrutar el tráfico local a través de él para que alcance S3"
+    },
+    {
+     "id": "D",
+     "text": "Hacer más permisiva la política del endpoint de gateway existente para aceptar solicitudes de las direcciones de la red local"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Crear un endpoint de interfaz de S3 y hacer que la red local resuelva el nombre del servicio a las IP privadas del endpoint\nLos endpoints de gateway de S3 se implementan mediante rutas en las tablas de rutas de la VPC y no permiten el acceso desde redes locales, ni desde VPC pareadas en otras Regiones ni a través de un transit gateway. Un endpoint de interfaz crea interfaces de red con IP privadas en la VPC, alcanzables por Direct Connect o VPN, con un costo adicional.\nPor qué las otras opciones son incorrectas:\n- Agregar en el enrutador local una ruta hacia la lista de prefijos del endpoint de gateway para llegar a S3 por Direct Connect: El endpoint de gateway funciona mediante rutas de la tabla de rutas de la VPC y no es accesible desde redes locales, por lo que una ruta en el enrutador local no lo alcanza.\n- Hacer más permisiva la política del endpoint de gateway existente para aceptar solicitudes de las direcciones de la red local: La política del endpoint filtra qué acciones y recursos se permiten, pero no hace que el endpoint de gateway sea alcanzable desde una red local.\n- Colocar un NAT gateway en la VPC y enrutar el tráfico local a través de él para que alcance S3: Un NAT gateway enviaría el tráfico hacia S3 a través de un internet gateway con direcciones públicas, justo lo que se desea evitar.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-019",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html",
+     "https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Un endpoint de interfaz de S3 es la vía correcta desde Direct Connect; los endpoints de gateway no son accesibles desde redes locales."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-020",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Los datos de un bucket de S3 solo deben ser accesibles desde las aplicaciones de una VPC que usan un endpoint de gateway de S3. Cualquier solicitud que llegue por otra ruta debe rechazarse, incluso si usa credenciales válidas. ¿Cómo se implementa?",
+   "options": [
+    {
+     "id": "A",
+     "text": "S3 Block Public Access habilitado en el bucket para que no acepte solicitudes que no provengan de la VPC"
+    },
+    {
+     "id": "B",
+     "text": "Un grupo de seguridad asociado al endpoint de gateway que solo admita tráfico procedente de la subred de la aplicación"
+    },
+    {
+     "id": "C",
+     "text": "Una política de bucket con Deny para todas las acciones cuando la condición aws:SourceVpce no coincida con el ID del endpoint"
+    },
+    {
+     "id": "D",
+     "text": "Una política de bucket que permita a Principal * con la condición aws:SourceIp igual a las direcciones privadas de las instancias"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Una política de bucket con Deny para todas las acciones cuando la condición aws:SourceVpce no coincida con el ID del endpoint\nLa clave de condición aws:SourceVpce identifica el endpoint de VPC por el que llegó la solicitud. Un Deny con StringNotEquals sobre esa clave bloquea cualquier otra ruta, aunque las credenciales sean válidas. aws:SourceIp no sirve con endpoints de VPC y los endpoints de gateway no usan grupos de seguridad.\nPor qué las otras opciones son incorrectas:\n- Una política de bucket que permita a Principal * con la condición aws:SourceIp igual a las direcciones privadas de las instancias: La condición aws:SourceIp no se aplica a las solicitudes que llegan por un endpoint de VPC; para ellas se usan aws:SourceVpce o aws:SourceVpc.\n- Un grupo de seguridad asociado al endpoint de gateway que solo admita tráfico procedente de la subred de la aplicación: Los endpoints de gateway no admiten grupos de seguridad; el control se hace con la política del endpoint y la política del bucket.\n- S3 Block Public Access habilitado en el bucket para que no acepte solicitudes que no provengan de la VPC: Block Public Access impide el acceso público, pero no rechaza solicitudes autenticadas que lleguen por Internet con credenciales válidas.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-020",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-policies.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-policies.html",
+     "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "El Deny con aws:SourceVpce es el patrón correcto; motivos exactos y referencia de políticas de bucket adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-022",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "La página de inicio de sesión de una aplicación detrás de un Application Load Balancer recibe miles de intentos de contraseña por minuto desde un conjunto cambiante de direcciones IP, y cada dirección envía muchas solicitudes. El equipo quiere frenar el abuso sin bloquear a los usuarios normales. ¿Qué configuración de AWS WAF es la más adecuada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un conjunto de direcciones IP con todas las observadas hoy, configurado como bloqueo permanente"
+    },
+    {
+     "id": "B",
+     "text": "Una regla basada en tasa que limite por dirección IP las solicitudes dirigidas a la ruta de inicio de sesión"
+    },
+    {
+     "id": "C",
+     "text": "Una regla de coincidencia geográfica que bloquee todos los países excepto el principal mercado de la empresa y filtre cada solicitud por su país de origen"
+    },
+    {
+     "id": "D",
+     "text": "Un grupo de reglas administradas contra inyección SQL aplicado a toda la web ACL de la aplicación"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Una regla basada en tasa que limite por dirección IP las solicitudes dirigidas a la ruta de inicio de sesión\nLas reglas basadas en tasa de AWS WAF cuentan las solicitudes por dirección IP (u otra clave) en una ventana de tiempo y bloquean temporalmente a los orígenes que superan el umbral; se pueden acotar con una declaración de alcance a una ruta concreta. Frenan fuerza bruta y abuso sin depender de listas estáticas.\nPor qué las otras opciones son incorrectas:\n- Una regla de coincidencia geográfica que bloquee todos los países excepto el principal mercado de la empresa y filtre cada solicitud por su país de origen: El bloqueo geográfico no distingue el abuso dentro del mercado permitido y puede bloquear a usuarios legítimos de otros países, sin frenar la fuerza bruta desde IP locales.\n- Un conjunto de direcciones IP con todas las observadas hoy, configurado como bloqueo permanente: Las direcciones cambian constantemente, así que una lista estática queda obsoleta enseguida y bloquearía permanentemente IP que luego usen usuarios legítimos.\n- Un grupo de reglas administradas contra inyección SQL aplicado a toda la web ACL de la aplicación: Las reglas contra inyección SQL detectan patrones en el contenido de las solicitudes, no el exceso de intentos de contraseña desde una misma dirección.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-022",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Una regla basada en tasa con alcance a la ruta de inicio de sesión es la configuración correcta; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-023",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una auditoría exige que el acceso administrativo a las instancias EC2 de producción quede registrado, no use claves SSH ni puertos de entrada abiertos y se controle con permisos de IAM. ¿Qué solución cumple los requisitos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reglas del grupo de seguridad que abran el puerto 22 solo a la IP de cada administrador, y auditoría de las conexiones con VPC Flow Logs"
+    },
+    {
+     "id": "B",
+     "text": "Un host bastión en una subred pública con el puerto 22 abierto únicamente a la red de la oficina"
+    },
+    {
+     "id": "C",
+     "text": "Pares de claves de EC2 compartidos y rotados cada mes, guardados en AWS Secrets Manager"
+    },
+    {
+     "id": "D",
+     "text": "AWS Systems Manager Session Manager, con el registro de sesiones enviado a Amazon CloudWatch Logs o a Amazon S3"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Systems Manager Session Manager, con el registro de sesiones enviado a Amazon CloudWatch Logs o a Amazon S3\nSession Manager abre sesiones de shell a través de una conexión saliente del agente SSM hacia el servicio, por lo que no necesita puertos de entrada, bastiones ni claves SSH. El acceso se autoriza con políticas de IAM, las sesiones pueden registrarse en CloudWatch Logs o S3 y la actividad de la API queda en CloudTrail.\nPor qué las otras opciones son incorrectas:\n- Un host bastión en una subred pública con el puerto 22 abierto únicamente a la red de la oficina: El bastión mantiene el puerto 22 abierto y usa claves SSH, y el acceso se controla por red y no con permisos de IAM por usuario.\n- Pares de claves de EC2 compartidos y rotados cada mes, guardados en AWS Secrets Manager: Las claves compartidas impiden saber quién hizo cada acción y siguen exigiendo SSH con puerto de entrada abierto, además de no usar IAM para autorizar.\n- Reglas del grupo de seguridad que abran el puerto 22 solo a la IP de cada administrador, y auditoría de las conexiones con VPC Flow Logs: Mantiene puertos de entrada abiertos y claves SSH; los registros de flujo muestran conexiones, no el contenido ni los comandos de cada sesión.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-023",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Session Manager cumple los tres requisitos y los motivos son exactos; la referencia de Systems Manager corresponde."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-024",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Instancias EC2 de una subred privada, sin NAT gateway y sin salida a Internet, deben administrarse con Session Manager, pero no aparecen como nodos administrados en Systems Manager. ¿Cuáles DOS acciones resuelven el problema? Seleccione DOS.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Crear endpoints de VPC de interfaz para ssm, ssmmessages y ec2messages, con un grupo de seguridad que permita HTTPS desde las instancias"
+    },
+    {
+     "id": "B",
+     "text": "Crear un par de claves de EC2 y entregar la clave privada a los administradores para que cada sesión se valide"
+    },
+    {
+     "id": "C",
+     "text": "Abrir el puerto 22 de entrada en el grupo de seguridad de las instancias para que el agente de SSM se conecte"
+    },
+    {
+     "id": "D",
+     "text": "Colocar un host bastión en una subred pública y registrar su IP en la política de IAM de los administradores"
+    },
+    {
+     "id": "E",
+     "text": "Asociar a las instancias un perfil de instancia con la política administrada AmazonSSMManagedInstanceCore"
+    }
+   ],
+   "correctAnswers": [
+    "A",
+    "E"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Crear endpoints de VPC de interfaz para ssm, ssmmessages y ec2messages, con un grupo de seguridad que permita HTTPS desde las instancias; Asociar a las instancias un perfil de instancia con la política administrada AmazonSSMManagedInstanceCore\nPara que una instancia sea un nodo administrado, el agente de SSM necesita permisos mediante un perfil de instancia (por ejemplo AmazonSSMManagedInstanceCore) y conectividad saliente HTTPS con los endpoints ssm, ssmmessages y ec2messages. Sin Internet, esa conectividad se obtiene con endpoints de VPC de interfaz, y no hace falta abrir puertos de entrada.\nPor qué las otras opciones son incorrectas:\n- Abrir el puerto 22 de entrada en el grupo de seguridad de las instancias para que el agente de SSM se conecte: El agente de SSM inicia conexiones salientes hacia el servicio; no necesita puertos de entrada como el 22 para que la instancia aparezca administrada.\n- Crear un par de claves de EC2 y entregar la clave privada a los administradores para que cada sesión se valide: Session Manager no usa pares de claves de EC2; la autorización se basa en permisos de IAM y en el agente, por lo que la clave privada no resuelve el registro del nodo.\n- Colocar un host bastión en una subred pública y registrar su IP en la política de IAM de los administradores: Un bastión reintroduce acceso por SSH y no resuelve que las instancias no se registren en Systems Manager, que requiere conectividad del agente con el servicio.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-024",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html",
+     "https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-s3.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Las dos claves (endpoints ssm, ssmmessages y ec2messages, y perfil con AmazonSSMManagedInstanceCore) son correctas; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-025",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo habilita Amazon GuardDuty por primera vez y le preocupa tener que activar y configurar VPC Flow Logs, los registros de consultas DNS y CloudTrail antes de recibir hallazgos básicos. ¿Qué es correcto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Es necesario instalar un agente en cada instancia EC2 para que GuardDuty recopile el tráfico de red de la VPC y lo analice"
+    },
+    {
+     "id": "B",
+     "text": "No: GuardDuty consume por su cuenta los eventos de administración de CloudTrail, los registros de flujo de VPC y los registros DNS de Route 53 Resolver"
+    },
+    {
+     "id": "C",
+     "text": "Es necesario habilitar VPC Flow Logs y publicarlos en Amazon CloudWatch Logs; sin ellos GuardDuty no puede generar ningún hallazgo de red"
+    },
+    {
+     "id": "D",
+     "text": "Es necesario crear un trail de CloudTrail con un bucket de S3 dedicado, porque GuardDuty lee los eventos de ese bucket de forma periódica"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: No: GuardDuty consume por su cuenta los eventos de administración de CloudTrail, los registros de flujo de VPC y los registros DNS de Route 53 Resolver\nGuardDuty analiza de forma automática y con flujos independientes sus fuentes básicas: eventos de administración de CloudTrail, registros de flujo de VPC y consultas DNS de Route 53 Resolver. No hay que habilitarlas ni configurarlas para recibir hallazgos; las protecciones adicionales, como las de S3 o la monitorización de tiempo de ejecución, se activan por separado.\nPor qué las otras opciones son incorrectas:\n- Es necesario habilitar VPC Flow Logs y publicarlos en Amazon CloudWatch Logs; sin ellos GuardDuty no puede generar ningún hallazgo de red: GuardDuty obtiene el tráfico de la VPC de una fuente propia e independiente; no depende de que usted configure VPC Flow Logs en su cuenta.\n- Es necesario crear un trail de CloudTrail con un bucket de S3 dedicado, porque GuardDuty lee los eventos de ese bucket de forma periódica: GuardDuty accede a los eventos de CloudTrail directamente y no requiere que usted cree un trail ni un bucket para recibir hallazgos básicos.\n- Es necesario instalar un agente en cada instancia EC2 para que GuardDuty recopile el tráfico de red de la VPC y lo analice: Los hallazgos básicos no requieren ningún agente; solo la monitorización de tiempo de ejecución, una protección opcional, usa un agente de seguridad.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-025",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "GuardDuty consume sus fuentes básicas sin configuración previa; motivos correctos y referencia de GuardDuty adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-027",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Los desarrolladores pueden crear funciones de AWS Lambda. Seguridad teme que alguien asigne a una función un rol con permisos de administrador y escale privilegios. ¿Qué control previene el riesgo aplicando el mínimo privilegio?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Limitar iam:PassRole a los ARN de los roles de ejecución aprobados, con la condición iam:PassedToService de Lambda"
+    },
+    {
+     "id": "B",
+     "text": "Quitar el permiso lambda:CreateFunction a los desarrolladores para que un administrador cree todas las funciones"
+    },
+    {
+     "id": "C",
+     "text": "Permitir iam:PassRole sobre todos los roles de la cuenta y confiar en que Lambda valide los permisos del rol al ejecutar la función"
+    },
+    {
+     "id": "D",
+     "text": "Revisar con AWS CloudTrail cada semana qué roles se asociaron a las funciones y revocar los de administrador"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Limitar iam:PassRole a los ARN de los roles de ejecución aprobados, con la condición iam:PassedToService de Lambda\nPara asociar un rol a un servicio, el solicitante necesita iam:PassRole sobre ese rol. Si se acota a roles aprobados y al servicio de destino con iam:PassedToService, un desarrollador no puede entregar a una función un rol con más permisos que los previstos, y se evita la escalada de privilegios.\nPor qué las otras opciones son incorrectas:\n- Permitir iam:PassRole sobre todos los roles de la cuenta y confiar en que Lambda valide los permisos del rol al ejecutar la función: Permitir PassRole sobre todos los roles es justamente la brecha: cualquier desarrollador podría pasar un rol de administrador a su función.\n- Quitar el permiso lambda:CreateFunction a los desarrolladores para que un administrador cree todas las funciones: Elimina el riesgo a costa de bloquear a los desarrolladores y centralizar todo en un administrador, lo que no cumple el mínimo privilegio con autonomía.\n- Revisar con AWS CloudTrail cada semana qué roles se asociaron a las funciones y revocar los de administrador: Es un control detectivo: la escalada ya habría ocurrido antes de la revisión, y el requisito pide prevenirla.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-027",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html",
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "iam:PassRole acotado a roles aprobados con iam:PassedToService es la mitigación correcta; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-028",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación que se ejecuta en instancias EC2 necesita leer objetos de un bucket de S3. Un desarrollador propone escribir las claves de acceso de un usuario de IAM en un archivo de configuración. ¿Cuál es la alternativa recomendada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Incluir las claves de acceso dentro de la imagen de máquina de Amazon (AMI) y cifrar la imagen con una clave de KMS"
+    },
+    {
+     "id": "B",
+     "text": "Crear un usuario de IAM para cada instancia y distribuir sus claves de acceso con un script de arranque"
+    },
+    {
+     "id": "C",
+     "text": "Asociar a las instancias un rol de IAM mediante un perfil de instancia, con credenciales temporales"
+    },
+    {
+     "id": "D",
+     "text": "Guardar las claves de acceso en variables de entorno del sistema operativo y rotarlas manualmente cada año"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Asociar a las instancias un rol de IAM mediante un perfil de instancia, con credenciales temporales\nUn perfil de instancia entrega a la instancia credenciales temporales de un rol de IAM mediante el servicio de metadatos; el SDK las obtiene y las renueva automáticamente. No se almacenan secretos de larga duración en la instancia, en el código ni en la AMI, y los permisos se limitan con la política del rol.\nPor qué las otras opciones son incorrectas:\n- Guardar las claves de acceso en variables de entorno del sistema operativo y rotarlas manualmente cada año: Las claves siguen siendo credenciales de larga duración almacenadas en la instancia; una rotación anual y manual no reduce de forma real el riesgo de filtración.\n- Incluir las claves de acceso dentro de la imagen de máquina de Amazon (AMI) y cifrar la imagen con una clave de KMS: Cifrar la imagen no protege las claves una vez que la instancia arranca, y cada copia de la AMI llevaría credenciales de larga duración difíciles de rotar.\n- Crear un usuario de IAM para cada instancia y distribuir sus claves de acceso con un script de arranque: Multiplica las credenciales de larga duración y su distribución depende de un script; el perfil de instancia evita por completo manejar claves.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-028",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "El perfil de instancia con credenciales temporales es la alternativa recomendada; motivos correctos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-030",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un flujo de CI/CD alojado en un proveedor externo compatible con OpenID Connect debe desplegar en AWS sin almacenar claves de acceso. Solo el repositorio payments-api podrá asumir el rol de despliegue. ¿Qué configuración es correcta?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Registrar el proveedor OIDC y confiar en cualquier token válido que emita, porque la firma del token garantiza que proviene del repositorio correcto"
+    },
+    {
+     "id": "B",
+     "text": "Crear un usuario de IAM con claves de acceso y guardarlas como secreto cifrado en el proveedor de CI/CD"
+    },
+    {
+     "id": "C",
+     "text": "Configurar un grupo de identidades de Amazon Cognito con acceso invitado y un rol con permisos de despliegue"
+    },
+    {
+     "id": "D",
+     "text": "Registrar el proveedor OIDC en IAM y crear un rol con sts:AssumeRoleWithWebIdentity y una condición sobre la reclamación sub que coincida con ese repositorio"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Registrar el proveedor OIDC en IAM y crear un rol con sts:AssumeRoleWithWebIdentity y una condición sobre la reclamación sub que coincida con ese repositorio\nCon federación OIDC, el flujo presenta su token de identidad a AssumeRoleWithWebIdentity y recibe credenciales temporales. La política de confianza debe acotar el rol con condiciones sobre las reclamaciones del token, como aud y sub; si no, cualquier flujo del mismo proveedor, que emite tokens válidos para muchos clientes, podría asumirlo.\nPor qué las otras opciones son incorrectas:\n- Registrar el proveedor OIDC y confiar en cualquier token válido que emita, porque la firma del token garantiza que proviene del repositorio correcto: El proveedor firma tokens para todos sus clientes y repositorios; sin condiciones sobre sub o aud, cualquier flujo de otro repositorio podría asumir el rol.\n- Crear un usuario de IAM con claves de acceso y guardarlas como secreto cifrado en el proveedor de CI/CD: Mantiene una clave de larga duración, aunque esté cifrada en el proveedor; el requisito pide no almacenar claves de acceso.\n- Configurar un grupo de identidades de Amazon Cognito con acceso invitado y un rol con permisos de despliegue: El acceso invitado de Cognito permite que cualquiera obtenga credenciales del rol y no identifica al repositorio autorizado.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-030",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html",
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "La condición sobre sub con AssumeRoleWithWebIdentity es la configuración correcta; motivos exactos y referencia de credenciales temporales pertinente."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-031",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una organización de AWS Organizations usa políticas de control de servicios (SCP). ¿Cuáles DOS afirmaciones sobre las SCP son correctas? Seleccione DOS.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Una SCP puede adjuntarse directamente a un usuario o a un rol de IAM para limitar solo a esa identidad"
+    },
+    {
+     "id": "B",
+     "text": "Una SCP restringe también a los roles vinculados a servicio de las cuentas miembro cuando deniega acciones"
+    },
+    {
+     "id": "C",
+     "text": "Una SCP adjunta a la raíz de la organización también restringe a los usuarios de IAM de la cuenta de administración"
+    },
+    {
+     "id": "D",
+     "text": "Una SCP no concede permisos: define el máximo que pueden tener las identidades de las cuentas a las que afecta"
+    },
+    {
+     "id": "E",
+     "text": "Una SCP afecta a los usuarios y roles de IAM de las cuentas miembro, incluido el usuario raíz de cada cuenta miembro"
+    }
+   ],
+   "correctAnswers": [
+    "D",
+    "E"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Una SCP no concede permisos: define el máximo que pueden tener las identidades de las cuentas a las que afecta; Una SCP afecta a los usuarios y roles de IAM de las cuentas miembro, incluido el usuario raíz de cada cuenta miembro\nLas SCP son políticas de organización que fijan los permisos máximos de las cuentas miembro: deben coincidir con los permisos de IAM para que una solicitud proceda, pero no conceden nada por sí solas. Afectan a los usuarios y roles de las cuentas miembro, incluido su usuario raíz, y no afectan a la cuenta de administración ni a los roles vinculados a servicio.\nPor qué las otras opciones son incorrectas:\n- Una SCP adjunta a la raíz de la organización también restringe a los usuarios de IAM de la cuenta de administración: Las SCP no afectan a los usuarios ni a los roles de la cuenta de administración, aunque estén adjuntas a la raíz de la organización.\n- Una SCP puede adjuntarse directamente a un usuario o a un rol de IAM para limitar solo a esa identidad: Las SCP se adjuntan a la raíz, a unidades organizativas o a cuentas; para limitar a una identidad individual se usan los límites de permisos.\n- Una SCP restringe también a los roles vinculados a servicio de las cuentas miembro cuando deniega acciones: Las SCP no restringen a los roles vinculados a servicio, que los servicios necesitan para operar en las cuentas.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-031",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Las dos claves (las SCP fijan el máximo y afectan al usuario raíz de las cuentas miembro) son correctas; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-032",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una organización debe impedir que las cuentas de una OU creen recursos fuera de las Regiones eu-west-1 y eu-central-1. Una SCP que deniega todas las acciones cuando aws:RequestedRegion no es una de esas dos Regiones rompió el uso de servicios globales como IAM y CloudFront. ¿Cómo debe ajustarse la SCP?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Mantener la denegación por aws:RequestedRegion y excluir con NotAction los servicios globales necesarios, como iam, cloudfront y route53"
+    },
+    {
+     "id": "B",
+     "text": "Sustituir la SCP por una regla de AWS Config que elimine los recursos creados fuera de las Regiones aprobadas"
+    },
+    {
+     "id": "C",
+     "text": "Reemplazar la denegación por una instrucción Allow con la misma condición de Región y quitar la política FullAWSAccess de la OU"
+    },
+    {
+     "id": "D",
+     "text": "Adjuntar la SCP solo a la cuenta de administración, donde se alojan los servicios globales de la organización"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Mantener la denegación por aws:RequestedRegion y excluir con NotAction los servicios globales necesarios, como iam, cloudfront y route53\nLos servicios globales, como IAM, CloudFront o Route 53, atienden solicitudes en endpoints que no pertenecen a las Regiones permitidas, así que una denegación general por aws:RequestedRegion los bloquea. El patrón habitual es una denegación con NotAction que lista esos servicios globales, de modo que solo se restrinjan las acciones regionales.\nPor qué las otras opciones son incorrectas:\n- Reemplazar la denegación por una instrucción Allow con la misma condición de Región y quitar la política FullAWSAccess de la OU: Con una lista de permitidos por Región, las solicitudes a servicios globales, que se resuelven en us-east-1, tampoco coinciden con las Regiones permitidas y seguirían bloqueadas.\n- Sustituir la SCP por una regla de AWS Config que elimine los recursos creados fuera de las Regiones aprobadas: Es un control detectivo y correctivo que actúa después de crear el recurso; no impide la creación fuera de las Regiones aprobadas como lo hace una SCP.\n- Adjuntar la SCP solo a la cuenta de administración, donde se alojan los servicios globales de la organización: Las SCP no afectan a la cuenta de administración y, al adjuntarla solo allí, las cuentas de la OU quedarían sin ninguna restricción de Región.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-032",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "La denegación con NotAction para servicios globales es el patrón correcto; motivos exactos y referencia de SCP adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-036",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un bucket de S3 centraliza informes que deben poder leer los roles de las 200 cuentas de la organización, incluidas las que se creen en el futuro. La política del bucket no debe enumerar identificadores de cuenta. ¿Qué elemento debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Una ACL de bucket que otorgue lectura a un grupo de AWS Organizations como beneficiario"
+    },
+    {
+     "id": "B",
+     "text": "Principal * con la condición aws:SourceAccount que contenga el ID de la cuenta de administración"
+    },
+    {
+     "id": "C",
+     "text": "Una lista de ARN de las cuentas raíz en el elemento Principal, actualizada por una función Lambda al crear cuentas"
+    },
+    {
+     "id": "D",
+     "text": "Principal * con una condición StringEquals sobre aws:PrincipalOrgID igual al ID de la organización"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Principal * con una condición StringEquals sobre aws:PrincipalOrgID igual al ID de la organización\nLa clave de condición global aws:PrincipalOrgID permite conceder acceso a todos los principales de las cuentas de una organización, incluidas las nuevas, sin listar cuentas. El Principal * queda acotado por la condición, por lo que el bucket no es público. Para el acceso entre cuentas, los roles lectores también necesitan permisos en su propia cuenta.\nPor qué las otras opciones son incorrectas:\n- Una lista de ARN de las cuentas raíz en el elemento Principal, actualizada por una función Lambda al crear cuentas: Enumera cuentas, justo lo que el requisito prohíbe, y obliga a mantener una automatización que modifique la política con cada alta de cuenta.\n- Principal * con la condición aws:SourceAccount que contenga el ID de la cuenta de administración: aws:SourceAccount se usa con principales de servicio y no identifica a los roles de las cuentas de la organización; con * dejaría el bucket inaccesible o expuesto.\n- Una ACL de bucket que otorgue lectura a un grupo de AWS Organizations como beneficiario: Las ACL de bucket no admiten como beneficiario a una organización de AWS Organizations; solo cuentas, grupos predefinidos o usuarios canónicos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-036",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-policies.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-policies.html",
+     "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-roles.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "aws:PrincipalOrgID con Principal * concede acceso a toda la organización sin listar cuentas; motivos correctos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-037",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa usa AWS Control Tower. Quiere que las plantillas de AWS CloudFormation que crean volúmenes de EBS sin cifrar se evalúen y se rechacen antes de aprovisionar cualquier recurso en las cuentas de una OU. ¿Qué tipo de control debe habilitar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un control proactivo, que revisa los recursos de la plantilla con hooks de CloudFormation antes de crearlos"
+    },
+    {
+     "id": "B",
+     "text": "Un control detectivo que use controles de seguridad de Security Hub para marcar los volúmenes sin cifrar tras crearlos"
+    },
+    {
+     "id": "C",
+     "text": "Un control preventivo, que se implementa como SCP y actúa sobre las llamadas de API de las cuentas de la OU"
+    },
+    {
+     "id": "D",
+     "text": "Un control detectivo, que evalúa con reglas de AWS Config los recursos después de que se creen"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Un control proactivo, que revisa los recursos de la plantilla con hooks de CloudFormation antes de crearlos\nAWS Control Tower implementa tres tipos de control: preventivos (con SCP), detectivos (con reglas de AWS Config) y proactivos (con hooks de CloudFormation). Los proactivos revisan los recursos que una plantilla va a crear y rechazan el despliegue si no cumplen, antes de que existan.\nPor qué las otras opciones son incorrectas:\n- Un control detectivo, que evalúa con reglas de AWS Config los recursos después de que se creen: Evalúa el recurso ya creado con AWS Config, así que el volumen sin cifrar existiría antes de detectarse; el requisito pide rechazar antes del aprovisionamiento.\n- Un control preventivo, que se implementa como SCP y actúa sobre las llamadas de API de las cuentas de la OU: Un control preventivo (SCP) actúa en el momento de la llamada a la API y no evalúa la plantilla de CloudFormation antes del aprovisionamiento.\n- Un control detectivo que use controles de seguridad de Security Hub para marcar los volúmenes sin cifrar tras crearlos: Security Hub reporta incumplimientos de recursos existentes; no inspecciona la plantilla ni impide el despliegue antes de que el recurso exista.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-037",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "El control proactivo con hooks de CloudFormation es la respuesta; las tres categorías de Control Tower están bien descritas."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-038",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "El equipo de redes administra una VPC central y quiere que las cuentas de aplicaciones de la misma organización lancen instancias EC2 directamente en subredes de esa VPC, sin crear VPC propias ni conexiones de emparejamiento. El equipo de redes debe conservar el control de las tablas de rutas y las NACL. ¿Qué debe hacer?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Crear un rol de IAM entre cuentas en la cuenta de redes que permita ejecutar ec2:RunInstances en la VPC central"
+    },
+    {
+     "id": "B",
+     "text": "Copiar la tabla de rutas y las NACL de la VPC central en cada cuenta de aplicaciones para que usen las mismas subredes"
+    },
+    {
+     "id": "C",
+     "text": "Compartir las subredes con las cuentas participantes mediante AWS Resource Access Manager"
+    },
+    {
+     "id": "D",
+     "text": "Crear conexiones de emparejamiento de VPC entre la VPC central y cada VPC de las cuentas de aplicaciones"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Compartir las subredes con las cuentas participantes mediante AWS Resource Access Manager\nCon el uso compartido de VPC mediante AWS RAM, el propietario comparte subredes con otras cuentas de la misma organización. Los participantes crean sus recursos en esas subredes, pero no pueden modificar las subredes, las tablas de rutas ni las NACL, que siguen en manos del propietario, ni ver o modificar recursos de otros participantes.\nPor qué las otras opciones son incorrectas:\n- Crear conexiones de emparejamiento de VPC entre la VPC central y cada VPC de las cuentas de aplicaciones: El emparejamiento conecta VPC distintas, pero cada cuenta seguiría creando y administrando su propia VPC, lo que el requisito quiere evitar.\n- Crear un rol de IAM entre cuentas en la cuenta de redes que permita ejecutar ec2:RunInstances en la VPC central: Un rol permite llamar a la API en la cuenta de redes, pero los recursos quedarían en la cuenta de redes y no como recursos de las cuentas de aplicaciones.\n- Copiar la tabla de rutas y las NACL de la VPC central en cada cuenta de aplicaciones para que usen las mismas subredes: Las tablas de rutas y las NACL pertenecen a una VPC; copiarlas no permite lanzar instancias en las subredes de otra cuenta.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-038",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/ram/latest/userguide/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/ram/latest/userguide/what-is.html",
+     "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Compartir subredes con AWS RAM es la solución; motivos exactos y referencia de RAM corresponde al tema."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-039",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una API REST de Amazon API Gateway debe aceptar solo solicitudes de usuarios autenticados en la aplicación, que ya inician sesión con un grupo de usuarios de Amazon Cognito. El equipo busca la solución con menos código. ¿Qué debe configurar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un autorizador de Lambda personalizado que descargue las claves públicas y valide manualmente cada token recibido"
+    },
+    {
+     "id": "B",
+     "text": "Una política de recursos de la API que enumere las direcciones IP de los dispositivos de los usuarios"
+    },
+    {
+     "id": "C",
+     "text": "Un autorizador de grupo de usuarios de Cognito en los métodos de la API que valide el token Authorization"
+    },
+    {
+     "id": "D",
+     "text": "Una clave de API en cada método, distribuida a los usuarios dentro de la aplicación"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Un autorizador de grupo de usuarios de Cognito en los métodos de la API que valide el token Authorization\nAPI Gateway integra de forma nativa los grupos de usuarios de Cognito como autorizador: valida la firma y la vigencia del token JWT que el cliente envía y rechaza las solicitudes no autenticadas antes de invocar el backend, sin código propio.\nPor qué las otras opciones son incorrectas:\n- Un autorizador de Lambda personalizado que descargue las claves públicas y valide manualmente cada token recibido: Funcionaría, pero obliga a escribir y mantener código de validación de tokens que el autorizador nativo de Cognito ya resuelve sin código.\n- Una política de recursos de la API que enumere las direcciones IP de los dispositivos de los usuarios: Las IP de los dispositivos cambian y no identifican a los usuarios autenticados; la política de recursos no valida tokens de Cognito.\n- Una clave de API en cada método, distribuida a los usuarios dentro de la aplicación: Las claves de API sirven para medir y limitar uso, no para autenticar usuarios, y repartirlas en la aplicación las expone.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-039",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html",
+     "https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "El autorizador nativo de grupos de usuarios de Cognito es la opción con menos código; la referencia de API Gateway corresponde al producto."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-041",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un arquitecto planea asociar una web ACL de AWS WAF a distintos puntos de entrada de las aplicaciones de la empresa. ¿A cuál de los siguientes recursos NO se puede asociar directamente una web ACL?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Una distribución de Amazon CloudFront"
+    },
+    {
+     "id": "B",
+     "text": "Un Application Load Balancer"
+    },
+    {
+     "id": "C",
+     "text": "Un Network Load Balancer"
+    },
+    {
+     "id": "D",
+     "text": "Una API REST de Amazon API Gateway"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Un Network Load Balancer\nAWS WAF inspecciona solicitudes HTTP y HTTPS de capa 7, por lo que se asocia a recursos que procesan ese tráfico: CloudFront, Application Load Balancer, API REST de API Gateway, AWS AppSync, grupos de usuarios de Cognito y otros. Un Network Load Balancer opera en la capa 4 y no admite una web ACL.\nPor qué las otras opciones son incorrectas:\n- Un Application Load Balancer: AWS WAF sí protege a un Application Load Balancer; es el punto habitual para aplicar reglas HTTP a aplicaciones en EC2, ECS o EKS.\n- Una API REST de Amazon API Gateway: Una API REST de API Gateway admite una web ACL asociada a una de sus etapas para filtrar las solicitudes entrantes.\n- Una distribución de Amazon CloudFront: Una distribución de CloudFront admite una web ACL para filtrar solicitudes en las ubicaciones de borde antes de llegar al origen.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-041",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Un Network Load Balancer no admite web ACL y las demás opciones sí; motivos exactos y referencia de WAF adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-042",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una tienda en línea global que ya usa AWS Shield Standard evalúa suscribirse a AWS Shield Advanced. ¿Cuáles DOS capacidades ofrece Shield Advanced además de las de Shield Standard? Seleccione DOS.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Filtrado de inyección SQL y de scripts entre sitios con reglas administradas en la distribución"
+    },
+    {
+     "id": "B",
+     "text": "Acceso al equipo de respuesta de Shield (SRT) para recibir apoyo durante ataques DDoS"
+    },
+    {
+     "id": "C",
+     "text": "Protección de costos por DDoS, con créditos por los cargos de escalado causados por un ataque"
+    },
+    {
+     "id": "D",
+     "text": "Protección automática y sin cargo adicional contra los ataques DDoS más frecuentes de capas 3 y 4"
+    },
+    {
+     "id": "E",
+     "text": "Cifrado del tráfico entre CloudFront y el origen con certificados administrados"
+    }
+   ],
+   "correctAnswers": [
+    "B",
+    "C"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Acceso al equipo de respuesta de Shield (SRT) para recibir apoyo durante ataques DDoS; Protección de costos por DDoS, con créditos por los cargos de escalado causados por un ataque\nShield Standard protege automáticamente y sin costo adicional contra los ataques DDoS de red y transporte más comunes. Shield Advanced añade detección y mitigación avanzadas para recursos protegidos, acceso al equipo de respuesta de Shield, protección de costos por DDoS y visibilidad detallada de los ataques.\nPor qué las otras opciones son incorrectas:\n- Protección automática y sin cargo adicional contra los ataques DDoS más frecuentes de capas 3 y 4: Esa protección básica de capas 3 y 4 ya la incluye Shield Standard en todas las cuentas sin costo, así que no es una capacidad adicional de Shield Advanced.\n- Filtrado de inyección SQL y de scripts entre sitios con reglas administradas en la distribución: El filtrado de inyección SQL y scripts entre sitios lo hace AWS WAF con reglas administradas, no Shield Advanced.\n- Cifrado del tráfico entre CloudFront y el origen con certificados administrados: El cifrado del tráfico depende de la configuración de TLS y de AWS Certificate Manager, y no forma parte de las funciones de Shield Advanced.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-042",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Las dos capacidades de Shield Advanced (equipo SRT y protección de costos) son correctas; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-043",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una organización con muchas cuentas quiere aplicar un conjunto común de reglas de AWS WAF a todos los Application Load Balancer, incluidos los que se creen en cuentas nuevas, y revisar su cumplimiento desde un solo lugar. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS IAM Identity Center con conjuntos de permisos que den a cada equipo acceso a las web ACL comunes"
+    },
+    {
+     "id": "B",
+     "text": "AWS Config con reglas administradas que marquen los ALB sin web ACL, para corregirlos a mano en cada cuenta de la organización"
+    },
+    {
+     "id": "C",
+     "text": "Amazon GuardDuty con un plan de protección que cree y mantenga web ACL en cada cuenta de la organización"
+    },
+    {
+     "id": "D",
+     "text": "AWS Firewall Manager con una política de AWS WAF aplicada a la organización desde una cuenta administradora"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Firewall Manager con una política de AWS WAF aplicada a la organización desde una cuenta administradora\nAWS Firewall Manager administra de forma centralizada reglas de AWS WAF, protecciones de Shield Advanced, grupos de seguridad, Network Firewall y DNS Firewall en las cuentas de AWS Organizations. Aplica las políticas a los recursos existentes y nuevos, y reporta los incumplimientos. Requiere AWS Organizations, una cuenta administradora y AWS Config habilitado.\nPor qué las otras opciones son incorrectas:\n- AWS Config con reglas administradas que marquen los ALB sin web ACL, para corregirlos a mano en cada cuenta de la organización: AWS Config solo detecta recursos sin web ACL; la corrección manual en cada cuenta no aplica reglas de forma central ni automática a los recursos nuevos.\n- Amazon GuardDuty con un plan de protección que cree y mantenga web ACL en cada cuenta de la organización: GuardDuty detecta amenazas a partir de registros; no crea ni administra web ACL de AWS WAF en las cuentas.\n- AWS IAM Identity Center con conjuntos de permisos que den a cada equipo acceso a las web ACL comunes: Identity Center administra el acceso de las personas a las cuentas, pero no despliega ni impone reglas de WAF sobre los recursos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-043",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/waf/latest/developerguide/fms-chapter.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/waf/latest/developerguide/fms-chapter.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Firewall Manager administra WAF de forma central y aplica a cuentas nuevas; motivos exactos y requisito de AWS Config correcto."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-044",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Las instancias de una subred privada solo deben poder iniciar conexiones HTTPS hacia una lista corta de dominios de proveedores aprobados. El resto del tráfico saliente a Internet debe bloquearse. Los grupos de seguridad no pueden filtrar por nombre de dominio. ¿Qué solución cumple el requisito?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Una NACL con reglas que permitan el tráfico saliente hacia los nombres de dominio aprobados en el puerto 443"
+    },
+    {
+     "id": "B",
+     "text": "Un NAT gateway con una política que limite los dominios de destino a los de los proveedores aprobados"
+    },
+    {
+     "id": "C",
+     "text": "Un endpoint de VPC de interfaz por cada dominio aprobado, con la tabla de rutas apuntando a cada endpoint"
+    },
+    {
+     "id": "D",
+     "text": "AWS Network Firewall con un grupo de reglas con estado de lista de dominios en modo de permitir, por el que se enruta el tráfico de salida"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Network Firewall con un grupo de reglas con estado de lista de dominios en modo de permitir, por el que se enruta el tráfico de salida\nAWS Network Firewall es un servicio administrado de firewall de red con filtrado con y sin estado. Sus grupos de reglas con estado pueden permitir o denegar listas de dominios, inspeccionando el SNI de TLS o el encabezado Host de HTTP. Se despliega con endpoints en subredes dedicadas por las que se enruta el tráfico de salida.\nPor qué las otras opciones son incorrectas:\n- Una NACL con reglas que permitan el tráfico saliente hacia los nombres de dominio aprobados en el puerto 443: Las NACL evalúan direcciones IP, puertos y protocolos, no nombres de dominio, y no pueden implementar una lista de dominios.\n- Un NAT gateway con una política que limite los dominios de destino a los de los proveedores aprobados: Un NAT gateway traduce direcciones y no ofrece filtrado por nombre de dominio ni políticas de destino.\n- Un endpoint de VPC de interfaz por cada dominio aprobado, con la tabla de rutas apuntando a cada endpoint: Los endpoints de interfaz exponen servicios de AWS o de PrivateLink, no dominios arbitrarios de proveedores en Internet.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-044",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Network Firewall con lista de dominios en modo permitir es la solución; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-045",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación en la cuenta B debe leer un secreto de AWS Secrets Manager de la cuenta A. La política de recursos del secreto concede secretsmanager:GetSecretValue al rol de la cuenta B y el rol tiene ese permiso en su política de identidad, pero la aplicación recibe acceso denegado al descifrar. El secreto usa la clave administrada por AWS aws/secretsmanager. ¿Cómo se corrige?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Copiar el secreto a la cuenta B de forma manual cada vez que cambie su valor"
+    },
+    {
+     "id": "B",
+     "text": "Cifrar el secreto con una clave administrada por el cliente de KMS en la cuenta A, cuya política permita al rol de la cuenta B descifrar"
+    },
+    {
+     "id": "C",
+     "text": "Habilitar la rotación automática del secreto para que Secrets Manager comparta la clave con la cuenta B"
+    },
+    {
+     "id": "D",
+     "text": "Agregar kms:Decrypt sobre aws/secretsmanager a la política de identidad del rol de la cuenta B"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Cifrar el secreto con una clave administrada por el cliente de KMS en la cuenta A, cuya política permita al rol de la cuenta B descifrar\nNo se puede usar la clave administrada por AWS aws/secretsmanager para el acceso entre cuentas porque su política de claves no es editable. Para compartir un secreto hay que cifrarlo con una clave administrada por el cliente cuya política de claves permita a la otra cuenta descifrar, además de la política de recursos del secreto y el permiso de identidad.\nPor qué las otras opciones son incorrectas:\n- Agregar kms:Decrypt sobre aws/secretsmanager a la política de identidad del rol de la cuenta B: La política de claves de una clave administrada por AWS no puede modificarse ni compartirse con otra cuenta, así que un permiso de identidad no basta.\n- Copiar el secreto a la cuenta B de forma manual cada vez que cambie su valor: Funciona de forma precaria, pero rompe la fuente única del secreto, impide la rotación centralizada y exige un proceso manual propenso a errores.\n- Habilitar la rotación automática del secreto para que Secrets Manager comparta la clave con la cuenta B: La rotación cambia el valor del secreto, pero no modifica la clave de cifrado ni concede a otra cuenta permiso para usarla.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-045",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
+     "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "La clave gestionada por el cliente con política que permita a la cuenta B es la corrección; motivos exactos sobre la clave administrada por AWS."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-046",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "El equipo de seguridad quiere administrar Amazon GuardDuty para 80 cuentas de AWS Organizations desde una cuenta dedicada y que las cuentas nuevas se incorporen automáticamente. ¿Qué debe hacer?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Designar una cuenta de seguridad como administrador delegado de GuardDuty y activar la habilitación automática de cuentas nuevas"
+    },
+    {
+     "id": "B",
+     "text": "Crear un detector en cada cuenta y reenviar los hallazgos con EventBridge hacia un bus de eventos central"
+    },
+    {
+     "id": "C",
+     "text": "Habilitar GuardDuty en la cuenta de administración de la organización y usarla también como cuenta de seguridad para revisar los hallazgos de todas las cuentas"
+    },
+    {
+     "id": "D",
+     "text": "Invitar manualmente a cada cuenta como miembro y repetir el proceso cada vez que se cree una cuenta nueva"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Designar una cuenta de seguridad como administrador delegado de GuardDuty y activar la habilitación automática de cuentas nuevas\nEn AWS Organizations se designa una cuenta de seguridad como administrador delegado de GuardDuty. Desde ella se habilita el servicio en las cuentas miembro, se ven los hallazgos de toda la organización y se activa la habilitación automática para que las cuentas nuevas queden protegidas sin intervención.\nPor qué las otras opciones son incorrectas:\n- Habilitar GuardDuty en la cuenta de administración de la organización y usarla también como cuenta de seguridad para revisar los hallazgos de todas las cuentas: Concentrar la administración en la cuenta de administración no usa una cuenta dedicada y va en contra de la práctica de mantener esa cuenta con el menor uso posible.\n- Invitar manualmente a cada cuenta como miembro y repetir el proceso cada vez que se cree una cuenta nueva: Las invitaciones manuales no incorporan las cuentas nuevas automáticamente y exigen repetir el trabajo con cada alta.\n- Crear un detector en cada cuenta y reenviar los hallazgos con EventBridge hacia un bus de eventos central: Reenviar hallazgos no da administración centralizada de GuardDuty: cada cuenta mantendría su configuración y la habilitación seguiría siendo manual.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-046",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "El administrador delegado de GuardDuty con habilitación automática es la solución; motivos correctos y referencia de GuardDuty adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-047",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Amazon GuardDuty genera un hallazgo porque una instancia EC2 se comunica con un servidor de comando y control conocido. La empresa quiere aislar la instancia de forma automática y en segundos, cambiando su grupo de seguridad por uno sin reglas. ¿Qué arquitectura es la más adecuada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Una regla de AWS Config que evalúe los grupos de seguridad cada 24 horas y reemplace los que no cumplan"
+    },
+    {
+     "id": "B",
+     "text": "Una regla de Amazon EventBridge que reaccione a ese tipo de hallazgo e invoque una función de AWS Lambda que reemplace el grupo de seguridad"
+    },
+    {
+     "id": "C",
+     "text": "Una alarma de Amazon CloudWatch sobre la métrica NetworkOut que ejecute una acción de EC2 para detener la instancia"
+    },
+    {
+     "id": "D",
+     "text": "Un informe semanal de AWS Trusted Advisor con las instancias sospechosas, para que el equipo las revise de forma manual"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Una regla de Amazon EventBridge que reaccione a ese tipo de hallazgo e invoque una función de AWS Lambda que reemplace el grupo de seguridad\nGuardDuty publica sus hallazgos en Amazon EventBridge casi en tiempo real. Una regla con un patrón del tipo de hallazgo puede invocar Lambda, Step Functions o Systems Manager Automation para aislar la instancia, por ejemplo cambiando su grupo de seguridad, o para revocar credenciales. Es el patrón estándar de remediación automatizada.\nPor qué las otras opciones son incorrectas:\n- Una alarma de Amazon CloudWatch sobre la métrica NetworkOut que ejecute una acción de EC2 para detener la instancia: Una métrica de tráfico saliente no identifica comunicación con un servidor malicioso conocido y la acción detendría la instancia, no la aislaría con un grupo de seguridad.\n- Un informe semanal de AWS Trusted Advisor con las instancias sospechosas, para que el equipo las revise de forma manual: Un informe semanal es manual y tardío; el requisito pide una respuesta automática en segundos tras el hallazgo.\n- Una regla de AWS Config que evalúe los grupos de seguridad cada 24 horas y reemplace los que no cumplan: Una evaluación cada 24 horas no reacciona al hallazgo de GuardDuty ni cumple la ventana de segundos, y las reglas de Config no conocen la amenaza.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-047",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html",
+     "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Una regla de EventBridge que invoque Lambda para aislar la instancia es el patrón estándar; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-048",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa publica imágenes de contenedor en Amazon ECR y ejecuta funciones de AWS Lambda e instancias de EC2. Quiere escanearlas de forma continua para detectar vulnerabilidades de software conocidas (CVE) y recibir hallazgos priorizados. ¿Qué servicio debe habilitar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "AWS Shield Advanced"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Macie"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Inspector"
+    },
+    {
+     "id": "D",
+     "text": "Amazon GuardDuty"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Inspector\nAmazon Inspector es un servicio de administración de vulnerabilidades que descubre y escanea de forma continua instancias de EC2, imágenes de contenedor en ECR y funciones de Lambda, y genera hallazgos de vulnerabilidades de software y de exposición de red con una calificación de riesgo para priorizar.\nPor qué las otras opciones son incorrectas:\n- Amazon Macie: Macie descubre datos sensibles en objetos de S3; no escanea imágenes, funciones ni instancias para buscar vulnerabilidades de software.\n- AWS Shield Advanced: Shield Advanced protege contra ataques DDoS en recursos de red y borde; no evalúa vulnerabilidades de software conocidas.\n- Amazon GuardDuty: GuardDuty detecta actividad sospechosa a partir de registros y no escanea el software instalado en busca de CVE.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-048",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Inspector escanea EC2, ECR y Lambda en busca de CVE; motivos exactos y referencia adecuada."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-049",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aseguradora almacena millones de archivos en buckets de S3. ¿Cuál afirmación describe correctamente lo que hace Amazon Macie?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Bloquea las solicitudes HTTP maliciosas hacia un bucket mediante reglas de filtrado antes de que lleguen a los objetos almacenados"
+    },
+    {
+     "id": "B",
+     "text": "Descubre datos sensibles en objetos de S3 con aprendizaje automático y patrones, y evalúa la seguridad de los buckets"
+    },
+    {
+     "id": "C",
+     "text": "Analiza los registros de flujo de VPC y las consultas DNS para detectar comunicaciones con direcciones maliciosas"
+    },
+    {
+     "id": "D",
+     "text": "Escanea instancias de EC2 y funciones de Lambda en busca de vulnerabilidades de software conocidas y exposición de red"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Descubre datos sensibles en objetos de S3 con aprendizaje automático y patrones, y evalúa la seguridad de los buckets\nAmazon Macie inventaría los buckets de S3 y evalúa su seguridad y control de acceso, por ejemplo si son públicos, y descubre datos sensibles, como información personal, con criterios integrados o personalizados. Genera hallazgos para que el equipo corrija los riesgos y puede automatizarse con EventBridge.\nPor qué las otras opciones son incorrectas:\n- Escanea instancias de EC2 y funciones de Lambda en busca de vulnerabilidades de software conocidas y exposición de red: Esa descripción corresponde a Amazon Inspector, que evalúa vulnerabilidades de software; Macie se centra en los datos almacenados en S3.\n- Analiza los registros de flujo de VPC y las consultas DNS para detectar comunicaciones con direcciones maliciosas: Esa descripción corresponde a Amazon GuardDuty, que analiza registros de red y eventos para detectar amenazas, no el contenido de los objetos.\n- Bloquea las solicitudes HTTP maliciosas hacia un bucket mediante reglas de filtrado antes de que lleguen a los objetos almacenados: Bloquear solicitudes HTTP es función de AWS WAF; Macie no filtra tráfico, solo identifica datos sensibles y riesgos de configuración en los buckets.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-049",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Macie descubre datos sensibles en S3 y evalúa la configuración de los buckets; motivos exactos."
+   }
+  },
+  {
+   "questionId": "saa-c03-ai-original-es-sa01-050",
+   "certificationId": "saa-c03",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa usa GuardDuty, Inspector y Macie en 30 cuentas. Los analistas pierden tiempo revisando cada consola por separado. Quieren una vista única de los hallazgos de todas las cuentas y, además, evaluar la configuración de los recursos contra estándares como CIS AWS Foundations. ¿Qué servicio cubre ambos requisitos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Detective, que correlaciona los hallazgos de todas las cuentas y evalúa el cumplimiento de los estándares de seguridad"
+    },
+    {
+     "id": "B",
+     "text": "AWS Trusted Advisor, que reemplaza a las consolas de GuardDuty, Inspector y Macie en todas las cuentas"
+    },
+    {
+     "id": "C",
+     "text": "AWS CloudTrail con un trail de organización que consolide los hallazgos de los servicios de seguridad"
+    },
+    {
+     "id": "D",
+     "text": "AWS Security Hub, con una cuenta administradora delegada que agregue los hallazgos y ejecute los controles de seguridad"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: AWS Security Hub, con una cuenta administradora delegada que agregue los hallazgos y ejecute los controles de seguridad\nAWS Security Hub recibe y agrega hallazgos de servicios como GuardDuty, Inspector y Macie y de productos de terceros, en varias cuentas y Regiones, y además ejecuta verificaciones automáticas de controles de seguridad contra estándares como CIS AWS Foundations y las mejores prácticas de seguridad de AWS.\nPor qué las otras opciones son incorrectas:\n- Amazon Detective, que correlaciona los hallazgos de todas las cuentas y evalúa el cumplimiento de los estándares de seguridad: Detective sirve para investigar la causa de actividad sospechosa con gráficos de comportamiento, pero no ejecuta verificaciones de cumplimiento contra estándares.\n- AWS CloudTrail con un trail de organización que consolide los hallazgos de los servicios de seguridad: CloudTrail registra la actividad de la API; no agrega los hallazgos de GuardDuty, Inspector y Macie ni evalúa estándares de seguridad.\n- AWS Trusted Advisor, que reemplaza a las consolas de GuardDuty, Inspector y Macie en todas las cuentas: Trusted Advisor ofrece recomendaciones generales y no reemplaza ni consolida los hallazgos de esos servicios ni evalúa estándares como CIS.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-sa01-050",
+     "file": "question-bank/authored-es/saa-c03/items-sa01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "SAA-C03",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B03",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Security Hub agrega hallazgos y ejecuta controles según CIS; motivos exactos y referencia adecuada."
    }
   }
  ]

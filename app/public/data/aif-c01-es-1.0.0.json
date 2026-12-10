@@ -2,8 +2,2395 @@
  "certificationId": "aif-c01",
  "contentVersion": "1.0.0",
  "language": "es",
- "count": 150,
+ "count": 180,
  "questions": [
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-003",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Al entrenar una red neuronal, ¿cuál de los siguientes elementos es un hiperparámetro y no un parámetro aprendido?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Los coeficientes que la retropropagación actualiza en cada iteración"
+    },
+    {
+     "id": "B",
+     "text": "La tasa de aprendizaje, fijada antes de comenzar el entrenamiento"
+    },
+    {
+     "id": "C",
+     "text": "Los pesos de las conexiones entre neuronas, ajustados con los datos"
+    },
+    {
+     "id": "D",
+     "text": "Los términos de sesgo de cada neurona, estimados durante el entrenamiento"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: La tasa de aprendizaje, fijada antes de comenzar el entrenamiento\nLos hiperparámetros, como la tasa de aprendizaje, el tamaño del lote o el número de épocas, los define el equipo antes del entrenamiento y controlan cómo aprende el algoritmo; los parámetros (pesos y sesgos) se estiman a partir de los datos.\nPor qué las otras opciones son incorrectas:\n- Los pesos de las conexiones entre neuronas, ajustados con los datos: Los pesos son parámetros que el algoritmo ajusta durante el entrenamiento; el equipo no los fija de antemano.\n- Los términos de sesgo de cada neurona, estimados durante el entrenamiento: Los términos de sesgo de las neuronas también se aprenden a partir de los datos, igual que los pesos.\n- Los coeficientes que la retropropagación actualiza en cada iteración: Los valores que la retropropagación actualiza son parámetros aprendidos, no configuraciones previas al entrenamiento.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-003",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/automatic-model-tuning.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/automatic-model-tuning.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de ajuste automático de SageMaker, que trata hiperparámetros."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-004",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aerolínea quiere un asistente virtual que, por chat y por voz, entienda frases como «quiero cambiar mi vuelo» y recopile fecha y destino mediante preguntas guiadas. ¿Qué servicio debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Kendra"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Lex"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Polly"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Comprehend"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Lex\nAmazon Lex permite crear interfaces conversacionales por voz y texto: reconoce la intención del usuario y recopila los valores necesarios (ranuras) mediante comprensión del lenguaje natural y reconocimiento automático de voz.\nPor qué las otras opciones son incorrectas:\n- Amazon Comprehend: Comprehend analiza texto (entidades, sentimiento), pero no administra el diálogo ni recopila datos a lo largo de varios turnos.\n- Amazon Kendra: Kendra es un servicio de búsqueda inteligente sobre documentos; no conduce un diálogo para completar los datos de un trámite.\n- Amazon Polly: Polly solo convierte texto en voz; no interpreta la intención del usuario ni conduce la conversación.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-004",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/lexv2/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/lexv2/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Lex, el servicio que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-005",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un científico de datos debe revisar la calidad de un conjunto tabular, detectar valores faltantes y fuga del objetivo, y aplicar transformaciones como la codificación categórica con poca programación. ¿Qué capacidad de Amazon SageMaker AI facilita esta tarea?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon SageMaker Data Wrangler"
+    },
+    {
+     "id": "B",
+     "text": "Amazon SageMaker Model Registry"
+    },
+    {
+     "id": "C",
+     "text": "Amazon SageMaker JumpStart"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SageMaker Pipelines"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SageMaker Data Wrangler\nData Wrangler permite importar, explorar, transformar y analizar datos con poca codificación, e incluye informes de calidad de datos, análisis de fuga del objetivo y transformaciones de ingeniería de características como la codificación categórica.\nPor qué las otras opciones son incorrectas:\n- Amazon SageMaker Model Registry: Model Registry cataloga y versiona modelos ya entrenados; no analiza ni transforma los datos de entrada.\n- Amazon SageMaker Pipelines: Pipelines orquesta flujos de trabajo repetibles, pero por sí mismo no ofrece análisis visual de calidad de datos.\n- Amazon SageMaker JumpStart: JumpStart ofrece modelos preentrenados y plantillas de solución; no está pensado para explorar ni limpiar datos propios.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-005",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave verificada con refs[0], que confirma calidad de datos, análisis de fuga y codificación; la documentación dice que Data Wrangler se integró en Canvas, conviene revisar el nombre."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-006",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un modelo de clasificación obtiene 99 % de exactitud con los datos de entrenamiento y 71 % con los de validación. ¿Cuál de las siguientes acciones NO ayudaría a reducir este problema?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Agregar más capas y neuronas para aumentar la capacidad del modelo"
+    },
+    {
+     "id": "B",
+     "text": "Incorporar más ejemplos de entrenamiento variados y representativos"
+    },
+    {
+     "id": "C",
+     "text": "Aplicar regularización L1 o L2 para penalizar los pesos demasiado grandes"
+    },
+    {
+     "id": "D",
+     "text": "Detener el entrenamiento cuando el error de validación deje de mejorar"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Agregar más capas y neuronas para aumentar la capacidad del modelo\nLa brecha entre entrenamiento y validación indica sobreajuste: el modelo memoriza en lugar de generalizar. Aumentar su capacidad lo agrava, mientras que regularizar, ampliar los datos o usar detención temprana lo mitigan.\nPor qué las otras opciones son incorrectas:\n- Aplicar regularización L1 o L2 para penalizar los pesos demasiado grandes: La regularización penaliza pesos grandes y limita la complejidad del modelo, lo que sí reduce el sobreajuste.\n- Incorporar más ejemplos de entrenamiento variados y representativos: Más datos variados dificultan que el modelo memorice ejemplos y mejoran su capacidad de generalizar.\n- Detener el entrenamiento cuando el error de validación deje de mejorar: La detención temprana corta el entrenamiento antes de que el modelo memorice el ruido; sí ayuda a generalizar.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-006",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/overfitting/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/overfitting/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de sobreajuste, tema afín a las medidas que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-007",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un modelo de lenguaje grande se preentrena con enormes cantidades de texto sin etiquetas manuales, aprendiendo a predecir la siguiente palabra (o fragmento) de cada secuencia. ¿Qué paradigma de aprendizaje describe este preentrenamiento?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Aprendizaje supervisado, con etiquetas escritas por anotadores humanos para cada texto"
+    },
+    {
+     "id": "B",
+     "text": "Agrupamiento no supervisado, que separa los textos en clústeres de temas afines"
+    },
+    {
+     "id": "C",
+     "text": "Aprendizaje por refuerzo, con recompensas calculadas por un entorno simulado"
+    },
+    {
+     "id": "D",
+     "text": "Aprendizaje autosupervisado, donde los datos mismos proporcionan el objetivo"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Aprendizaje autosupervisado, donde los datos mismos proporcionan el objetivo\nEn el aprendizaje autosupervisado las etiquetas se obtienen de los propios datos (por ejemplo, la palabra que sigue en una secuencia), lo que permite preentrenar modelos fundacionales con volúmenes enormes de texto sin anotación manual.\nPor qué las otras opciones son incorrectas:\n- Aprendizaje supervisado, con etiquetas escritas por anotadores humanos para cada texto: No hay anotadores: el texto no tiene etiquetas manuales, y el objetivo se deriva del propio texto.\n- Aprendizaje por refuerzo, con recompensas calculadas por un entorno simulado: En el preentrenamiento no hay un entorno que otorgue recompensas; el objetivo es predecir el texto que sigue.\n- Agrupamiento no supervisado, que separa los textos en clústeres de temas afines: El agrupamiento forma clústeres sin un objetivo predictivo; aquí el modelo predice el siguiente fragmento de texto.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-007",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/foundation-models/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/foundation-models/",
+     "https://aws.amazon.com/what-is/large-language-model/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] y refs[1] son las guías de modelos fundacionales y LLM, tema afín al preentrenamiento autosupervisado."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-013",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Al aumentar progresivamente la complejidad de un modelo (más capas o más características), ¿cómo suelen evolucionar el sesgo y la varianza?",
+   "options": [
+    {
+     "id": "A",
+     "text": "El sesgo tiende a disminuir y la varianza tiende a aumentar"
+    },
+    {
+     "id": "B",
+     "text": "Ambos aumentan hasta que el modelo se estabiliza en un valor fijo"
+    },
+    {
+     "id": "C",
+     "text": "Ambos disminuyen de forma constante, sin importar cuán complejo sea el modelo"
+    },
+    {
+     "id": "D",
+     "text": "El sesgo tiende a aumentar y la varianza tiende a disminuir de manera sostenida"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: El sesgo tiende a disminuir y la varianza tiende a aumentar\nEs el equilibrio entre sesgo y varianza: los modelos simples tienen sesgo alto y varianza baja (subajuste); los complejos tienen sesgo bajo y varianza alta (riesgo de sobreajuste). El objetivo es un punto intermedio que generalice bien.\nPor qué las otras opciones son incorrectas:\n- El sesgo tiende a aumentar y la varianza tiende a disminuir de manera sostenida: Es lo contrario: un modelo más complejo representa mejor los datos (menos sesgo) pero es más sensible al ruido.\n- Ambos disminuyen de forma constante, sin importar cuán complejo sea el modelo: Si ambos bajaran siempre, no habría compromiso entre sesgo y varianza y el sobreajuste no existiría.\n- Ambos aumentan hasta que el modelo se estabiliza en un valor fijo: Un modelo más flexible reduce el sesgo; solo la varianza crece, por lo que no suben las dos a la vez.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-013",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/overfitting/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/overfitting/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] trata sobreajuste, tema afín al compromiso entre complejidad, sesgo y varianza."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-016",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación de banca móvil debe confirmar que la selfie del cliente corresponde a la foto de su documento de identidad. ¿Qué servicio de AWS ofrece directamente la comparación de rostros?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Comprehend"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Transcribe"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Rekognition"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Textract"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Rekognition\nAmazon Rekognition incluye análisis facial: puede comparar el rostro de una imagen de origen con los de otra imagen y devolver un nivel de similitud, lo que sirve para la verificación de identidad.\nPor qué las otras opciones son incorrectas:\n- Amazon Textract: Textract extrae texto y campos de documentos, pero no compara rostros entre dos imágenes.\n- Amazon Comprehend: Comprehend analiza texto (entidades, sentimiento); no procesa fotografías.\n- Amazon Transcribe: Transcribe convierte audio en texto; no analiza imágenes ni rostros.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-016",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Rekognition, que cubre análisis facial, aunque la clave es la opción más larga."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-017",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un quiosco turístico debe escuchar una pregunta hablada en español, mostrar su texto en inglés y reproducir esa frase en inglés con voz sintética. ¿Qué secuencia de servicios resuelve el flujo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Transcribe, Amazon Translate y Amazon Polly"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Rekognition, Amazon Comprehend y luego Amazon Polly"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Polly, Amazon Translate y luego Amazon Transcribe"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Textract, Amazon Translate y luego Amazon Lex"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Transcribe, Amazon Translate y Amazon Polly\nTranscribe convierte el audio en texto, Translate traduce ese texto al inglés y Polly lo convierte en voz sintetizada. Cada servicio cubre una etapa distinta del flujo de voz a texto y de texto a voz.\nPor qué las otras opciones son incorrectas:\n- Amazon Polly, Amazon Translate y luego Amazon Transcribe: El orden está invertido: Polly produce voz a partir de texto, por lo que no puede recibir el audio original.\n- Amazon Textract, Amazon Translate y luego Amazon Lex: Textract lee documentos escaneados, no audio hablado, y Lex crea chatbots, no voz sintética.\n- Amazon Rekognition, Amazon Comprehend y luego Amazon Polly: Rekognition analiza imágenes y Comprehend interpreta texto; ninguno convierte voz en texto.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-017",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html",
+     "https://docs.aws.amazon.com/translate/latest/dg/what-is.html",
+     "https://docs.aws.amazon.com/polly/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Transcribe y refs[1] y refs[2] cubren Translate y Polly, los otros dos pasos del flujo."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-018",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una tienda en línea traduce sus descripciones de productos del español al portugués con Amazon Translate, pero los nombres de marca deben quedar sin traducir. ¿Qué característica debe usar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un lexicón de pronunciación"
+    },
+    {
+     "id": "B",
+     "text": "Un vocabulario personalizado"
+    },
+    {
+     "id": "C",
+     "text": "Un clasificador personalizado"
+    },
+    {
+     "id": "D",
+     "text": "Terminología personalizada"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Terminología personalizada\nLa terminología personalizada de Amazon Translate permite definir cómo deben traducirse, o conservarse, términos específicos como nombres de marca o de productos, de modo que el servicio use la traducción indicada cuando encuentra una coincidencia.\nPor qué las otras opciones son incorrectas:\n- Un lexicón de pronunciación: Los lexicones de pronunciación pertenecen a Amazon Polly y controlan cómo se pronuncia una palabra, no cómo se traduce.\n- Un vocabulario personalizado: El vocabulario personalizado es de Amazon Transcribe y mejora el reconocimiento de voz, no la traducción de texto.\n- Un clasificador personalizado: Un clasificador personalizado es una función de Amazon Comprehend para categorizar documentos; no traduce.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-018",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/translate/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/translate/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Translate, el servicio que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-020",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Seis meses después de desplegar un modelo de predicción de abandono, su precisión cae porque el comportamiento de los clientes cambió respecto de los datos de entrenamiento. ¿Qué práctica permite detectar este problema a tiempo?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reentrenar el modelo una sola vez al año, siempre con los mismos hiperparámetros"
+    },
+    {
+     "id": "B",
+     "text": "Aumentar el número de instancias que atienden el endpoint para reducir la latencia de inferencia"
+    },
+    {
+     "id": "C",
+     "text": "Registrar cada versión del modelo con un nombre y una descripción en un catálogo"
+    },
+    {
+     "id": "D",
+     "text": "Comparar de forma continua los datos y las métricas de producción con una línea base del entrenamiento"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Comparar de forma continua los datos y las métricas de producción con una línea base del entrenamiento\nCon el tiempo los datos de producción pueden desviarse de los de entrenamiento (deriva de datos) o cambiar la relación entre entradas y resultado (deriva de concepto). Se detecta comparando estadísticas y métricas de producción con una línea base y generando alertas.\nPor qué las otras opciones son incorrectas:\n- Aumentar el número de instancias que atienden el endpoint para reducir la latencia de inferencia: Más instancias mejoran la capacidad y la latencia, pero no revelan que la distribución de los datos cambió.\n- Reentrenar el modelo una sola vez al año, siempre con los mismos hiperparámetros: Un reentrenamiento anual a ciegas no detecta cuándo se degrada el modelo; puede llegar tarde o ser innecesario.\n- Registrar cada versión del modelo con un nombre y una descripción en un catálogo: Versionar modelos ayuda a la trazabilidad, pero no mide si el rendimiento o los datos se desvían.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-020",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es el lente de ML de Well-Architected, afín al monitoreo de deriva, aunque «precisión» se usa en sentido general y la clave es la opción más larga."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-021",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aplicación de chat debe detectar nombres, direcciones y números de teléfono dentro de cada mensaje y enmascararlos antes de guardarlo en una base de datos. ¿Qué servicio debe llamar la aplicación para identificar esa información personal en el texto?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Textract"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Translate"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Macie"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Comprehend"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Comprehend\nAmazon Comprehend puede detectar entidades de información personal identificable (PII) en texto mediante una llamada de API y devolver su tipo y posición, de modo que la aplicación pueda enmascararlas. Macie, en cambio, inspecciona datos almacenados en Amazon S3.\nPor qué las otras opciones son incorrectas:\n- Amazon Macie: Macie descubre datos sensibles en objetos ya almacenados en Amazon S3; no analiza mensajes en el flujo de la aplicación.\n- Amazon Textract: Textract extrae texto de documentos escaneados e imágenes, pero no identifica información personal en texto ya digital.\n- Amazon Translate: Translate traduce el contenido entre idiomas; no identifica qué fragmentos son datos personales.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-021",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html",
+     "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Comprehend, que incluye la detección de PII, aunque la clave es la opción más larga."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-022",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una empresa de tecnología financiera quiere detectar transacciones inusuales, pero nunca ha marcado casos de fraude, por lo que no tiene etiquetas confiables. ¿Qué enfoque de ML es el más viable para empezar?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Regresión lineal que prediga el monto de la siguiente transacción de cada cliente"
+    },
+    {
+     "id": "B",
+     "text": "Aprendizaje por refuerzo con recompensas manuales por cada transacción aprobada"
+    },
+    {
+     "id": "C",
+     "text": "Clasificación supervisada entrenada con una columna que indique cuáles transacciones fueron fraude"
+    },
+    {
+     "id": "D",
+     "text": "Detección de anomalías no supervisada que aprenda el comportamiento normal y señale desviaciones"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Detección de anomalías no supervisada que aprenda el comportamiento normal y señale desviaciones\nSin etiquetas, la detección de anomalías no supervisada modela el comportamiento habitual y marca lo que se aparta de él. Algoritmos como Random Cut Forest de Amazon SageMaker AI siguen este enfoque; las alertas ya revisadas pueden servir luego como etiquetas para un modelo supervisado.\nPor qué las otras opciones son incorrectas:\n- Clasificación supervisada entrenada con una columna que indique cuáles transacciones fueron fraude: La clasificación supervisada requiere ejemplos etiquetados de fraude y no fraude; aquí esas etiquetas no existen.\n- Regresión lineal que prediga el monto de la siguiente transacción de cada cliente: Predecir el monto no identifica por sí mismo transacciones sospechosas; es una tarea distinta.\n- Aprendizaje por refuerzo con recompensas manuales por cada transacción aprobada: El refuerzo necesita un entorno y señales de recompensa bien definidas; aquí no hay etiquetas ni entorno interactivo.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-022",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html",
+     "https://aws.amazon.com/what-is/machine-learning/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de SageMaker AI, afín al ejemplo de Random Cut Forest que cita la explicación."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-025",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un modelo de recomendaciones rinde bien en las pruebas, pero en producción rinde peor porque las características se calculan con código distinto en el entrenamiento y en la aplicación en línea. ¿Qué servicio ayuda a reducir este desajuste?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon SageMaker Canvas"
+    },
+    {
+     "id": "B",
+     "text": "Amazon SageMaker Feature Store"
+    },
+    {
+     "id": "C",
+     "text": "Amazon SageMaker Clarify"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SageMaker Model Registry"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SageMaker Feature Store\nFeature Store guarda las características en grupos con un almacén fuera de línea para entrenamiento y otro en línea para inferencia de baja latencia, con la misma definición. Esto reduce el desajuste entre entrenamiento y servicio.\nPor qué las otras opciones son incorrectas:\n- Amazon SageMaker Canvas: Canvas es una interfaz sin código para crear modelos; no unifica el cálculo de características entre entrenamiento y servicio.\n- Amazon SageMaker Clarify: Clarify evalúa sesgo y explicabilidad de los modelos; no almacena ni sirve características de forma consistente.\n- Amazon SageMaker Model Registry: Model Registry versiona y aprueba modelos; no resuelve las diferencias en cómo se calculan las características.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-025",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-a.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Feature Store, tema directo de la pregunta."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-026",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aseguradora analiza reclamos escritos en texto libre para extraer nombres de personas, fechas y lugares. ¿A qué área de la IA pertenece principalmente esta tarea?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Procesamiento de lenguaje natural"
+    },
+    {
+     "id": "B",
+     "text": "Robótica autónoma"
+    },
+    {
+     "id": "C",
+     "text": "Visión por computadora"
+    },
+    {
+     "id": "D",
+     "text": "Aprendizaje por refuerzo"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Procesamiento de lenguaje natural\nEl procesamiento de lenguaje natural (NLP) permite a las computadoras interpretar el lenguaje humano. Extraer entidades, como personas, fechas o lugares, de texto libre es una tarea típica de NLP que servicios como Amazon Comprehend ofrecen listos para usar.\nPor qué las otras opciones son incorrectas:\n- Visión por computadora: La visión por computadora interpreta imágenes y video; aquí la entrada es texto escrito.\n- Aprendizaje por refuerzo: El aprendizaje por refuerzo es un paradigma de entrenamiento con recompensas, no un área definida por trabajar con texto.\n- Robótica autónoma: La robótica autónoma busca que máquinas físicas actúen en un entorno; extraer entidades de un texto no lo requiere.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-026",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html",
+     "https://aws.amazon.com/what-is/machine-learning/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Comprehend, que incluye el reconocimiento de entidades, aunque la clave es la opción más larga."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-028",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Qué distingue a un modelo de IA generativa de un clasificador tradicional de ML?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Crea contenido nuevo, como texto o imágenes, en lugar de solo asignar una categoría a una entrada"
+    },
+    {
+     "id": "B",
+     "text": "Solo funciona con datos numéricos organizados en tablas y no admite texto, imágenes ni audio como entrada"
+    },
+    {
+     "id": "C",
+     "text": "No necesita ser entrenado con datos antes de producir resultados, porque ya contiene todo el conocimiento"
+    },
+    {
+     "id": "D",
+     "text": "Predice siempre un único valor numérico a partir de un conjunto fijo de variables de entrada"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Crea contenido nuevo, como texto o imágenes, en lugar de solo asignar una categoría a una entrada\nUn clasificador predice una etiqueta o un valor a partir de una entrada; un modelo generativo aprende la distribución de los datos y puede producir contenido nuevo (texto, imágenes, audio o código) con características similares a las de los datos con que se entrenó.\nPor qué las otras opciones son incorrectas:\n- Solo funciona con datos numéricos organizados en tablas y no admite texto, imágenes ni audio como entrada: Los modelos generativos trabajan principalmente con texto, imágenes, audio y código, no solo con tablas numéricas.\n- No necesita ser entrenado con datos antes de producir resultados, porque ya contiene todo el conocimiento: Los modelos generativos también se entrenan, mediante un preentrenamiento con grandes volúmenes de datos, antes de usarse.\n- Predice siempre un único valor numérico a partir de un conjunto fijo de variables de entrada: Predecir un único valor numérico describe a la regresión, no a los modelos generativos.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-028",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://aws.amazon.com/what-is/foundation-models/",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://aws.amazon.com/what-is/foundation-models/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de modelos fundacionales, tema afín a la IA generativa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-033",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un banco debe poder explicar a sus clientes por qué se rechazó una solicitud de crédito, y prefiere un modelo cuyas decisiones sean fáciles de seguir. ¿Qué modelo ofrece naturalmente mayor interpretabilidad?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un modelo de lenguaje grande preentrenado con miles de millones de parámetros"
+    },
+    {
+     "id": "B",
+     "text": "Una red neuronal profunda con muchas capas ocultas"
+    },
+    {
+     "id": "C",
+     "text": "Un árbol de decisión de poca profundidad"
+    },
+    {
+     "id": "D",
+     "text": "Un ensamble de cientos de árboles combinados mediante votación"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Un árbol de decisión de poca profundidad\nLos árboles de decisión pequeños y los modelos lineales son interpretables: se pueden seguir las reglas o los coeficientes que llevaron a la predicción. Los modelos más complejos suelen ofrecer más exactitud a costa de explicabilidad.\nPor qué las otras opciones son incorrectas:\n- Una red neuronal profunda con muchas capas ocultas: Una red profunda tiene millones de parámetros interdependientes, por lo que sus decisiones son difíciles de explicar.\n- Un modelo de lenguaje grande preentrenado con miles de millones de parámetros: Un modelo de lenguaje grande es un modelo opaco con miles de millones de parámetros; no es el más interpretable.\n- Un ensamble de cientos de árboles combinados mediante votación: Un ensamble de cientos de árboles pierde la trazabilidad de un árbol individual, pues cada decisión resulta de muchos caminos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-033",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-fairness-and-explainability.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-fairness-and-explainability.html",
+     "https://aws.amazon.com/ai/responsible-ai/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de explicabilidad de SageMaker Clarify, tema afín a la interpretabilidad de los modelos."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-035",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una aseguradora recibe formularios de reclamos escaneados con campos como «Nombre» y «Monto», además de tablas de gastos. Debe obtener cada campo con su valor y conservar la estructura de las tablas. ¿Qué servicio es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Rekognition, con detección de texto en imágenes"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Textract, con análisis de formularios y tablas"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Translate, con traducción de documentos"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Comprehend, con extracción de frases clave"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Textract, con análisis de formularios y tablas\nAmazon Textract va más allá del OCR: identifica pares clave-valor de formularios y reconstruye tablas con su estructura de filas y columnas. La detección de texto de Rekognition está orientada a texto en escenas y fotografías, sin interpretar la estructura de un documento.\nPor qué las otras opciones son incorrectas:\n- Amazon Rekognition, con detección de texto en imágenes: La detección de texto de Rekognition lee texto en escenas (letreros, matrículas), pero no devuelve pares campo-valor ni tablas.\n- Amazon Comprehend, con extracción de frases clave: Comprehend analiza texto ya digital; no lee imágenes escaneadas ni reconstruye tablas o formularios.\n- Amazon Translate, con traducción de documentos: Translate traduce texto entre idiomas; no extrae campos ni tablas de documentos escaneados.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-035",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/textract/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/textract/latest/dg/what-is.html",
+     "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Textract, el servicio que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-036",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un hospital usa Amazon Transcribe para convertir dictados médicos en texto, pero el servicio confunde con frecuencia nombres de fármacos poco comunes. ¿Qué acción mejora el reconocimiento de esos términos?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Analizar el sentimiento del texto resultante con Amazon Comprehend"
+    },
+    {
+     "id": "B",
+     "text": "Traducir la transcripción al inglés antes de que el personal la revise"
+    },
+    {
+     "id": "C",
+     "text": "Crear un vocabulario personalizado con los nombres de los fármacos"
+    },
+    {
+     "id": "D",
+     "text": "Reducir la frecuencia de muestreo del audio para suavizar el ruido de fondo"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Crear un vocabulario personalizado con los nombres de los fármacos\nLos vocabularios personalizados de Amazon Transcribe permiten indicar términos específicos del dominio, como nombres de fármacos o de marcas, para que el servicio los reconozca con mayor precisión durante la transcripción.\nPor qué las otras opciones son incorrectas:\n- Reducir la frecuencia de muestreo del audio para suavizar el ruido de fondo: Reducir la frecuencia de muestreo degrada la calidad del audio y empeora, no mejora, el reconocimiento.\n- Traducir la transcripción al inglés antes de que el personal la revise: Traducir no corrige el reconocimiento de palabras; los errores ya están presentes en la transcripción original.\n- Analizar el sentimiento del texto resultante con Amazon Comprehend: El análisis de sentimiento clasifica opiniones; no corrige los términos mal transcritos.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-036",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Transcribe, el servicio que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-037",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una plataforma de videos quiere mostrar a cada usuario una lista de series sugeridas según su historial de reproducciones. El equipo no tiene especialistas en ML ni desea administrar modelos. ¿Qué servicio es el más adecuado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Personalize"
+    },
+    {
+     "id": "B",
+     "text": "Un algoritmo propio entrenado y alojado manualmente en Amazon SageMaker AI"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Rekognition"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Comprehend"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Personalize\nAmazon Personalize es un servicio administrado que entrena y aloja modelos de recomendación a partir del historial de interacciones de los usuarios, sin requerir experiencia en aprendizaje automático.\nPor qué las otras opciones son incorrectas:\n- Un algoritmo propio entrenado y alojado manualmente en Amazon SageMaker AI: Funcionaría técnicamente, pero exige especialistas y administración del modelo, justo lo que el equipo quiere evitar.\n- Amazon Comprehend: Comprehend analiza texto (sentimiento, entidades); no genera recomendaciones a partir de las interacciones de los usuarios.\n- Amazon Rekognition: Rekognition analiza imágenes y video; no recomienda contenido según el historial de reproducción.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-037",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html",
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Personalize, el servicio que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-038",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una analista de planeación, sin experiencia en programación, tiene un archivo con dos años de ventas semanales por producto y quiere generar pronósticos para el próximo trimestre mediante una interfaz visual. ¿Qué servicio le conviene?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon SageMaker Feature Store"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Polly"
+    },
+    {
+     "id": "C",
+     "text": "Amazon SageMaker Canvas"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SageMaker Pipelines"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SageMaker Canvas\nAmazon SageMaker Canvas es una interfaz sin código que permite importar datos, crear modelos (incluido el pronóstico de series de tiempo), evaluarlos y generar predicciones sin escribir código.\nPor qué las otras opciones son incorrectas:\n- Amazon SageMaker Feature Store: Feature Store almacena y sirve características; no construye modelos ni genera pronósticos con una interfaz visual.\n- Amazon SageMaker Pipelines: Pipelines automatiza flujos de ML definidos con código o con un editor; no es una herramienta de predicción para analistas de negocio.\n- Amazon Polly: Polly convierte texto en voz; no pronostica series de tiempo.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-038",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/canvas.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/canvas.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de SageMaker Canvas, el servicio que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-039",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un centro de soporte tiene 20 000 tickets ya clasificados por personas en las categorías «facturación», «acceso» y «devoluciones». Quiere clasificar automáticamente los tickets nuevos sin programar algoritmos de ML. ¿Qué capacidad conviene?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Análisis de sentimiento preentrenado de Amazon Comprehend"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Polly con voz neuronal"
+    },
+    {
+     "id": "C",
+     "text": "Clasificación personalizada de Amazon Comprehend"
+    },
+    {
+     "id": "D",
+     "text": "Detección del idioma dominante de Amazon Comprehend"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Clasificación personalizada de Amazon Comprehend\nLa clasificación personalizada de Amazon Comprehend entrena un clasificador con ejemplos etiquetados propios mediante AutoML, sin programar el algoritmo, y asigna a los textos nuevos las categorías definidas por la organización.\nPor qué las otras opciones son incorrectas:\n- Análisis de sentimiento preentrenado de Amazon Comprehend: El sentimiento solo distingue positivo, negativo, neutro o mixto; no asigna las categorías propias de la empresa.\n- Detección del idioma dominante de Amazon Comprehend: La detección de idioma identifica en qué idioma está escrito el texto; no lo clasifica por tema.\n- Amazon Polly con voz neuronal: Polly sintetiza voz a partir de texto; no categoriza documentos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-039",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Comprehend, que confirma el AutoML de la clasificación personalizada."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-042",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un servicio de música sugiere a Laura una canción porque otros usuarios con historiales de escucha muy parecidos al de ella la reprodujeron mucho, sin analizar el género ni la letra. ¿Qué técnica de recomendación se aplica?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Detección de anomalías"
+    },
+    {
+     "id": "B",
+     "text": "Filtrado colaborativo"
+    },
+    {
+     "id": "C",
+     "text": "Recomendación por reglas fijas de negocio"
+    },
+    {
+     "id": "D",
+     "text": "Filtrado basado en contenido"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Filtrado colaborativo\nEl filtrado colaborativo infiere preferencias a partir del comportamiento de usuarios similares, sin necesitar atributos de los elementos. El basado en contenido, en cambio, recomienda elementos parecidos a los que el usuario ya consumió según sus atributos.\nPor qué las otras opciones son incorrectas:\n- Filtrado basado en contenido: El filtrado basado en contenido compara atributos de los elementos (género, letra); aquí no se usan.\n- Recomendación por reglas fijas de negocio: Las reglas fijas aplican criterios definidos a mano; no aprenden de las similitudes entre usuarios.\n- Detección de anomalías: La detección de anomalías busca comportamientos atípicos, mientras que recomendar implica identificar afinidades.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-042",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/personalize/latest/dg/what-is-personalize.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Personalize, tema afín a los sistemas de recomendación."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-043",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Una cadena de tiendas quiere contar cuántas botellas hay en la foto de un estante y saber en qué parte de la imagen está cada una. ¿Qué tarea de visión por computadora corresponde?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Reconocimiento óptico de caracteres"
+    },
+    {
+     "id": "B",
+     "text": "Detección de objetos"
+    },
+    {
+     "id": "C",
+     "text": "Clasificación de imágenes"
+    },
+    {
+     "id": "D",
+     "text": "Comparación de rostros"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Detección de objetos\nLa detección de objetos identifica cada instancia de una clase en la imagen y devuelve su ubicación mediante un cuadro delimitador, lo que permite contarlas y localizarlas, a diferencia de la clasificación, que etiqueta la imagen completa.\nPor qué las otras opciones son incorrectas:\n- Clasificación de imágenes: La clasificación asigna una etiqueta a toda la foto (por ejemplo, «estante»); no cuenta ni ubica objetos individuales.\n- Reconocimiento óptico de caracteres: El OCR extrae texto de la imagen, como las etiquetas impresas, pero no cuenta ni localiza botellas.\n- Comparación de rostros: La comparación de rostros mide la similitud entre caras; no sirve para contar botellas.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-043",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Rekognition, tema afín a la detección de objetos."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-044",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo de ciencia de datos con experiencia en programación quiere que el servicio pruebe automáticamente varios algoritmos, preprocesamientos e hiperparámetros sobre un conjunto de datos tabular y devuelva los modelos candidatos ordenados por su métrica objetivo. ¿Qué capacidad de Amazon SageMaker AI es la más adecuada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon SageMaker Feature Store"
+    },
+    {
+     "id": "B",
+     "text": "Amazon SageMaker Pipelines"
+    },
+    {
+     "id": "C",
+     "text": "Amazon SageMaker Model Registry"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SageMaker Autopilot"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SageMaker Autopilot\nAutopilot automatiza el flujo de AutoML sobre datos tabulares: analiza y preprocesa los datos, prueba distintos algoritmos, optimiza hiperparámetros, entrena y evalúa los candidatos, y los ordena por la métrica objetivo para elegir el mejor.\nPor qué las otras opciones son incorrectas:\n- Amazon SageMaker Feature Store: Feature Store almacena y comparte características; no entrena ni compara modelos candidatos de forma automática.\n- Amazon SageMaker Model Registry: Model Registry cataloga modelos que ya existen; no explora algoritmos ni ajusta hiperparámetros.\n- Amazon SageMaker Pipelines: Pipelines automatiza la ejecución de pasos que el equipo define; no decide por sí mismo qué algoritmos probar.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-044",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/autopilot-automate-model-development.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/autopilot-automate-model-development.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de SageMaker Autopilot, el servicio que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-045",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo de MLOps quiere (1) automatizar como flujo repetible los pasos de procesamiento de datos, entrenamiento y evaluación, y (2) versionar cada modelo resultante con un estado de aprobación antes de desplegarlo. Seleccione DOS capacidades de Amazon SageMaker AI que debe usar.",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon SageMaker Model Registry"
+    },
+    {
+     "id": "B",
+     "text": "Amazon SageMaker Pipelines"
+    },
+    {
+     "id": "C",
+     "text": "Amazon SageMaker Feature Store"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SageMaker JumpStart"
+    },
+    {
+     "id": "E",
+     "text": "Amazon SageMaker Canvas"
+    }
+   ],
+   "correctAnswers": [
+    "A",
+    "B"
+   ],
+   "questionType": "multiple",
+   "explanation": "Respuestas correctas: Amazon SageMaker Pipelines; Amazon SageMaker Model Registry\nSageMaker Pipelines orquesta los pasos del flujo de ML como un proceso repetible (procesamiento, entrenamiento, evaluación y registro), y SageMaker Model Registry cataloga las versiones de cada modelo con metadatos y estado de aprobación antes del despliegue, con integración a CI/CD.\nPor qué las otras opciones son incorrectas:\n- Amazon SageMaker Canvas: Canvas es una interfaz sin código para analistas; no orquesta pasos encadenados ni gestiona la aprobación de versiones.\n- Amazon SageMaker JumpStart: JumpStart ofrece modelos preentrenados y plantillas de solución; no orquesta el flujo ni versiona los modelos propios del equipo.\n- Amazon SageMaker Feature Store: Feature Store almacena características para entrenamiento e inferencia; no automatiza el flujo ni versiona modelos.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-045",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/pipelines.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/pipelines.html",
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] y refs[1] son las guías de Pipelines y Model Registry, que respaldan las dos claves, aunque A es la opción más larga."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-046",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un modelo que predice si un cliente cancelará su suscripción logra 99 % de exactitud en validación, pero falla en producción. Se descubre que una de las características es «fecha de baja confirmada», que solo existe después de la cancelación. ¿Qué problema explica el resultado?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Desbalance de clases, porque hay muy pocos clientes que cancelan frente a los que permanecen"
+    },
+    {
+     "id": "B",
+     "text": "Subajuste, porque el modelo es demasiado simple para captar el patrón de cancelación de los clientes"
+    },
+    {
+     "id": "C",
+     "text": "Fuga de datos del objetivo: una característica incluye información posterior al evento que se predice"
+    },
+    {
+     "id": "D",
+     "text": "Deriva de concepto, porque la relación entre las variables cambió después de desplegar el modelo"
+    }
+   ],
+   "correctAnswers": [
+    "C"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Fuga de datos del objetivo: una característica incluye información posterior al evento que se predice\nHay fuga del objetivo cuando una característica incluye información generada después del evento que se quiere predecir. El modelo parece excelente en validación, pero en producción esa variable no existe en el momento de la predicción.\nPor qué las otras opciones son incorrectas:\n- Subajuste, porque el modelo es demasiado simple para captar el patrón de cancelación de los clientes: El subajuste produciría errores altos también en validación, no un 99 % de exactitud.\n- Deriva de concepto, porque la relación entre las variables cambió después de desplegar el modelo: La deriva de concepto ocurre cuando la relación cambia con el tiempo; aquí el modelo falla desde el inicio por la característica.\n- Desbalance de clases, porque hay muy pocos clientes que cancelan frente a los que permanecen: El desbalance puede distorsionar las métricas, pero no explica que una característica use información posterior al evento.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-046",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html",
+     "https://aws.amazon.com/what-is/overfitting/"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] confirma el análisis de fuga del objetivo en Data Wrangler, aunque la clave es la opción más larga."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-047",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Tras 100 pruebas de ajuste automático de hiperparámetros, un equipo elige el modelo con mejor AUC de validación (0,95). Al medirlo por primera vez con datos nuevos obtiene 0,82. ¿Cuál es la explicación más probable y la práctica que la evita?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Los datos nuevos tienen más registros que los de validación; se evita reduciendo el tamaño del conjunto de validación"
+    },
+    {
+     "id": "B",
+     "text": "El AUC no puede calcularse con datos nuevos; se evita sustituyéndolo por la exactitud medida en producción cada semana"
+    },
+    {
+     "id": "C",
+     "text": "Se hicieron muy pocas pruebas de ajuste; se evita ampliando el rango de la tasa de aprendizaje en cada una"
+    },
+    {
+     "id": "D",
+     "text": "Sobreajuste al conjunto de validación por probar muchas configuraciones; se evita con un conjunto de prueba independiente"
+    }
+   ],
+   "correctAnswers": [
+    "D"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Sobreajuste al conjunto de validación por probar muchas configuraciones; se evita con un conjunto de prueba independiente\nProbar muchas configuraciones y quedarse con la de mejor métrica de validación hace que esa métrica sea optimista, porque el conjunto de validación influyó en la elección. Un conjunto de prueba independiente, usado solo al final, da una estimación imparcial.\nPor qué las otras opciones son incorrectas:\n- El AUC no puede calcularse con datos nuevos; se evita sustituyéndolo por la exactitud medida en producción cada semana: El AUC se calcula sin problema con datos nuevos; la caída refleja optimismo en la selección, no que la métrica deje de aplicar.\n- Se hicieron muy pocas pruebas de ajuste; se evita ampliando el rango de la tasa de aprendizaje en cada una: Más pruebas no corrigen el sesgo de selección sobre el mismo conjunto de validación; podrían amplificar la sobreoptimización.\n- Los datos nuevos tienen más registros que los de validación; se evita reduciendo el tamaño del conjunto de validación: El tamaño de los datos nuevos no causa una caída tan marcada, y reducir la validación empeoraría la estimación.",
+   "difficulty": "hard",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-047",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/automatic-model-tuning.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/automatic-model-tuning.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de ajuste automático, afín a la selección con conjunto de validación, aunque la clave es la opción más larga."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-048",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Un equipo quiere empezar rápido con un modelo de código abierto ya preentrenado, ajustarlo con sus datos y desplegarlo, o lanzar una plantilla de solución para un caso común. ¿Qué capacidad de Amazon SageMaker AI le conviene?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon SageMaker Model Registry"
+    },
+    {
+     "id": "B",
+     "text": "Amazon SageMaker JumpStart"
+    },
+    {
+     "id": "C",
+     "text": "Amazon SageMaker Pipelines"
+    },
+    {
+     "id": "D",
+     "text": "Amazon SageMaker Feature Store"
+    }
+   ],
+   "correctAnswers": [
+    "B"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon SageMaker JumpStart\nJumpStart ofrece modelos preentrenados de código abierto que se pueden ajustar y desplegar, además de plantillas de solución y cuadernos de ejemplo para casos de uso comunes, lo que acelera el inicio de un proyecto de ML.\nPor qué las otras opciones son incorrectas:\n- Amazon SageMaker Model Registry: Model Registry cataloga y versiona modelos que el equipo ya tiene; no ofrece modelos preentrenados para comenzar.\n- Amazon SageMaker Feature Store: Feature Store gestiona características para entrenar y servir modelos; no provee modelos ni plantillas de solución.\n- Amazon SageMaker Pipelines: Pipelines orquesta los pasos de un flujo de ML; no es un catálogo de modelos preentrenados.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-048",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/studio-jumpstart.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/studio-jumpstart.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de SageMaker JumpStart, el servicio que la pregunta evalúa."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-049",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "Cada noche, una aseguradora debe calcular la probabilidad de renovación de 8 millones de pólizas. Los resultados se consultan al día siguiente y no hay requisito de respuesta inmediata. ¿Qué opción de inferencia de Amazon SageMaker AI es la más adecuada?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Transformación por lotes (batch transform)"
+    },
+    {
+     "id": "B",
+     "text": "Reentrenar el modelo con las 8 millones de pólizas cada noche"
+    },
+    {
+     "id": "C",
+     "text": "Endpoint de inferencia en tiempo real siempre activo"
+    },
+    {
+     "id": "D",
+     "text": "Endpoint de inferencia sin servidor con una solicitud por póliza"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Transformación por lotes (batch transform)\nLa transformación por lotes procesa conjuntos grandes de datos almacenados en Amazon S3 y escribe las predicciones de vuelta, sin mantener un endpoint permanente; es ideal cuando no se requiere una respuesta inmediata.\nPor qué las otras opciones son incorrectas:\n- Endpoint de inferencia en tiempo real siempre activo: Un endpoint en tiempo real permanece activo y se factura por horas de instancia; es innecesario sin requisito de baja latencia.\n- Endpoint de inferencia sin servidor con una solicitud por póliza: Un endpoint sin servidor atiende solicitudes individuales e intermitentes; procesar millones de registros uno a uno es ineficiente.\n- Reentrenar el modelo con las 8 millones de pólizas cada noche: Reentrenar produce un modelo nuevo, no genera predicciones; el modelo ya existe y solo debe usarse.",
+   "difficulty": "medium",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-049",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de despliegue de SageMaker AI, afín a la transformación por lotes."
+   }
+  },
+  {
+   "questionId": "aif-c01-ai-original-es-ai01-050",
+   "certificationId": "aif-c01",
+   "domainId": "D1",
+   "taskId": null,
+   "enablerIds": [],
+   "question": "¿Cuál de las siguientes asociaciones entre un servicio de AWS y su función principal es correcta?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Amazon Polly: convierte texto en voz hablada"
+    },
+    {
+     "id": "B",
+     "text": "Amazon Transcribe: convierte texto escrito en voz hablada"
+    },
+    {
+     "id": "C",
+     "text": "Amazon Translate: detecta objetos y rostros en imágenes"
+    },
+    {
+     "id": "D",
+     "text": "Amazon Comprehend: transcribe el audio de las llamadas a texto"
+    }
+   ],
+   "correctAnswers": [
+    "A"
+   ],
+   "questionType": "single",
+   "explanation": "Respuesta correcta: Amazon Polly: convierte texto en voz hablada\nAmazon Polly es el servicio de conversión de texto a voz; Amazon Transcribe hace lo contrario (voz a texto), Amazon Translate traduce texto y Amazon Rekognition analiza imágenes y video. Cada uno atiende una modalidad distinta.\nPor qué las otras opciones son incorrectas:\n- Amazon Transcribe: convierte texto escrito en voz hablada: Está invertido: Transcribe convierte voz en texto, mientras que Polly hace el proceso contrario.\n- Amazon Translate: detecta objetos y rostros en imágenes: Translate traduce texto entre idiomas; la detección de objetos y rostros corresponde a Rekognition.\n- Amazon Comprehend: transcribe el audio de las llamadas a texto: Comprehend analiza texto (entidades, sentimiento); la transcripción de audio la realiza Amazon Transcribe.",
+   "difficulty": "easy",
+   "developmentApproach": null,
+   "services": [],
+   "sourceReferences": [
+    {
+     "source": "ai-original",
+     "originalId": "es-ai01-050",
+     "file": "question-bank/authored-es/aif-c01/items-ai01-b.json",
+     "location": null,
+     "sourceCommit": "authored-in-repo",
+     "license": "LicenseRef-CPH-original",
+     "holder": "Certification Practice Hub project"
+    }
+   ],
+   "license": {
+    "spdx": "LicenseRef-CPH-original",
+    "holder": "Certification Practice Hub project",
+    "notes": "Pregunta original en español redactada para este proyecto a partir de documentación oficial pública (solo conceptos, sin texto reproducido). Licencia del contenido propio pendiente de decisión del propietario."
+   },
+   "sourceCommit": "authored-in-repo",
+   "sourceLastVerified": null,
+   "validationStatus": {
+    "structural": "valid",
+    "technical": "ai-reviewed"
+   },
+   "publicationStatus": "authorized",
+   "language": "es",
+   "contentVersion": "1.0.0",
+   "examVersion": "AIF-C01",
+   "bankVersion": "1.0.0",
+   "sourceUrl": "https://docs.aws.amazon.com/polly/latest/dg/what-is.html",
+   "lifecycle": "ACTIVE",
+   "origin": {
+    "type": "ai-generated",
+    "generator": "kiro-agent-authoring-pass",
+    "generatedAt": "2026-12-08",
+    "groundingReferences": [
+     "https://docs.aws.amazon.com/polly/latest/dg/what-is.html",
+     "https://docs.aws.amazon.com/transcribe/latest/dg/what-is.html"
+    ]
+   },
+   "technicalReview": {
+    "status": "approved",
+    "reviewer": "kiro-subagent-s03-review-B02",
+    "reviewedAt": "2026-12-10",
+    "answersChecked": true,
+    "distractorsChecked": true,
+    "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Polly, servicio de la clave, y refs[1] cubre Transcribe."
+   }
+  },
   {
    "questionId": "aif-c01-ai-original-es-d1-01",
    "certificationId": "aif-c01",

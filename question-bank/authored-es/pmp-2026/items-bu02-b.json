@@ -1,0 +1,554 @@
+{
+  "questions": [
+    {
+      "id": "bu02-026",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Un equipo ágil desarrolla una aplicación móvil de telemedicina y el propietario del producto quiere lanzarla en un segundo país. Nadie sabe qué requisitos de privacidad de datos de salud rigen allí, y el equipo propone avanzar y ajustar después. ¿Qué debe hacer el director?",
+      "o": [
+        "Confirmar con el asesor legal los requisitos del nuevo país e incorporarlos al backlog como historias y criterios de aceptación antes de planificar el lanzamiento.",
+        "Suponer que los requisitos son los del país de origen, pues la privacidad de los datos de salud se regula con criterios universales en todos los mercados y no hace falta consultar a nadie.",
+        "Posponer la revisión legal hasta una iteración de endurecimiento previa al lanzamiento, cuando ya exista un producto estable y probado por el equipo.",
+        "Dejar que cada desarrollador interprete la normativa del segundo país al construir su función, sin una fuente común de requisitos para el equipo."
+      ],
+      "m": 1,
+      "w": [
+        "La privacidad de los datos de salud varía entre jurisdicciones; suponer equivalencia puede dejar fuera obligaciones locales que luego exigirían rediseños costosos.",
+        "Descubrir las exigencias al final obliga a rehacer funciones ya construidas; los requisitos deben conocerse antes para incorporarlos al backlog desde el inicio.",
+        "Las interpretaciones individuales producen criterios inconsistentes y sin respaldo legal; los requisitos deben confirmarse una vez y compartirse con todo el equipo."
+      ],
+      "e": "Confirmar los requisitos de cumplimiento, como seguridad, privacidad y regulación, debe hacerse al inicio y con fuentes autorizadas. En un entorno ágil, los requisitos confirmados se convierten en historias y criterios de aceptación visibles en el backlog, de modo que el equipo los construya y verifique desde la primera iteración."
+    },
+    {
+      "id": "bu02-027",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Usted dirige un proyecto predictivo de una subestación eléctrica y reunió cuarenta requisitos de cumplimiento mezclados: leyes, cláusulas contractuales, políticas de la empresa y normas técnicas. Los responsables no saben cuáles les corresponden. ¿Cuál es la MEJOR acción para organizar el cumplimiento?",
+      "o": [
+        "Agruparlos por categoría y fuente, y asignar a cada grupo un responsable y un método de verificación dentro del plan de cumplimiento.",
+        "Ordenarlos alfabéticamente en una sola lista y distribuir esa lista completa a todos los miembros del equipo para que la conozcan.",
+        "Atender primero solo los requisitos legales y dejar los contractuales y los de políticas internas para la fase de cierre del proyecto.",
+        "Pedir al patrocinador que seleccione cuáles considera importantes y descartar los que no elija, para simplificar la gestión del proyecto."
+      ],
+      "m": 1,
+      "w": [
+        "Una lista alfabética no distingue la naturaleza ni el dueño de cada requisito; todos recibirían el listado, pero nadie sería responsable de verificarlo.",
+        "Los requisitos contractuales y de políticas también son obligatorios y su incumplimiento tiene consecuencias; dejarlos para el cierre llega tarde para corregirlos.",
+        "El patrocinador no puede descartar obligaciones legales o contractuales por preferencia; todas deben gestionarse según su categoría y su consecuencia."
+      ],
+      "e": "Clasificar los requisitos por categoría, ya sean regulatorios, contractuales, de políticas internas o de normas técnicas, permite definir responsables, métodos de verificación y frecuencia de seguimiento adecuados a cada tipo, y entender las consecuencias propias de cada posible incumplimiento."
+    },
+    {
+      "id": "bu02-028",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Durante el refinamiento del backlog, el equipo ágil de una empresa de seguros descubre que una integración planificada enviaría datos personales de clientes a un servicio alojado en otro país. Ningún interesado lo había señalado. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Registrarlo como amenaza al cumplimiento, analizarlo con el responsable de protección de datos y definir historias o criterios que lo mitiguen antes de construir.",
+        "Construir la integración según lo previsto y consultar con legal únicamente cuando el producto esté en pruebas de aceptación con el cliente, para no frenar el avance del equipo.",
+        "Eliminar la integración del backlog sin consultar a nadie, para suprimir el riesgo de raíz sin retrasar la iteración que está en marcha.",
+        "Pedir al equipo que anonimice los datos según su criterio y continuar, ya que esa medida elimina cualquier riesgo regulatorio posible."
+      ],
+      "m": 1,
+      "w": [
+        "Dejar la consulta para las pruebas de aceptación significa descubrir tarde una exigencia sobre datos personales, cuando rehacer la integración sería más costoso.",
+        "Eliminar la integración sin consultar descarta valor del producto sin analizar alternativas de mitigación y sin que el propietario del producto participe en la decisión.",
+        "Anonimizar según el criterio del equipo y sin validación del responsable de protección de datos no garantiza el cumplimiento ni elimina por sí solo el riesgo regulatorio."
+      ],
+      "e": "Determinar las amenazas potenciales al cumplimiento es una actividad continua: cuando el refinamiento revela un riesgo regulatorio, se registra, se analiza con el especialista y se traduce en historias o criterios que lo mitiguen antes de construir, en vez de descubrirlo cuando el producto ya está terminado."
+    },
+    {
+      "id": "bu02-029",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "En la construcción de una planta farmacéutica con enfoque predictivo, los auditores del cliente exigirán evidencia de que cada requisito sanitario se cumplió. El equipo planea una sola inspección al terminar la obra. ¿Qué método apoya MEJOR el cumplimiento durante el proyecto?",
+      "o": [
+        "Una matriz de cumplimiento que vincule cada requisito con su entregable, responsable, método de verificación y evidencia, revisada en auditorías periódicas.",
+        "Una inspección final más extensa, a cargo del director del proyecto, que revise toda la obra durante una semana al terminar los trabajos.",
+        "Declaraciones firmadas por cada contratista que afirmen conocer los requisitos y cumplirlos durante la ejecución del trabajo en la planta, archivadas en el expediente del proyecto.",
+        "Un informe mensual del área de calidad con los hallazgos generales de la obra, sin vínculo con los requisitos sanitarios específicos."
+      ],
+      "m": 1,
+      "w": [
+        "Una sola inspección final detecta las desviaciones cuando corregirlas implica demoler y rehacer; el cumplimiento debe verificarse a lo largo de la obra.",
+        "Las declaraciones firmadas expresan una intención, pero no constituyen evidencia verificable de que cada requisito sanitario se cumplió en su momento.",
+        "Un informe general sin vínculo con los requisitos no permite demostrar a los auditores del cliente qué requisito se cumplió ni con qué evidencia."
+      ],
+      "e": "Los métodos que apoyan el cumplimiento deben vincular cada requisito con un entregable, un responsable, un método de verificación y una evidencia, y revisarse con regularidad. La matriz de cumplimiento y las auditorías programadas permiten detectar y corregir desvíos a tiempo y demostrar conformidad."
+    },
+    {
+      "id": "bu02-030",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "h",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Un proyecto híbrido de construcción de viviendas con módulos prefabricados requiere un permiso de gestión de residuos de obra, que el director ya confirmó como obligatorio. Nadie en el equipo ha tramitado antes un permiso de ese tipo. ¿Qué debe hacer el director a continuación?",
+      "o": [
+        "Definir las acciones necesarias, como el trámite del permiso, la capacitación y los controles, con responsables y fechas, e integrarlas en el cronograma y el backlog.",
+        "Solicitar el permiso cuando la obra ya esté en marcha, y confiar en que la autoridad no requerirá el documento de inmediato ni revisará los residuos generados.",
+        "Asumir que la empresa de prefabricados cubre el requisito, sin pedirle evidencia de que posee el permiso ni revisar su alcance.",
+        "Anotar el requisito en una lista de pendientes sin responsables ni fechas, para que el equipo lo atienda cuando tenga disponibilidad."
+      ],
+      "m": 1,
+      "w": [
+        "Operar sin el permiso expone al proyecto a sanciones y paros; el trámite tiene plazos que deben incorporarse al cronograma desde el inicio, no después.",
+        "Suponer que un tercero cubre la obligación sin evidencia deja un vacío: el permiso ampara actividades en la obra que el director debe asegurar.",
+        "Un requisito sin responsable ni fecha no se gestiona; como el trámite tiene plazos, el permiso podría no estar disponible cuando se necesite."
+      ],
+      "e": "Una vez confirmado un requisito, se determina el enfoque y las acciones para atenderlo: trámites, capacitación, controles y verificación, con responsables y fechas. Esas acciones se integran en el cronograma y el backlog para que el cumplimiento se gestione como parte del trabajo y no como un pendiente aparte."
+    },
+    {
+      "id": "bu02-031",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "El plan de gestión de cambios de un proyecto predictivo permite al director aprobar por sí mismo cambios que alteren el cronograma hasta cinco días; todo lo demás debe ir al comité de cambios. Un cambio propuesto retrasaría la entrega ocho días. ¿Qué corresponde hacer?",
+      "o": [
+        "Analizar el impacto y elevar la solicitud al comité de control de cambios, porque excede el umbral de autoridad definido en el plan.",
+        "Aprobarlo directamente, porque el director es quien responde por el cronograma y conoce mejor que nadie el efecto del cambio.",
+        "Dividir la solicitud en dos cambios de cuatro días cada uno para que ambos queden dentro de la autoridad del director del proyecto.",
+        "Consultar informalmente al patrocinador y proceder con su respuesta verbal, sin registrar la decisión en el registro de cambios."
+      ],
+      "m": 1,
+      "w": [
+        "La autoridad del director está limitada por el plan que él mismo debe respetar; conocer bien el cronograma no lo faculta para superar el umbral de cinco días.",
+        "Fraccionar un cambio para evadir el umbral es una elusión del control; el efecto total sigue siendo de ocho días y el comité debe conocerlo.",
+        "Una respuesta verbal sin registro rompe la trazabilidad y no sustituye la decisión de la instancia que el plan designa para estos cambios."
+      ],
+      "e": "El plan de gestión de cambios establece quién puede aprobar qué tipo de cambio. Cuando el impacto supera la autoridad delegada en el director, la solicitud se analiza y se eleva a la instancia correspondiente; fraccionar cambios o decidir al margen del proceso debilita el control integrado de cambios."
+    },
+    {
+      "id": "bu02-032",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "En un proyecto predictivo de mantenimiento de un puente, una inspección revela una fisura que obliga a reforzar una viga esa misma semana por seguridad. El comité de cambios se reúne cada quince días, pero el plan incluye un procedimiento para cambios urgentes con autoridad delegada. ¿Cuál es la MEJOR acción?",
+      "o": [
+        "Aplicar el procedimiento de cambios urgentes con la autoridad delegada, y documentar y comunicar el cambio a los interesados de inmediato.",
+        "Esperar la reunión quincenal del comité para respetar el proceso, y suspender la obra mientras tanto aunque el riesgo aumente.",
+        "Ordenar el refuerzo sin ningún registro, dado que la seguridad prima sobre cualquier trámite documental del proyecto.",
+        "Pedir al contratista que ejecute el refuerzo bajo su responsabilidad y lo incluya después en una factura global."
+      ],
+      "m": 1,
+      "w": [
+        "El plan ya prevé una vía rápida para urgencias; esperar quince días ignora esa vía y prolonga un riesgo de seguridad que el proceso busca atender sin demora.",
+        "La urgencia agiliza la decisión, no elimina el registro: sin documentar el cambio se pierde trazabilidad y se complica la actualización posterior de las líneas base.",
+        "Trasladar el trabajo al contratista sin aprobar ni registrar el cambio genera disputas contractuales y no deja constancia de la decisión del proyecto."
+      ],
+      "e": "Los procesos de control de cambios pueden incluir una vía urgente con autoridad delegada para situaciones críticas, como la seguridad. La urgencia agiliza la decisión, pero no suprime el registro, la comunicación ni la actualización de las líneas base afectadas por el cambio."
+    },
+    {
+      "id": "bu02-033",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "En un proyecto ágil con fecha de lanzamiento fija, los interesados siguen pidiendo funciones nuevas y el gráfico de avance de la versión muestra que el alcance creció casi un tercio mientras la velocidad del equipo se mantiene estable. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Presentar los datos al propietario del producto y a los interesados para negociar qué funciones se priorizan, cuáles se difieren o si cambia la fecha.",
+        "Pedir al equipo que aumente su velocidad con horas extra sostenidas, para absorber el crecimiento sin cambiar la fecha de lanzamiento y sin renegociar nada.",
+        "Rechazar toda solicitud nueva hasta el lanzamiento, aunque los interesados señalen funciones de alto valor para el cliente final.",
+        "Aumentar el tamaño de cada historia para que el trabajo pendiente parezca menor en el gráfico y se mantenga la fecha prevista."
+      ],
+      "m": 1,
+      "w": [
+        "Pedir horas extra sostenidas deteriora el ritmo sostenible y la calidad; además, la velocidad no es una palanca para absorber un alcance que crece sin límite.",
+        "Rechazar todo pedido nuevo ignora que el valor para el cliente puede estar en esas funciones; la respuesta es priorizar, no cerrar el backlog por decreto.",
+        "Inflar el tamaño de las historias distorsiona las métricas y oculta el problema real; se pierde la transparencia y se decide con datos falseados."
+      ],
+      "e": "En proyectos ágiles el cambio es bienvenido, pero la capacidad del equipo es finita. Los datos de avance de la versión permiten una negociación basada en hechos entre el propietario del producto y los interesados: qué se prioriza, qué se difiere y si la fecha o el alcance deben ajustarse."
+    },
+    {
+      "id": "bu02-034",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "En un proyecto híbrido de un vehículo eléctrico, el propietario del producto del software quiere agregar una función que exige un sensor adicional. El diseño mecánico ya tiene una línea base aprobada con hitos de proveedores. ¿Qué debe ocurrir antes de aceptar el cambio?",
+      "o": [
+        "Evaluar el impacto en la línea base mecánica, el costo y los contratos de proveedores, y someterlo al control integrado de cambios.",
+        "Aceptarlo en el backlog del software, porque las decisiones del propietario del producto no requieren evaluar otras partes del proyecto.",
+        "Pedir al proveedor del sensor que inicie la producción del componente para ganar tiempo mientras se discute la conveniencia del cambio.",
+        "Rechazarlo de inmediato, pues cualquier cambio en la parte mecánica una vez aprobada la línea base está prohibido por el plan."
+      ],
+      "m": 1,
+      "w": [
+        "La función arrastra un componente físico con costo, diseño y contratos; la autoridad del propietario del producto sobre el backlog no cubre esas consecuencias.",
+        "Ordenar producción antes de que el cambio esté aprobado compromete dinero y proveedores con un cambio que podría rechazarse, y eso es comprar un riesgo evitable.",
+        "Una línea base se modifica por la vía de cambios aprobados; prohibirlo de antemano ignora el posible valor de la función y la finalidad del proceso."
+      ],
+      "e": "Cuando un cambio del backlog alcanza elementos con línea base predictiva, como el diseño, el costo o los contratos, deja de ser un asunto interno del backlog. Se evalúa su impacto integral y se somete al control integrado de cambios antes de comprometerse con proveedores o con el equipo."
+    },
+    {
+      "id": "bu02-035",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "Un cambio propuesto sobre el sistema de control de acceso de un edificio inteligente está en análisis y aún no ha sido aprobado. Varios interesados preguntan por su estado. ¿Cuál de las siguientes acciones NO es adecuada al comunicar su situación?",
+      "o": [
+        "Indicar al equipo de instalación que adelante el trabajo del cambio, porque se espera que el comité lo apruebe.",
+        "Informar que el cambio está en análisis y precisar la fecha estimada en que el comité tomará su decisión formal.",
+        "Actualizar el registro de cambios con el estado vigente y ponerlo a disposición de los interesados afectados por la solicitud.",
+        "Explicar a quienes solicitaron el cambio qué información falta para completar el análisis de impacto de la solicitud."
+      ],
+      "m": 1,
+      "w": [
+        "Es una comunicación veraz del estado real y de los tiempos de decisión; sí es adecuada, por lo que no es la acción que se pide identificar.",
+        "Mantener actualizado y disponible el registro con el estado vigente es una práctica correcta de comunicación; no es la acción inadecuada.",
+        "Aclarar qué falta para completar el análisis da transparencia al solicitante y le permite colaborar; es una acción adecuada y no la respuesta buscada."
+      ],
+      "e": "Un cambio propuesto no modifica la línea base hasta ser aprobado. Comunicar su estado real, sin anticipar resultados, evita que el equipo trabaje sobre supuestos que pueden no concretarse. Dar por hecho un cambio pendiente genera retrabajo y gasto no autorizado."
+    },
+    {
+      "id": "bu02-036",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "Un interesado pidió hace tres semanas una mejora para una aplicación interna y no sabe si el equipo ágil la considera. Le molesta tener que preguntar y empieza a escribir a varios miembros del equipo. ¿Qué práctica ayuda MEJOR a mantenerlo informado?",
+      "o": [
+        "Mantener el backlog del producto visible, con la prioridad y el estado de cada petición, y explicar las decisiones en la revisión de la iteración.",
+        "Pedirle que dirija todas sus preguntas a un único desarrollador designado, quien responderá por correo cuando tenga tiempo disponible.",
+        "Enviarle un informe mensual elaborado por el director, con una descripción de las funciones de la aplicación que el equipo ya terminó durante el período.",
+        "Indicarle que no es necesario seguir su petición, pues el equipo avisará solo cuando la función esté disponible en producción."
+      ],
+      "m": 1,
+      "w": [
+        "Concentrar las consultas en un desarrollador lo desvía de su trabajo y no ofrece una visión clara de la prioridad ni del estado de la petición.",
+        "Un informe mensual sobre lo terminado no dice nada de las peticiones pendientes; el interesado seguiría sin saber qué se decidió sobre su mejora.",
+        "Pedirle que se desentienda rompe la transparencia: nunca sabría si su petición fue aceptada, diferida o descartada, ni los motivos."
+      ],
+      "e": "La transparencia es un pilar de los enfoques ágiles: un backlog visible con prioridad y estado, junto con la revisión de la iteración donde se explican decisiones, permite a los interesados saber qué ocurre con sus peticiones sin depender de consultas individuales."
+    },
+    {
+      "id": "bu02-037",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "Un equipo ágil distribuido en tres países recibe cambios de prioridad del propietario del producto por mensajes sueltos en distintos canales. Varias personas trabajaron dos días en una historia que ya había sido bajada de prioridad. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Acordar un único tablero de backlog visible como fuente de verdad y explicar cada cambio de prioridad en los eventos regulares de refinamiento y planificación.",
+        "Pedir al propietario del producto que envíe un mensaje individual a cada integrante cada vez que cambie una prioridad, sin otro registro de ese cambio ni un lugar único de consulta.",
+        "Limitar los cambios de prioridad a una vez por trimestre para que el equipo no se vea afectado por decisiones frecuentes.",
+        "Crear un informe semanal del director del proyecto que describa los cambios de prioridad ocurridos y circule solo por correo."
+      ],
+      "m": 1,
+      "w": [
+        "Los mensajes individuales vuelven a fragmentar la información y dependen de que cada persona los lea a tiempo; no existe un lugar único para consultar el estado vigente.",
+        "Restringir los cambios contradice la naturaleza adaptativa del enfoque, que busca responder al valor; el problema es la forma de comunicarlos, no su frecuencia.",
+        "Un informe semanal llega tarde: durante la semana el equipo seguiría con prioridades vencidas, como ya sucedió con la historia descartada."
+      ],
+      "e": "La comunicación del estado de los cambios en un contexto ágil se apoya en la transparencia: un backlog visible y actualizado, y eventos regulares donde se explica el porqué de cada ajuste. Así todos trabajan con la misma información, incluso a distancia, y se reduce el trabajo desperdiciado."
+    },
+    {
+      "id": "bu02-038",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "En la retrospectiva, el equipo ágil y el propietario del producto aprobaron agregar una revisión de seguridad a la definición de terminado, tras un incidente reciente. Hay tres historias casi terminadas. ¿Cómo debe implementarse este cambio aprobado?",
+      "o": [
+        "Actualizar la definición de terminado en un lugar visible y aplicarla a las historias aún no cerradas, considerando el esfuerzo extra.",
+        "Aplicarla solo a las historias que se inicien dentro de seis meses, para que el cambio no afecte a las historias que están en curso ni a las que ya casi terminan.",
+        "Dejar la definición como está y pedir a cada desarrollador que realice la revisión de seguridad cuando recuerde hacerlo.",
+        "Suspender la iteración y reiniciar todas las historias del backlog para que cumplan la nueva definición desde cero."
+      ],
+      "m": 1,
+      "w": [
+        "Diferir la nueva regla seis meses contradice el acuerdo de la retrospectiva y deja salir historias sin la revisión aprobada tras un incidente real.",
+        "Dejar la revisión a la memoria de cada persona no la incorpora al estándar de calidad del equipo, por lo que se omitiría con frecuencia.",
+        "Reiniciar todo es desproporcionado: la nueva definición aplica al trabajo pendiente y al que se cierre en adelante, no a lo que ni se ha empezado."
+      ],
+      "e": "Un cambio aprobado en el acuerdo de calidad se implementa haciéndolo visible, aplicándolo al trabajo que aún no se ha cerrado y reflejando su esfuerzo en la planificación de la capacidad. Así el estándar nuevo se cumple sin interrumpir todo el trabajo ni dejarlo a la discreción individual."
+    },
+    {
+      "id": "bu02-039",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "Después de la revisión de la iteración, el propietario del producto y los interesados aprobaron retirar de la versión una función grande que ya no aporta valor. El equipo había avanzado el treinta por ciento de su desarrollo. ¿Cómo debe implementarse el cambio aprobado?",
+      "o": [
+        "Quitar la función de la versión, revisar el pronóstico de entregas con la capacidad liberada y comunicar el cambio a los interesados.",
+        "Terminar de todos modos el desarrollo ya iniciado para no desperdiciar el trabajo previo, aunque la función ya no aporte valor al cliente.",
+        "Eliminar el código de la función y todo registro de su existencia para evitar confusiones con las versiones futuras del producto.",
+        "Mantener la función en el backlog con la misma prioridad hasta que el cliente confirme por escrito el cambio una segunda vez."
+      ],
+      "m": 1,
+      "w": [
+        "Terminar una función que ya no aporta valor es dejarse llevar por el costo hundido; el esfuerzo previo no justifica gastar capacidad adicional del equipo.",
+        "Borrar todo registro elimina el aprendizaje y la trazabilidad de la decisión; basta con retirar la función del plan sin destruir la historia del trabajo.",
+        "Exigir una segunda confirmación no corresponde a un cambio ya aprobado; retrasarlo mantiene trabajo sin valor dentro del pronóstico de entregas."
+      ],
+      "e": "Implementar un cambio aprobado de reducción de alcance implica retirar el elemento del plan de la versión, rehacer el pronóstico con la capacidad liberada y comunicarlo a los interesados. El esfuerzo ya invertido no debe pesar en la decisión, porque es un costo hundido."
+    },
+    {
+      "id": "bu02-040",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "En un proyecto híbrido de implantación de un sistema de facturación se aprobó un cambio que agrega una validación fiscal. El equipo informa que ya está listo, pero nadie verificó que se cumplió lo aprobado y el cliente tiene una auditoría próxima. ¿Qué debe hacer el director?",
+      "o": [
+        "Verificar la implementación contra la solicitud aprobada y sus criterios de aceptación, y recién entonces cerrar la solicitud de cambio en el registro.",
+        "Dar por cerrado el cambio con la palabra del equipo, ya que la auditoría detectará cualquier diferencia que exista más adelante, sin gastar más tiempo en revisiones internas.",
+        "Pedir al cliente que haga la verificación por su cuenta durante la auditoría, pues es quien conoce la exigencia fiscal.",
+        "Aprobar un nuevo cambio para revisar la validación, ya que la verificación no estaba incluida en el cambio original."
+      ],
+      "m": 1,
+      "w": [
+        "La auditoría es un control del cliente, no una verificación interna; descubrir una diferencia allí tendría consecuencias mayores que detectarla antes.",
+        "Trasladar la verificación al cliente durante su auditoría expone al proyecto a hallazgos; el director responde por que lo aprobado se haya implementado.",
+        "La verificación forma parte de implementar el cambio aprobado; crear otro cambio duplica el trámite y no resuelve que el resultado siga sin comprobarse."
+      ],
+      "e": "Implementar un cambio aprobado incluye comprobar que el resultado coincide con lo aprobado y con sus criterios de aceptación antes de cerrar la solicitud. Esa verificación evita sorpresas posteriores, como una auditoría, y deja evidencia de que el cambio se completó."
+    },
+    {
+      "id": "bu02-041",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "Un cambio aprobado modificó los planos de una estructura metálica. Dos semanas después, el taller de fabricación entrega piezas según la versión anterior, porque seguía usando los planos antiguos. ¿Qué práctica debió aplicar el director del proyecto?",
+      "o": [
+        "Gestión de la configuración: publicar la versión vigente de los planos, retirar las obsoletas y confirmar que los involucrados la recibieron.",
+        "Aumentar la inspección de las piezas recibidas del taller en obra, sin modificar la distribución de los documentos del proyecto, y rechazar las que no coincidan con los planos.",
+        "Pedir al taller que verifique por su cuenta si existen versiones más nuevas de los planos antes de cada entrega de piezas.",
+        "Actualizar solo el registro de cambios y confiar en que los interesados consulten el registro cuando lo necesiten."
+      ],
+      "m": 1,
+      "w": [
+        "Reforzar la inspección detecta el error cuando la pieza ya está fabricada; no corrige la distribución de planos vigentes que originó el problema.",
+        "Trasladar al taller la búsqueda de versiones nuevas es depender de un tercero para algo que el proyecto debe controlar y comunicar activamente.",
+        "El registro de cambios documenta decisiones, pero no distribuye planos; sin avisar al taller ni retirar versiones obsoletas, el error se repetiría."
+      ],
+      "e": "La gestión de la configuración controla las versiones de los documentos y entregables: se identifica la versión vigente, se distribuye a quienes la necesitan, se retiran las obsoletas y se confirma la recepción. Así los cambios aprobados se reflejan en lo que realmente se construye."
+    },
+    {
+      "id": "bu02-042",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "Un área de cumplimiento exige que cada cambio al backlog quede documentado en un informe detallado, y el equipo ágil estima que eso consume una cuarta parte de su capacidad. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Acordar con cumplimiento qué trazabilidad necesita realmente y satisfacerla con el historial de la herramienta del backlog y documentación ligera pero suficiente.",
+        "Aceptar el informe detallado de cada cambio, ya que las exigencias de cumplimiento siempre prevalecen sobre la capacidad del equipo y este debe adaptarse a ese ritmo.",
+        "Dejar de documentar los cambios, porque el manifiesto ágil valora el software funcionando por encima de la documentación exhaustiva.",
+        "Contratar a una persona externa que prepare los informes, sin hablar antes con cumplimiento sobre su alcance."
+      ],
+      "m": 1,
+      "w": [
+        "Aceptarlo sin conversar sacrifica una cuarta parte de la capacidad cuando podría cubrirse la necesidad con información que ya se genera de forma automática.",
+        "Dejar de documentar elimina la trazabilidad que cumplimiento necesita legítimamente; el enfoque ágil pide documentación suficiente, no su ausencia.",
+        "Contratar a alguien sin definir el alcance con cumplimiento agrega costo y mantiene un esfuerzo que podría ser innecesario en su mayor parte."
+      ],
+      "e": "En un entorno ágil la documentación debe ser suficiente, no mínima por principio. Ante una necesidad de trazabilidad se negocia con quien la exige qué evidencia es indispensable y se aprovechan fuentes ya existentes, como el historial del backlog, para cumplirla sin cargar de trabajo al equipo."
+    },
+    {
+      "id": "bu02-043",
+      "d": "business-environment",
+      "t": "business-environment-t03",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t03"],
+      "q": "Un cambio aprobado modificó una regla de cálculo de comisiones en un sistema desarrollado por un equipo ágil. Soporte siguió atendiendo consultas con los manuales antiguos y generó reclamos de los usuarios. ¿Qué práctica debió adoptar el equipo para evitarlo?",
+      "o": [
+        "Incluir en la definición de terminado la actualización de los manuales y la documentación de soporte afectados por cada historia que cambie el comportamiento.",
+        "Esperar a la revisión semestral de manuales, cuando el área de soporte pueda recopilar todos los cambios acumulados del sistema.",
+        "Dejar que soporte descubra los cambios por sí misma cuando los usuarios reclamen, ya que son quienes mejor conocen los problemas reales del sistema en producción.",
+        "Publicar la regla nueva solo en el código fuente y los comentarios, porque el software funcionando es la mejor documentación."
+      ],
+      "m": 1,
+      "w": [
+        "Una revisión semestral deja a soporte con información vencida durante meses; los cambios aprobados deben reflejarse junto con la entrega de cada historia.",
+        "Enterarse por los reclamos es un modo reactivo que ya ocasionó daño a los usuarios; la documentación debe actualizarse antes de que el cambio llegue a producción.",
+        "El código no es una fuente apropiada para el personal de soporte ni para los usuarios; cada audiencia necesita documentación comprensible y actualizada."
+      ],
+      "e": "Actualizar la documentación para reflejar los cambios es parte del trabajo terminado. Al incluirla en la definición de terminado, cada historia que modifica el comportamiento entrega también los manuales y las guías afectados, de modo que quienes los usan reciban información vigente junto con el incremento."
+    },
+    {
+      "id": "bu02-044",
+      "d": "business-environment",
+      "t": "business-environment-t04",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t04"],
+      "q": "En un proyecto híbrido, el equipo de software depende de una API que entregará otra área con un plan predictivo, y hoy marca un atraso de tres semanas. Le piden decidir si interviene. ¿Qué debe hacer PRIMERO para evaluar el impacto?",
+      "o": [
+        "Identificar qué historias del backlog y qué hitos de la línea base dependen de esa API, y estimar el efecto sobre la fecha de entrega y el valor.",
+        "Pedir al equipo que construya una API propia equivalente para no depender de la otra área, sin analizar el costo ni la duplicación de trabajo, aunque eso retrase las funciones previstas.",
+        "Escalar el atraso al comité directivo con carácter urgente para que ordene a la otra área recuperar las tres semanas perdidas.",
+        "Replanificar todas las iteraciones restantes con base en la nueva fecha de la API, antes de saber qué trabajo está realmente afectado."
+      ],
+      "m": 1,
+      "w": [
+        "Construir una API propia duplica esfuerzo y costo; antes de decidir esa alternativa se debe conocer qué trabajo realmente depende de la entrega retrasada.",
+        "Escalar con urgencia y sin datos presenta un problema sin dimensionar; el comité necesita saber qué elementos e hitos están afectados para poder actuar.",
+        "Replanificar todo antes de identificar qué está afectado desperdicia esfuerzo en las iteraciones que no dependen de la API y puede propagar errores."
+      ],
+      "e": "Evaluar el impacto de un impedimento requiere mapear qué trabajo depende de él, en este caso historias del backlog e hitos predictivos, y estimar el efecto en fechas, costo y valor. Ese análisis sustenta la priorización y la estrategia de intervención posteriores."
+    },
+    {
+      "id": "bu02-045",
+      "d": "business-environment",
+      "t": "business-environment-t04",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t04"],
+      "q": "El registro de incidencias de un proyecto predictivo de ampliación de una planta tiene quince incidencias abiertas, y el director solo puede atender unas pocas esta semana. ¿Cómo debe decidir cuáles atender primero?",
+      "o": [
+        "Priorizarlas según su impacto en los objetivos y su urgencia, por ejemplo si afectan la ruta crítica, y asignar a cada una un responsable y una fecha.",
+        "Atender primero las más recientes, porque el contexto está fresco y es más fácil conseguir información de las personas involucradas.",
+        "Resolver primero las más sencillas, para reducir rápidamente el número de incidencias abiertas que aparece en los informes de estado y mostrar avance al patrocinador.",
+        "Atender primero las reportadas por los interesados de mayor jerarquía, sin importar su efecto sobre el cronograma o el costo."
+      ],
+      "m": 1,
+      "w": [
+        "La antigüedad no refleja la importancia; una incidencia reciente de poco efecto no debe pasar por delante de una anterior que afecta la ruta crítica.",
+        "Resolver primero las más sencillas mejora la cifra de incidencias abiertas, pero puede dejar sin atender las que más comprometen los objetivos.",
+        "La jerarquía de quien reporta no mide el efecto sobre el cronograma o el costo; priorizar por rango desvía la atención de lo que más importa."
+      ],
+      "e": "Priorizar incidencias significa ordenarlas por su impacto en los objetivos del proyecto y su urgencia, asignando responsable y fecha, y hacerlas visibles en el registro y en los informes. Criterios como antigüedad, facilidad o jerarquía del solicitante no reflejan el efecto real sobre el proyecto."
+    },
+    {
+      "id": "bu02-046",
+      "d": "business-environment",
+      "t": "business-environment-t04",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t04"],
+      "q": "Un equipo ágil necesita ambientes de prueba que provee un área de infraestructura con solicitudes formales y un plazo de tres semanas. En cada iteración se pierde tiempo esperando. ¿Qué estrategia de intervención es la MEJOR para el director del proyecto?",
+      "o": [
+        "Negociar con infraestructura un acuerdo: pedir los ambientes con anticipación según el backlog y habilitar una vía rápida para necesidades urgentes.",
+        "Eludir el proceso formal y montar ambientes propios en la nube del proyecto, sin avisar a infraestructura, para no depender de ellos y probar cuando el equipo lo necesite.",
+        "Reducir las pruebas que requieren ambiente dedicado, de modo que el equipo trabaje solo con lo que ya tiene disponible.",
+        "Pedir al patrocinador que ordene a infraestructura eliminar su proceso de solicitudes para todos los proyectos de la organización."
+      ],
+      "m": 1,
+      "w": [
+        "Montar ambientes a escondidas elude las políticas de seguridad y de costos de la organización, y puede generar un conflicto mayor con infraestructura.",
+        "Reducir las pruebas que necesitan ambiente degrada la calidad y no resuelve la causa del bloqueo, que es el plazo de entrega de los ambientes.",
+        "Pretender que se elimine el proceso de solicitudes de toda la organización excede el alcance del proyecto y desconoce las razones por las que existe."
+      ],
+      "e": "Una estrategia de intervención eficaz ataca la causa del impedimento dentro de la autoridad y las políticas del proyecto: aquí, alinear plazos y prioridades con el área proveedora mediante un acuerdo que contemple anticipación y una vía rápida, en vez de evadir procesos o recortar calidad."
+    },
+    {
+      "id": "bu02-047",
+      "d": "business-environment",
+      "t": "business-environment-t04",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t04"],
+      "q": "Un especialista en pruebas asignado al equipo ágil solo puede dedicar dos días por semana porque su gerente funcional lo asigna a otras tareas, lo que bloquea la validación de historias. El líder del equipo tiene relación directa con ese gerente. ¿Qué debe hacer primero?",
+      "o": [
+        "Conversar con el gerente funcional, mostrarle el impacto concreto en la entrega y negociar la dedicación necesaria antes de pensar en escalar.",
+        "Escalar el caso al patrocinador de inmediato para que ordene la asignación, sin haber hablado antes con el gerente funcional sobre la disponibilidad del especialista.",
+        "Pedir a los desarrolladores que prueben sus propias historias y dejar de depender del especialista de pruebas.",
+        "Registrar el impedimento y esperar a que el gerente funcional cambie las asignaciones en su próxima planificación trimestral."
+      ],
+      "m": 1,
+      "w": [
+        "Escalar sin conversar con el gerente salta un paso: el líder tiene relación directa y puede resolver con datos antes de involucrar al patrocinador.",
+        "Pedir a los desarrolladores que prueben sus propias historias elimina una verificación independiente y traslada el problema a la calidad del producto.",
+        "Esperar a la planificación trimestral prolonga el bloqueo durante meses; el equipo seguiría con la validación detenida por varias iteraciones."
+      ],
+      "e": "Un impedimento dentro de la esfera de influencia del líder se aborda primero de forma directa: se conversa con quien puede resolverlo, mostrando el impacto con datos, y se negocia. Se escala solo cuando la gestión directa no alcanza o el asunto excede la autoridad."
+    },
+    {
+      "id": "bu02-048",
+      "d": "business-environment",
+      "t": "business-environment-t04",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t04"],
+      "q": "El tablero de un equipo ágil muestra varios elementos marcados como bloqueados desde hace más de cinco días y nadie ha vuelto a mirarlos desde que se registraron. ¿Qué práctica ayuda MEJOR a reevaluar continuamente los bloqueos del equipo?",
+      "o": [
+        "Revisar los elementos bloqueados en cada reunión diaria, observar su antigüedad y cambiar la estrategia de intervención cuando no den resultado.",
+        "Revisarlos únicamente al final de la versión, cuando se pueda analizar cuántos bloqueos hubo y cuánto retraso causaron en total en el desarrollo del producto.",
+        "Desmarcarlos como bloqueados pasados diez días, para evitar que el tablero muestre una imagen desfavorable del progreso.",
+        "Delegar la revisión en un miembro del equipo, quien los revisará en privado y avisará solo si encuentra alguno resuelto."
+      ],
+      "m": 1,
+      "w": [
+        "Revisar solo al final de la versión convierte el seguimiento en un análisis tardío; los bloqueos siguen frenando el flujo durante semanas antes de atenderse.",
+        "Quitar la marca de bloqueado solo por antigüedad oculta el problema sin resolverlo y falsea la visión del progreso que necesitan el equipo y la gerencia.",
+        "Una revisión privada y esporádica no es transparente ni colectiva; el equipo pierde la oportunidad de aportar ideas y de ver qué ha cambiado."
+      ],
+      "e": "Reevaluar de manera continua significa convertir la revisión de bloqueos en un hábito regular y visible: en las reuniones diarias se mira qué elementos siguen bloqueados y desde cuándo, y si la estrategia no funciona se cambia. La antigüedad de un bloqueo es una señal para actuar."
+    },
+    {
+      "id": "bu02-049",
+      "d": "business-environment",
+      "t": "business-environment-t04",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t04"],
+      "q": "El registro de riesgos de un equipo ágil incluye que el proveedor de pagos podría cambiar su interfaz durante la versión. ¿Cuál de las siguientes situaciones indica que este riesgo se convirtió en una incidencia?",
+      "o": [
+        "El proveedor comunica por escrito que retirará la interfaz actual en una fecha que cae dentro de la iteración en curso.",
+        "El propietario del producto pide estimar de nuevo la probabilidad del riesgo, porque cree que subió de baja a media.",
+        "El equipo identifica una amenaza parecida con otro proveedor de mensajería, que podría ocurrir más adelante en el proyecto.",
+        "Terminó la versión y el proveedor no cambió su interfaz, por lo que el riesgo ya no puede ocurrir en este proyecto."
+      ],
+      "m": 1,
+      "w": [
+        "Una reestimación de la probabilidad sigue tratando el evento como incierto; el riesgo no ha ocurrido, solo cambió su evaluación.",
+        "Identificar una amenaza parecida con otro proveedor es detectar un riesgo nuevo, no confirmar que el original se materializó.",
+        "Cuando la ventana de exposición pasa sin que el evento ocurra, el riesgo se cierra; no hay incidencia porque nada sucedió."
+      ],
+      "e": "Un riesgo se convierte en incidencia cuando el evento incierto efectivamente ocurre o su ocurrencia queda confirmada. Un aumento de probabilidad, un riesgo parecido nuevo o la expiración de la ventana de exposición sin ocurrencia no son incidencias."
+    },
+    {
+      "id": "bu02-050",
+      "d": "business-environment",
+      "t": "business-environment-t04",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t04"],
+      "q": "En un proyecto híbrido, un proveedor clave anuncia un aumento de precios que deja al proyecto sin presupuesto suficiente para completar un componente. El patrocinador, el área de compras y el proveedor tienen intereses distintos. ¿Cuál es la MEJOR forma de definir cómo resolver la incidencia?",
+      "o": [
+        "Convocar al patrocinador, a compras y al proveedor para evaluar juntos opciones, como renegociar o sustituir el componente, y acordar una de ellas.",
+        "Decidir internamente la solución más económica y comunicarla después al proveedor como una condición no negociable del contrato en curso, para cerrar rápido.",
+        "Pedir al patrocinador una ampliación del presupuesto por la diferencia, sin analizar antes otras alternativas con el proveedor.",
+        "Retirar el componente del alcance de inmediato para evitar el sobrecosto y avisar a los interesados en el informe de estado."
+      ],
+      "m": 1,
+      "w": [
+        "Imponer la solución sin diálogo ignora los intereses del proveedor y de compras, y puede dañar la relación comercial que el proyecto aún necesita.",
+        "Pedir más presupuesto como primera opción sin explorar alternativas con el proveedor puede ser innecesario y debilita la posición del proyecto ante el patrocinador.",
+        "Retirar el componente sin acuerdo cambia el valor entregable de manera unilateral y se comunica tarde; debe decidirse con los interesados."
+      ],
+      "e": "Para resolver una incidencia que involucra a varias partes con intereses distintos, el director colabora con los interesados relevantes: se evalúan opciones juntos, se acuerda la solución y se asignan responsabilidades. El enfoque conjunto da soluciones sostenibles y preserva las relaciones."
+    }
+  ]
+}

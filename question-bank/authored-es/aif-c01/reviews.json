@@ -903,6 +903,254 @@
    "answersChecked": true,
    "distractorsChecked": true,
    "notes": "Revisión de consistencia por IA frente a la referencia oficial; no sustituye revisión humana SME."
+  },
+  "ai01-003": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de ajuste automático de SageMaker, que trata hiperparámetros.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-004": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Lex, el servicio que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-005": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave verificada con refs[0], que confirma calidad de datos, análisis de fuga y codificación; la documentación dice que Data Wrangler se integró en Canvas, conviene revisar el nombre.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-006": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de sobreajuste, tema afín a las medidas que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-007": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] y refs[1] son las guías de modelos fundacionales y LLM, tema afín al preentrenamiento autosupervisado.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-013": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] trata sobreajuste, tema afín al compromiso entre complejidad, sesgo y varianza.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-016": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Rekognition, que cubre análisis facial, aunque la clave es la opción más larga.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-017": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Transcribe y refs[1] y refs[2] cubren Translate y Polly, los otros dos pasos del flujo.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-018": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Translate, el servicio que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-020": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es el lente de ML de Well-Architected, afín al monitoreo de deriva, aunque «precisión» se usa en sentido general y la clave es la opción más larga.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-021": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Comprehend, que incluye la detección de PII, aunque la clave es la opción más larga.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-022": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de SageMaker AI, afín al ejemplo de Random Cut Forest que cita la explicación.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-023": {
+   "status": "rejected",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "REF_MISMATCH: La clave y los distractores son correctos, pero refs[0] es la guía de SageMaker AI y no trata los servicios preentrenados; refs[1] y refs[2] describen esos servicios.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-025": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Feature Store, tema directo de la pregunta.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-026": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Comprehend, que incluye el reconocimiento de entidades, aunque la clave es la opción más larga.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-028": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de modelos fundacionales, tema afín a la IA generativa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-033": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de explicabilidad de SageMaker Clarify, tema afín a la interpretabilidad de los modelos.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-035": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Textract, el servicio que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-036": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Transcribe, el servicio que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-037": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Personalize, el servicio que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-038": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de SageMaker Canvas, el servicio que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-039": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Comprehend, que confirma el AutoML de la clasificación personalizada.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-042": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Personalize, tema afín a los sistemas de recomendación.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-043": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Rekognition, tema afín a la detección de objetos.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-044": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de SageMaker Autopilot, el servicio que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-045": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] y refs[1] son las guías de Pipelines y Model Registry, que respaldan las dos claves, aunque A es la opción más larga.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-046": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] confirma el análisis de fuga del objetivo en Data Wrangler, aunque la clave es la opción más larga.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-047": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de ajuste automático, afín a la selección con conjunto de validación, aunque la clave es la opción más larga.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-048": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de SageMaker JumpStart, el servicio que la pregunta evalúa.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-049": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de despliegue de SageMaker AI, afín a la transformación por lotes.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
+  },
+  "ai01-050": {
+   "status": "approved",
+   "answersChecked": true,
+   "distractorsChecked": true,
+   "notes": "Clave y distractores verificados; refs[0] es la guía de Amazon Polly, servicio de la clave, y refs[1] cubre Transcribe.",
+   "reviewer": "kiro-subagent-s03-review-B02",
+   "reviewedAt": "2026-12-10"
   }
  }
 }

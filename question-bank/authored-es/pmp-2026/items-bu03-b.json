@@ -1,0 +1,233 @@
+{"questions": [
+{
+"id": "bu03-026", "d": "business-environment", "t": "business-environment-t04", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En la retrospectiva de la sexta iteración, un equipo ágil que desarrolla un portal de autoservicio nota que, una vez más, varias historias quedaron detenidas esperando aprobaciones de otro departamento. El mismo tipo de bloqueo aparece desde la tercera iteración. ¿Qué debe hacer el director del proyecto?",
+"o": ["Analizar con el equipo la frecuencia y la causa de estos bloqueos y acordar una acción de mejora cuyo efecto se revise en las siguientes iteraciones", "Registrar cada bloqueo como un hecho aislado y resolverlo cuando ocurra, ya que cada aprobación depende de personas distintas", "Pedir al departamento externo que apruebe todo de forma automática durante las próximas iteraciones para evitar más demoras", "Dejar de tratar estos bloqueos como impedimentos, ya que ocurren de manera habitual y forman parte del proceso de la organización"],
+"m": 1,
+"w": ["Tratar cada caso como aislado no atiende la causa común; el patrón repetido indica un problema de proceso que seguirá apareciendo.", "Pedir aprobaciones automáticas anula un control que el otro departamento mantiene por una razón; es una solicitud sin sustento ni análisis.", "Normalizar el bloqueo lo vuelve invisible y se pierde la oportunidad de aprender y mejorar, que es el propósito de la retrospectiva."],
+"e": "Reevaluar de forma continua los impedimentos incluye detectar patrones. Cuando un tipo de bloqueo se repite, conviene analizar su causa con el equipo, acordar una mejora concreta y verificar en las iteraciones siguientes si el problema disminuyó."
+},
+{
+"id": "bu03-027", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "e",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "Un proyecto predictivo de renovación de oficinas tiene siete incidencias abiertas. Dos de ellas llevan más de tres semanas sin avance y nadie las ha mencionado en las reuniones, porque cada reunión se centra en las actividades del cronograma. ¿Qué práctica ayuda MEJOR a evitar que las incidencias queden olvidadas?",
+"o": ["Revisar el registro de incidencias en cada reunión de seguimiento, verificando estado, responsable, fecha comprometida y antigüedad", "Cerrar automáticamente las incidencias que no hayan tenido avance en tres semanas para mantener el registro actualizado y breve para el comité", "Pedir a cada responsable que escriba al director solo cuando una incidencia esté resuelta, para no saturar la agenda semanal", "Reservar la revisión de incidencias para el cierre de cada fase, momento en que se analiza toda la documentación del proyecto"],
+"m": 1,
+"w": ["Cerrar incidencias sin resolverlas no elimina el problema; el bloqueo sigue afectando al proyecto aunque ya no figure en el registro.", "Esperar a que los responsables informen solo cuando terminen oculta justamente las incidencias estancadas, que son las que requieren atención.", "Revisarlas únicamente al cierre de fase deja pasar semanas con incidencias sin atender, cuando todavía podrían corregirse."],
+"e": "Las incidencias deben reevaluarse con una cadencia fija para comprobar que cada una tenga responsable, fecha y avance. La revisión periódica detecta las estancadas a tiempo y permite intervenir antes de que afecten los objetivos del proyecto."
+},
+{
+"id": "bu03-028", "d": "business-environment", "t": "business-environment-t04", "a": "h", "df": "h",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En un proyecto híbrido de desarrollo de un sistema de control para una planta, el director gestionó la instalación de un servidor de integración continua que el equipo reclamaba desde hace meses. Un mes después, el equipo sigue reportando demoras en las pruebas, aunque el impedimento figura como cerrado. ¿Cuál es la MEJOR acción del director?",
+"o": ["Comparar el tiempo de ciclo y los retrasos de pruebas antes y después de la instalación, y conversar con el equipo para confirmar si el obstáculo realmente se removió", "Mantener el impedimento cerrado, porque la instalación se completó y el equipo debe adaptarse a la nueva herramienta de trabajo", "Abrir una solicitud de cambio para reemplazar el servidor por otro de mayor capacidad sin diagnosticar antes la causa de las demoras", "Pedir al equipo que reporte nuevamente los retrasos en la siguiente retrospectiva y revisar entonces el caso con esa información"],
+"m": 1,
+"w": ["Cerrar por haber completado la tarea confunde acción con resultado; si las demoras persisten, el impedimento no fue removido.", "Reemplazar el servidor sin diagnóstico puede generar gasto sin atacar la causa real, que podría estar en el proceso o en los datos de prueba.", "Esperar a la próxima retrospectiva demora la reevaluación cuando ya existe evidencia de que las demoras persisten."],
+"e": "Remover un impedimento se confirma por su efecto, no por la tarea ejecutada. Comparar métricas de flujo antes y después y validarlo con el equipo permite constatar si el obstáculo desapareció o si hay causas adicionales que deben reabrirse."
+},
+{
+"id": "bu03-029", "d": "business-environment", "t": "business-environment-t04", "a": "a", "df": "h",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "La velocidad de un equipo ágil cayó durante tres iteraciones, pero el tablero casi no muestra impedimentos. En conversaciones individuales, algunos integrantes admiten que no los reportan por temor a que se interprete como falta de capacidad. ¿Qué debe hacer el director del proyecto para reevaluar los obstáculos del equipo?",
+"o": ["Crear un ambiente seguro donde reportar bloqueos sea bien visto y revisar con el equipo, de forma regular, los obstáculos que afectan su flujo de trabajo", "Medir el desempeño individual de cada integrante en detalle para identificar quién tiene dificultades ocultas con sus tareas asignadas", "Exigir que cada integrante reporte al menos un impedimento por iteración para asegurar que el tablero siempre tenga contenido", "Aceptar que la caída de velocidad se debe a la complejidad del producto y ajustar el compromiso de las próximas iteraciones"],
+"m": 1,
+"w": ["Vigilar el desempeño individual aumenta el temor que provoca el silencio y reduce aún más la disposición a hablar de los bloqueos.", "Exigir una cuota de impedimentos genera reportes artificiales y no resuelve el miedo que impide hablar de los reales.", "Atribuir la caída a la complejidad sin investigar acepta una causa no comprobada y deja intactos los obstáculos ocultos."],
+"e": "Los impedimentos solo pueden reevaluarse si el equipo los expone, y esto depende de la seguridad psicológica. El director, como líder servidor, fomenta un clima de confianza y revisa regularmente con el equipo los bloqueos que afectan su flujo."
+}
+,
+{
+"id": "bu03-030", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "e",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En la reunión de seguimiento de un proyecto predictivo de instalación de paneles solares, el equipo menciona cuatro situaciones relacionadas con el suministro. ¿Cuál de ellas debe gestionar el director del proyecto como una incidencia y no como un riesgo?",
+"o": ["El lote de inversores llegó con defectos de fábrica y no puede instalarse", "Es posible que el proveedor de inversores se retrase por la temporada de lluvias", "Podría subir el precio de los cables si cambia el tipo de cambio de la moneda", "Existe la posibilidad de que la autoridad modifique la norma de instalación el próximo año"],
+"m": 1,
+"w": ["Un retraso posible aún no ocurrió; es un evento incierto y corresponde gestionarlo en el registro de riesgos con su probabilidad e impacto.", "Un posible aumento de precio depende de una variable futura incierta; se trata como riesgo, no como incidencia.", "Un cambio normativo hipotético es incierto y sin fecha; pertenece al registro de riesgos mientras no se concrete."],
+"e": "Un riesgo es un evento incierto que puede afectar los objetivos; una incidencia es una situación que ya ocurrió y requiere resolverse. Los inversores defectuosos son un hecho presente, por lo que se gestionan en el registro de incidencias."
+},
+{
+"id": "bu03-031", "d": "business-environment", "t": "business-environment-t04", "a": "h", "df": "m",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En un proyecto híbrido de implantación de un sistema de nómina, el riesgo «caída del servidor de la nube durante la migración» se materializó y provocó un día de inactividad. El director ya registró el evento como incidencia. ¿Qué otra acción debe realizar respecto al registro de riesgos?",
+"o": ["Actualizar el estado del riesgo como ocurrido, anotar el efecto real y evaluar los riesgos nuevos o secundarios que surgieron", "Eliminar el riesgo del registro para que quede solo la incidencia, ya que no conviene duplicar la información en dos registros", "Dejar el riesgo sin cambios para conservar su probabilidad original, porque sirve de referencia al comparar proyectos", "Aumentar su probabilidad al máximo y mantenerlo abierto, ya que podría repetirse en cualquier etapa de la migración"],
+"m": 1,
+"w": ["Borrar el riesgo elimina el historial de lo que se previó y de las respuestas aplicadas, que es información valiosa para las lecciones aprendidas.", "Un registro con datos desactualizados confunde el estado real; la probabilidad ya no es una estimación porque el evento ocurrió.", "Mantenerlo abierto con probabilidad máxima mezcla un evento ya ocurrido con uno futuro; una posible repetición debe valorarse como un riesgo nuevo."],
+"e": "Cuando un riesgo se materializa, la gestión pasa a la incidencia, y el registro de riesgos debe reflejar que ocurrió, con su efecto real y las respuestas aplicadas. También se evalúan riesgos secundarios o nuevos y se conserva el historial para aprender."
+},
+{
+"id": "bu03-032", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "h",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "Al elaborar el cronograma de un proyecto predictivo para un cliente minorista, un interesado propone registrar como riesgo de alta probabilidad que, cada diciembre, el cliente congela todos los cambios en sus sistemas durante tres semanas. ¿Cómo debe tratar el director del proyecto esta situación?",
+"o": ["Incorporarla como restricción conocida al cronograma, porque es un evento cierto y no un evento incierto", "Registrarla como riesgo con probabilidad del 100 % y asignarle una reserva para contingencias que cubra el efecto", "Gestionarla como incidencia abierta, puesto que el cliente ya comunicó formalmente su política de congelamiento anual", "Ignorarla en la planificación y comunicar el congelamiento solo cuando se acerque la fecha, para no alarmar a los interesados"],
+"m": 1,
+"w": ["Un evento cierto no es un riesgo; asignarle reserva para contingencias financia algo que debe planificarse en el cronograma como parte del trabajo.", "Una incidencia es un problema ya ocurrido; un calendario conocido de congelamiento no ha causado ningún problema, es una condición previsible.", "Ocultarla hasta que se acerque provoca decisiones de planificación defectuosas y sorpresas en los hitos; debe conocerse desde el inicio."],
+"e": "Un riesgo implica incertidumbre. Un congelamiento anual conocido es una restricción cierta que debe reflejarse en el cronograma y las dependencias. Registrarlo como riesgo confunde la reserva para contingencias con la planificación normal."
+},
+{
+"id": "bu03-033", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "m",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En un proyecto predictivo de renovación de un sistema de reservas aéreas, una prueba de aceptación revela un error en el cálculo de tarifas. Corregirlo por completo tomaría cuatro semanas, mientras que una solución parcial tomaría una semana, pero dejaría limitaciones para el cliente. ¿Qué debe hacer el director del proyecto?",
+"o": ["Presentar al cliente y al patrocinador las opciones con su impacto en tiempo, costo y operación, y acordar con ellos el enfoque de resolución", "Elegir la solución parcial porque cumple con la fecha de entrega y comunicarlo al cliente cuando se complete la corrección", "Pedir al equipo técnico que decida el enfoque, ya que es quien conoce mejor las implicaciones del error en el código", "Aplicar la corrección completa sin consultar a nadie, porque es la única que elimina el error en forma definitiva"],
+"m": 1,
+"w": ["Decidir unilateralmente y avisar después impone limitaciones al cliente sin su consentimiento y puede deteriorar la confianza.", "El equipo técnico aporta datos, pero la decisión implica compromisos de plazo, costo y valor que requieren a los interesados.", "Aplicar la corrección completa sin consultar compromete cuatro semanas de plazo que el cliente y el patrocinador podrían no estar dispuestos a aceptar."],
+"e": "Las incidencias con alternativas que afectan plazo, costo y valor se resuelven colaborando con los interesados relevantes. Presentar opciones con su impacto permite una decisión informada y respaldada por quienes se verán afectados por ella."
+}
+,
+{
+"id": "bu03-034", "d": "business-environment", "t": "business-environment-t04", "a": "h", "df": "m",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "Durante una auditoría interna de un proyecto híbrido para una financiera, se detecta que el módulo de cobranza almacena datos personales sin el cifrado exigido por la regulación. El equipo ágil propone una corrección rápida por su cuenta. ¿Qué debe hacer el director del proyecto?",
+"o": ["Reunir a cumplimiento, legal, seguridad y al propietario del producto para acordar el enfoque de remediación, sus plazos y las comunicaciones necesarias", "Permitir la corrección rápida del equipo y avisar a cumplimiento una vez que se haya implementado en el ambiente de producción", "Documentar el hallazgo y esperar a la próxima auditoría para verificar si el área de cumplimiento exige alguna acción posterior", "Solicitar al área legal que redacte la respuesta a la auditoría sin involucrar al equipo, para no distraer el trabajo de desarrollo"],
+"m": 1,
+"w": ["Corregir sin involucrar a cumplimiento y a seguridad puede producir una solución que no satisface la norma y requiere más retrabajo.", "Esperar a la siguiente auditoría deja un incumplimiento regulatorio activo; una incidencia así exige acción inmediata y coordinada.", "Excluir al equipo deja al área legal sin información técnica para responder y rompe la colaboración necesaria para remediar."],
+"e": "Una incidencia regulatoria exige que quienes tienen competencia técnica, legal y de negocio definan juntos el enfoque de solución. Colaborar con los interesados relevantes asegura que la remediación cumpla la norma y que las comunicaciones sean consistentes."
+},
+{
+"id": "bu03-035", "d": "business-environment", "t": "business-environment-t04", "a": "a", "df": "h",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En un equipo ágil que mantiene una aplicación de seguros, un defecto de cálculo reaparece cada pocas semanas. Marketing pide parches rápidos para no afectar campañas y operaciones exige un rediseño completo del módulo. Ambos presionan al director del proyecto. ¿Qué enfoque debe seguir?",
+"o": ["Facilitar una sesión con ambas áreas y el propietario del producto para analizar la causa raíz, comparar opciones por valor y riesgo, y acordar el enfoque", "Aplicar los parches solicitados por marketing, porque las campañas generan ingresos inmediatos que justifican postergar el rediseño", "Aprobar el rediseño completo de inmediato, ya que operaciones es quien conoce mejor el efecto técnico del defecto en el negocio", "Pedir al patrocinador que decida entre ambas posiciones antes de realizar cualquier análisis del defecto recurrente"],
+"m": 1,
+"w": ["Parchear sin atender la causa raíz mantiene el defecto recurrente, y el costo acumulado de las correcciones puede superar al del rediseño.", "Imponer el rediseño sin escuchar a marketing ignora el efecto en las campañas y puede generar rechazo de un interesado clave.", "Escalar sin análisis traslada al patrocinador una decisión que podría resolverse con datos y colaboración entre las partes."],
+"e": "Cuando interesados con prioridades distintas discrepan sobre cómo resolver una incidencia, el director facilita el análisis conjunto de la causa raíz y de las opciones. El acuerdo basado en criterios compartidos evita imponer la visión de un área y atiende la causa del defecto."
+},
+{
+"id": "bu03-036", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "e",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En la obra de un edificio de oficinas, el inspector municipal detecta que la soldadura de varias vigas no cumple la especificación. El director del proyecto debe resolver esta incidencia con un enfoque predictivo. ¿Qué acción es la MÁS adecuada?",
+"o": ["Reunir al inspector, al contratista y al cliente para acordar un plan correctivo con responsables y fechas", "Pedir al contratista que corrija las soldaduras en silencio para evitar que el cliente se preocupe por el hallazgo", "Esperar que el inspector emita su informe formal antes de convocar a otros interesados para tratar el asunto", "Suspender la obra completa hasta que el inspector apruebe de nuevo todas las vigas, sin analizar el alcance del problema"],
+"m": 1,
+"w": ["Ocultar el hallazgo al cliente rompe la transparencia y puede generar problemas contractuales y de confianza cuando se descubra.", "Esperar el informe formal retrasa la acción; la colaboración temprana permite acordar la corrección mientras se emite el informe.", "Suspender toda la obra sin analizar el alcance paraliza trabajo no afectado y aumenta el costo; la corrección debe acotarse al problema."],
+"e": "Resolver una incidencia con interesados implica reunirlos para acordar acciones correctivas con responsables y plazos. En una obra, esa colaboración con inspector, contratista y cliente asegura una corrección aceptable y evita disputas posteriores."
+}
+,
+{
+"id": "bu03-037", "d": "business-environment", "t": "business-environment-t05", "a": "p", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Un proyecto predictivo de construcción de una subestación eléctrica está por iniciar. El borrador del plan de gestión de riesgos describe los tipos de riesgo, pero no indica cada cuánto se revisarán los riesgos ni cómo se financiarán las respuestas. ¿Qué debe agregar el director del proyecto?",
+"o": ["La frecuencia de las revisiones de riesgos y el protocolo para presupuestar la reserva y autorizar su uso", "La lista completa de riesgos identificados con sus respuestas, para que el plan resulte más detallado y completo", "El nombre de los proveedores que serán responsables de cada respuesta, aunque todavía no se hayan contratado", "La fecha en que se eliminarán del plan los riesgos de baja prioridad para reducir el tamaño del documento"],
+"m": 1,
+"w": ["La lista de riesgos pertenece al registro de riesgos; el plan define cómo se gestionarán, no cuáles son.", "Nombrar proveedores sin contrato ni análisis no define el método de gestión; las responsabilidades del plan se asignan por roles.", "Eliminar riesgos por prioridad corresponde al monitoreo y no a la definición del plan; además puede dejar sin seguimiento riesgos que cambien."],
+"e": "El plan de gestión de riesgos establece el método: roles, categorías, escalas, momentos y frecuencia de revisión, y la financiación de la reserva con sus protocolos de uso. El registro contiene los riesgos específicos y no forma parte del plan."
+},
+{
+"id": "bu03-038", "d": "business-environment", "t": "business-environment-t05", "a": "p", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "El registro de riesgos de un proyecto predictivo contiene entradas como «el proveedor puede fallar» y «posible retraso del cliente». El comité no puede determinar qué se debe hacer con ellas. ¿Cómo debe mejorar el director del proyecto el registro?",
+"o": ["Redactar cada riesgo con su causa, el evento incierto y el efecto en los objetivos, y asignar responsable y respuesta", "Agrupar las entradas vagas bajo una sola categoría general llamada «riesgos de terceros» para simplificar el registro", "Eliminar las entradas sin datos numéricos, porque solo se registran riesgos cuya probabilidad se conoce con exactitud antes de ingresarlos", "Mantener las entradas breves y trasladar los detalles a las actas de las reuniones de seguimiento del proyecto"],
+"m": 1,
+"w": ["Agrupar ideas vagas bajo una categoría no las vuelve accionables; se pierde la información necesaria para analizar y responder.", "No se necesita una probabilidad exacta para registrar un riesgo; la estimación se hace en el análisis y la falta de datos no justifica omitirlo.", "Las actas son documentos dispersos; el registro es la fuente única y debe contener descripciones claras y accionables."],
+"e": "Un buen registro describe cada riesgo como causa, evento incierto y efecto, e incluye responsable, respuesta y estado. Esa precisión permite analizarlo, asignar acciones y comunicarlo sin ambigüedad."
+},
+{
+"id": "bu03-039", "d": "business-environment", "t": "business-environment-t05", "a": "p", "df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Una amenaza identificada en un proyecto predictivo de instalación de una planta de empaque se materializa: un componente importado queda retenido en aduana. La respuesta aprobada es fletar un envío aéreo, cuyo costo supera lo que queda de la reserva para contingencias. ¿Qué debe hacer el director del proyecto?",
+"o": ["Solicitar la liberación de reserva de gestión mediante el control integrado de cambios, justificando la respuesta con su análisis de impacto", "Ejecutar el envío aéreo y cubrir la diferencia con fondos de otro paquete de trabajo, sin modificar la línea base de costos", "Cancelar la respuesta aprobada y aceptar el retraso de la entrega, para no exceder la reserva para contingencias disponible", "Pedir al proveedor del flete que ofrezca crédito para pagar el envío al terminar el proyecto, sin registrar ese compromiso"],
+"m": 1,
+"w": ["Mover fondos entre paquetes sin autorización altera la línea base de forma encubierta y distorsiona el desempeño de ambos paquetes.", "Cancelar la respuesta por la restricción de reserva ignora que existe la reserva de gestión y que el costo del retraso puede ser mayor.", "Un compromiso de pago sin registrar oculta un costo real y no está autorizado; los costos deben reflejarse en el presupuesto del proyecto."],
+"e": "La reserva para contingencias cubre riesgos identificados; cuando una respuesta la excede, se recurre a la reserva de gestión, cuya liberación implica un cambio a la línea base y debe aprobarse mediante el control integrado de cambios."
+},
+{
+"id": "bu03-040", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "La oficina de gestión de proyectos de una empresa exige un plan de gestión de riesgos de cuarenta páginas para todos los proyectos. El director de un proyecto ágil de seis semanas, con un equipo de cinco personas, considera que ese documento no será leído ni usado. ¿Qué debe hacer?",
+"o": ["Adaptar el plan junto con la oficina: un documento breve con roles, escalas y cadencia de revisión integrada a los eventos de las iteraciones", "Ignorar el requisito de la oficina y gestionar los riesgos de forma informal en las reuniones diarias, sin registro alguno", "Elaborar el documento de cuarenta páginas completo, pues es la única forma de garantizar el cumplimiento de la política", "Delegar la redacción del plan a un consultor externo para que el equipo se enfoque únicamente en el desarrollo del producto"],
+"m": 1,
+"w": ["Eludir el requisito sin acuerdo contraviene el gobierno de la organización; se debe adaptar con la oficina en lugar de omitirlo.", "Un documento extenso para un proyecto corto consume tiempo valioso y no se usará, cuando el cumplimiento puede lograrse con una versión concisa.", "Un consultor externo no conoce el trabajo del equipo y no cambia el problema de que el documento sea desproporcionado."],
+"e": "Adaptar significa ajustar los procesos al tamaño, el riesgo y el enfoque del proyecto sin perder el cumplimiento del gobierno. Un plan breve, integrado a la cadencia de las iteraciones y acordado con la oficina, es más útil y es más probable que se aplique."
+}
+,
+{
+"id": "bu03-041", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "e",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "El propietario del producto de una aplicación de pagos pregunta al director del proyecto cuándo debe elevar un riesgo a instancias superiores y cuándo puede el equipo aceptarlo. No hay criterios definidos. ¿Qué debe hacer el director al desarrollar el plan de gestión de riesgos?",
+"o": ["Acordar con el patrocinador y los interesados clave los umbrales de riesgo según su apetito, y documentar qué decide el equipo y qué se eleva", "Fijar los umbrales por su cuenta según su experiencia previa y comunicarlos al equipo como regla definitiva", "Dejar que cada integrante del equipo decida en cada caso si eleva un riesgo, de acuerdo con su propia sensibilidad", "Elevar todos los riesgos al patrocinador sin importar su nivel, para evitar decisiones equivocadas del equipo"],
+"m": 1,
+"w": ["El apetito y la tolerancia al riesgo pertenecen a la organización y a sus interesados; el director no puede determinarlos solo.", "Decidir según la sensibilidad personal produce criterios inconsistentes y deja sin elevar riesgos que superan lo aceptable.", "Elevar todo satura al patrocinador con riesgos menores y vuelve lentas las decisiones; los umbrales sirven justamente para filtrar."],
+"e": "Los umbrales de riesgo expresan el apetito y la tolerancia de la organización y de los interesados. Definirlos junto con ellos y documentarlos en el plan deja claro qué riesgos puede aceptar el equipo y cuáles debe escalar."
+},
+{
+"id": "bu03-042", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "e",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En la revisión del tablero de riesgos de un equipo ágil, el director observa que varias respuestas de mitigación no avanzan: nadie sabe quién debe ejecutarlas. Los riesgos están descritos, calificados y con una respuesta definida. ¿Qué dato falta en el registro para mantenerlo efectivo?",
+"o": ["El responsable de cada riesgo, con el compromiso de dar seguimiento y ejecutar su respuesta", "El costo histórico de proyectos anteriores en los que ocurrió un riesgo similar al registrado", "La firma del patrocinador en cada hoja del registro de riesgos para dar validez a su contenido", "Una nueva calificación de probabilidad e impacto para cada riesgo durante cada reunión diaria"],
+"m": 1,
+"w": ["El costo histórico es información útil para estimar, pero no resuelve que nadie ejecute las respuestas; la falta es de responsabilidad.", "Una firma no hace avanzar las respuestas y añade burocracia; lo que falta es una persona responsable.", "Recalificar a diario consume tiempo sin ejecutar las respuestas; la causa del estancamiento es la ausencia de responsable, no de datos."],
+"e": "Cada riesgo del registro necesita un responsable que vigile sus desencadenantes y ejecute la respuesta. Sin responsable, el registro se vuelve un listado pasivo y las respuestas no se llevan a cabo."
+},
+{
+"id": "bu03-043", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Un equipo ágil de una aplicación de seguros definió respuestas para sus riesgos principales, como capacitar a un segundo desarrollador en el módulo de cálculo. Sin embargo, esas acciones nunca se ejecutan porque no aparecen en las iteraciones. ¿Qué debe hacer el director del proyecto?",
+"o": ["Convertir las acciones de respuesta en elementos del backlog del producto, con estimación y prioridad, para planificarlos en las iteraciones", "Pedir al equipo que las ejecute en su tiempo libre, sin incluirlas en la planificación de la iteración", "Trasladarlas a un documento aparte que el director revisará cada trimestre, a modo de seguimiento del proyecto", "Esperar a que el riesgo ocurra para ejecutar las acciones y así evitar dedicar esfuerzo a un evento que quizá nunca suceda"],
+"m": 1,
+"w": ["Sin espacio planificado, el trabajo de respuesta compite con la entrega y se descuida; no existe tiempo libre confiable en una iteración.", "Una revisión trimestral es demasiado espaciada para riesgos que cambian en cada iteración y no asegura que la acción se ejecute.", "Esperar al evento convierte la mitigación en una reacción tardía: el daño que la acción debía evitar ya habría ocurrido."],
+"e": "Las respuestas a riesgos son trabajo y deben planificarse como tal. Incluirlas en el backlog con estimación y prioridad hace visible su costo, permite al propietario del producto balancearlas con el valor y garantiza que se ejecuten en las iteraciones."
+},
+{
+"id": "bu03-044", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Un equipo ágil lanzó la versión con el módulo de facturación y el riesgo «fallo en la integración con la aduana digital» tenía su ventana de exposición hasta ese lanzamiento. La integración funcionó y ya no habrá más cambios en ella. ¿Qué debe hacer el director del proyecto con ese riesgo en el registro?",
+"o": ["Cambiar su estado a cerrado, anotar el motivo y la fecha, y conservarlo en el historial para las lecciones aprendidas", "Dejarlo abierto indefinidamente por si algún día la integración vuelve a presentar problemas inesperados", "Borrarlo del registro para que solo queden los riesgos vigentes y la lista resulte más corta", "Reducir su probabilidad a un valor mínimo y mantenerlo entre los riesgos principales para reportarlo al patrocinador en cada reunión"],
+"m": 1,
+"w": ["Mantener abiertos riesgos sin exposición satura el registro y dispersa la atención de los riesgos que sí requieren seguimiento.", "Borrar el riesgo destruye información sobre lo previsto y su desenlace, que sirve para estimar y aprender en proyectos futuros.", "Un riesgo sin exposición no se reporta como principal; mantenerlo con probabilidad mínima distorsiona el informe de la exposición real."],
+"e": "Un riesgo cuya ventana de exposición terminó se cierra explicitando el motivo y la fecha. El registro conserva el historial como fuente de lecciones aprendidas, mientras que los riesgos abiertos se limitan a los que aún pueden afectar."
+}
+,
+{
+"id": "bu03-045", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "e",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "El equipo ágil de una aplicación de pagos tiene un riesgo registrado: solo una desarrolladora conoce el módulo de conciliación y, si se ausenta, la entrega se detiene. El equipo decidió mitigarlo. ¿Qué acción corresponde para ejecutar esa respuesta?",
+"o": ["Incluir en las iteraciones trabajo en parejas y sesiones de transferencia para que otros dos integrantes aprendan el módulo", "Documentar el riesgo como aceptado y esperar a que ocurra la ausencia antes de definir qué hacer al respecto y cómo cubrir la entrega", "Acordar una compensación económica para la desarrolladora que cubra el costo de contratar a un reemplazo temporal", "Reasignar a la desarrolladora a otro proyecto para evitar que el módulo dependa de una sola persona del equipo"],
+"m": 1,
+"w": ["Aceptar sin acciones contradice la decisión de mitigar tomada por el equipo y mantiene la dependencia de una sola persona.", "Una compensación económica no recupera el conocimiento del módulo; la entrega seguiría detenida durante la ausencia.", "Retirar a la única experta del módulo agrava la dependencia: el equipo quedaría sin nadie que lo conozca."],
+"e": "Mitigar reduce la probabilidad o el impacto del riesgo. Distribuir el conocimiento mediante trabajo en parejas y transferencia reduce la dependencia de una sola persona y se ejecuta como parte del trabajo de las iteraciones."
+},
+{
+"id": "bu03-046", "d": "business-environment", "t": "business-environment-t05", "a": "h", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En un proyecto híbrido de implantación de una plataforma de datos para varios países, el equipo identifica que una ley de protección de datos en discusión podría exigir cambios arquitectónicos en todos los proyectos del programa. El director no tiene autoridad ni presupuesto para abordarlo. ¿Qué estrategia de respuesta es la MÁS adecuada?",
+"o": ["Escalar el riesgo al director del programa o al comité correspondiente, que tiene autoridad para gestionarlo, y dejar constancia en el registro", "Mitigar el riesgo con una reserva propia del proyecto, aunque no cubra los cambios que requieran los demás proyectos", "Aceptar pasivamente el riesgo y esperar a que la ley se apruebe para conocer sus efectos en el proyecto", "Transferir el riesgo al proveedor de la plataforma con una cláusula contractual, sin consultar al programa"],
+"m": 1,
+"w": ["Una reserva propia no basta para un riesgo transversal; el proyecto carece de autoridad para decidir cambios arquitectónicos comunes a todo el programa.", "Aceptar pasivamente un riesgo que supera la autoridad del proyecto lo deja sin dueño apropiado, y los efectos llegarán sin preparación.", "Transferirlo por contrato sin coordinar con el programa puede ser inviable para un cambio normativo que alcanza a todos los proyectos."],
+"e": "La estrategia de escalar se usa cuando la amenaza está fuera del alcance del proyecto o excede la autoridad del director. El riesgo pasa a un nivel con autoridad para gestionarlo, y el proyecto lo deja registrado a modo de referencia."
+},
+{
+"id": "bu03-047", "d": "business-environment", "t": "business-environment-t05", "a": "h", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "El patrocinador de un proyecto híbrido de transformación digital se queja de que el registro de riesgos, con más de sesenta filas, es ilegible y no le permite saber si la situación mejora o empeora. ¿Qué debe hacer el director del proyecto para comunicar el estado de los riesgos?",
+"o": ["Preparar un informe de riesgos breve con los principales riesgos, la tendencia de la exposición total y las decisiones que requieren su intervención", "Enviar semanalmente el registro completo en formato extenso, para que el patrocinador conozca todos los detalles", "Reducir el registro a los diez riesgos con mayor probabilidad, sin importar su impacto, para facilitar la lectura", "Comunicar verbalmente en cada reunión que los riesgos están bajo control y mostrar el registro solo cuando lo solicite"],
+"m": 1,
+"w": ["Enviar todo cada semana no resuelve la queja: la longitud del registro es lo que impide ver tendencias y decisiones.", "Seleccionar solo por probabilidad ignora el impacto; riesgos poco probables con efecto severo quedarían fuera del informe.", "Afirmar sin evidencia que todo está bajo control no informa la situación y resta credibilidad al director."],
+"e": "Los informes de riesgos se adaptan a su audiencia: los directivos necesitan los riesgos principales, la tendencia de la exposición y las decisiones pendientes, no el detalle completo. El registro sigue siendo la fuente para quien necesite profundizar."
+}
+,
+{
+"id": "bu03-048", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En la revisión de la iteración de un equipo ágil que construye una aplicación de transporte público, asisten el patrocinador y varios representantes de usuarios. El director del proyecto desea que conozcan los riesgos principales y su evolución sin dedicar mucho tiempo. ¿Qué debe hacer?",
+"o": ["Mostrar en un radiador de información visible los riesgos principales con su tendencia y comentarlos brevemente en la revisión", "Entregar un informe escrito de veinte páginas con todos los riesgos y pedir que lo lean antes de la siguiente iteración", "Posponer la información sobre riesgos a una reunión exclusiva con el patrocinador, para no preocupar a los representantes de usuarios", "Presentar solo los riesgos que ya ocurrieron durante la iteración y omitir los que continúan abiertos para el equipo"],
+"m": 1,
+"w": ["Un informe extenso rara vez se lee y no se integra a la dinámica de la revisión; se requiere un formato visual y breve.", "Ocultar los riesgos a los representantes de usuarios restringe la transparencia que la revisión busca y les impide aportar a las respuestas.", "Mostrar solo lo ocurrido omite las amenazas abiertas, que son las que más importan para las decisiones futuras de los interesados."],
+"e": "La transparencia es un principio ágil: los riesgos principales y su tendencia se muestran en un radiador de información y se comentan en la revisión. Así los interesados participan en las decisiones sin que la comunicación consuma tiempo del equipo."
+},
+{
+"id": "bu03-049", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "El equipo ágil de una aplicación de entregas observa que el riesgo de retraso del proveedor de mensajería pasó de exposición media a alta, porque ya perdió dos hitos preliminares. Esto amenaza la versión comprometida para dentro de tres semanas, y la próxima revisión con el patrocinador es en diez días. ¿Qué debe hacer el director del proyecto?",
+"o": ["Informar de inmediato al patrocinador del cambio en la exposición, con su efecto estimado en la versión y las opciones de respuesta", "Esperar a la revisión programada para presentar el cambio junto con el resto del avance de la versión", "Intentar recuperar el tiempo primero con el equipo y comunicar al patrocinador solo si la solución no funciona", "Enviar un correo a todos los interesados anunciando que la versión se cancelará si el proveedor no cumple"],
+"m": 1,
+"w": ["Diez días de espera pueden cerrar opciones de respuesta; el patrocinador necesita la información cuando cambia la exposición, no en un evento calendarizado.", "Ocultar el problema mientras se intenta resolver priva al patrocinador de la posibilidad de decidir y erosiona la confianza si la solución falla.", "Anunciar la cancelación sin análisis ni opciones genera alarma innecesaria y toma una decisión que corresponde a otros niveles."],
+"e": "Cuando la exposición de un riesgo cambia de forma significativa, se comunica sin esperar al evento programado. Informar con prontitud, junto con el efecto estimado y las opciones, permite al patrocinador decidir mientras todavía hay margen para actuar."
+},
+{
+"id": "bu03-050", "d": "business-environment", "t": "business-environment-t05", "a": "h", "df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En un proyecto híbrido de lanzamiento de una plataforma financiera, el patrocinador exige una fecha única de término y quiere saber qué tan seguros están. El director dispone de un análisis de riesgo del cronograma y del estado de las respuestas a los riesgos principales. ¿Cómo debe comunicar el impacto de los riesgos en la fecha?",
+"o": ["Presentar un rango de fechas con su nivel de confianza, explicar los riesgos que más influyen y qué respuestas pueden estrechar el rango", "Entregar la fecha más optimista del análisis, ya que es la que refleja el potencial del equipo, y ajustarla después si aparecen problemas durante la ejecución", "Entregar solo la fecha de la línea base, porque cambiarla en el informe indicaría falta de control de los riesgos del proyecto", "Negarse a dar una fecha mientras queden riesgos abiertos, ya que ninguna estimación puede ser confiable en esa situación"],
+"m": 1,
+"w": ["Dar la fecha más optimista sin mencionar su probabilidad crea una expectativa que el análisis no respalda y expone al proyecto a un incumplimiento.", "Ocultar el efecto de los riesgos detrás de la línea base elimina la información que justamente se pidió y reduce la transparencia.", "Negarse a dar una fecha incumple la responsabilidad del director; el análisis permite dar un rango fundamentado aunque haya incertidumbre."],
+"e": "Con riesgos abiertos, el estado del cronograma se comunica como un rango con su nivel de confianza, derivado del análisis de riesgo, junto con los factores que más influyen. Esto transmite la incertidumbre real y orienta qué respuestas reducen el rango."
+}
+]}
