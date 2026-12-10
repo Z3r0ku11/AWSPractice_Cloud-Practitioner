@@ -99,3 +99,6 @@ Conteo obtenido de las casillas `- [x]` / `- [ ]` de cada `tasks.md`.
 ## Addendum — Brecha del banco PMP
 - **DT-08 (nueva, cerrada en repositorio):** el banco PMP llegó a 500 de 500 preguntas; sesgo de longitud de la opción correcta corregido (28,2 %, límite 40 %). Mezcla por enfoque 40/33/27 % (predictivo/adaptativo/híbrido).
 - Siguen abiertas: licencia del contenido original (marcador de posición), revisión humana experta de las 500 preguntas PMP, comparación con el ECO privado. Los bancos AWS solo informan el sesgo de longitud (aif-c01 43,3 %, clf-c02 32,6 %, saa-c03 53,7 %) y no se corrigieron.
+
+## Addendum: publicación STAGE sprint03-spanish-first 1.0.0 (1.565 preguntas)
+- **DT-10 (abierta):** el smoke test de `.github/workflows/deploy-stage.yml` (paso «Smoke tests and version check») espera `data/<cert>.json`. El banco 1.0.0 publica `data/<bankId>.json` y `data/catalog-counts.json`. Un despliegue por workflow subiría los archivos y después fallaría el smoke. Mitigación: runbook CLI con verificación de `catalog-counts.json`. Resolver antes de cualquier despliegue por workflow. No bloquea el runbook CLI.
