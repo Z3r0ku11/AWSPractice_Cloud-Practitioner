@@ -1,5 +1,7 @@
 import { useState, type ChangeEvent } from 'react'
-import { certifications } from '../certifications'
+import BankInPreparation from '../components/BankInPreparation'
+import { useResolvedCerts } from '../hooks/useResolvedCerts'
+import type { ResolvedCert } from '../lib/activeBank'
 import { formatDateTime, NO_DATA } from '../lib/format'
 import { exportProgress, importProgress, loadProgress } from '../services/storage'
 
@@ -9,18 +11,41 @@ const MAX_IMPORT_BYTES = 5 * 1024 * 1024
 type Message = { kind: 'ok' | 'error'; text: string } | null
 
 export default function Progreso() {
-  const available = certifications.filter((c) => c.bankId !== null)
+  const resolved = useResolvedCerts()
+  const available = resolved.certs.filter((c) => c.bankId !== null)
+  if (resolved.status === 'loading') return <p role="status">Cargando catálogo…</p>
+  if (resolved.status === 'error') {
+    return (
+      <p role="alert" className="notice notice-bad">
+        No se pudieron cargar los conteos del catálogo: {resolved.message}
+      </p>
+    )
+  }
+  if (available.length === 0) {
+    return (
+      <div className="stack">
+        <h1>Mi progreso</h1>
+        <BankInPreparation action="Exportar progreso" />
+        <p className="muted">Los resultados de los bancos anteriores (inactivos) están en Historial.</p>
+      </div>
+    )
+  }
+  return <ProgresoView available={available} />
+}
+
+function ProgresoView({ available }: { available: ResolvedCert[] }) {
   const [certId, setCertId] = useState(available[0].id)
+  const scope = (available.find((c) => c.id === certId) ?? available[0]).scope
   const [message, setMessage] = useState<Message>(null)
   const [, setVersion] = useState(0)
 
   // bumping state forces a re-read of LocalStorage after an import.
-  const progress = loadProgress(certId)
+  const progress = loadProgress(certId, undefined, scope)
   const answered = Object.keys(progress.stats).length
   const last = progress.history.at(-1)
 
   const doExport = () => {
-    const blob = new Blob([exportProgress(certId)], { type: 'application/json' })
+    const blob = new Blob([exportProgress(certId, undefined, undefined, scope)], { type: 'application/json' })
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
@@ -41,7 +66,7 @@ export default function Progreso() {
       setMessage({ kind: 'error', text: 'El archivo supera el tamaño máximo permitido (5 MB).' })
       return
     }
-    const result = importProgress(await file.text(), certId)
+    const result = importProgress(await file.text(), certId, undefined, scope)
     if (result.ok) {
       setVersion((v) => v + 1)
       setMessage({ kind: 'ok', text: 'Progreso importado correctamente.' })

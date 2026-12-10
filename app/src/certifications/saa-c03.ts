@@ -12,12 +12,13 @@ export const saaC03: CertificationConfig = {
   body: 'Amazon Web Services',
   accent: 'aws',
   domains: [
-    { id: 'D1', name: 'Design Secure Architectures', weightPercent: 30 },
-    { id: 'D2', name: 'Design Resilient Architectures', weightPercent: 26 },
-    { id: 'D3', name: 'Design High-Performing Architectures', weightPercent: 24 },
-    { id: 'D4', name: 'Design Cost-Optimized Architectures', weightPercent: 20 },
+    { id: 'D1', name: 'Diseñar arquitecturas seguras', weightPercent: 30 },
+    { id: 'D2', name: 'Diseñar arquitecturas resilientes', weightPercent: 26 },
+    { id: 'D3', name: 'Diseñar arquitecturas de alto rendimiento', weightPercent: 24 },
+    { id: 'D4', name: 'Diseñar arquitecturas optimizadas en costos', weightPercent: 20 },
   ],
   exam: { questionCount: 65, durationMinutes: null, passingScore: 720 },
-  availability: 'disponible',
-  bankId: 'saa-c03',
+  availability: 'en-preparacion',
+  // The runtime bank comes from catalog-counts.json (lib/activeBank.ts).
+  bankId: null,
 }

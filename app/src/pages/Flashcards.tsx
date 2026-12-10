@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import type { CertificationConfig } from '../certifications'
+import BankInPreparation from '../components/BankInPreparation'
 import CertPicker from '../components/CertPicker'
 import { createRng, shuffle } from '../engines/quiz'
 import { useCertParam } from '../hooks/useCertParam'
-import { useBank } from '../hooks/useData'
-import { domainName } from '../lib/catalog'
+import LanguageSelector from '../components/LanguageSelector'
+import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
+import { isInsufficient, type ResolvedCert } from '../lib/activeBank'
 import type { LoadedBank } from '../services/bankService'
 import { loadFavorites, loadFlashcards, saveFavorites, saveFlashcards } from '../services/storage'
 import type { FlashcardEntry, FlashcardsState } from '../types/progress'
@@ -23,18 +24,32 @@ const STATUS_OPTIONS: { value: StatusFilter; label: string }[] = [
 ]
 
 export default function Flashcards() {
-  const { cert, list, setCert } = useCertParam()
+  const { status, message, retry, cert, list, setCert } = useCertParam()
   return (
     <div className="stack">
       <h1>Flashcards</h1>
-      <CertPicker list={list} value={cert.id} onChange={setCert} />
-      <FlashcardsLoader key={cert.id} cert={cert} />
+      {status === 'loading' && <p role="status">Cargando catálogo…</p>}
+      {status === 'error' && (
+        <p role="alert" className="notice notice-bad">
+          No se pudieron cargar los conteos del catálogo: {message}{' '}
+          <button type="button" className="btn" onClick={retry}>
+            Reintentar
+          </button>
+        </p>
+      )}
+      {status === 'ready' && !cert && <BankInPreparation action="Comenzar flashcards" />}
+      {cert && (
+        <>
+          <CertPicker list={list} value={cert.id} onChange={setCert} />
+          <FlashcardsLoader key={cert.id} cert={cert} />
+        </>
+      )}
     </div>
   )
 }
 
-function FlashcardsLoader({ cert }: { cert: CertificationConfig }) {
-  const bank = useBank(cert.bankId)
+function FlashcardsLoader({ cert }: { cert: ResolvedCert }) {
+  const bank = useLocalizedBank(cert.bankId, cert.bankVersion, cert.id)
   if (bank.status === 'loading') return <p role="status">Cargando tarjetas…</p>
   if (bank.status === 'error') {
     return (
@@ -47,15 +62,21 @@ function FlashcardsLoader({ cert }: { cert: CertificationConfig }) {
     )
   }
   if (bank.status !== 'ready') return null
-  return <Deck cert={cert} bank={bank.data} />
+  if (isInsufficient(bank.data.questions.length)) return <BankInPreparation action="Comenzar flashcards" code={cert.code} />
+  return (
+    <>
+      <LanguageSelector locale={bank.locale} />
+      <Deck cert={cert} bank={bank.data} locale={bank.locale} />
+    </>
+  )
 }
 
 const entryOf = (state: FlashcardsState, id: string): FlashcardEntry =>
   state.cards[id] ?? { status: 'pending', hard: false, updatedAt: new Date(0).toISOString() }
 
-function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
-  const [state, setState] = useState<FlashcardsState>(() => loadFlashcards(cert.id))
-  const [favorites, setFavorites] = useState<string[]>(() => loadFavorites(cert.id))
+function Deck({ cert, bank, locale }: { cert: ResolvedCert; bank: LoadedBank; locale: LocaleState }) {
+  const [state, setState] = useState<FlashcardsState>(() => loadFlashcards(cert.id, undefined, cert.scope))
+  const [favorites, setFavorites] = useState<string[]>(() => loadFavorites(cert.id, undefined, cert.scope))
   const [domainId, setDomainId] = useState('')
   const [taskId, setTaskId] = useState('')
   const [status, setStatus] = useState<StatusFilter>('todas')
@@ -104,12 +125,12 @@ function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
       cards: { ...state.cards, [id]: { ...entryOf(state, id), ...patch, updatedAt: new Date().toISOString() } },
     }
     setState(next)
-    saveFlashcards(next)
+    saveFlashcards(next, undefined, cert.scope)
   }
   const toggleFavorite = (id: string) => {
     const next = favSet.has(id) ? favorites.filter((f) => f !== id) : [...favorites, id]
     setFavorites(next)
-    saveFavorites(cert.id, next)
+    saveFavorites(cert.id, next, undefined, cert.scope)
   }
 
   const learned = bank.questions.filter((q) => entryOf(state, q.questionId).status === 'learned').length
@@ -136,7 +157,7 @@ function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
               <option value="">Todos</option>
               {cert.domains.map((d) => (
                 <option key={d.id} value={d.id}>
-                  {d.id === d.name ? d.name : `${d.id} · ${d.name}`}
+                  {d.id === d.name ? locale.domainName(cert, d.id) : `${d.id} · ${locale.domainName(cert, d.id)}`}
                 </option>
               ))}
             </select>
@@ -192,7 +213,8 @@ function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
         <CardView
           key={card.questionId}
           cert={cert}
-          card={card}
+          card={locale.view(card)}
+          locale={locale}
           position={index}
           total={deck.length}
           entry={entryOf(state, card.questionId)}
@@ -218,7 +240,8 @@ function Deck({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
 }
 
 interface CardProps {
-  cert: CertificationConfig
+  locale: LocaleState
+  cert: ResolvedCert
   card: Question
   position: number
   total: number
@@ -248,7 +271,7 @@ function CardView(p: CardProps) {
           </strong>
         </p>
         <p className="row">
-          <span className="badge">{domainName(p.cert, card.domainId)}</span>
+          <span className="badge">{p.locale.domainName(p.cert, card.domainId)}</span>
           <span className={entry.status === 'learned' ? 'badge badge-ok' : 'badge badge-warn'}>
             {entry.status === 'learned' ? 'Aprendida' : 'Pendiente'}
           </span>

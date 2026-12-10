@@ -1,18 +1,44 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
-import { answerCurrent, counts, startSession } from './helpers'
+import { answerCurrent, mockBanks, startSession } from './helpers'
 
 test.describe('catalog and navigation', () => {
-  test('catalog shows real counts and availability', async ({ page }) => {
+  test('with no active bank every certification shows Banco en preparación and cannot start', async ({ page }) => {
+    // The repo now publishes a real CLF-C02 bank; this test covers the empty state with intercepted counts.
+    await mockBanks(page, [])
+    await page.goto('/')
+    await expect(page.getByText('Banco en preparación')).toHaveCount(4)
+    await expect(page.getByText('0 preguntas activas')).toHaveCount(4)
+    await expect(page.getByText('Disponible')).toHaveCount(0)
+    await expect(page.getByRole('link', { name: /Practicar/ })).toHaveCount(0)
+    for (const b of await page.getByRole('button', { name: /Practicar/ }).all()) await expect(b).toBeDisabled()
+    await expect(page.getByText(/no es material oficial de AWS ni de PMI/)).toBeVisible()
+    for (const [route, action] of [
+      ['/#/practica', 'Comenzar práctica'],
+      ['/#/simulacro', 'Comenzar simulacro'],
+      ['/#/flashcards', 'Comenzar flashcards'],
+    ]) {
+      await page.goto(route)
+      await expect(page.getByText('Banco en preparación').first()).toBeVisible()
+      await expect(page.getByRole('button', { name: action })).toBeDisabled()
+    }
+  })
+  test('an active bank shows its own count and enables Practicar; the others stay in preparation', async ({ page }) => {
+    await mockBanks(page, ['clf-c02'], 25)
     await page.goto('/')
     const clf = page.locator('article', { hasText: 'AWS Certified Cloud Practitioner' })
     await expect(clf.getByText('Disponible')).toBeVisible()
-    await expect(clf.getByText(String(counts.certifications['clf-c02'].total), { exact: true })).toBeVisible()
-    const saa = page.locator('article', { hasText: 'Solutions Architect' })
-    await expect(saa.getByText('Disponible')).toBeVisible()
-    const pmp = page.locator('article', { hasText: 'Project Management Professional' })
-    await expect(pmp.getByText(`Muestra limitada (${counts.certifications['pmp-2026'].total})`)).toBeVisible()
-    await expect(page.getByText(/no es material oficial de AWS ni de PMI/)).toBeVisible()
+    await expect(clf.getByText('100', { exact: true })).toBeVisible()
+    await expect(clf.getByRole('link', { name: /Practicar/ })).toBeVisible()
+    await expect(page.getByText('Banco en preparación')).toHaveCount(3)
+  })
+  test('no language selector is rendered', async ({ page }) => {
+    await mockBanks(page, ['clf-c02'])
+    for (const route of ['/', '/#/practica', '/#/simulacro', '/#/flashcards', '/#/configuracion']) {
+      await page.goto(route)
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+      await expect(page.getByLabel('Idioma del contenido')).toHaveCount(0)
+    }
   })
 
   test('every navigation link opens its page', async ({ page }) => {
@@ -41,6 +67,7 @@ test.describe('catalog and navigation', () => {
   })
 
   test('dashboard shows "Sin datos" before any answer', async ({ page }) => {
+    await mockBanks(page)
     await page.goto('/#/certificaciones/clf-c02')
     await expect(page.getByRole('heading', { name: 'Resumen' })).toBeVisible()
     await expect(page.getByText('Sin datos').first()).toBeVisible()
@@ -126,6 +153,7 @@ test.describe('progress export and import', () => {
   })
 
   test('rejects an invalid import file and writes nothing', async ({ page }) => {
+    await mockBanks(page)
     await page.goto('/#/progreso')
     await page.locator('#import').setInputFiles({
       name: 'malo.json',
@@ -150,6 +178,7 @@ test.describe('layout and theme', () => {
   })
 
   test('375px viewport has no horizontal scroll', async ({ page }) => {
+    await mockBanks(page)
     await page.setViewportSize({ width: 375, height: 800 })
     const noOverflow = async () =>
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
@@ -166,7 +195,7 @@ test.describe('layout and theme', () => {
 test.describe('accessibility smoke (axe)', () => {
   test('Inicio has no detectable violations', async ({ page }) => {
     await page.goto('/')
-    await expect(page.getByText('Disponible').first()).toBeVisible()
+    await expect(page.getByRole('article').first()).toBeVisible()
     const results = await new AxeBuilder({ page }).analyze()
     expect(results.violations).toEqual([])
   })

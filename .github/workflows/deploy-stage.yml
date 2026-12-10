@@ -205,6 +205,7 @@ jobs:
           for attempt in 1 2 3 4 5 6; do
             deployed="$(curl -fsS --proto '=https' "${STAGE_URL}/version.json" | sed -n 's/.*"commit":"\([^"]*\)".*/\1/p')"
             [ "${deployed}" = "${SHA}" ] && break
+            echo "Attempt ${attempt}: STAGE serves '${deployed:-none}', waiting for ${SHA}" >&2
             sleep 10
           done
           [ "${deployed}" = "${SHA}" ] || { echo "STAGE serves '${deployed:-none}', expected ${SHA}" >&2; exit 1; }

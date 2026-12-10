@@ -10,13 +10,14 @@ export const aifC01: CertificationConfig = {
   body: 'Amazon Web Services',
   accent: 'aws',
   domains: [
-    { id: 'D1', name: 'Fundamentals of AI and ML', weightPercent: 20 },
-    { id: 'D2', name: 'Fundamentals of Generative AI', weightPercent: 24 },
-    { id: 'D3', name: 'Applications of Foundation Models', weightPercent: 28 },
-    { id: 'D4', name: 'Guidelines for Responsible AI', weightPercent: 14 },
-    { id: 'D5', name: 'Security, Compliance, and Governance', weightPercent: 14 },
+    { id: 'D1', name: 'Fundamentos de IA y ML', weightPercent: 20 },
+    { id: 'D2', name: 'Fundamentos de IA generativa', weightPercent: 24 },
+    { id: 'D3', name: 'Aplicaciones de modelos fundacionales', weightPercent: 28 },
+    { id: 'D4', name: 'Directrices para IA responsable', weightPercent: 14 },
+    { id: 'D5', name: 'Seguridad, cumplimiento y gobernanza', weightPercent: 14 },
   ],
   exam: { questionCount: 65, durationMinutes: 90, passingScore: 700 },
-  availability: 'disponible',
-  bankId: 'aif-c01',
+  availability: 'en-preparacion',
+  // The runtime bank comes from catalog-counts.json (lib/activeBank.ts).
+  bankId: null,
 }

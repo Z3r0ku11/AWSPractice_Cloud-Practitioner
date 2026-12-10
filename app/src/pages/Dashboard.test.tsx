@@ -6,18 +6,12 @@ import App from '../App'
 import { clearDataCache } from '../hooks/useData'
 import { formatCount, formatPercent } from '../lib/format'
 import { emptyProgress, saveProgress } from '../services/storage'
+import { scopeOf, stubBanks } from '../test/data'
 import { makeBank } from '../test/fixtures'
 
 function stubBank() {
   const questions = makeBank(4)
-  vi.stubGlobal(
-    'fetch',
-    vi.fn(async () => ({
-      ok: true,
-      status: 200,
-      json: async () => ({ certificationId: 'clf-c02', contentVersion: '1.0.0', count: 4, questions }),
-    })),
-  )
+  stubBanks({ 'clf-c02': questions })
 }
 
 async function renderDashboard() {
@@ -54,7 +48,7 @@ describe('dashboard summary (requirement 1)', () => {
       // answered twice, last attempt wrong
       q2: { attempts: 2, correct: 1, consecutiveCorrect: 0, lastCorrect: false, lastAnsweredAt: at },
     }
-    saveProgress(progress)
+    saveProgress(progress, undefined, scopeOf('clf-c02'))
     await renderDashboard()
 
     expect(tile('Cobertura')).toBe('50 %') // 2 of 4 questions answered
@@ -83,20 +77,13 @@ describe('per-domain bars and weakest-domain recommendations (requirement 3)', (
 
   it('draws a bar per domain with data and recommends the weakest domains first', async () => {
     const questions = makeBank(6, ['D1', 'D2', 'D3']) // q1,q4 D1; q2,q5 D2; q3,q6 D3
-    vi.stubGlobal(
-      'fetch',
-      vi.fn(async () => ({
-        ok: true,
-        status: 200,
-        json: async () => ({ certificationId: 'clf-c02', contentVersion: '1.0.0', count: 6, questions }),
-      })),
-    )
+    stubBanks({ 'clf-c02': questions })
     const at = '2026-01-01T10:00:00.000Z'
     const ok = { attempts: 1, correct: 1, consecutiveCorrect: 1, lastCorrect: true, lastAnsweredAt: at }
     const bad = { attempts: 1, correct: 0, consecutiveCorrect: 0, lastCorrect: false, lastAnsweredAt: at }
     const progress = emptyProgress('clf-c02')
     progress.stats = { q1: ok, q4: ok, q2: bad, q3: ok, q6: bad } // D1 100 %, D2 0 %, D3 50 %
-    saveProgress(progress)
+    saveProgress(progress, undefined, scopeOf('clf-c02'))
     await renderDashboard()
 
     const chart = screen.getByRole('img')
@@ -108,9 +95,9 @@ describe('per-domain bars and weakest-domain recommendations (requirement 3)', (
       'listitem',
     )
     expect(items.map((li) => li.textContent)).toEqual([
-      'Repasa Security & Compliance: 0 % de aciertos.',
-      'Repasa Cloud Technology & Services: 50 % de aciertos.',
-      'Repasa Cloud Concepts: 100 % de aciertos.',
+      'Repasa Seguridad y cumplimiento: 0 % de aciertos.',
+      'Repasa Tecnología y servicios en la nube: 50 % de aciertos.',
+      'Repasa Conceptos de la nube: 100 % de aciertos.',
     ])
   })
 })
@@ -154,7 +141,7 @@ describe('"Sin datos" instead of 0 (requirement 2)', () => {
     progress.stats = {
       q1: { attempts: 1, correct: 0, consecutiveCorrect: 0, lastCorrect: false, lastAnsweredAt: '2026-01-01T10:00:00.000Z' },
     }
-    saveProgress(progress)
+    saveProgress(progress, undefined, scopeOf('clf-c02'))
     await renderDashboard()
 
     expect(tile('Rendimiento')).toBe('0 %')
@@ -172,15 +159,8 @@ describe('Reintentar tras un fallo de carga (DT-05)', () => {
 
   it('shows the error, retries on click and renders the dashboard after a successful reload', async () => {
     const questions = makeBank(4)
-    const fetchMock = vi
-      .fn()
-      .mockResolvedValueOnce({ ok: false, status: 503, json: async () => ({}) })
-      .mockResolvedValue({
-        ok: true,
-        status: 200,
-        json: async () => ({ certificationId: 'clf-c02', contentVersion: '1.0.0', count: 4, questions }),
-      })
-    vi.stubGlobal('fetch', fetchMock)
+    const failBank = { 'clf-c02': 503 } as Record<string, number>
+    const fetchMock = stubBanks({ 'clf-c02': questions }, { failBank })
     await import('./Dashboard')
     render(
       <MemoryRouter initialEntries={['/certificaciones/clf-c02']}>
@@ -190,12 +170,12 @@ describe('Reintentar tras un fallo de carga (DT-05)', () => {
     const alert = await screen.findByRole('alert')
     expect(alert).toHaveTextContent('No se pudo cargar el banco')
     expect(alert).toHaveTextContent('HTTP 503')
-    expect(fetchMock).toHaveBeenCalledTimes(1)
-
+    expect(fetchMock).toHaveBeenCalledTimes(2) // counts + bank
+    delete failBank['clf-c02']
     await userEvent.click(within(alert).getByRole('button', { name: 'Reintentar' }))
 
     await screen.findByRole('heading', { name: /panel/ })
     expect(screen.queryByRole('alert')).toBeNull()
-    expect(fetchMock).toHaveBeenCalledTimes(2)
+    expect(fetchMock).toHaveBeenCalledTimes(3)
   })
 })

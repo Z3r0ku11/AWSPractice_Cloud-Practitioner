@@ -1,8 +1,11 @@
 import { useState, type FormEvent } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
-import { certifications, getCertification } from '../certifications'
+import BankInPreparation from '../components/BankInPreparation'
+import { useResolvedCerts } from '../hooks/useResolvedCerts'
+import { isInsufficient, type ResolvedCert } from '../lib/activeBank'
 import { availableCount, createSession, selectQuestions } from '../engines/quiz'
-import { useBank } from '../hooks/useData'
+import LanguageSelector from '../components/LanguageSelector'
+import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
 import type { LoadedBank } from '../services/bankService'
 import { loadFavorites, loadProgress, loadSession, saveSession } from '../services/storage'
 import type { QuizMode, SelectionMode } from '../types/progress'
@@ -21,9 +24,40 @@ const DEFAULT_COUNT = 10
 
 export default function Practica() {
   const [params, setParams] = useSearchParams()
-  const available = certifications.filter((c) => c.bankId !== null)
+  const resolved = useResolvedCerts()
+  const available = resolved.certs.filter((c) => c.bankId !== null)
   const requested = params.get('cert')
   const cert = available.find((c) => c.id === requested) ?? available[0]
+
+  if (resolved.status === 'loading') {
+    return (
+      <div className="stack">
+        <h1>Práctica</h1>
+        <p role="status">Cargando catálogo…</p>
+      </div>
+    )
+  }
+  if (resolved.status === 'error') {
+    return (
+      <div className="stack">
+        <h1>Práctica</h1>
+        <p role="alert" className="notice notice-bad">
+          No se pudieron cargar los conteos del catálogo: {resolved.message}{' '}
+          <button type="button" className="btn" onClick={resolved.retry}>
+            Reintentar
+          </button>
+        </p>
+      </div>
+    )
+  }
+  if (!cert) {
+    return (
+      <div className="stack">
+        <h1>Práctica</h1>
+        <BankInPreparation action="Comenzar práctica" />
+      </div>
+    )
+  }
 
   return (
     <div className="stack">
@@ -38,7 +72,7 @@ export default function Practica() {
           ))}
         </select>
       </div>
-      <SetupLoader key={cert.id} certId={cert.id} initial={initialFromParams(params)} />
+      <SetupLoader key={cert.id} cert={cert} initial={initialFromParams(params)} />
     </div>
   )
 }
@@ -59,9 +93,8 @@ function initialFromParams(params: URLSearchParams): Initial {
   }
 }
 
-function SetupLoader({ certId, initial }: { certId: string; initial: Initial }) {
-  const cert = getCertification(certId)!
-  const bank = useBank(cert.bankId)
+function SetupLoader({ cert, initial }: { cert: ResolvedCert; initial: Initial }) {
+  const bank = useLocalizedBank(cert.bankId, cert.bankVersion, cert.id)
   if (bank.status === 'loading') return <p role="status">Cargando preguntas…</p>
   if (bank.status === 'error') {
     return (
@@ -71,15 +104,22 @@ function SetupLoader({ certId, initial }: { certId: string; initial: Initial }) 
     )
   }
   if (bank.status !== 'ready') return null
-  return <Setup certId={certId} bank={bank.data} initial={initial} />
+  if (isInsufficient(bank.data.questions.length)) return <BankInPreparation action="Comenzar práctica" code={cert.code} />
+  return (
+    <>
+      <LanguageSelector locale={bank.locale} />
+      <Setup cert={cert} bank={bank.data} initial={initial} locale={bank.locale} />
+    </>
+  )
 }
 
-function Setup({ certId, bank, initial }: { certId: string; bank: LoadedBank; initial: Initial }) {
-  const cert = getCertification(certId)!
+function Setup({ cert, bank, initial, locale }: { cert: ResolvedCert; bank: LoadedBank; initial: Initial; locale: LocaleState }) {
+  const certId = cert.id
+  const scope = cert.scope
   const navigate = useNavigate()
-  const [progress] = useState(() => loadProgress(certId))
-  const [favorites] = useState(() => loadFavorites(certId))
-  const [saved] = useState(() => loadSession(certId))
+  const [progress] = useState(() => loadProgress(certId, undefined, scope))
+  const [favorites] = useState(() => loadFavorites(certId, undefined, scope))
+  const [saved] = useState(() => loadSession(certId, undefined, scope))
   const [mode, setMode] = useState<QuizMode>('practice')
   const taskIds = [...new Set(bank.questions.flatMap((q) => (q.taskId ? [q.taskId] : [])))].sort()
   const initialSelection: SelectionMode =
@@ -131,7 +171,7 @@ function Setup({ certId, bank, initial }: { certId: string; bank: LoadedBank; in
       now,
       timeLimitSec,
     })
-    saveSession(session)
+    saveSession(session, undefined, scope)
     navigate(`/quiz/${certId}`)
   }
 
@@ -181,7 +221,7 @@ function Setup({ certId, bank, initial }: { certId: string; bank: LoadedBank; in
           <select id="domain" value={domainId} onChange={(e) => setDomainId(e.target.value)}>
             {cert.domains.map((d) => (
               <option key={d.id} value={d.id}>
-                {d.id} · {d.name}
+                {d.id} · {locale.domainName(cert, d.id)}
               </option>
             ))}
           </select>

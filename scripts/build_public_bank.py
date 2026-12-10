@@ -1,5 +1,8 @@
-"""Copy authorized banks to app/public/data and write catalog counts.
+"""Copy ACTIVE banks to app/public/data and write catalog counts.
 
+Only banks whose lifecycle in question-bank/governance/lifecycle.json is ACTIVE are published. INACTIVE, ARCHIVED and
+QUARANTINE banks (legacy banks, the es-419 catalog) stay under question-bank/ and never reach app/public/data.
+Certifications without an active bank get an empty count (total 0, byDomain {}).
 Asserts that no quarantined content reaches app/public/data. Run after scripts/build_bank.py.
 Usage: python scripts/build_public_bank.py
 """
@@ -15,12 +18,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from deduplication.dedup import exact_key  # noqa: E402
 from importers.common import QUARANTINE_ROOT, REPO_ROOT  # noqa: E402
+from validators import lifecycle  # noqa: E402
 
-AWS_CERTS = ("clf-c02", "aif-c01", "saa-c03")
 PMP_CERT = "pmp-2026"
-BANK_DIR = REPO_ROOT / "question-bank" / "aws"
-PMP_BANK = REPO_ROOT / "question-bank" / "pmi" / PMP_CERT / "bank.json"
 PUBLIC_DIR = REPO_ROOT / "app" / "public" / "data"
+COUNTS_FILE = "catalog-counts.json"
 
 
 RULE_REASONS = {"provenance-not-documented", "not-imported-sprint-01"}
@@ -53,29 +55,67 @@ def assert_no_quarantined_content(cert: str, public_text: str, authorized: list[
             raise AssertionError(f"{cert}: quarantined content published ({rec['questionId']}, {entry['reasons']})")
     return checked
 
-def main() -> int:
-    PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
-    counts: dict = {"certifications": {}}
-    for cert in AWS_CERTS + (PMP_CERT,):
-        src = PMP_BANK if cert == PMP_CERT else BANK_DIR / cert / "bank.json"
-        dst = PUBLIC_DIR / f"{cert}.json"
+
+def remove_stale_public(public_dir: Path, entries: list[dict]) -> int:
+    """Delete generated public copies of non-active banks and the es-419 catalog folder. Sources stay in question-bank/."""
+    removed = 0
+    for e in entries:
+        if e["lifecycle"] != "ACTIVE":
+            target = public_dir / f"{e['bankId']}.json"
+            if target.exists():
+                target.unlink()
+                removed += 1
+    i18n = public_dir / "i18n"
+    if i18n.exists():
+        shutil.rmtree(i18n)
+        removed += 1
+    return removed
+
+
+def build_counts(entries: list[dict], repo_root: Path, public_dir: Path, quarantine_root: Path) -> dict:
+    """Copy ACTIVE banks to public_dir and return the catalog counts (active banks only)."""
+    certs = sorted({e["certificationId"] for e in entries} | {PMP_CERT})
+    questions: dict[str, list[dict]] = {c: [] for c in certs}
+    banks: dict[str, list[dict]] = {c: [] for c in certs}
+    for e in lifecycle.active_banks(entries):
+        src = repo_root / e["path"]
+        dst = public_dir / f"{e['bankId']}.json"
         shutil.copyfile(src, dst)
-        bank = json.loads(src.read_text(encoding="utf-8"))
-        questions = bank["questions"]
-        text = dst.read_text(encoding="utf-8")
-        checked = assert_no_quarantined_content(cert, text, questions, QUARANTINE_ROOT)
-        by_domain = Counter(q["domainId"] or "null" for q in questions)
+        qs = json.loads(src.read_text(encoding="utf-8"))["questions"]
+        if any(q.get("publicationStatus") != "authorized" for q in qs):
+            raise AssertionError(f"{e['bankId']}: non-authorized record in an active bank")
+        # New Spanish-first certifications may have no quarantine file yet; then there is nothing to compare against.
+        checked = assert_no_quarantined_content(e["certificationId"], dst.read_text(encoding="utf-8"), qs, quarantine_root) \
+            if (quarantine_root / e["certificationId"] / "quarantine.json").exists() else 0
+        questions[e["certificationId"]] += qs
+        banks[e["certificationId"]].append({
+            "bankId": e["bankId"], "language": e["language"], "version": e["version"],
+            "lifecycle": e["lifecycle"], "total": len(qs),
+        })
+        print(f"{e['bankId']}: {len(qs)} questions copied; {checked} quarantined records checked, no leak")
+    counts: dict = {"certifications": {}}
+    for cert in certs:
+        qs = questions[cert]
+        by_domain = Counter(q["domainId"] or "null" for q in qs)
         counts["certifications"][cert] = {
-            "total": len(questions),
+            "total": len(qs),
             "byDomain": dict(sorted(by_domain.items())),
-            "byType": dict(sorted(Counter(q["questionType"] for q in questions).items())),
+            "byType": dict(sorted(Counter(q["questionType"] for q in qs).items())),
+            "banks": banks[cert],
         }
         if cert == PMP_CERT:
-            counts["certifications"][cert]["byApproach"] = dict(sorted(Counter(q["developmentApproach"] or "null" for q in questions).items()))
-        print(f"{cert}: {len(questions)} questions copied; {checked} quarantined records checked, no leak")
-    (PUBLIC_DIR / "catalog-counts.json").write_text(
-        json.dumps(counts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n"
-    )
+            counts["certifications"][cert]["byApproach"] = dict(sorted(Counter(q["developmentApproach"] or "null" for q in qs).items()))
+    return counts
+
+
+def main() -> int:
+    entries = lifecycle.load_lifecycle()
+    PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
+    removed = remove_stale_public(PUBLIC_DIR, entries)
+    counts = build_counts(entries, REPO_ROOT, PUBLIC_DIR, QUARANTINE_ROOT)
+    (PUBLIC_DIR / COUNTS_FILE).write_text(json.dumps(counts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    active = sum(c["total"] for c in counts["certifications"].values())
+    print(f"public data: {len(lifecycle.active_banks(entries))} active bank(s), {active} questions, {removed} stale public item(s) removed")
     return 0
 
 

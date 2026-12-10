@@ -40,7 +40,7 @@ export interface CertificationConfig {
   /** null when the official values are not verified (simulator is deferred). */
   exam: ExamConfig | null
   availability: Availability
-  /** File under /data without extension; null when no authorized bank exists. */
+  /** Static default: null. The ACTIVE bank (file under /data without extension) is resolved at runtime from catalog-counts.json. */
   bankId: string | null
   /** Task/enabler outline; only certifications with an ECO (PMP) define it. */
   ecoTasks?: readonly EcoTask[]

@@ -207,6 +207,7 @@
             "verified",
             "ai-reviewed",
             "unverified",
+            "needs-review",
             "contradiction",
             "invalid"
           ]
@@ -225,6 +226,33 @@
     },
     "contentVersion": {
       "type": "string"
+    },
+    "examVersion": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "bankVersion": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sourceUrl": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "lifecycle": {
+      "enum": [
+        "ACTIVE",
+        "INACTIVE",
+        "ARCHIVED",
+        "QUARANTINE",
+        null
+      ]
     },
     "contentRevision": {
       "type": [

@@ -5,7 +5,7 @@ export default function Certificaciones() {
     <div className="stack">
       <h1>Certificaciones</h1>
       <p className="muted">
-        Los conteos corresponden a preguntas autorizadas para publicación. Las preguntas en cuarentena no se muestran.
+        Los conteos corresponden solo a preguntas activas de bancos en español autorizados. Los bancos desactivados, archivados y en cuarentena no se cuentan.
       </p>
       <Catalog detailed />
     </div>

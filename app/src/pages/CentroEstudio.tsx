@@ -1,16 +1,24 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import type { CertificationConfig } from '../certifications'
 import CertPicker from '../components/CertPicker'
 import { unitsFor, type StudyReference, type StudyUnit } from '../content/study'
 import { useCertParam } from '../hooks/useCertParam'
+import type { ResolvedCert } from '../lib/activeBank'
 import { domainName } from '../lib/catalog'
 import { formatDate } from '../lib/format'
 
-const hasUnits = (c: CertificationConfig) => unitsFor(c.id).length > 0
+const hasUnits = (c: ResolvedCert) => unitsFor(c.id).length > 0
 
 export default function CentroEstudio() {
   const { cert, list, setCert } = useCertParam(hasUnits)
+  if (!cert) {
+    return (
+      <div className="stack">
+        <h1>Centro de estudio</h1>
+        <p className="notice">No hay unidades de estudio disponibles.</p>
+      </div>
+    )
+  }
   return (
     <div className="stack">
       <h1>Centro de estudio</h1>
@@ -24,7 +32,7 @@ export default function CentroEstudio() {
   )
 }
 
-function Units({ cert }: { cert: CertificationConfig }) {
+function Units({ cert }: { cert: ResolvedCert }) {
   const [domainId, setDomainId] = useState('')
   const all = unitsFor(cert.id)
   const units = domainId ? all.filter((u) => u.domainId === domainId) : all
@@ -51,7 +59,7 @@ function Units({ cert }: { cert: CertificationConfig }) {
   )
 }
 
-function Unit({ unit, cert }: { unit: StudyUnit; cert: CertificationConfig }) {
+function Unit({ unit, cert }: { unit: StudyUnit; cert: ResolvedCert }) {
   const quiz = unit.taskId
     ? `/practica?cert=${cert.id}&selection=competency&task=${encodeURIComponent(unit.taskId)}`
     : `/practica?cert=${cert.id}&selection=domain&domain=${encodeURIComponent(unit.domainId)}`
@@ -80,14 +88,24 @@ function Unit({ unit, cert }: { unit: StudyUnit; cert: CertificationConfig }) {
           ))}
         </ul>
       </section>
-      {cert.bankId !== null && (
-        <div>
+      <div>
+        {cert.bankId !== null ? (
           <Link className="btn btn-primary" to={quiz}>
             Practicar este tema
             <span className="visually-hidden">: {unit.title}</span>
           </Link>
-        </div>
-      )}
+        ) : (
+          <>
+            <button type="button" className="btn btn-primary" disabled aria-describedby={`sin-banco-${unit.id}`}>
+              Practicar este tema
+              <span className="visually-hidden">: {unit.title}</span>
+            </button>
+            <p id={`sin-banco-${unit.id}`} className="muted">
+              Banco en preparación: no hay preguntas activas para practicar este tema.
+            </p>
+          </>
+        )}
+      </div>
     </article>
   )
 }

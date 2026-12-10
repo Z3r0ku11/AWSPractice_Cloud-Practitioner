@@ -1,4 +1,13 @@
 # Changelog
+## Unreleased - Sprint 03 Spanish-first, bancos 1.0.0 con 1.565 preguntas autorizadas
+- Bancos activos (versión 1.0.0, actualizados en su lugar): CLF-C02 236, AIF-C01 180, SAA-C03 237, PMP 2026 912. Total 1.565 de la meta de 1.650.
+- Quedan sin publicar 85 preguntas nuevas: 67 pendientes (sin decisión o con supuesto no confirmado) y 18 rechazadas. Ninguna se publica por defecto.
+- Revisión: 900 preguntas nuevas revisadas por nueve revisores de IA independientes del autor. No es revisión humana de experto. El PDF del ECO de PMI no pudo leerse con las herramientas; las preguntas PMP se revisaron contra el documento citado por conocimiento de dominio.
+- Referencias corregidas: 26 citas textuales de PMP reemplazadas por la URL oficial del ECO 2026; tres enlaces 404 (CLF-C02 x2, SAA-C03 x1) reemplazados por páginas oficiales verificadas con HTTP 200. Enunciados, opciones y claves no cambian.
+- Versión: no se creó 1.1.0. Desactivar 1.0.0 habría activado la compuerta de IDs legados, porque las versiones reemplazadas comparten questionId con la activa. No se modificó ninguna prueba de gobernanza.
+- Pipeline: build_es_bank.py registra el revisor y la fecha de cada decisión.
+- Verificación local: pytest 118/118; validate_bank 0 problemas; typecheck y lint OK; Vitest 258/258; Playwright 44 pasan y 3 omitidas; build OK; check_dist 0 problemas; escaneo de secretos 0 hallazgos.
+
 ## v0.3.1-stage — PMP 2026 con 500 preguntas publicado en STAGE
 Publicado en STAGE: commit `14a7c109480a5204cd2811c4dab767237944cc10` (tag `v0.3.1-stage`). Invalidación CloudFront `ICURFVQPW648JGF8QWVPEV0DE8` (Completed). Bancos en STAGE: CLF-C02 1438, AIF-C01 409, SAA-C03 520, PMP 2026 500. Sin rollback. `v0.3.0-stage` y `v0.2.0-stage` no se tocan.
 ## Unreleased — Cierre de la brecha del banco PMP 2026 (sin etiqueta nueva)

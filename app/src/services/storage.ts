@@ -15,9 +15,21 @@ import {
 /** Namespace for data shared by all certifications (e.g. theme). */
 export const GLOBAL_ID = 'global'
 
-type Kind = 'progress' | 'session' | 'favorites' | 'settings' | 'exams' | 'flashcards'
+type Kind = 'progress' | 'session' | 'favorites' | 'settings' | 'exams' | 'flashcards' | 'language' | 'legacy'
 
-export const storageKey = (certId: string, kind: Kind) => `cph:v1:${certId}:${kind}`
+/**
+ * Bank scope of a result: `<bankId>@<version>`. Results of a new (ACTIVE) bank live under
+ * `cph:v1:<certId>:<bankId>@<version>:<kind>`. Without a scope the key is the legacy
+ * `cph:v1:<certId>:<kind>`, which holds results of the previous (inactive) banks and is never written by
+ * the pages of the new banks.
+ */
+export type Scope = string | null | undefined
+
+const SCOPE_PATTERN = /^[A-Za-z0-9][A-Za-z0-9._-]*@[A-Za-z0-9][A-Za-z0-9._-]*$/
+export const isScope = (v: unknown): v is string => typeof v === 'string' && SCOPE_PATTERN.test(v)
+
+export const storageKey = (certId: string, kind: Kind, scope?: Scope) =>
+  scope ? `cph:v1:${certId}:${scope}:${kind}` : `cph:v1:${certId}:${kind}`
 
 const isRecord = (v: unknown): v is Record<string, unknown> =>
   typeof v === 'object' && v !== null && !Array.isArray(v)
@@ -212,55 +224,54 @@ export function parseSettings(v: unknown): Settings | null {
 
 /* ---------- per-certification accessors (corrupt data falls back to defaults) ---------- */
 
-export function loadProgress(certId: string, storage?: Storage): Progress {
-  return parseProgress(readJson(storageKey(certId, 'progress'), storage), certId) ?? emptyProgress(certId)
+export function loadProgress(certId: string, storage?: Storage, scope?: Scope): Progress {
+  return parseProgress(readJson(storageKey(certId, 'progress', scope), storage), certId) ?? emptyProgress(certId)
 }
 
-export function saveProgress(progress: Progress, storage?: Storage): boolean {
-  return writeJson(storageKey(progress.certId, 'progress'), progress, storage)
+export function saveProgress(progress: Progress, storage?: Storage, scope?: Scope): boolean {
+  return writeJson(storageKey(progress.certId, 'progress', scope), progress, storage)
 }
 
-export function loadSession(certId: string, storage?: Storage): QuizSession | null {
-  return parseSession(readJson(storageKey(certId, 'session'), storage), certId)
+export function loadSession(certId: string, storage?: Storage, scope?: Scope): QuizSession | null {
+  return parseSession(readJson(storageKey(certId, 'session', scope), storage), certId)
 }
 
-export function saveSession(session: QuizSession, storage?: Storage): boolean {
-  return writeJson(storageKey(session.certId, 'session'), session, storage)
+export function saveSession(session: QuizSession, storage?: Storage, scope?: Scope): boolean {
+  return writeJson(storageKey(session.certId, 'session', scope), session, storage)
 }
 
-export function clearSession(certId: string, storage?: Storage): void {
+export function clearSession(certId: string, storage?: Storage, scope?: Scope): void {
   try {
-    getStorage(storage)?.removeItem(storageKey(certId, 'session'))
+    getStorage(storage)?.removeItem(storageKey(certId, 'session', scope))
   } catch {
     /* storage unavailable */
   }
 }
 
-export function loadFavorites(certId: string, storage?: Storage): string[] {
-  const v = readJson(storageKey(certId, 'favorites'), storage)
+export function loadFavorites(certId: string, storage?: Storage, scope?: Scope): string[] {
+  const v = readJson(storageKey(certId, 'favorites', scope), storage)
   return isStringArray(v) ? v : []
 }
 
-export function saveFavorites(certId: string, favorites: string[], storage?: Storage): boolean {
-  return writeJson(storageKey(certId, 'favorites'), favorites, storage)
+export function saveFavorites(certId: string, favorites: string[], storage?: Storage, scope?: Scope): boolean {
+  return writeJson(storageKey(certId, 'favorites', scope), favorites, storage)
 }
 
-export function loadExams(certId: string, storage?: Storage): ExamsState {
-  return parseExams(readJson(storageKey(certId, 'exams'), storage), certId) ?? emptyExams(certId)
+export function loadExams(certId: string, storage?: Storage, scope?: Scope): ExamsState {
+  return parseExams(readJson(storageKey(certId, 'exams', scope), storage), certId) ?? emptyExams(certId)
 }
 
-export function saveExams(state: ExamsState, storage?: Storage): boolean {
-  return writeJson(storageKey(state.certId, 'exams'), state, storage)
+export function saveExams(state: ExamsState, storage?: Storage, scope?: Scope): boolean {
+  return writeJson(storageKey(state.certId, 'exams', scope), state, storage)
 }
 
-export function loadFlashcards(certId: string, storage?: Storage): FlashcardsState {
-  return parseFlashcards(readJson(storageKey(certId, 'flashcards'), storage), certId) ?? emptyFlashcards(certId)
+export function loadFlashcards(certId: string, storage?: Storage, scope?: Scope): FlashcardsState {
+  return parseFlashcards(readJson(storageKey(certId, 'flashcards', scope), storage), certId) ?? emptyFlashcards(certId)
 }
 
-export function saveFlashcards(state: FlashcardsState, storage?: Storage): boolean {
-  return writeJson(storageKey(state.certId, 'flashcards'), state, storage)
+export function saveFlashcards(state: FlashcardsState, storage?: Storage, scope?: Scope): boolean {
+  return writeJson(storageKey(state.certId, 'flashcards', scope), state, storage)
 }
-
 const DEFAULT_SETTINGS: Settings = { theme: 'system' }
 
 export function loadSettings(certId: string = GLOBAL_ID, storage?: Storage): Settings {
@@ -271,6 +282,14 @@ export function saveSettings(settings: Settings, certId: string = GLOBAL_ID, sto
   return writeJson(storageKey(certId, 'settings'), settings, storage)
 }
 
+/** Content-language preference (global). Unknown values fall back to "original". */
+export function loadLanguage(storage?: Storage): 'original' | 'es-419' {
+  const v = readJson(storageKey(GLOBAL_ID, 'language'), storage)
+  return v === 'es-419' ? 'es-419' : 'original'
+}
+export function saveLanguage(language: 'original' | 'es-419', storage?: Storage): boolean {
+  return writeJson(storageKey(GLOBAL_ID, 'language'), language, storage)
+}
 /* ---------- export / import ---------- */
 
 export const EXPORT_APP = 'certification-practice-hub'
@@ -279,19 +298,22 @@ export interface ExportFile {
   app: typeof EXPORT_APP
   version: typeof STORAGE_VERSION
   certId: string
+  /** Bank scope (`<bankId>@<version>`) the progress belongs to; null for legacy (pre-Sprint 03) data. */
+  bank: string | null
   exportedAt: string
   progress: Progress
   favorites: string[]
 }
 
-export function exportProgress(certId: string, storage?: Storage, now: Date = new Date()): string {
+export function exportProgress(certId: string, storage?: Storage, now: Date = new Date(), scope?: Scope): string {
   const file: ExportFile = {
     app: EXPORT_APP,
     version: STORAGE_VERSION,
     certId,
+    bank: scope ?? null,
     exportedAt: now.toISOString(),
-    progress: loadProgress(certId, storage),
-    favorites: loadFavorites(certId, storage),
+    progress: loadProgress(certId, storage, scope),
+    favorites: loadFavorites(certId, storage, scope),
   }
   return JSON.stringify(file, null, 2)
 }
@@ -303,9 +325,10 @@ export type ImportResult =
 /**
  * Validates an export file and, only when everything is valid, writes it to the namespace of the
  * certification named in the file. Nothing is written for a rejected file.
- * Pass `expectedCertId` to reject files from another certification.
+ * Pass `expectedCertId` to reject files from another certification. Pass `scope` to import into the new bank:
+ * the file must declare the same bank, so legacy exports never mix into the statistics of a new bank.
  */
-export function importProgress(text: string, expectedCertId?: string, storage?: Storage): ImportResult {
+export function importProgress(text: string, expectedCertId?: string, storage?: Storage, scope?: Scope): ImportResult {
   let raw: unknown
   try {
     raw = JSON.parse(text)
@@ -324,13 +347,80 @@ export function importProgress(text: string, expectedCertId?: string, storage?: 
   if (expectedCertId !== undefined && raw.certId !== expectedCertId) {
     return { ok: false, error: 'El archivo pertenece a otra certificación' }
   }
+  const fileBank = raw.bank === undefined || raw.bank === null ? null : raw.bank
+  if (fileBank !== null && !isScope(fileBank)) return { ok: false, error: 'Banco inválido en el archivo' }
+  if (fileBank !== (scope ?? null)) {
+    return { ok: false, error: 'El archivo pertenece a otro banco de preguntas' }
+  }
   const progress = parseProgress(raw.progress, raw.certId)
   if (!progress) return { ok: false, error: 'El progreso del archivo tiene un formato inválido' }
   if (!isStringArray(raw.favorites)) {
     return { ok: false, error: 'Los favoritos del archivo tienen un formato inválido' }
   }
-  const okProgress = saveProgress(progress, storage)
-  const okFav = saveFavorites(raw.certId, raw.favorites, storage)
+  const okProgress = saveProgress(progress, storage, scope)
+  const okFav = saveFavorites(raw.certId, raw.favorites, storage, scope)
   if (!okProgress || !okFav) return { ok: false, error: 'No se pudo guardar en el navegador' }
   return { ok: true, certId: raw.certId }
+}
+
+/* ---------- legacy results (previous, inactive banks) ---------- */
+
+/** Bank tag given to results stored under the unscoped keys ``cph:v1:<certId>:<kind>``. */
+export const LEGACY_BANK = 'legacy'
+/** Label shown in the UI for legacy results. */
+export const LEGACY_BANK_LABEL = 'Banco anterior (inactivo)'
+
+export interface LegacyEntry {
+  bank: typeof LEGACY_BANK
+  /** The unscoped progress key holds a valid value. */
+  progress: boolean
+  /** The unscoped exams key holds a valid value. */
+  exams: boolean
+  sessions: number
+  examRecords: number
+}
+
+export interface LegacyIndex {
+  version: typeof STORAGE_VERSION
+  bank: typeof LEGACY_BANK
+  certs: Record<string, LegacyEntry>
+}
+
+/**
+ * Tags the unscoped (legacy) progress and exams of each certification as bank "legacy". The original keys are
+ * neither modified nor deleted; the tag lives in ``cph:v1:global:legacy``. Malformed entries are ignored (they
+ * count as absent), so untrusted LocalStorage content never reaches the UI.
+ */
+export function migrateLegacy(certIds: readonly string[], storage?: Storage): LegacyIndex {
+  const certs: Record<string, LegacyEntry> = {}
+  for (const id of certIds) {
+    const progress = parseProgress(readJson(storageKey(id, 'progress'), storage), id)
+    const exams = parseExams(readJson(storageKey(id, 'exams'), storage), id)
+    if (!progress && !exams) continue
+    certs[id] = {
+      bank: LEGACY_BANK,
+      progress: progress !== null,
+      exams: exams !== null,
+      sessions: progress?.history.length ?? 0,
+      examRecords: exams?.history.length ?? 0,
+    }
+  }
+  const index: LegacyIndex = { version: STORAGE_VERSION, bank: LEGACY_BANK, certs }
+  writeJson(storageKey(GLOBAL_ID, 'legacy'), index, storage)
+  return index
+}
+
+/** Validated legacy index; an absent or malformed value yields an empty index. */
+export function loadLegacyIndex(storage?: Storage): LegacyIndex {
+  const v = readJson(storageKey(GLOBAL_ID, 'legacy'), storage)
+  const empty: LegacyIndex = { version: STORAGE_VERSION, bank: LEGACY_BANK, certs: {} }
+  if (!isRecord(v) || v.version !== STORAGE_VERSION || v.bank !== LEGACY_BANK || !isRecord(v.certs)) return empty
+  const certs: Record<string, LegacyEntry> = {}
+  for (const [id, raw] of Object.entries(v.certs)) {
+    if (!isRecord(raw) || raw.bank !== LEGACY_BANK) continue
+    if (typeof raw.progress !== 'boolean' || typeof raw.exams !== 'boolean') continue
+    if (!isCount(raw.sessions) || !isCount(raw.examRecords)) continue
+    certs[id] = { bank: LEGACY_BANK, progress: raw.progress, exams: raw.exams, sessions: raw.sessions, examRecords: raw.examRecords }
+  }
+  return { version: STORAGE_VERSION, bank: LEGACY_BANK, certs }
 }

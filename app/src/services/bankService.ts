@@ -1,8 +1,14 @@
-import type { BankFile, CatalogCounts, Question } from '../types/question'
+import type { BankFile, BankLifecycle, CatalogBank, CatalogCounts, Question } from '../types/question'
 
 export interface LoadedBank {
   certificationId: string
   contentVersion: string
+  /** Bank id (file name under data/); null when the file does not declare it. */
+  bankId: string | null
+  /** Content language of the bank. Spanish-first: defaults to `es`. */
+  language: string
+  bankVersion: string | null
+  lifecycle: 'ACTIVE'
   questions: Question[]
   /** Records dropped by the runtime shape check. */
   skipped: number
@@ -40,6 +46,19 @@ export function isQuestion(v: unknown): v is Question {
   return true
 }
 
+const LIFECYCLES: readonly BankLifecycle[] = ['ACTIVE', 'INACTIVE', 'ARCHIVED', 'QUARANTINE']
+const DEFAULT_LANGUAGE = 'es'
+
+const optString = (v: unknown, name: string): string | null => {
+  if (v === undefined || v === null) return null
+  if (typeof v !== 'string' || v === '') throw new Error(`Formato de banco inválido: ${name}`)
+  return v
+}
+
+/**
+ * Validates a bank envelope and its records. Only lifecycle ACTIVE is accepted: a bank that declares any other
+ * state (INACTIVE, ARCHIVED, QUARANTINE, or an unknown value) is rejected at this boundary.
+ */
 export function parseBank(raw: unknown, expectedCertId?: string): LoadedBank {
   if (!isRecord(raw) || !Array.isArray(raw.questions)) {
     throw new Error('Formato de banco inválido')
@@ -49,6 +68,14 @@ export function parseBank(raw: unknown, expectedCertId?: string): LoadedBank {
   }
   if (expectedCertId !== undefined && raw.certificationId !== expectedCertId) {
     throw new Error('El banco no corresponde a la certificación solicitada')
+  }
+  if (raw.lifecycle !== undefined) {
+    if (typeof raw.lifecycle !== 'string' || !LIFECYCLES.includes(raw.lifecycle as BankLifecycle)) {
+      throw new Error('Formato de banco inválido: ciclo de vida desconocido')
+    }
+    if (raw.lifecycle !== 'ACTIVE') {
+      throw new Error('El banco no está activo')
+    }
   }
   const seen = new Set<string>()
   const questions: Question[] = []
@@ -64,6 +91,10 @@ export function parseBank(raw: unknown, expectedCertId?: string): LoadedBank {
   return {
     certificationId: raw.certificationId,
     contentVersion: typeof raw.contentVersion === 'string' ? raw.contentVersion : 'unknown',
+    bankId: optString(raw.bankId, 'bankId'),
+    language: optString(raw.language, 'language') ?? DEFAULT_LANGUAGE,
+    bankVersion: optString(raw.bankVersion, 'bankVersion'),
+    lifecycle: 'ACTIVE',
     questions,
     skipped,
   }
@@ -77,19 +108,66 @@ async function getJson(name: string, fetchFn: FetchLike): Promise<unknown> {
   return res.json()
 }
 
+/** Loads data/<bankId>.json. `expectedCertId` rejects a bank that belongs to another certification. */
 export async function loadBank(
-  certId: string,
+  bankId: string,
   fetchFn: FetchLike = (u) => fetch(u),
+  expectedCertId?: string,
 ): Promise<LoadedBank> {
-  return parseBank(await getJson(certId, fetchFn), certId)
+  const bank = parseBank(await getJson(bankId, fetchFn), expectedCertId)
+  if (bank.bankId !== null && bank.bankId !== bankId) {
+    throw new Error('El banco no corresponde al identificador solicitado')
+  }
+  return bank
 }
 
-export async function loadCatalogCounts(fetchFn: FetchLike = (u) => fetch(u)): Promise<CatalogCounts> {
-  const raw = await getJson('catalog-counts', fetchFn)
+const isCount = (v: unknown): v is number => typeof v === 'number' && Number.isInteger(v) && v >= 0
+
+function parseCountMap(v: unknown): Record<string, number> {
+  const out: Record<string, number> = {}
+  if (!isRecord(v)) return out
+  for (const [k, n] of Object.entries(v)) if (isCount(n)) out[k] = n
+  return out
+}
+
+function parseCatalogBank(v: unknown): CatalogBank | null {
+  if (!isRecord(v)) return null
+  if (typeof v.bankId !== 'string' || v.bankId === '') return null
+  if (typeof v.version !== 'string' || v.version === '') return null
+  if (typeof v.lifecycle !== 'string' || !LIFECYCLES.includes(v.lifecycle as BankLifecycle)) return null
+  if (!isCount(v.total)) return null
+  const language = typeof v.language === 'string' && v.language !== '' ? v.language : DEFAULT_LANGUAGE
+  return { bankId: v.bankId, language, version: v.version, lifecycle: v.lifecycle as BankLifecycle, total: v.total }
+}
+
+/**
+ * Validates catalog-counts.json (untrusted). Entries that are not ACTIVE banks are dropped, and `total` is
+ * recomputed from the ACTIVE banks, so deactivated banks are never counted. A certification without a valid
+ * entry is absent from the result (callers treat a missing certification as 0 active questions).
+ */
+export function parseCatalogCounts(raw: unknown): CatalogCounts {
   if (!isRecord(raw) || !isRecord(raw.certifications)) {
     throw new Error('Formato de conteos inválido')
   }
-  return raw as unknown as CatalogCounts
+  const certifications: CatalogCounts['certifications'] = {}
+  for (const [certId, entry] of Object.entries(raw.certifications)) {
+    if (!isRecord(entry)) continue
+    const banks = (Array.isArray(entry.banks) ? entry.banks : [])
+      .map(parseCatalogBank)
+      .filter((b): b is CatalogBank => b !== null && b.lifecycle === 'ACTIVE')
+    const total = banks.reduce((n, b) => n + b.total, 0)
+    certifications[certId] = {
+      total,
+      byDomain: total > 0 ? parseCountMap(entry.byDomain) : {},
+      byType: total > 0 ? parseCountMap(entry.byType) : {},
+      banks,
+    }
+  }
+  return { certifications }
+}
+
+export async function loadCatalogCounts(fetchFn: FetchLike = (u) => fetch(u)): Promise<CatalogCounts> {
+  return parseCatalogCounts(await getJson('catalog-counts', fetchFn))
 }
 
 export type { BankFile }

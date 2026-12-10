@@ -50,14 +50,26 @@ export interface Question {
   contentVersion: string
 }
 
-/** Envelope of app/public/data/<certId>.json. */
+export type BankLifecycle = 'ACTIVE' | 'INACTIVE' | 'ARCHIVED' | 'QUARANTINE'
+/** Envelope of app/public/data/<bankId>.json. Only ACTIVE banks are published. */
 export interface BankFile {
   certificationId: string
   contentVersion: string
+  bankId?: string
+  language?: string
+  bankVersion?: string
+  lifecycle?: BankLifecycle
   count: number
   questions: Question[]
 }
-
+/** One bank listed in catalog-counts.json (active banks only). */
+export interface CatalogBank {
+  bankId: string
+  language: string
+  version: string
+  lifecycle: BankLifecycle
+  total: number
+}
 /** app/public/data/catalog-counts.json */
 export interface CatalogCounts {
   certifications: Record<
@@ -66,6 +78,7 @@ export interface CatalogCounts {
       total: number
       byDomain: Record<string, number>
       byType: Record<string, number>
+      banks: CatalogBank[]
     }
   >
 }

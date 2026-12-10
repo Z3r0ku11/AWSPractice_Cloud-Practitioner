@@ -1,0 +1,554 @@
+{
+  "questions": [
+    {
+      "id": "pr02-001",
+      "d": "process",
+      "t": "process-t02",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t02"],
+      "q": "Un director de proyecto prepara el enunciado del alcance para construir una planta embotelladora. El equipo mezcla en una misma lista las características que tendrá la planta y las tareas necesarias para entregarla. ¿Cuál de estos elementos pertenece al alcance del proyecto y no al alcance del producto?",
+      "o": [
+        "La instalación de los equipos, las pruebas en sitio y la capacitación de los operadores",
+        "La capacidad de llenado por hora que la línea debe alcanzar una vez que esté terminada y en operación",
+        "El consumo máximo de energía por unidad envasada que debe cumplir cada máquina instalada en la línea",
+        "La precisión de dosificación y el nivel de llenado que deberá cumplir cada botella del producto final"
+      ],
+      "m": 1,
+      "w": [
+        "Es una característica de desempeño de la planta ya terminada; define cómo será el producto, no el trabajo que el proyecto debe ejecutar.",
+        "El consumo energético por unidad envasada es una especificación del producto; el proyecto solo debe asegurar que se cumpla mediante su trabajo.",
+        "La precisión de dosificación describe cómo debe ser el producto final, de modo que forma parte del alcance del producto y no de las tareas del proyecto."
+      ],
+      "e": "El alcance del producto reúne las características y funciones de lo que se entrega, mientras que el alcance del proyecto es el trabajo necesario para producirlo, como instalar, probar y capacitar. Ambos se definen en conjunto, pero el primero se verifica contra los requisitos y el segundo contra el plan para la dirección del proyecto."
+    },
+    {
+      "id": "pr02-002",
+      "d": "process",
+      "t": "process-t02",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t02"],
+      "q": "Una aseguradora desarrolla una aplicación móvil para reportar siniestros. El propietario del producto reunió más de ochenta historias de usuario sueltas en el backlog del producto, y el equipo no logra ver cómo se conectan ni cuáles forman un primer lanzamiento útil. ¿Qué debe proponer el director del proyecto para definir el alcance de ese primer lanzamiento?",
+      "o": [
+        "Un mapeo de historias de usuario que ordene las funciones según el recorrido del cliente y delimite un primer lanzamiento mínimo",
+        "Estimar cada historia en horas y armar un cronograma detallado para sumar el esfuerzo total antes de decidir qué se lanza primero",
+        "Pedir a cada área de la aseguradora que firme su lista de funciones para declararlas parte del alcance inicial del producto",
+        "Eliminar las historias más antiguas del backlog del producto para que el equipo trabaje con una lista más corta y manejable"
+      ],
+      "m": 1,
+      "w": [
+        "Sumar horas de historias sueltas no revela cómo se relacionan ni cuáles dan valor al cliente en un primer lanzamiento, y estimar todo con detalle al inicio contradice el enfoque adaptativo.",
+        "Firmar listas por área consolida deseos aislados y no genera una visión compartida del recorrido del cliente; el alcance quedaría inflado y sin criterio de valor.",
+        "La antigüedad de una historia no indica su valor; descartarla sin consultar a los usuarios ni al propietario del producto puede eliminar funciones esenciales."
+      ],
+      "e": "El mapeo de historias de usuario organiza el trabajo a lo largo del recorrido del usuario y permite cortar un primer lanzamiento con las funciones mínimas que entregan valor de extremo a extremo. Así el equipo comprende el contexto y define el alcance del lanzamiento de forma colaborativa."
+    },
+    {
+      "id": "pr02-003",
+      "d": "process",
+      "t": "process-t02",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t02"],
+      "q": "En un proyecto predictivo para renovar la red eléctrica de un campus universitario, el equipo de calidad ya verificó que el tendido instalado cumple las especificaciones técnicas. El director del proyecto necesita ahora obtener la aceptación formal de ese entregable. ¿Qué debe hacer?",
+      "o": [
+        "Realizar la validación del alcance: presentar el entregable verificado al cliente para que lo revise y lo acepte de manera formal",
+        "Repetir las inspecciones con otro equipo de calidad, porque la aceptación del cliente depende de volver a comprobar cada especificación",
+        "Solicitar al patrocinador la firma del cierre del proyecto, ya que la aceptación formal de entregables solo se obtiene al finalizar",
+        "Enviar el informe de desempeño del trabajo y considerar aceptado el entregable si ningún interesado objeta en una semana"
+      ],
+      "m": 1,
+      "w": [
+        "La verificación técnica ya se hizo; repetirla cuestiona el control de calidad sin cumplir el objetivo, que es la aceptación formal del cliente.",
+        "La validación del alcance se realiza por entregable durante el proyecto; esperar al cierre acumula riesgo de rechazo y retrasa la retroalimentación.",
+        "La aceptación debe ser formal y documentada; asumirla por silencio no constituye aprobación y deja el entregable expuesto a disputas posteriores."
+      ],
+      "e": "Controlar la calidad confirma que el entregable cumple los requisitos de calidad; validar el alcance es el proceso en que el cliente o el patrocinador revisa los entregables ya verificados y los acepta formalmente. Se hace de forma periódica, entregable por entregable, y deja un registro de aceptación."
+    },
+    {
+      "id": "pr02-004",
+      "d": "process",
+      "t": "process-t02",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t02"],
+      "q": "Una empresa desarrolla el software de un dispositivo médico con enfoque híbrido: el equipo trabaja por iteraciones, pero la autoridad sanitaria exige evidencias documentadas y trazables por cada función liberada. El equipo propone una definición de terminado solo técnica. ¿Qué debe hacer el director del proyecto para acordar el alcance con los interesados?",
+      "o": [
+        "Acordar con el equipo y el área regulatoria una definición de terminado que incluya las evidencias exigidas, y aplicarla a cada historia",
+        "Mantener la definición técnica del equipo y dejar la documentación regulatoria para una fase final, cuando el producto esté completo",
+        "Obtener una única aprobación del alcance por parte del área regulatoria al inicio y no volver a consultarla durante todas las iteraciones posteriores",
+        "Pedir al equipo que decida por su cuenta qué evidencias son suficientes, porque la autoridad sanitaria solo revisa el producto terminado"
+      ],
+      "m": 1,
+      "w": [
+        "Reunir evidencias de funciones ya construidas obliga a reconstruir decisiones y pruebas; el retrabajo es alto y la liberación por iteración dejaría de cumplir la exigencia regulatoria.",
+        "Una aprobación inicial no cubre el alcance que evoluciona con cada iteración; el área regulatoria debe participar en el acuerdo de lo que significa terminado.",
+        "La autoridad sanitaria exige evidencias por función liberada, no solo del producto final; dejar esa decisión al equipo ignora el requisito de un interesado clave."
+      ],
+      "e": "En proyectos híbridos el acuerdo de alcance con los interesados incluye los criterios de terminado, y estos deben incorporar los requisitos regulatorios o de cumplimiento. Integrar la evidencia en la definición de terminado hace que cada historia salga lista para auditoría y evita retrabajo al final."
+    },
+    {
+      "id": "pr02-005",
+      "d": "process",
+      "t": "process-t03",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "El equipo de una aplicación de banca móvil recibió cientos de ideas de funciones. El propietario del producto quiere entender cuáles son requisitos básicos que los clientes dan por sentados, cuáles mejoran la satisfacción de forma proporcional y cuáles generan deleite. ¿Qué técnica debe usar el equipo para identificar esos componentes de valor?",
+      "o": [
+        "El modelo de Kano, con encuestas a clientes sobre su reacción ante la presencia o la ausencia de cada función",
+        "Un diagrama de Pareto con las quejas históricas, para identificar las pocas causas que generan la mayoría de los reclamos",
+        "Una matriz de probabilidad e impacto para calificar cada función según la amenaza que representa para el producto",
+        "Un análisis de campo de fuerzas para comparar las fuerzas que impulsan y las que frenan la adopción de cada función"
+      ],
+      "m": 1,
+      "w": [
+        "El diagrama de Pareto ordena problemas o causas por frecuencia; no clasifica funciones nuevas según el tipo de satisfacción que producen en el cliente.",
+        "La matriz de probabilidad e impacto sirve para evaluar riesgos, no para distinguir funciones básicas, de desempeño o de deleite.",
+        "El campo de fuerzas analiza factores a favor y en contra de un cambio; no clasifica las características del producto por su efecto en la satisfacción."
+      ],
+      "e": "El modelo de Kano clasifica las características según su efecto en la satisfacción: básicas (su ausencia molesta, su presencia no entusiasma), de desempeño (a más cumplimiento, más satisfacción) y de deleite (sorprenden). Ayuda a identificar con los clientes qué componentes aportan valor y a decidir qué priorizar."
+    },
+    {
+      "id": "pr02-006",
+      "d": "process",
+      "t": "process-t03",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Usted dirige un proyecto predictivo para implementar un sistema de planificación de recursos empresariales. Al iniciar la planificación, nota que el director financiero, el gerente de operaciones y el patrocinador describen el éxito de formas muy distintas. ¿Qué debe hacer primero para identificar los componentes de valor?",
+      "o": [
+        "Reunir a los interesados clave para revisar el caso de negocio y acordar qué beneficios esperan y cómo definen el valor",
+        "Adoptar la definición de éxito del patrocinador, por ser quien aprueba los recursos, y comunicarla como el criterio único del proyecto",
+        "Definir el valor como el cumplimiento de costo y cronograma, y medirlo con los indicadores del plan para la dirección del proyecto",
+        "Pedir al equipo técnico que proponga los beneficios del sistema según sus características, para validarlos al final del proyecto"
+      ],
+      "m": 1,
+      "w": [
+        "Imponer la visión de un solo interesado ignora las expectativas de finanzas y operaciones, y puede generar resistencia o beneficios que el negocio no reconoce.",
+        "Cumplir costo y cronograma mide el desempeño del proyecto, no el valor que obtiene el negocio; un proyecto puede cumplir ambos y no entregar beneficios.",
+        "Los beneficios deben acordarse con quienes los esperan desde el inicio; esperar al final para validarlos es descubrir tarde que no se alineaban con el negocio."
+      ],
+      "e": "El valor se define con los interesados a partir del caso de negocio y de los beneficios esperados. Identificar y acordar al comienzo los componentes de valor de cada grupo permite alinear el alcance, la priorización y la medición posterior con lo que la organización considera exitoso."
+    },
+    {
+      "id": "pr02-007",
+      "d": "process",
+      "t": "process-t03",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Una empresa de distribución ejecuta un proyecto híbrido para reducir el tiempo de entrega de pedidos: una fase de diagnóstico con enfoque predictivo y un desarrollo iterativo de las soluciones. Los datos muestran que un pedido pasa casi todo su tiempo esperando entre un paso y otro. ¿Qué debe hacer el director del proyecto durante el diagnóstico para identificar dónde está el valor?",
+      "o": [
+        "Mapear el flujo de valor del proceso actual para distinguir los pasos que agregan valor de las esperas y los desperdicios",
+        "Automatizar los pasos individuales más largos, porque son los que más contribuyen al tiempo total de entrega de cada pedido",
+        "Aplicar el análisis del valor ganado al proceso para medir cuánto del presupuesto de mejora se ha convertido en entregables",
+        "Elaborar una matriz de trazabilidad que relacione cada paso del proceso con el requisito del cliente que lo originó"
+      ],
+      "m": 1,
+      "w": [
+        "Los datos indican que el tiempo se pierde en esperas entre pasos; automatizar los pasos más largos puede no mejorar la entrega ni distingue qué agrega valor.",
+        "El valor ganado mide el desempeño del trabajo frente a la línea base de costo y cronograma; no revela qué pasos del proceso agregan valor al cliente.",
+        "La trazabilidad vincula requisitos con entregables, pero no muestra tiempos de espera ni desperdicios; no permite identificar dónde se genera o se pierde valor."
+      ],
+      "e": "El mapeo del flujo de valor representa cada paso del proceso con sus tiempos de trabajo y de espera, de modo que se distinguen las actividades que agregan valor de las que no. Es un insumo para decidir qué mejorar y proteger el valor desde el diagnóstico, tanto en enfoques predictivos como iterativos."
+    },
+    {
+      "id": "pr02-008",
+      "d": "process",
+      "t": "process-t03",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Al planificar el siguiente lanzamiento, el propietario del producto de una plataforma de pagos tiene tres funciones candidatas. El equipo estimó su costo de la demora y su tamaño relativo: función X, costo de la demora 8 y tamaño 2; función Y, costo de la demora 13 y tamaño 13; función Z, costo de la demora 3 y tamaño 1. Las solicitudes llegaron en el orden X, Y, Z. Si se prioriza por el costo de la demora dividido entre el tamaño, ¿en qué orden deben construirse?",
+      "o": [
+        "Primero X, luego Z y al final Y",
+        "Primero Y, luego X y finalmente Z, según el costo absoluto",
+        "Primero Z, luego X y al final Y",
+        "Primero X, luego Y y al final Z"
+      ],
+      "m": 1,
+      "w": [
+        "Ordena por el costo de la demora absoluto sin dividirlo entre el tamaño; Y tiene el mayor costo, pero su razón es la menor (1) por ser la función más grande.",
+        "Ordena solo por tamaño, de la más pequeña a la más grande, e ignora el costo de la demora: X rinde una razón de 4 frente a la de 3 de Z.",
+        "Sigue el orden de llegada de las solicitudes, un criterio que no considera el valor, la urgencia ni el tamaño del trabajo."
+      ],
+      "e": "El criterio del trabajo más corto con prioridad ponderada (WSJF) ordena los elementos según la razón entre el costo de la demora y el tamaño: X = 4, Z = 3 y Y = 1. Así se entrega primero el mayor valor por unidad de esfuerzo, lo que maximiza el retorno cuando se reduce el tiempo de espera."
+    },
+    {
+      "id": "pr02-009",
+      "d": "process",
+      "t": "process-t03",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Una universidad debe lanzar su portal de matrícula antes del inicio del semestre, una fecha que no puede moverse. El backlog del producto contiene más trabajo del que el equipo puede terminar y los interesados consideran que todo es importante. ¿Qué enfoque debe facilitar el director del proyecto para priorizar con ellos?",
+      "o": [
+        "Clasificar los elementos como indispensables, importantes, deseables o fuera de esta entrega, y asegurar los indispensables",
+        "Repartir la capacidad del equipo en partes iguales entre las áreas solicitantes para que todas reciban algo en este lanzamiento",
+        "Trabajar en paralelo en todos los elementos del backlog del producto para avanzar en todos los frentes al mismo tiempo",
+        "Mover la fecha de lanzamiento hasta que todo el contenido del backlog del producto quepa en el plan del equipo"
+      ],
+      "m": 1,
+      "w": [
+        "Repartir la capacidad por igual entre áreas ignora el valor de cada elemento; podría dejar sin terminar funciones indispensables para la matrícula.",
+        "Trabajar todo en paralelo diluye el esfuerzo y aumenta el riesgo de llegar a la fecha con muchas funciones incompletas y ninguna utilizable.",
+        "La fecha de inicio del semestre es fija; mover el lanzamiento no es una opción viable y no resuelve el problema de priorización."
+      ],
+      "e": "La técnica MoSCoW clasifica los elementos en indispensables, importantes, deseables y los que no se harán en esta entrega. Con fecha fija, la capacidad se destina primero a lo indispensable y el resto se ajusta, de modo que el producto utilizable llega a tiempo y el valor se prioriza de forma transparente."
+    },
+    {
+      "id": "pr02-010",
+      "d": "process",
+      "t": "process-t03",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "En un proyecto híbrido, el software de una línea de empaquetado se desarrolla por iteraciones, mientras que los sensores físicos llegarán del fabricante dentro de cuatro meses según un contrato fijo. El área comercial pide empezar por la función de mayor valor, que depende de esos sensores. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Priorizar las funciones de valor que no dependen de los sensores y preparar la de mayor valor con interfaces simuladas",
+        "Esperar a que lleguen los sensores para empezar a construir, de modo que el equipo comience por la función de mayor valor con pruebas reales",
+        "Solicitar al fabricante que adelante la entrega de los sensores aunque implique cambiar el contrato fijo, ya que el valor está en esa función",
+        "Reordenar el backlog del producto solo por esfuerzo, comenzando con las funciones más pequeñas, sin considerar su valor ni las dependencias"
+      ],
+      "m": 1,
+      "w": [
+        "Esperar cuatro meses deja al equipo sin avanzar; el valor puede construirse con funciones independientes y simulaciones mientras llegan los sensores.",
+        "Renegociar un contrato fijo para adelantar la entrega es costoso y no está garantizado; antes conviene aprovechar el trabajo que no depende de los sensores.",
+        "Ordenar solo por esfuerzo ignora el valor y las dependencias; la priorización debe equilibrar ambos factores."
+      ],
+      "e": "La priorización por valor debe considerar las dependencias: un elemento de alto valor bloqueado por una entrega externa no puede ir primero de forma realista. En un enfoque híbrido se avanza con el trabajo desbloqueado de mayor valor y se reduce el riesgo del elemento dependiente mediante interfaces simuladas."
+    },
+    {
+      "id": "pr02-011",
+      "d": "process",
+      "t": "process-t03",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "En una aseguradora, el equipo ágil puede liberar en tres semanas la función de cotización en línea, que los clientes usarían de inmediato y sin depender del módulo de pagos, el cual requiere ocho semanas más. El propietario del producto duda entre esperar y lanzar todo junto. ¿Qué debe recomendar el director del proyecto?",
+      "o": [
+        "Liberar la cotización como un incremento utilizable en cuanto esté lista, para generar valor y retroalimentación sin esperar los pagos",
+        "Esperar a terminar el módulo de pagos y liberar ambas funciones el mismo día, para evitar que los clientes vean un producto incompleto o con funciones faltantes",
+        "Liberar la cotización solo al personal interno durante tres meses, sin exponerla a clientes reales, para validar primero su calidad",
+        "Pausar la cotización y asignar a todo el equipo al módulo de pagos para terminarlo antes, porque es el elemento más grande"
+      ],
+      "m": 1,
+      "w": [
+        "Retrasar ocho semanas una función lista posterga ingresos y aprendizaje; como la cotización no depende de los pagos, no hay razón técnica para agruparlas.",
+        "Limitar la función a uso interno retrasa la retroalimentación de clientes reales, que es lo que permite validar el valor; la función ya es utilizable.",
+        "El tamaño de un elemento no determina su valor; detener una función lista para trabajar en la más grande retrasa el valor sin una ventaja evidente."
+      ],
+      "e": "La entrega incremental consiste en liberar partes utilizables del producto en cuanto están listas y son independientes. Genera valor y retroalimentación temprana, reduce el riesgo de construir algo equivocado y permite ajustar el rumbo antes de invertir en el resto del alcance."
+    },
+    {
+      "id": "pr02-012",
+      "d": "process",
+      "t": "process-t03",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Una concesionaria construye un centro comercial en tres etapas con enfoque predictivo y desarrolla su aplicación de fidelización por iteraciones. El patrocinador quiere generar ingresos antes de terminar la tercera etapa. ¿Qué debe hacer el director del proyecto para evaluar esta oportunidad de entrega incremental?",
+      "o": [
+        "Analizar si es viable abrir la primera etapa y lanzar la aplicación antes, considerando permisos, seguridad, dependencias y costos",
+        "Mantener una única inauguración al final, porque el plan aprobado define una sola entrega y cualquier cambio de fechas está prohibido",
+        "Abrir las tres etapas parcialmente a la vez para mostrar avance en todas, sin verificar las condiciones de seguridad ni los permisos",
+        "Lanzar la aplicación al público de inmediato con las funciones actuales, sin esperar a que exista ninguna etapa del centro abierta"
+      ],
+      "m": 1,
+      "w": [
+        "Una línea base aprobada puede modificarse con el control integrado de cambios; descartar de antemano la entrega anticipada ignora una oportunidad de valor.",
+        "Abrir áreas parcialmente sin permisos ni seguridad expone a los visitantes a riesgos y puede generar sanciones; no es una entrega incremental viable.",
+        "La aplicación de fidelización tiene valor cuando existen locales que atender; lanzarla sin ninguna etapa abierta no produciría el beneficio esperado."
+      ],
+      "e": "Evaluar la entrega incremental implica analizar si partes del alcance pueden usarse por separado y qué condiciones lo permiten: dependencias, permisos, seguridad, costos de cada entrega y capacidad del negocio para recibirla. En un proyecto híbrido, la parte predictiva puede entregarse por etapas y la iterativa liberarse de forma temprana."
+    },
+    {
+      "id": "pr02-013",
+      "d": "process",
+      "t": "process-t03",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "A mitad de un proyecto predictivo para lanzar un nuevo servicio de telefonía, un competidor lanzó una oferta similar y los beneficios esperados de ingresos bajaron cerca de la mitad. El proyecto lleva gastado el sesenta por ciento del presupuesto. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Reevaluar el caso de negocio con el patrocinador usando los beneficios actualizados y los costos pendientes, y recomendar continuar, ajustar o detener",
+        "Continuar sin cambios, porque ya se invirtió el sesenta por ciento del presupuesto y detener el proyecto desperdiciaría por completo esa inversión y el esfuerzo del equipo",
+        "Cancelar el proyecto de inmediato, porque la reducción de los beneficios esperados hace inviable cualquier alternativa posible",
+        "Actualizar únicamente el cronograma para acelerar el lanzamiento, ya que el valor del negocio se recupera entregando más rápido"
+      ],
+      "m": 1,
+      "w": [
+        "El gasto ya realizado es un costo hundido y no debe determinar la decisión; lo relevante es comparar los beneficios actuales con el costo restante.",
+        "Cancelar sin analizar alternativas es precipitado; la decisión debe basarse en un análisis del caso de negocio con el patrocinador.",
+        "Entregar más rápido no garantiza recuperar el valor perdido; antes hay que confirmar si el caso de negocio sigue justificando la inversión."
+      ],
+      "e": "El valor de negocio se examina durante todo el proyecto, no solo al inicio. Si cambian las condiciones del mercado, se revisa el caso de negocio con los beneficios vigentes y el costo restante, sin dejarse influir por el costo hundido, y el patrocinador decide si continuar, ajustar el alcance o terminar."
+    },
+    {
+      "id": "pr02-014",
+      "d": "process",
+      "t": "process-t03",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Un equipo ágil de una cadena de farmacias entregó todas las historias comprometidas en seis iteraciones con una velocidad estable. Sin embargo, los datos de uso muestran que solo el ocho por ciento de los clientes usa la nueva función de recetas digitales, frente a una meta del cuarenta por ciento. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Analizar con el propietario del producto y con los usuarios por qué la adopción es baja, y ajustar el backlog del producto con esos hallazgos",
+        "Considerar cumplido el valor, porque se terminaron todas las historias comprometidas y la velocidad se mantuvo estable en todas las iteraciones",
+        "Pedir a mercadeo una campaña para aumentar el uso y mantener el backlog sin cambios, porque la función ya cumple lo especificado",
+        "Incorporar más integrantes al equipo para entregar antes las funciones restantes y así elevar la adopción de recetas digitales"
+      ],
+      "m": 1,
+      "w": [
+        "La velocidad y las historias terminadas miden producción, no resultados; la baja adopción indica que el valor esperado no se está materializando.",
+        "Una campaña podría subir el uso sin atacar la causa de fondo, como la usabilidad o la relevancia; mantener el backlog sin cambios impide aprender de los datos.",
+        "Más capacidad aumenta la producción, pero no corrige por qué los clientes no usan la función; podría construirse más de lo que no se usa."
+      ],
+      "e": "Examinar el valor durante todo el proyecto exige mirar resultados, como la adopción, y no solo la producción del equipo. Los datos de uso permiten investigar la causa con los usuarios y reordenar el backlog del producto para que las siguientes iteraciones ataquen lo que realmente genera el beneficio."
+    },
+    {
+      "id": "pr02-015",
+      "d": "process",
+      "t": "process-t03",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "En la revisión de una etapa de un proyecto híbrido, los indicadores de valor ganado muestran un índice de desempeño del cronograma de 1,05 y un índice de desempeño del costo de 1,00. Sin embargo, un cambio regulatorio dejó obsoleta la función principal del producto. ¿Qué debe presentar el director del proyecto al comité?",
+      "o": [
+        "El desempeño del proyecto junto con un análisis actualizado de beneficios y valor, para que el comité decida si el caso de negocio sigue vigente",
+        "Solo los índices de desempeño, que muestran un proyecto saludable y respaldan la continuidad hacia la siguiente etapa sin análisis adicional",
+        "Una propuesta para agregar funciones nuevas al alcance sin revisar antes los beneficios, con el fin de compensar la función afectada",
+        "Un informe que deje el cambio regulatorio para la siguiente etapa, a fin de no alterar la revisión que está en curso"
+      ],
+      "m": 1,
+      "w": [
+        "Los índices de valor ganado miden desempeño frente a la línea base, no la vigencia del valor; un proyecto puede ir en plazo y costo y entregar algo obsoleto.",
+        "Ampliar el alcance sin revisar los beneficios agrega costo sobre una premisa que puede ser inválida; antes debe confirmarse el valor.",
+        "Postergar la información priva al comité de datos críticos para decidir; la revisión de etapa existe justamente para validar el valor."
+      ],
+      "e": "Los indicadores de desempeño de costo y cronograma no demuestran que el valor esperado siga vigente. En las revisiones de etapa se examina el valor de negocio con información actualizada, incluidos los cambios del entorno, para que los responsables decidan si continuar, replantear o detener."
+    },
+    {
+      "id": "pr02-016",
+      "d": "process",
+      "t": "process-t03",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Un patrocinador espera que un nuevo sistema de contabilidad reduzca el cierre mensual de diez a cinco días, pero nadie ha definido quién medirá ese beneficio, cuándo ni con qué indicador una vez que el proyecto termine. ¿Qué documento debe verificar el director del proyecto que exista y contenga esa información?",
+      "o": [
+        "El plan de gestión de beneficios, con los indicadores, las líneas base, los responsables y los plazos de medición",
+        "El plan de gestión de las comunicaciones, que define quién informa a los interesados y con qué frecuencia",
+        "El registro de lecciones aprendidas, que recopila los aprendizajes del proyecto para consultarlos en proyectos futuros",
+        "El informe de desempeño del trabajo, que resume el avance del cronograma y los costos en cada período de reporte"
+      ],
+      "m": 1,
+      "w": [
+        "Define cómo se comparte información con los interesados; no establece indicadores, responsables ni plazos para medir el beneficio de negocio.",
+        "Recopila aprendizajes para futuros proyectos; no define cómo ni cuándo se medirá el beneficio esperado de este sistema.",
+        "Informa el desempeño de cronograma y costo durante la ejecución; no mide los beneficios que aparecerán después de la entrega."
+      ],
+      "e": "El plan de gestión de beneficios describe cómo y cuándo se obtendrán y medirán los beneficios, e incluye los indicadores, las líneas base, los responsables y los plazos, incluso posteriores al cierre. Verificar que exista asegura que el negocio pueda comprobar que el cambio logró lo prometido."
+    },
+    {
+      "id": "pr02-017",
+      "d": "process",
+      "t": "process-t03",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "El propietario del producto de una plataforma educativa afirma que el éxito serán «estudiantes que completen más cursos», pero el equipo solo registra la velocidad y las historias terminadas por iteración. ¿Qué debe hacer el director del proyecto para contar con un sistema de medición de beneficios?",
+      "o": [
+        "Definir con el propietario del producto y los interesados indicadores de resultado, como la tasa de finalización, con línea base previa",
+        "Usar la velocidad del equipo como indicador de beneficios, porque un aumento sostenido de la velocidad demuestra que el producto genera más valor para los estudiantes",
+        "Medir la satisfacción con una encuesta general al finalizar el proyecto, ya que los beneficios solo pueden evaluarse al terminar",
+        "Registrar las horas trabajadas por el equipo y compararlas con lo planificado para demostrar que el esfuerzo produjo beneficios"
+      ],
+      "m": 1,
+      "w": [
+        "La velocidad mide cuánto trabajo produce el equipo, no el resultado en los estudiantes; puede subir sin que aumente la finalización de cursos.",
+        "Esperar al final para medir impide comparar con una línea base y corregir el rumbo; los indicadores deben revisarse durante las iteraciones.",
+        "Las horas trabajadas reflejan esfuerzo, no resultados; no demuestran que más estudiantes terminen sus cursos."
+      ],
+      "e": "Un sistema de medición de beneficios requiere indicadores de resultado vinculados al objetivo de negocio, con una línea base y revisión periódica. Las métricas de producción, como la velocidad o las historias terminadas, miden la salida del equipo y no prueban que se logre el beneficio."
+    },
+    {
+      "id": "pr02-018",
+      "d": "process",
+      "t": "process-t03",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Una empresa de seguros reemplazará su sistema de cobranza en sus doce sucursales mediante un proyecto predictivo. El patrocinador quiere demostrar el valor del nuevo sistema y limitar el riesgo antes del despliegue completo. ¿Qué opción de entrega debe evaluar el director del proyecto?",
+      "o": [
+        "Desplegar primero en una sucursal como piloto, medir los resultados frente a la línea base y usar esa evidencia para decidir el resto",
+        "Desplegar en las doce sucursales el mismo día para que el beneficio llegue a toda la empresa de manera inmediata",
+        "Mostrar al patrocinador maquetas y diapositivas del diseño durante el cierre, antes de decidir el despliegue en las sucursales",
+        "Mantener el sistema actual en todas las sucursales y estimar el beneficio con un modelo financiero elaborado por el equipo del proyecto"
+      ],
+      "m": 1,
+      "w": [
+        "El despliegue simultáneo concentra el riesgo: si aparece una falla, afecta a las doce sucursales y no hay evidencia previa del valor.",
+        "Diapositivas y maquetas no demuestran el valor con datos reales de operación; la decisión se basaría en supuestos.",
+        "Un modelo financiero es una estimación; no aporta evidencia de uso real y deja sin probar el sistema antes del despliegue."
+      ],
+      "e": "Un piloto limitado permite demostrar el valor con datos reales, comparar contra la línea base y detectar problemas con bajo impacto. La evidencia obtenida respalda la decisión de ampliar el despliegue y reduce el riesgo frente a una puesta en marcha simultánea en toda la organización."
+    },
+    {
+      "id": "pr02-019",
+      "d": "process",
+      "t": "process-t03",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "El equipo de una tienda en línea debate entre dos diseños de la página de pago. El propietario del producto quiere evidencia objetiva de cuál genera más compras antes de comprometer a todos los clientes. ¿Qué opción de entrega debe elegir el director del proyecto?",
+      "o": [
+        "Liberar ambos diseños a grupos distintos de clientes y comparar la tasa de compras completadas mediante una prueba A/B",
+        "Preguntar a los desarrolladores cuál diseño prefieren y liberarlo para todos los clientes, para ahorrar el tiempo de comparación",
+        "Liberar un diseño a todos los clientes durante un mes y, si las ventas bajan, cambiar al otro diseño sin más análisis",
+        "Esperar a terminar el catálogo completo de la tienda para evaluar ambos diseños en la revisión final con los interesados"
+      ],
+      "m": 1,
+      "w": [
+        "La preferencia del equipo no es evidencia del comportamiento de los clientes; expone a todos a un diseño sin validar su efecto en las compras.",
+        "Comparar períodos distintos mezcla el efecto del diseño con otros factores, como la temporada; además, ya habría expuesto a todos los clientes al riesgo.",
+        "Postergar la evaluación hasta una revisión final elimina la oportunidad de decidir con datos reales y de ajustar el producto durante el desarrollo."
+      ],
+      "e": "En una prueba A/B se libera cada variante a un grupo comparable de usuarios al mismo tiempo y se mide un indicador de resultado. Es una opción de entrega que demuestra valor con datos reales y limita la exposición al riesgo, antes de adoptar el diseño para toda la base de clientes."
+    },
+    {
+      "id": "pr02-020",
+      "d": "process",
+      "t": "process-t03",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t03"],
+      "q": "Una cadena de supermercados ejecuta un proyecto híbrido: comprará cajas de autopago con un plazo de fabricación de doce meses y desarrollará su software por iteraciones. La junta directiva duda del valor del proyecto porque no verá nada tangible hasta el año siguiente. ¿Qué opción de entrega debe evaluar el director del proyecto?",
+      "o": [
+        "Liberar incrementos del software, como el cobro con billetera digital, en las cajas actuales y medir el efecto en los tiempos de espera",
+        "Entregar a la junta informes mensuales de avance del cronograma de fabricación, que demuestran que el proyecto avanza según la línea base",
+        "Esperar a que lleguen las cajas nuevas para lanzar el software completo, de modo que el valor se demuestre con el sistema final",
+        "Detener el desarrollo del software durante la fabricación para ahorrar costos y retomarlo cuando el hardware esté disponible"
+      ],
+      "m": 1,
+      "w": [
+        "Los informes de avance muestran cumplimiento del plan, no valor para el negocio; la junta necesita evidencia de beneficios y no solo de progreso.",
+        "Retrasar todo el valor hasta el sistema final deja a la junta sin evidencia durante doce meses y concentra el riesgo de descubrir problemas al final.",
+        "Detener el desarrollo pierde la oportunidad de generar valor y aprendizaje temprano, y obliga a retomar el trabajo con menos conocimiento del equipo."
+      ],
+      "e": "Combinar una parte predictiva de larga fabricación con otra iterativa permite demostrar valor de forma temprana: los incrementos de software pueden funcionar sobre el equipo existente y generar datos reales de beneficio. Esto da confianza a los patrocinadores y aporta retroalimentación antes de que llegue el hardware definitivo."
+    },
+    {
+      "id": "pr02-021",
+      "d": "process",
+      "t": "process-t04",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t04"],
+      "q": "Para planificar un proyecto de construcción de un puente, el director del proyecto necesita organizar por categorías los recursos que se requerirán, como cuadrillas, maquinaria y materiales, de modo que pueda estimar y reportar su uso. ¿Qué herramienta es la más adecuada?",
+      "o": [
+        "La estructura de desglose de recursos, que organiza jerárquicamente los recursos por categoría y tipo",
+        "La EDT, que descompone jerárquicamente el alcance del proyecto en entregables y paquetes de trabajo",
+        "La matriz de asignación de responsabilidades, que relaciona cada paquete de trabajo con las personas responsables",
+        "El diagrama de red del cronograma, que muestra la secuencia lógica y las dependencias entre las actividades"
+      ],
+      "m": 1,
+      "w": [
+        "La EDT organiza el alcance en entregables, no los recursos; sirve para definir qué se entrega y no para clasificar cuadrillas, maquinaria y materiales.",
+        "La matriz de asignación de responsabilidades define quién participa en cada trabajo, pero no clasifica los recursos por categoría y tipo para estimarlos.",
+        "El diagrama de red muestra la lógica de secuencia de las actividades; no clasifica ni resume los recursos que se necesitan."
+      ],
+      "e": "La estructura de desglose de recursos es una representación jerárquica de los recursos por categoría y tipo, como mano de obra, equipos y materiales. Facilita planificar, estimar la necesidad de recursos y reportar su utilización a lo largo del proyecto."
+    },
+    {
+      "id": "pr02-022",
+      "d": "process",
+      "t": "process-t04",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t04"],
+      "q": "Un proyecto para desarrollar una plataforma de comercio electrónico con enfoque ágil recibe la oferta de doce especialistas, cada uno asignado a tiempo parcial a cuatro proyectos distintos de la organización. Al director del proyecto le preocupa la productividad del equipo. ¿Qué debe plantear al planificar los recursos?",
+      "o": [
+        "Solicitar un equipo multifuncional estable con dedicación completa o casi completa, explicando el costo del cambio de contexto",
+        "Aceptar la asignación a tiempo parcial, porque la utilización de los especialistas se maximiza al repartirlos entre varios proyectos",
+        "Organizar a los especialistas por área funcional y programar sus entregas de forma secuencial, para que cada área trabaje solo cuando le toque su turno",
+        "Pedir más especialistas a tiempo parcial para compensar la menor dedicación de cada uno y mantener la capacidad total prevista"
+      ],
+      "m": 1,
+      "w": [
+        "Maximizar la utilización individual aumenta los cambios de contexto y reduce la productividad real; el trabajo colaborativo pierde continuidad.",
+        "Trabajar por áreas en secuencia crea traspasos y retrasa la retroalimentación; el enfoque ágil requiere un equipo que colabore de forma multifuncional.",
+        "Sumar personas a tiempo parcial incrementa la coordinación y los traspasos; no reemplaza la dedicación ni garantiza la misma capacidad."
+      ],
+      "e": "Los equipos ágiles rinden mejor cuando son estables, multifuncionales y están dedicados, porque se reduce el costo del cambio de contexto y se fortalecen la colaboración y la responsabilidad compartida. Al planificar los recursos, el director del proyecto debe justificar esta necesidad ante la organización."
+    },
+    {
+      "id": "pr02-023",
+      "d": "process",
+      "t": "process-t04",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t04"],
+      "q": "Un proyecto híbrido incluye la instalación de equipos en cinco plantas, con cuadrillas que se necesitan en fechas concretas, y el desarrollo de un sistema de monitoreo por iteraciones. El primer borrador del plan de recursos aplica a ambas partes el mismo método de asignación por actividad. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Planificar las cuadrillas con calendarios y paquetes de trabajo y al equipo del sistema como capacidad por iteración, en un solo plan consolidado",
+        "Mantener el método por actividad para todo, porque un plan de recursos único exige aplicar el mismo criterio de asignación a cada parte",
+        "Elaborar dos planes independientes, uno por parte, sin consolidar, para que cada responsable gestione sus recursos sin interferencia",
+        "Planificar todo el proyecto como capacidad estable por iteración, incluidas las cuadrillas, ya que el trabajo físico también puede reorganizarse cada pocas semanas"
+      ],
+      "m": 1,
+      "w": [
+        "Las cuadrillas se necesitan en fechas puntuales y el equipo de software necesita continuidad; un mismo método no refleja ninguna de las dos realidades.",
+        "Sin consolidar, no se detectan conflictos ni dependencias entre ambas partes, como personas compartidas o picos simultáneos de demanda.",
+        "Las cuadrillas dependen de fechas, plantas y logística; reorganizarlas cada pocas semanas no es realista para el trabajo físico de instalación."
+      ],
+      "e": "En un proyecto híbrido, el plan de recursos adapta el método a la naturaleza de cada parte: calendarios y asignaciones por paquete de trabajo para lo predictivo, y capacidad estable por iteración para lo iterativo. Consolidarlos permite ver conflictos, dependencias y la disponibilidad global."
+    },
+    {
+      "id": "pr02-024",
+      "d": "process",
+      "t": "process-t04",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t04"],
+      "q": "En el cronograma de una obra aparecen dos semanas en las que un grupo de soldadores está sobreasignado. El director del proyecto debe resolver el problema sin cambiar la fecha de finalización ni la ruta crítica, aprovechando solo la holgura de las actividades no críticas. ¿Qué técnica debe aplicar?",
+      "o": [
+        "El suavizado de recursos, que reajusta las actividades dentro de su holgura sin alterar la ruta crítica",
+        "La nivelación de recursos, que prioriza los límites de disponibilidad y puede modificar la ruta crítica y la fecha de finalización",
+        "La compresión del cronograma, que agrega recursos a las actividades críticas para acortar la duración total del proyecto",
+        "La ejecución rápida, que traslapa actividades críticas planificadas en secuencia para acortar la duración del proyecto"
+      ],
+      "m": 1,
+      "w": [
+        "La nivelación puede alterar la ruta crítica y retrasar la fecha de fin, justamente lo que el escenario prohíbe; el suavizado se limita a la holgura.",
+        "Comprimir acorta la duración agregando recursos, lo que empeoraría la sobreasignación; aquí se busca equilibrar la carga, no acortar el plazo.",
+        "La ejecución rápida traslapa actividades para acortar el cronograma y aumenta el riesgo de retrabajo; no corrige una sobreasignación de recursos."
+      ],
+      "e": "El suavizado de recursos ajusta la demanda dentro de la holgura libre y total de las actividades, de modo que la ruta crítica y la fecha de finalización no cambian. La nivelación, en cambio, prioriza los límites de disponibilidad y puede modificar la ruta crítica y la duración del proyecto."
+    },
+    {
+      "id": "pr02-025",
+      "d": "process",
+      "t": "process-t04",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t04"],
+      "q": "En un equipo ágil, solo una persona domina las pruebas de seguridad, y las historias que las requieren se acumulan esperando su disponibilidad. El director del proyecto busca optimizar el uso de los recursos del equipo. ¿Qué acción es la más adecuada?",
+      "o": [
+        "Promover el aprendizaje cruzado para que más integrantes puedan realizar pruebas de seguridad y se reduzca la dependencia de una sola persona",
+        "Programar siempre las historias que requieren seguridad en las últimas jornadas de la iteración, para ordenar el trabajo de la especialista",
+        "Pedir a la especialista que trabaje horas extra de forma permanente para atender todas las historias que dependen exclusivamente de ella",
+        "Trasladar las pruebas de seguridad a un equipo externo de la organización que las ejecute cuando el producto esté terminado"
+      ],
+      "m": 1,
+      "w": [
+        "Concentrar esas historias al final de la iteración agrava el cuello de botella y arriesga terminarlas incompletas; no reduce la dependencia.",
+        "El trabajo extra permanente genera agotamiento y riesgo si la persona se ausenta; no resuelve la dependencia de una sola especialista.",
+        "Probar la seguridad después de terminar el producto retrasa los hallazgos y el retrabajo, y contradice la entrega continua de incrementos completos."
+      ],
+      "e": "Optimizar los recursos de un equipo ágil implica reducir cuellos de botella y dependencias de una sola persona. El aprendizaje cruzado, con habilidades en forma de T, distribuye el conocimiento, aumenta la flexibilidad y mantiene el flujo de trabajo, y es más sostenible que depender de horas extra."
+    }
+  ]
+}

@@ -1,61 +1,96 @@
 {
   "certifications": {
-    "clf-c02": {
-      "total": 1438,
-      "byDomain": {
-        "D1": 279,
-        "D2": 364,
-        "D3": 517,
-        "D4": 278
-      },
-      "byType": {
-        "multiple": 280,
-        "single": 1158
-      }
-    },
     "aif-c01": {
-      "total": 409,
+      "total": 180,
       "byDomain": {
-        "D1": 131,
-        "D2": 78,
-        "D3": 102,
-        "D4": 52,
-        "D5": 46
+        "D1": 71,
+        "D2": 34,
+        "D3": 29,
+        "D4": 20,
+        "D5": 26
       },
       "byType": {
-        "multiple": 27,
-        "single": 382
+        "multiple": 1,
+        "single": 179
+      },
+      "banks": [
+        {
+          "bankId": "aif-c01-es-1.0.0",
+          "language": "es",
+          "version": "1.0.0",
+          "lifecycle": "ACTIVE",
+          "total": 180
+        }
+      ]
+    },
+    "clf-c02": {
+      "total": 236,
+      "byDomain": {
+        "D1": 86,
+        "D2": 53,
+        "D3": 77,
+        "D4": 20
+      },
+      "byType": {
+        "multiple": 3,
+        "single": 233
+      },
+      "banks": [
+        {
+          "bankId": "clf-c02-es-1.0.0",
+          "language": "es",
+          "version": "1.0.0",
+          "lifecycle": "ACTIVE",
+          "total": 236
+        }
+      ]
+    },
+    "pmp-2026": {
+      "total": 912,
+      "byDomain": {
+        "business-environment": 234,
+        "people": 303,
+        "process": 375
+      },
+      "byType": {
+        "single": 912
+      },
+      "banks": [
+        {
+          "bankId": "pmp-2026-es-1.0.0",
+          "language": "es",
+          "version": "1.0.0",
+          "lifecycle": "ACTIVE",
+          "total": 912
+        }
+      ],
+      "byApproach": {
+        "adaptive": 352,
+        "hybrid": 178,
+        "predictive": 382
       }
     },
     "saa-c03": {
-      "total": 520,
+      "total": 237,
       "byDomain": {
-        "D1": 155,
-        "D2": 135,
-        "D3": 125,
-        "D4": 105
+        "D1": 94,
+        "D2": 53,
+        "D3": 51,
+        "D4": 39
       },
       "byType": {
-        "multiple": 6,
-        "single": 514
-      }
-    },
-    "pmp-2026": {
-      "total": 500,
-      "byDomain": {
-        "business-environment": 130,
-        "people": 165,
-        "process": 205
+        "multiple": 5,
+        "single": 232
       },
-      "byType": {
-        "multiple": 50,
-        "single": 450
-      },
-      "byApproach": {
-        "adaptive": 163,
-        "hybrid": 137,
-        "predictive": 200
-      }
+      "banks": [
+        {
+          "bankId": "saa-c03-es-1.0.0",
+          "language": "es",
+          "version": "1.0.0",
+          "lifecycle": "ACTIVE",
+          "total": 237
+        }
+      ]
     }
   }
 }

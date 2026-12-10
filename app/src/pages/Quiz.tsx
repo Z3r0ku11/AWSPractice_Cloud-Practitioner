@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { getCertification, type CertificationConfig } from '../certifications'
 import { applyAnswersToStats } from '../engines/analytics'
 import { checkAnswer, finishSession, goTo, setAnswer, toggleMarked } from '../engines/quiz'
 import { isAnswerCorrect, scoreByDomain } from '../engines/scoring'
-import { useBank } from '../hooks/useData'
-import { domainName } from '../lib/catalog'
+import LanguageSelector from '../components/LanguageSelector'
+import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
+import { useResolvedCerts } from '../hooks/useResolvedCerts'
+import type { ResolvedCert } from '../lib/activeBank'
 import { formatDuration, formatPercent, PERCENT_DISCLAIMER } from '../lib/format'
 import type { LoadedBank } from '../services/bankService'
 import {
@@ -24,14 +25,23 @@ import styles from './Quiz.module.css'
 
 export default function Quiz() {
   const { certId = '' } = useParams()
-  const cert = getCertification(certId)
+  const resolved = useResolvedCerts()
+  if (resolved.status === 'loading') return <p role="status">Cargando catálogo…</p>
+  if (resolved.status === 'error') {
+    return (
+      <p role="alert" className="notice notice-bad">
+        No se pudieron cargar los conteos del catálogo: {resolved.message}
+      </p>
+    )
+  }
+  const cert = resolved.certs.find((c) => c.id === certId)
   if (!cert || !cert.bankId) return <NotFound />
   return <QuizLoader key={cert.id} cert={cert} />
 }
 
-function QuizLoader({ cert }: { cert: CertificationConfig }) {
-  const bank = useBank(cert.bankId)
-  const [session, setSession] = useState<QuizSession | null>(() => loadSession(cert.id))
+function QuizLoader({ cert }: { cert: ResolvedCert }) {
+  const bank = useLocalizedBank(cert.bankId, cert.bankVersion, cert.id)
+  const [session, setSession] = useState<QuizSession | null>(() => loadSession(cert.id, undefined, cert.scope))
 
   if (!session) {
     return (
@@ -53,19 +63,25 @@ function QuizLoader({ cert }: { cert: CertificationConfig }) {
     )
   }
   if (bank.status !== 'ready') return null
-  return <QuizRunner cert={cert} bank={bank.data} session={session} setSession={setSession} />
+  return (
+    <>
+      <LanguageSelector locale={bank.locale} />
+      <QuizRunner cert={cert} bank={bank.data} session={session} setSession={setSession} locale={bank.locale} />
+    </>
+  )
 }
 
 interface RunnerProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   bank: LoadedBank
   session: QuizSession
   setSession: (s: QuizSession | null) => void
+  locale: LocaleState
 }
 
-function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
+function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
   const navigate = useNavigate()
-  const [favorites, setFavorites] = useState(() => loadFavorites(cert.id))
+  const [favorites, setFavorites] = useState(() => loadFavorites(cert.id, undefined, cert.scope))
   const [confirming, setConfirming] = useState(false)
   const [now, setNow] = useState(() => Date.now())
 
@@ -78,24 +94,28 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
   const update = useCallback(
     (next: QuizSession) => {
       setSession(next)
-      saveSession(next)
+      saveSession(next, undefined, cert.scope)
     },
-    [setSession],
+    [setSession, cert.scope],
   )
 
   const finish = useCallback(() => {
     const finishedAt = new Date()
     const { session: done, summary } = finishSession(session, questions, finishedAt)
-    const progress = loadProgress(cert.id)
-    saveProgress({
-      ...progress,
-      stats: applyAnswersToStats(progress.stats, questions, session.answers, finishedAt),
-      history: [...progress.history, summary],
-    })
+    const progress = loadProgress(cert.id, undefined, cert.scope)
+    saveProgress(
+      {
+        ...progress,
+        stats: applyAnswersToStats(progress.stats, questions, session.answers, finishedAt),
+        history: [...progress.history, summary],
+      },
+      undefined,
+      cert.scope,
+    )
     setConfirming(false)
     update(done)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [session, bank, cert.id, update])
+  }, [session, bank, cert.id, cert.scope, update])
 
   const startedMs = Date.parse(session.startedAt)
   const limit = session.timeLimitSec
@@ -122,7 +142,7 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
           type="button"
           className="btn"
           onClick={() => {
-            clearSession(cert.id)
+            clearSession(cert.id, undefined, cert.scope)
             setSession(null)
           }}
         >
@@ -138,8 +158,9 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
         cert={cert}
         session={session}
         questions={questions}
+        locale={locale}
         onNew={() => {
-          clearSession(cert.id)
+          clearSession(cert.id, undefined, cert.scope)
           navigate(`/practica?cert=${cert.id}`)
         }}
       />
@@ -173,11 +194,12 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
   const toggleFavorite = () => {
     const next = isFavorite ? favorites.filter((f) => f !== id) : [...favorites, id]
     setFavorites(next)
-    saveFavorites(cert.id, next)
+    saveFavorites(cert.id, next, undefined, cert.scope)
   }
 
   const order = session.optionOrder[id] ?? question.options.map((o) => o.id)
-  const optionsById = new Map(question.options.map((o) => [o.id, o]))
+  const shown = locale.view(question)
+  const optionsById = new Map(shown.options.map((o) => [o.id, o]))
   const correct = isAnswerCorrect(question, selected)
 
   return (
@@ -205,7 +227,7 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
 
       <section className="card stack" aria-label="Pregunta">
         <fieldset className={styles.fieldset}>
-          <legend className={styles.question}>{question.question}</legend>
+          <legend className={styles.question}>{shown.question}</legend>
           {isMultiple && <p className="muted">Esta pregunta tiene varias respuestas correctas.</p>}
           <ul className={styles.options}>
             {order.map((optionId) => {
@@ -254,7 +276,7 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
             <p>
               <strong>{correct ? 'Correcto' : 'Incorrecto'}</strong>
             </p>
-            <p>{question.explanation ?? 'Sin explicación disponible.'}</p>
+            <p>{shown.explanation ?? 'Sin explicación disponible.'}</p>
           </div>
         )}
       </section>
@@ -313,13 +335,14 @@ function QuizRunner({ cert, bank, session, setSession }: RunnerProps) {
 }
 
 interface ResultsProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   session: QuizSession
   questions: Question[]
+  locale: LocaleState
   onNew: () => void
 }
 
-function Results({ cert, session, questions, onNew }: ResultsProps) {
+function Results({ cert, session, questions, locale, onNew }: ResultsProps) {
   let correct = 0
   let answered = 0
   const review: Question[] = []
@@ -358,7 +381,7 @@ function Results({ cert, session, questions, onNew }: ResultsProps) {
             <tbody>
               {byDomain.map((d) => (
                 <tr key={d.domainId ?? 'none'}>
-                  <th scope="row">{domainName(cert, d.domainId)}</th>
+                  <th scope="row">{locale.domainName(cert, d.domainId)}</th>
                   <td>
                     {d.correct} de {d.total}
                   </td>
@@ -374,7 +397,8 @@ function Results({ cert, session, questions, onNew }: ResultsProps) {
         <h2 id="res-revision">Revisión de respuestas incorrectas o sin responder ({review.length})</h2>
         {review.length === 0 && <p>No hay respuestas incorrectas.</p>}
         <ol className={styles.review}>
-          {review.map((q) => {
+          {review.map((orig) => {
+            const q = locale.view(orig)
             const sel = session.answers[q.questionId] ?? []
             const text = (ids: readonly string[]) =>
               ids

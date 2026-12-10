@@ -6,8 +6,8 @@ export default function Inicio() {
       <section>
         <h1>Inicio</h1>
         <p>
-          Practica para certificaciones de AWS y PMI con bancos de preguntas con licencia verificada. Cada
-          certificación tiene su propio progreso e historial.
+          Practica para certificaciones de AWS y PMI con bancos de preguntas en español con licencia verificada.
+          Solo se cuentan las preguntas activas. Cada certificación tiene su propio progreso e historial.
         </p>
       </section>
       <section aria-labelledby="catalogo">

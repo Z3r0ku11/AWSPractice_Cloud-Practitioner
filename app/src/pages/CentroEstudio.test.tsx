@@ -6,6 +6,7 @@ import App from '../App'
 import { certifications, getCertification } from '../certifications'
 import { studyUnits } from '../content/study'
 import { clearDataCache } from '../hooks/useData'
+import { stubBanks } from '../test/data'
 import { makeQuestion } from '../test/fixtures'
 
 afterEach(() => {
@@ -66,19 +67,7 @@ describe('Centro de estudio', () => {
 
   it('launches the related quiz: the link prefills Práctica with the domain', async () => {
     const user = userEvent.setup()
-    vi.stubGlobal(
-      'fetch',
-      vi.fn(async () => ({
-        ok: true,
-        status: 200,
-        json: async () => ({
-          certificationId: 'clf-c02',
-          contentVersion: '1.0.0',
-          count: 4,
-          questions: ['D1', 'D2', 'D2', 'D3'].map((d, i) => makeQuestion(`q${i}`, { domainId: d })),
-        }),
-      })),
-    )
+    stubBanks({ 'clf-c02': ['D1', 'D2', 'D2', 'D3'].map((d, i) => makeQuestion('q' + i, { domainId: d })) })
     render(
       <MemoryRouter initialEntries={['/centro-estudio?cert=clf-c02']}>
         <App />
@@ -94,6 +83,7 @@ describe('Centro de estudio', () => {
   })
 
   it('links task units to the competency selection and marks PMBOK links as pending human review', async () => {
+    stubBanks({ 'pmp-2026': [makeQuestion('t1', { certificationId: 'pmp-2026', domainId: 'people', taskId: 'people-t02' })] })
     render(
       <MemoryRouter initialEntries={['/centro-estudio?cert=pmp-2026']}>
         <App />
@@ -106,6 +96,18 @@ describe('Centro de estudio', () => {
     )
     expect(within(unit).getByText(/pendiente de revisión humana/)).toBeInTheDocument()
     expect(within(unit).getAllByText(/Página: Sin datos/).length).toBeGreaterThan(0)
+  })
+  it('disables Practicar este tema and explains Banco en preparación when the certification has no active bank', async () => {
+    stubBanks({})
+    render(
+      <MemoryRouter initialEntries={['/centro-estudio?cert=pmp-2026']}>
+        <App />
+      </MemoryRouter>,
+    )
+    const unit = await screen.findByRole('article', { name: 'Gestionar conflictos' })
+    expect(within(unit).queryByRole('link', { name: /Practicar este tema/ })).toBeNull()
+    expect(within(unit).getByRole('button', { name: /Practicar este tema/ })).toBeDisabled()
+    expect(within(unit).getByText(/Banco en preparación/)).toBeInTheDocument()
   })
 
   it('filters units by domain', async () => {

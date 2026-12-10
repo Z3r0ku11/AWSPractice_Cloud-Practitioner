@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react'
-import type { CertificationConfig } from '../certifications'
+import BankInPreparation from '../components/BankInPreparation'
 import CertPicker from '../components/CertPicker'
 import { applyAnswersToStats } from '../engines/analytics'
 import {
@@ -18,8 +18,9 @@ import {
 } from '../engines/exam'
 import { goTo, setAnswer, toggleMarked } from '../engines/quiz'
 import { useCertParam } from '../hooks/useCertParam'
-import { useBank } from '../hooks/useData'
-import { domainName } from '../lib/catalog'
+import LanguageSelector from '../components/LanguageSelector'
+import { useLocalizedBank, type LocaleState } from '../hooks/useLocalizedBank'
+import { isInsufficient, type ResolvedCert } from '../lib/activeBank'
 import { formatCount, formatDateTime, formatDuration, formatPercent, NO_DATA, PERCENT_DISCLAIMER } from '../lib/format'
 import type { LoadedBank } from '../services/bankService'
 import { loadProgress, loadExams, saveExams, saveProgress } from '../services/storage'
@@ -30,18 +31,32 @@ import styles from './Simulacro.module.css'
 const randomSeed = () => Math.floor(Math.random() * 2 ** 31)
 
 export default function Simulacro() {
-  const { cert, list, setCert } = useCertParam()
+  const { status, message, retry, cert, list, setCert } = useCertParam()
   return (
     <div className="stack">
       <h1>Simulacro</h1>
-      <CertPicker list={list} value={cert.id} onChange={setCert} />
-      <ExamLoader key={cert.id} cert={cert} />
+      {status === 'loading' && <p role="status">Cargando catálogo…</p>}
+      {status === 'error' && (
+        <p role="alert" className="notice notice-bad">
+          No se pudieron cargar los conteos del catálogo: {message}{' '}
+          <button type="button" className="btn" onClick={retry}>
+            Reintentar
+          </button>
+        </p>
+      )}
+      {status === 'ready' && !cert && <BankInPreparation action="Comenzar simulacro" />}
+      {cert && (
+        <>
+          <CertPicker list={list} value={cert.id} onChange={setCert} />
+          <ExamLoader key={cert.id} cert={cert} />
+        </>
+      )}
     </div>
   )
 }
 
-function ExamLoader({ cert }: { cert: CertificationConfig }) {
-  const bank = useBank(cert.bankId)
+function ExamLoader({ cert }: { cert: ResolvedCert }) {
+  const bank = useLocalizedBank(cert.bankId, cert.bankVersion, cert.id)
   if (bank.status === 'loading') return <p role="status">Cargando preguntas…</p>
   if (bank.status === 'error') {
     return (
@@ -54,18 +69,28 @@ function ExamLoader({ cert }: { cert: CertificationConfig }) {
     )
   }
   if (bank.status !== 'ready') return null
-  return <ExamHome cert={cert} bank={bank.data} />
+  if (isInsufficient(bank.data.questions.length)) return <BankInPreparation action="Comenzar simulacro" code={cert.code} />
+  return (
+    <>
+      <LanguageSelector locale={bank.locale} />
+      <ExamHome cert={cert} bank={bank.data} locale={bank.locale} />
+    </>
+  )
 }
 
-function ExamHome({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank }) {
-  const [state, setState] = useState<ExamsState>(() => loadExams(cert.id))
-  const persist = useCallback((next: ExamsState) => {
-    setState(next)
-    saveExams(next)
-  }, [])
+function ExamHome({ cert, bank, locale }: { cert: ResolvedCert; bank: LoadedBank
+  locale: LocaleState }) {
+  const [state, setState] = useState<ExamsState>(() => loadExams(cert.id, undefined, cert.scope))
+  const persist = useCallback(
+    (next: ExamsState) => {
+      setState(next)
+      saveExams(next, undefined, cert.scope)
+    },
+    [cert.scope],
+  )
 
   const active = state.active
-  if (!active) return <ExamSetup cert={cert} bank={bank} state={state} persist={persist} />
+  if (!active) return <ExamSetup cert={cert} bank={bank} state={state} persist={persist} locale={locale} />
 
   const byId = new Map(bank.questions.map((q) => [q.questionId, q]))
   const questions = active.questionIds.flatMap((id) => {
@@ -90,24 +115,26 @@ function ExamHome({ cert, bank }: { cert: CertificationConfig; bank: LoadedBank 
         cert={cert}
         session={active}
         questions={questions}
+        locale={locale}
         source={state.durationSource}
         onNew={() => persist({ ...state, active: null, durationSource: null })}
       />
     )
   }
-  return <ExamRunner cert={cert} state={state} questions={questions} persist={persist} />
+  return <ExamRunner cert={cert} state={state} questions={questions} persist={persist} locale={locale} />
 }
 
 /* ---------- setup ---------- */
 
 interface SetupProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   bank: LoadedBank
+  locale: LocaleState
   state: ExamsState
   persist: (s: ExamsState) => void
 }
 
-function ExamSetup({ cert, bank, state, persist }: SetupProps) {
+function ExamSetup({ cert, bank, state, persist, locale }: SetupProps) {
   const official = cert.exam
   const officialCount = official?.questionCount ?? null
   const officialMinutes = official?.durationMinutes ?? null
@@ -218,7 +245,7 @@ function ExamSetup({ cert, bank, state, persist }: SetupProps) {
             <tbody>
               {plan.quotas.map((q) => (
                 <tr key={q.domainId}>
-                  <th scope="row">{domainName(cert, q.domainId)}</th>
+                  <th scope="row">{locale.domainName(cert, q.domainId)}</th>
                   <td>{q.weightPercent} %</td>
                   <td>{q.quota}</td>
                   <td>{q.available}</td>
@@ -232,7 +259,7 @@ function ExamSetup({ cert, bank, state, persist }: SetupProps) {
         {count > 0 && !plan.sufficient && (
           <p role="alert" className="notice notice-bad">
             Banco insuficiente para simulacro de {count} preguntas:{' '}
-            {plan.shortfall.map((s) => `${domainName(cert, s.domainId)} tiene ${s.available} de ${s.quota} necesarias`).join('; ')}.
+            {plan.shortfall.map((s) => `${locale.domainName(cert, s.domainId)} tiene ${s.available} de ${s.quota} necesarias`).join('; ')}.
             Reduce el número de preguntas.
           </p>
         )}
@@ -249,7 +276,7 @@ function ExamSetup({ cert, bank, state, persist }: SetupProps) {
   )
 }
 
-function ExamHistory({ cert, history }: { cert: CertificationConfig; history: ExamRecord[] }) {
+function ExamHistory({ cert, history }: { cert: ResolvedCert; history: ExamRecord[] }) {
   const rows = [...history].reverse()
   return (
     <section aria-labelledby="hist-sim">
@@ -293,13 +320,14 @@ function ExamHistory({ cert, history }: { cert: CertificationConfig; history: Ex
 /* ---------- runner ---------- */
 
 interface RunnerProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   state: ExamsState
   questions: Question[]
   persist: (s: ExamsState) => void
+  locale: LocaleState
 }
 
-function ExamRunner({ cert, state, questions, persist }: RunnerProps) {
+function ExamRunner({ cert, state, questions, persist, locale }: RunnerProps) {
   const session = state.active as QuizSession
   const [now, setNow] = useState(() => Date.now())
   const [confirming, setConfirming] = useState(false)
@@ -311,16 +339,20 @@ function ExamRunner({ cert, state, questions, persist }: RunnerProps) {
     (finished: FinishedExam) => {
       if (done.current) return
       done.current = true
-      const progress = loadProgress(cert.id)
-      saveProgress({
-        ...progress,
-        stats: applyAnswersToStats(progress.stats, questions, finished.session.answers, new Date(finished.session.finishedAt as string)),
-        history: [...progress.history, finished.summary],
-      })
+      const progress = loadProgress(cert.id, undefined, cert.scope)
+      saveProgress(
+        {
+          ...progress,
+          stats: applyAnswersToStats(progress.stats, questions, finished.session.answers, new Date(finished.session.finishedAt as string)),
+          history: [...progress.history, finished.summary],
+        },
+        undefined,
+        cert.scope,
+      )
       setConfirming(false)
       persist(recordFinishedExam(state, finished))
     },
-    [cert.id, questions, persist, state],
+    [cert.id, cert.scope, questions, persist, state],
   )
 
   const finishNow = () => conclude(finishExam(session, questions, new Date(), state.durationSource))
@@ -350,7 +382,8 @@ function ExamRunner({ cert, state, questions, persist }: RunnerProps) {
   const timerLabel =
     left !== null ? `Tiempo restante ${formatDuration(left)}` : `Tiempo transcurrido ${formatDuration(elapsedSec(session, now))}`
   const order = session.optionOrder[id] ?? question.options.map((o) => o.id)
-  const optionsById = new Map(question.options.map((o) => [o.id, o]))
+  const shown = locale.view(question)
+  const optionsById = new Map(shown.options.map((o) => [o.id, o]))
 
   const toggleOption = (optionId: string) => {
     if (isExpired(session, now)) return
@@ -388,7 +421,7 @@ function ExamRunner({ cert, state, questions, persist }: RunnerProps) {
 
       <section className="card stack" aria-label="Pregunta">
         <fieldset className={styles.fieldset}>
-          <legend className={styles.question}>{question.question}</legend>
+          <legend className={styles.question}>{shown.question}</legend>
           {isMultiple && <p className="muted">Esta pregunta tiene varias respuestas correctas.</p>}
           <ul className={styles.options}>
             {order.map((optionId) => {
@@ -493,14 +526,15 @@ function ExamRunner({ cert, state, questions, persist }: RunnerProps) {
 type ReviewFilter = 'todas' | 'incorrectas' | 'sin-responder' | 'marcadas'
 
 interface ResultsProps {
-  cert: CertificationConfig
+  cert: ResolvedCert
   session: QuizSession
   questions: Question[]
+  locale: LocaleState
   source: DurationSource | null
   onNew: () => void
 }
 
-function ExamResults({ cert, session, questions, source, onNew }: ResultsProps) {
+function ExamResults({ cert, session, questions, locale, source, onNew }: ResultsProps) {
   const [filter, setFilter] = useState<ReviewFilter>('incorrectas')
   const { record } = finishExam(session, questions, new Date(session.finishedAt as string), source)
   const review = reviewExam(session, questions)
@@ -551,7 +585,7 @@ function ExamResults({ cert, session, questions, source, onNew }: ResultsProps) 
             <tbody>
               {record.byDomain.map((d) => (
                 <tr key={d.domainId ?? 'none'}>
-                  <th scope="row">{domainName(cert, d.domainId)}</th>
+                  <th scope="row">{locale.domainName(cert, d.domainId)}</th>
                   <td>
                     {d.correct} de {d.total}
                   </td>
@@ -578,16 +612,16 @@ function ExamResults({ cert, session, questions, source, onNew }: ResultsProps) 
         <ol className={styles.review}>
           {shown.map((r) => (
             <li key={r.question.questionId} className="card stack">
-              <p className={styles.question}>{r.question.question}</p>
+              <p className={styles.question}>{locale.view(r.question).question}</p>
               <p>
-                <strong>Tu respuesta:</strong> {r.answered ? text(r.question, r.selected).join(' | ') : 'Sin responder'}{' '}
+                <strong>Tu respuesta:</strong> {r.answered ? text(locale.view(r.question), r.selected).join(' | ') : 'Sin responder'}{' '}
                 {r.answered && <span>({r.correct ? 'correcta' : 'incorrecta'})</span>}
                 {r.marked && <span> · Marcada para revisar</span>}
               </p>
               <p>
-                <strong>Respuesta correcta:</strong> {text(r.question, r.question.correctAnswers).join(' | ')}
+                <strong>Respuesta correcta:</strong> {text(locale.view(r.question), r.question.correctAnswers).join(' | ')}
               </p>
-              <p className="muted">{r.question.explanation ?? 'Sin explicación disponible.'}</p>
+              <p className="muted">{locale.view(r.question).explanation ?? 'Sin explicación disponible.'}</p>
             </li>
           ))}
         </ol>
