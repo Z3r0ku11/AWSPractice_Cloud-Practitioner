@@ -2,12 +2,12 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import styles from './courses.module.css'
 import { formatDate } from './format'
-import { ApiError, request, requestBlob } from './http'
+import { request, requestBlob } from './http'
 import Markdown from './Markdown'
 import { outlineOf } from './outlines'
 import PracticeLinks from './PracticeLinks'
 import type { ActivityResponse, CampusCourseResponse, DashboardResponse, LessonResponse } from './types'
-import { AccountBar, ErrorNotice, RequireSession } from './ui'
+import { AccountBar, CourseGate, ErrorNotice, RequireSession } from './ui'
 import { useApi, type ApiState } from './useApi'
 
 export function Campus() {
@@ -71,20 +71,6 @@ function Progress({ progress }: { progress: { total: number; completed: number }
 
 function Expiry({ enrollment }: { enrollment: { expiresAt: string | null } }) {
   return <p className="muted">{enrollment.expiresAt ? `Acceso hasta el ${formatDate(enrollment.expiresAt)}` : 'Acceso permanente'}</p>
-}
-
-/** Explains a refused course: no valid enrolment is a normal state, not a failure. */
-function CourseGate({ courseId, error, onRetry }: { courseId: string; error: ApiError; onRetry: () => void }) {
-  if (error.code !== 'NO_ACCESS') return <ErrorNotice error={error} onRetry={onRetry} />
-  return (
-    <>
-      <h1>No tienes acceso a este curso</h1>
-      <p>El acceso se abre cuando el pago queda aprobado y dura hasta la fecha de tu matrícula.</p>
-      <Link className="btn btn-primary" to={`/cursos/${courseId}`}>
-        Ver el curso
-      </Link>
-    </>
-  )
 }
 
 export function CampusCurso() {

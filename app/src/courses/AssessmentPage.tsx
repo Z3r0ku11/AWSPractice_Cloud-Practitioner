@@ -7,7 +7,7 @@ import { formatRatio } from './format'
 import { request } from './http'
 import Markdown from './Markdown'
 import type { AttemptQuestion, AttemptView, EligibilityResponse } from './types'
-import { AccountBar, ErrorNotice, RequireSession } from './ui'
+import { AccountBar, CourseGate, RequireSession } from './ui'
 import { useApi } from './useApi'
 
 export function CampusEvaluacion() {
@@ -54,7 +54,7 @@ function Assessment({ courseId, assessmentId }: { courseId: string; assessmentId
         <AccountBar />
         {back}
         {eligibility.status === 'error' ? (
-          <ErrorNotice error={eligibility.error} onRetry={eligibility.retry} />
+          <CourseGate courseId={courseId} error={eligibility.error} onRetry={eligibility.retry} />
         ) : (
           <p role="status">Cargando la evaluación…</p>
         )}

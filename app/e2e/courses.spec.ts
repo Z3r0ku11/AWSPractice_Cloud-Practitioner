@@ -36,6 +36,10 @@ test('a rejected payment gives no access', async ({ page }) => {
   await page.goto('/#/campus/pmp-201?compra=ok')
   await expect(page.getByRole('heading', { name: 'No tienes acceso a este curso' })).toBeVisible()
   await expect(page.getByText('Tu compra quedó confirmada')).toHaveCount(0)
+  await page.goto('/#/campus/pmp-201/evaluacion/final')
+  await expect(page.getByRole('heading', { name: 'No tienes acceso a este curso' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Ver el curso' })).toHaveAttribute('href', '#/cursos/pmp-201')
+  await expect(page.getByRole('button', { name: 'Reintentar' })).toHaveCount(0)
 })
 
 test('paid pages ask to sign in, and an expired session asks again', async ({ page }) => {

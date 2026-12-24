@@ -51,3 +51,17 @@ export function RequireSession({ title, children }: { title: string; children: R
     </div>
   )
 }
+
+/** Explains a refused course: no valid enrolment is a normal state, not a failure. */
+export function CourseGate({ courseId, error, onRetry }: { courseId: string; error: ApiError; onRetry: () => void }) {
+  if (error.code !== 'NO_ACCESS') return <ErrorNotice error={error} onRetry={onRetry} />
+  return (
+    <>
+      <h1>No tienes acceso a este curso</h1>
+      <p>El acceso se abre cuando el pago queda aprobado y dura hasta la fecha de tu matrícula.</p>
+      <Link className="btn btn-primary" to={`/cursos/${courseId}`}>
+        Ver el curso
+      </Link>
+    </>
+  )
+}
