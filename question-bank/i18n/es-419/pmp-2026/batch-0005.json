@@ -1,0 +1,256 @@
+{
+ "questions": {
+  "pmp-2026-ai-original-business-environment-t07-01": {
+   "question": "Un director del proyecto planea introducir una forma de trabajo ágil en una empresa con una cultura fuertemente jerárquica, donde las decisiones las toman solo los altos directivos. ¿Qué debe hacer primero el director del proyecto?",
+   "options": {
+    "A": "Ignorar la cultura porque los métodos son neutrales",
+    "B": "Evaluar la cultura de la organización y adaptar la introducción a lo que la organización puede absorber",
+    "C": "Reemplazar a los altos directivos por líderes de equipo",
+    "D": "Imponer el conjunto completo de prácticas ágiles desde el primer día, exactamente como se describe en la guía del marco de trabajo"
+   },
+   "explanation": "Respuesta correcta: Evaluar la cultura de la organización y adaptar la introducción a lo que la organización puede absorber\nEvaluar primero la cultura muestra qué prácticas encajan y cuáles requieren una introducción gradual.\nPor qué las otras opciones son incorrectas:\n- Imponer el conjunto completo de prácticas ágiles desde el primer día, exactamente como se describe en la guía del marco de trabajo: Imponer las prácticas completas contra la cultura invita a la resistencia y al fracaso.\n- Ignorar la cultura porque los métodos son neutrales: La cultura afecta en gran medida que las prácticas se adopten, por lo que no puede ignorarse.\n- Reemplazar a los altos directivos por líderes de equipo: Reemplazar a los directivos excede la autoridad del proyecto y no es constructivo."
+  },
+  "pmp-2026-ai-original-business-environment-t07-02": {
+   "question": "Dos meses después de iniciado un proyecto, la empresa anuncia una reorganización que trasladará a la mitad del equipo del proyecto a otro departamento. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir al equipo que decida qué hacer",
+    "B": "Evaluar el efecto de la reorganización en el alcance, el cronograma y los recursos, y proponer al patrocinador las acciones necesarias",
+    "C": "Continuar según lo planificado y esperar que el equipo se quede",
+    "D": "Renunciar al proyecto"
+   },
+   "explanation": "Respuesta correcta: Evaluar el efecto de la reorganización en el alcance, el cronograma y los recursos, y proponer al patrocinador las acciones necesarias\nLos cambios en la organización afectan al proyecto, por lo que el director evalúa el efecto y lleva las acciones a quienes deciden.\nPor qué las otras opciones son incorrectas:\n- Continuar según lo planificado y esperar que el equipo se quede: Esperar ignora un cambio importante en los recursos.\n- Renunciar al proyecto: Renunciar no es una respuesta y deja al proyecto sin dirección.\n- Pedir al equipo que decida qué hacer: El equipo no puede decidir por sí solo sobre la estructura de la organización ni sobre la respuesta del proyecto."
+  },
+  "pmp-2026-ai-original-business-environment-t07-03": {
+   "question": "Un proyecto híbrido entrega un nuevo proceso que cambiará la forma de trabajar de 200 empleados. Varios empleados se resisten al cambio. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Retrasar el proyecto hasta que estén de acuerdo",
+    "B": "Excluir del proyecto a los empleados que se resisten",
+    "C": "Involucrar a los empleados afectados, evaluar cómo los afecta el cambio y ajustar el plan de comunicación y apoyo",
+    "D": "Decirles que el cambio es obligatorio"
+   },
+   "explanation": "Respuesta correcta: Involucrar a los empleados afectados, evaluar cómo los afecta el cambio y ajustar el plan de comunicación y apoyo\nApoyar el cambio organizacional significa comprender cómo afecta a las personas y adaptar en consecuencia la comunicación y el apoyo.\nPor qué las otras opciones son incorrectas:\n- Decirles que el cambio es obligatorio: Decirles sin involucrarlos aumenta la resistencia.\n- Retrasar el proyecto hasta que estén de acuerdo: Esperar el acuerdo de todos puede detener el proyecto indefinidamente.\n- Excluir del proyecto a los empleados que se resisten: Excluir a quienes se resisten deja sin atender sus preocupaciones."
+  },
+  "pmp-2026-ai-original-business-environment-t07-04": {
+   "question": "Un director del proyecto observa que la toma de decisiones en la organización es lenta e implica muchos niveles, lo que afecta el cronograma de un proyecto predictivo. ¿Qué dos acciones son adecuadas? Elija DOS.",
+   "options": {
+    "A": "Omitir las aprobaciones para ahorrar tiempo y pedir perdón si la organización lo objeta más tarde",
+    "B": "Construir relaciones con quienes toman las decisiones para poder anticipar y respaldar las decisiones",
+    "C": "Culpar a la organización en los informes de estado cada vez que un comité de revisión retrase una decisión",
+    "D": "Comprender las vías de decisión de la organización y tenerlas en cuenta en el cronograma",
+    "E": "Ignorar los niveles de dirección y suponer que el patrocinador tomará las decisiones con rapidez"
+   },
+   "explanation": "Respuestas correctas: Comprender las vías de decisión de la organización y tenerlas en cuenta en el cronograma; Construir relaciones con quienes toman las decisiones para poder anticipar y respaldar las decisiones\nEvaluar la cultura incluye comprender cómo se toman las decisiones, y el plan lo refleja y aprovecha las relaciones para ayudar.\nPor qué las otras opciones son incorrectas:\n- Ignorar los niveles de dirección y suponer que el patrocinador tomará las decisiones con rapidez: Suponer decisiones rápidas da como resultado cronogramas poco realistas.\n- Omitir las aprobaciones para ahorrar tiempo y pedir perdón si la organización lo objeta más tarde: Omitir las aprobaciones rompe la gobernanza y puede invalidar el trabajo.\n- Culpar a la organización en los informes de estado cada vez que un comité de revisión retrase una decisión: Culpar no ayuda y puede dañar las relaciones."
+  },
+  "pmp-2026-ai-original-business-environment-t07-05": {
+   "question": "Una fusión combinará dos empresas con distintas formas de trabajo, y un proyecto en marcha atenderá a ambas. Se pide al director del proyecto que continúe. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Continuar exactamente como antes",
+    "B": "Pausar el proyecto hasta que se complete la fusión",
+    "C": "Evaluar las culturas y los planes de la fusión, evaluar el efecto en el proyecto y discutir las acciones necesarias con los patrocinadores",
+    "D": "Usar solo las prácticas de la empresa más grande"
+   },
+   "explanation": "Respuesta correcta: Evaluar las culturas y los planes de la fusión, evaluar el efecto en el proyecto y discutir las acciones necesarias con los patrocinadores\nUna fusión cambia el contexto del proyecto. Evaluar la cultura y el impacto orienta las acciones que los patrocinadores deben aprobar.\nPor qué las otras opciones son incorrectas:\n- Continuar exactamente como antes: Ignorar la fusión arriesga construir para una situación que ya no existe.\n- Usar solo las prácticas de la empresa más grande: Usar las prácticas de una sola empresa sin análisis puede alienar a la otra.\n- Pausar el proyecto hasta que se complete la fusión: Pausar sin análisis puede costar más que ajustar."
+  },
+  "pmp-2026-ai-original-business-environment-t07-06": {
+   "question": "Un equipo de una empresa que valora la estabilidad está preocupado por el ritmo de cambio que introduce el proyecto. La moral está bajando. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Reemplazar a los miembros preocupados",
+    "B": "Escuchar las preocupaciones, explicar las razones del cambio y introducir los cambios por etapas cuando sea posible",
+    "C": "Aumentar el ritmo para que el cambio termine más rápido y el período de incertidumbre sea más corto para todos",
+    "D": "Ignorar la moral, ya que no es un entregable del proyecto"
+   },
+   "explanation": "Respuesta correcta: Escuchar las preocupaciones, explicar las razones del cambio y introducir los cambios por etapas cuando sea posible\nComprender y atender los efectos del cambio en las personas apoya la adopción y mantiene comprometido al equipo.\nPor qué las otras opciones son incorrectas:\n- Aumentar el ritmo para que el cambio termine más rápido y el período de incertidumbre sea más corto para todos: Un ritmo más rápido aumenta el estrés y la resistencia.\n- Ignorar la moral, ya que no es un entregable del proyecto: La moral afecta la entrega y la adopción, por lo que ignorarla es arriesgado.\n- Reemplazar a los miembros preocupados: Reemplazar personas elimina conocimiento y no atiende la causa."
+  },
+  "pmp-2026-ai-original-business-environment-t07-07": {
+   "question": "Un director del proyecto se prepara para implementar una nueva herramienta que exige que los empleados trabajen de otra manera. La organización tiene un historial de proyectos de cambio fallidos. ¿Qué debe hacerse antes de la implementación?",
+   "options": {
+    "A": "Cancelar la implementación sin análisis",
+    "B": "Evaluar la preparación y la cultura de la organización, aprender de los fracasos anteriores y planificar el apoyo necesario",
+    "C": "Implementar la herramienta y ver qué ocurre",
+    "D": "Decir a los empleados que la herramienta es opcional"
+   },
+   "explanation": "Respuesta correcta: Evaluar la preparación y la cultura de la organización, aprender de los fracasos anteriores y planificar el apoyo necesario\nEvaluar la preparación y aprender de los fracasos anteriores permite al proyecto atender los verdaderos obstáculos al cambio.\nPor qué las otras opciones son incorrectas:\n- Implementar la herramienta y ver qué ocurre: Implementar sin evaluación repite los fracasos anteriores.\n- Decir a los empleados que la herramienta es opcional: Una herramienta opcional puede no dar el beneficio que el proyecto pretende.\n- Cancelar la implementación sin análisis: Cancelar sin análisis puede perder beneficios válidos."
+  },
+  "pmp-2026-ai-original-business-environment-t07-08": {
+   "question": "Un proyecto híbrido depende de un departamento que recientemente perdió a su gerente y está en transición. El trabajo de ese departamento se retrasa. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Culpar al departamento en los informes",
+    "B": "Evaluar el impacto de la transición en el proyecto y acordar con el patrocinador contactos temporales y un plan de recuperación",
+    "C": "Esperar a que se nombre a un nuevo gerente",
+    "D": "Hacer el trabajo del departamento internamente sin avisar a nadie"
+   },
+   "explanation": "Respuesta correcta: Evaluar el impacto de la transición en el proyecto y acordar con el patrocinador contactos temporales y un plan de recuperación\nEvaluar el impacto del cambio organizacional y acordar acciones con el patrocinador mantiene el proyecto en marcha.\nPor qué las otras opciones son incorrectas:\n- Esperar a que se nombre a un nuevo gerente: Esperar deja el proyecto estancado sin un fin a la vista.\n- Hacer el trabajo del departamento internamente sin avisar a nadie: El trabajo interno no anunciado oculta la dependencia y puede duplicar trabajo.\n- Culpar al departamento en los informes: Culpar no ayuda a restablecer el trabajo."
+  },
+  "pmp-2026-ai-original-business-environment-t07-09": {
+   "question": "Un proyecto predictivo introducirá un nuevo sistema de aprobaciones en una organización donde las decisiones se toman en la cima y los errores se castigan. El director del proyecto debe planificar cómo introducirlo. ¿Qué debe hacer primero el director del proyecto?",
+   "options": {
+    "A": "Introducir el sistema con el plan usado en una empresa anterior, donde el personal aceptaba rápidamente las nuevas herramientas",
+    "B": "Evaluar la cultura de la organización mediante entrevistas, encuestas y observación de cómo se toman las decisiones antes de planificar la introducción",
+    "C": "Comenzar por los departamentos que más se resisten y tratar su reacción como el estándar de la organización",
+    "D": "Anunciar el sistema por correo electrónico y esperar que los empleados lo adopten, porque la cultura sigue las instrucciones de los líderes"
+   },
+   "explanation": "Respuesta correcta: Evaluar la cultura de la organización mediante entrevistas, encuestas y observación de cómo se toman las decisiones antes de planificar la introducción\nComprender la cultura de la organización es la base para decidir cómo se introducirá y apoyará un cambio.\nPor qué las otras opciones son incorrectas:\n- Introducir el sistema con el plan usado en una empresa anterior, donde el personal aceptaba rápidamente las nuevas herramientas: Un plan de otra cultura puede no ajustarse a los hábitos de esta organización respecto de las decisiones y el manejo de errores.\n- Anunciar el sistema por correo electrónico y esperar que los empleados lo adopten, porque la cultura sigue las instrucciones de los líderes: Un correo supone que la cultura obedecerá y no da información sobre el temor ni la resistencia.\n- Comenzar por los departamentos que más se resisten y tratar su reacción como el estándar de la organización: Comenzar por los departamentos más reticentes puede estancar el proyecto y no muestra el panorama más amplio."
+  },
+  "pmp-2026-ai-original-business-environment-t07-10": {
+   "question": "Una organización con una estricta cultura de mando y control pide a un director del proyecto que dirija un proyecto con un equipo ágil que toma sus propias decisiones. Los gerentes siguen anulando al equipo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir a los gerentes que dejen en paz al equipo y no darles ninguna explicación de cómo funciona el enfoque, hasta que termine el proyecto",
+    "B": "Decir al equipo que siga todas las instrucciones de los gerentes y abandone las prácticas de autogestión",
+    "C": "Evaluar cómo afecta la cultura a la forma de trabajo, luego orientar a los gerentes y comenzar con acuerdos que se ajusten a la cultura",
+    "D": "Dirigir el proyecto en secreto con prácticas ágiles e informar los resultados en el formato habitual"
+   },
+   "explanation": "Respuesta correcta: Evaluar cómo afecta la cultura a la forma de trabajo, luego orientar a los gerentes y comenzar con acuerdos que se ajusten a la cultura\nEl director del proyecto evalúa la cultura y adapta cómo se introduce el cambio, ayudando a las personas a comprender la nueva forma de trabajar.\nPor qué las otras opciones son incorrectas:\n- Decir al equipo que siga todas las instrucciones de los gerentes y abandone las prácticas de autogestión: Abandonar la autogestión elimina las prácticas que dan al enfoque sus beneficios para este proyecto.\n- Pedir a los gerentes que dejen en paz al equipo y no darles ninguna explicación de cómo funciona el enfoque, hasta que termine el proyecto: Pedir a los gerentes que se mantengan al margen sin explicación causa resistencia y malentendidos sobre el enfoque.\n- Dirigir el proyecto en secreto con prácticas ágiles e informar los resultados en el formato habitual: Trabajar en secreto carece de transparencia y es probable que se descubra, lo que dañaría la confianza."
+  },
+  "pmp-2026-ai-original-business-environment-t07-11": {
+   "question": "La organización anuncia una reestructuración que cambiará las líneas de reporte y trasladará al patrocinador del proyecto a otra división. Un proyecto híbrido está a mitad de la ejecución. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir al antiguo patrocinador que siga tomando decisiones de manera informal, aunque haya dejado el puesto",
+    "B": "Pausar el proyecto hasta que termine la reestructuración y se publique el nuevo organigrama",
+    "C": "Continuar según lo planificado, porque los cambios organizacionales no suelen afectar el trabajo que ya está en marcha",
+    "D": "Evaluar el efecto de la reestructuración en la gobernanza, los interesados, los recursos y los planes, y decidir las acciones con los nuevos responsables de decisiones"
+   },
+   "explanation": "Respuesta correcta: Evaluar el efecto de la reestructuración en la gobernanza, los interesados, los recursos y los planes, y decidir las acciones con los nuevos responsables de decisiones\nSe evalúa el impacto del cambio organizacional en el proyecto y se determinan las acciones, incluida la confirmación de la gobernanza.\nPor qué las otras opciones son incorrectas:\n- Continuar según lo planificado, porque los cambios organizacionales no suelen afectar el trabajo que ya está en marcha: Los cambios estructurales suelen alterar los derechos de decisión y los recursos, por lo que el proyecto puede verse afectado rápidamente.\n- Pausar el proyecto hasta que termine la reestructuración y se publique el nuevo organigrama: Una pausa total desperdicia capacidad y puede no ser necesaria, ya que el impacto puede evaluarse mientras continúa el trabajo.\n- Pedir al antiguo patrocinador que siga tomando decisiones de manera informal, aunque haya dejado el puesto: Las decisiones informales de un antiguo patrocinador carecen de autoridad y crean confusión sobre quién decide."
+  },
+  "pmp-2026-ai-original-business-environment-t07-12": {
+   "question": "La organización está reemplazando sus sistemas de registro de tiempo y de finanzas durante un proyecto ágil. Los miembros del equipo deben asistir a capacitación y sus informes cambiarán. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Evaluar el efecto en la capacidad del equipo, los informes y los plazos, luego ajustar el plan e informar a los interesados sobre los cambios",
+    "B": "Pedir al equipo que asista a la capacitación además del trabajo del sprint sin ningún cambio en los compromisos, durante todo el trimestre",
+    "C": "Ignorar el cambio, porque las herramientas de registro son un asunto administrativo y no afectan la entrega",
+    "D": "Retrasar la adopción de los nuevos sistemas hasta que se complete el proyecto, sin importar lo que decida la organización"
+   },
+   "explanation": "Respuesta correcta: Evaluar el efecto en la capacidad del equipo, los informes y los plazos, luego ajustar el plan e informar a los interesados sobre los cambios\nSe evalúa el impacto de un cambio organizacional en el proyecto y se determinan acciones, como ajustar los planes e informar a los interesados.\nPor qué las otras opciones son incorrectas:\n- Ignorar el cambio, porque las herramientas de registro son un asunto administrativo y no afectan la entrega: El tiempo de capacitación y los cambios en los informes reducen la capacidad, por lo que ignorarlos arriesga incumplir compromisos.\n- Pedir al equipo que asista a la capacitación además del trabajo del sprint sin ningún cambio en los compromisos, durante todo el trimestre: El trabajo adicional sin ajustar los compromisos sobrecarga al equipo y afecta la calidad.\n- Retrasar la adopción de los nuevos sistemas hasta que se complete el proyecto, sin importar lo que decida la organización: El proyecto no puede decidir ignorar un mandato de la organización y enfrentaría problemas de cumplimiento."
+  },
+  "pmp-2026-ai-original-business-environment-t07-13": {
+   "question": "Tras una fusión, dos grupos se incorporan a un proyecto híbrido. Un grupo valora la documentación detallada y las aprobaciones, mientras que el otro prefiere las decisiones rápidas y los documentos ligeros. La fricción frena el trabajo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Evaluar ambas culturas y su efecto en el proyecto, y luego acordar prácticas de trabajo que respeten las necesidades de cada grupo",
+    "B": "Dejar que cada grupo siga su propia cultura sin prácticas comunes y reunirse solo al final",
+    "C": "Pedir a la nueva organización que primero fusione las dos culturas y esperar a que complete esa tarea",
+    "D": "Imponer a todos las prácticas del grupo más grande, ya que es más fácil tener una sola forma de trabajar, y revisarlas el próximo año"
+   },
+   "explanation": "Respuesta correcta: Evaluar ambas culturas y su efecto en el proyecto, y luego acordar prácticas de trabajo que respeten las necesidades de cada grupo\nEvaluar ambas culturas y acordar prácticas comunes apoya el cambio sin detener el proyecto.\nPor qué las otras opciones son incorrectas:\n- Imponer a todos las prácticas del grupo más grande, ya que es más fácil tener una sola forma de trabajar, y revisarlas el próximo año: Imponer una cultura ignora las fortalezas del otro grupo y puede causar resentimiento y rotación de personal.\n- Dejar que cada grupo siga su propia cultura sin prácticas comunes y reunirse solo al final: Sin prácticas comunes, los problemas de integración aparecen tarde y los grupos se alejan más.\n- Pedir a la nueva organización que primero fusione las dos culturas y esperar a que complete esa tarea: La integración cultural puede tardar años, y el proyecto no puede esperar mientras la organización trabaja en ello."
+  },
+  "pmp-2026-ai-original-business-environment-t07-14": {
+   "question": "El nuevo equipo ejecutivo cancela una iniciativa relacionada de la que depende en parte el caso de negocio de un proyecto ágil. El equipo se entera por una conversación de pasillo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Suponer que el proyecto también se cancelará y pedir al equipo que detenga el trabajo hasta nuevo aviso",
+    "B": "Continuar el trabajo y considerar el asunto más adelante, ya que la cancelación no se anunció al proyecto, a menos que el patrocinador lo plantee",
+    "C": "Evaluar el impacto en el caso de negocio, el alcance y el backlog, y discutir las opciones con el patrocinador y el propietario del producto",
+    "D": "Pedir al equipo que elimine de inmediato todas las referencias a la iniciativa cancelada del producto"
+   },
+   "explanation": "Respuesta correcta: Evaluar el impacto en el caso de negocio, el alcance y el backlog, y discutir las opciones con el patrocinador y el propietario del producto\nSe evalúa el efecto que tiene en el proyecto un cambio en la dirección de la organización, y se discuten las opciones con quienes toman las decisiones.\nPor qué las otras opciones son incorrectas:\n- Suponer que el proyecto también se cancelará y pedir al equipo que detenga el trabajo hasta nuevo aviso: Suponer la cancelación sin hechos desperdicia capacidad y puede perturbar un proyecto que aún puede entregar valor.\n- Continuar el trabajo y considerar el asunto más adelante, ya que la cancelación no se anunció al proyecto, a menos que el patrocinador lo plantee: Esperar un anuncio oficial retrasa el análisis de los riesgos para el valor del proyecto.\n- Pedir al equipo que elimine de inmediato todas las referencias a la iniciativa cancelada del producto: Eliminar referencias sin análisis puede romper funciones que aún tienen valor en otros escenarios."
+  },
+  "pmp-2026-ai-original-business-environment-t07-15": {
+   "question": "Un proyecto híbrido introduce herramientas de colaboración remota en un departamento cuyo personal rara vez trabaja desde casa. La adopción es baja, y los empleados dicen que los gerentes no confían en que trabajen sin supervisión. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Informar al patrocinador de la baja adopción como un problema del departamento y no tomar más acciones",
+    "B": "Evaluar las razones culturales de la baja adopción, como la confianza y los hábitos, y trabajar con los gerentes y los promotores para atenderlas",
+    "C": "Reemplazar las herramientas por otras distintas, porque las herramientas actuales probablemente sean la causa de la baja adopción, y repetir el despliegue",
+    "D": "Hacer obligatorio el uso de las herramientas con una sanción para los departamentos que no las usen en absoluto"
+   },
+   "explanation": "Respuesta correcta: Evaluar las razones culturales de la baja adopción, como la confianza y los hábitos, y trabajar con los gerentes y los promotores para atenderlas\nEl director del proyecto evalúa la cultura que hay detrás de la respuesta a un cambio y ayuda a los interesados a atenderla.\nPor qué las otras opciones son incorrectas:\n- Hacer obligatorio el uso de las herramientas con una sanción para los departamentos que no las usen en absoluto: Las sanciones no atienden la falta de confianza que causa la evasión y pueden endurecer la resistencia.\n- Reemplazar las herramientas por otras distintas, porque las herramientas actuales probablemente sean la causa de la baja adopción, y repetir el despliegue: Cambiar las herramientas no atiende la confianza ni los hábitos, y las nuevas herramientas recibirían la misma reacción.\n- Informar al patrocinador de la baja adopción como un problema del departamento y no tomar más acciones: Tratarlo como un problema del departamento ignora el papel del director del proyecto en apoyar el cambio."
+  },
+  "pmp-2026-ai-original-business-environment-t08-01": {
+   "question": "Un director del proyecto lidera un proyecto de desarrollo de producto en un mercado donde un competidor importante acaba de lanzar un producto similar con funciones nuevas. El backlog se priorizó hace seis meses. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Copiar de inmediato las funciones del competidor",
+    "B": "Continuar con el backlog porque fue aprobado",
+    "C": "Detener el desarrollo hasta que el mercado se calme",
+    "D": "Revisar el cambio externo con el propietario del producto, evaluar su efecto en el backlog y repriorizar si es necesario"
+   },
+   "explanation": "Respuesta correcta: Revisar el cambio externo con el propietario del producto, evaluar su efecto en el backlog y repriorizar si es necesario\nExaminar los cambios externos y evaluar su efecto en el alcance o el backlog mantiene vigente el producto.\nPor qué las otras opciones son incorrectas:\n- Continuar con el backlog porque fue aprobado: Un orden de prioridades antiguo puede no ajustarse a la nueva situación del mercado.\n- Copiar de inmediato las funciones del competidor: Copiar funciones sin análisis puede no servir a los clientes del producto.\n- Detener el desarrollo hasta que el mercado se calme: Detener el trabajo desperdicia capacidad mientras el análisis puede continuar."
+  },
+  "pmp-2026-ai-original-business-environment-t08-02": {
+   "question": "Una nueva ley cambiará los cálculos de impuestos en el sistema que construye un proyecto predictivo. El cambio entra en vigor antes del lanzamiento planificado. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir al patrocinador que retrase la ley",
+    "B": "Ignorar la ley hasta el lanzamiento",
+    "C": "Lanzar según lo planificado y corregir el producto después de la fecha de entrada en vigor, ya que el regulador rara vez aplica una ley nueva",
+    "D": "Evaluar el impacto en el alcance y el cronograma y presentar una solicitud de cambio para incluir el requisito legal"
+   },
+   "explanation": "Respuesta correcta: Evaluar el impacto en el alcance y el cronograma y presentar una solicitud de cambio para incluir el requisito legal\nLos cambios regulatorios externos se evalúan por su efecto en el alcance y se manejan mediante el proceso de cambios del proyecto.\nPor qué las otras opciones son incorrectas:\n- Ignorar la ley hasta el lanzamiento: Ignorar un requisito vinculante expone a los usuarios y a la organización a sanciones.\n- Lanzar según lo planificado y corregir el producto después de la fecha de entrada en vigor, ya que el regulador rara vez aplica una ley nueva: Lanzar un software que no cumple genera riesgo y retrabajo.\n- Pedir al patrocinador que retrase la ley: Un patrocinador no puede controlar la legislación."
+  },
+  "pmp-2026-ai-original-business-environment-t08-03": {
+   "question": "Un proyecto híbrido construye productos con un componente de un proveedor. Aparece una nueva tecnología que podría dejar obsoleto ese componente en un año. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Decir al equipo que deje de hablar del tema",
+    "B": "Ignorar la noticia porque el proyecto se planificó con el componente actual",
+    "C": "Reemplazar el componente de inmediato",
+    "D": "Evaluar el posible efecto en el proyecto, discutir las opciones con los interesados y seguir monitoreando la tecnología"
+   },
+   "explanation": "Respuesta correcta: Evaluar el posible efecto en el proyecto, discutir las opciones con los interesados y seguir monitoreando la tecnología\nLos cambios tecnológicos forman parte del entorno externo. El director del proyecto evalúa y sigue revisando su efecto en el alcance.\nPor qué las otras opciones son incorrectas:\n- Ignorar la noticia porque el proyecto se planificó con el componente actual: Ignorar una posible obsolescencia arriesga una inversión desperdiciada.\n- Reemplazar el componente de inmediato: El reemplazo inmediato sin análisis puede costar más de lo necesario.\n- Decir al equipo que deje de hablar del tema: Silenciar al equipo elimina información útil."
+  },
+  "pmp-2026-ai-original-business-environment-t08-04": {
+   "question": "Un evento geopolítico interrumpe la cadena de suministro de un producto físico en un proyecto predictivo. El proveedor dice que las entregas se retrasarán tres meses. ¿Qué dos acciones debe tomar el director del proyecto? Elija DOS.",
+   "options": {
+    "A": "Ocultar el retraso hasta la fecha de entrega para evitar preocupar a los interesados",
+    "B": "Monitorear con regularidad la evolución de la región y de la cadena de suministro para actualizar el plan",
+    "C": "Cancelar el proyecto sin consultar a los interesados porque la cadena de suministro no se puede controlar",
+    "D": "Suponer que el retraso será más corto de lo que indicó el proveedor y mantener sin cambios el plan actual",
+    "E": "Evaluar el impacto en el alcance y el cronograma y discutir las opciones con el patrocinador"
+   },
+   "explanation": "Respuestas correctas: Evaluar el impacto en el alcance y el cronograma y discutir las opciones con el patrocinador; Monitorear con regularidad la evolución de la región y de la cadena de suministro para actualizar el plan\nEvaluar el impacto y monitorear continuamente la situación externa permite al proyecto adaptar su plan a medida que cambian las condiciones.\nPor qué las otras opciones son incorrectas:\n- Suponer que el retraso será más corto de lo que indicó el proveedor y mantener sin cambios el plan actual: Suponer un retraso más corto sin evidencia arriesga errores de planificación.\n- Cancelar el proyecto sin consultar a los interesados porque la cadena de suministro no se puede controlar: Cancelar sin consulta es una decisión de la gobernanza, no del director por sí solo.\n- Ocultar el retraso hasta la fecha de entrega para evitar preocupar a los interesados: Ocultar el retraso impide que los interesados se preparen."
+  },
+  "pmp-2026-ai-original-business-environment-t08-05": {
+   "question": "El propietario del producto de un equipo scrum se entera de que las preferencias de los clientes se están desplazando hacia el uso móvil. El backlog contiene principalmente funciones de escritorio. ¿Qué debe recomendar el director del proyecto?",
+   "options": {
+    "A": "Ignorar la información porque es un rumor y no ha sido confirmada por ninguna fuente oficial del mercado",
+    "B": "Pedir a los clientes que esperen hasta que terminen las funciones de escritorio",
+    "C": "Eliminar de inmediato todos los elementos de escritorio",
+    "D": "Reunir evidencia sobre el cambio y, si se confirma, priorizar más alto los elementos móviles en el backlog"
+   },
+   "explanation": "Respuesta correcta: Reunir evidencia sobre el cambio y, si se confirma, priorizar más alto los elementos móviles en el backlog\nLos cambios del mercado se comprueban con evidencia y luego se reflejan en las prioridades del backlog.\nPor qué las otras opciones son incorrectas:\n- Ignorar la información porque es un rumor y no ha sido confirmada por ninguna fuente oficial del mercado: Ignorar un posible cambio arriesga construir trabajo de menor valor.\n- Eliminar de inmediato todos los elementos de escritorio: Eliminar elementos sin evidencia puede descartar funciones necesarias.\n- Pedir a los clientes que esperen hasta que terminen las funciones de escritorio: Pedir a los clientes que esperen ignora el cambio en la necesidad."
+  },
+  "pmp-2026-ai-original-business-environment-t08-06": {
+   "question": "Un director del proyecto establece una rutina para dar seguimiento a los cambios en el entorno externo que afectan a un programa de larga duración. ¿Qué enfoque es el más eficaz?",
+   "options": {
+    "A": "Esperar a que los interesados informen",
+    "B": "Pedir al patrocinador que avise al equipo de cualquier cambio",
+    "C": "Revisar las noticias de vez en cuando",
+    "D": "Programar revisiones periódicas de los cambios en la regulación, la tecnología y el mercado con los expertos pertinentes y registrar las decisiones"
+   },
+   "explanation": "Respuesta correcta: Programar revisiones periódicas de los cambios en la regulación, la tecnología y el mercado con los expertos pertinentes y registrar las decisiones\nUna revisión periódica con expertos permite al proyecto revisar continuamente el entorno y reaccionar a tiempo.\nPor qué las otras opciones son incorrectas:\n- Revisar las noticias de vez en cuando: Las revisiones ocasionales no son confiables ni sistemáticas.\n- Pedir al patrocinador que avise al equipo de cualquier cambio: Es posible que el patrocinador no conozca todos los cambios relevantes.\n- Esperar a que los interesados informen: Esperar los informes arriesga una toma de conciencia tardía."
+  },
+  "pmp-2026-ai-original-business-environment-t08-07": {
+   "question": "Se propone una nueva regulación de privacidad en un país donde un proyecto híbrido planea lanzar. Aún no es ley, pero afectaría el diseño. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Rediseñar de inmediato el producto para una ley que quizá no se apruebe",
+    "B": "Ignorarla por completo",
+    "C": "Monitorear la propuesta, evaluar el posible impacto en el alcance y preparar opciones para que el proyecto pueda responder con rapidez si se aprueba",
+    "D": "Cancelar el lanzamiento en ese país"
+   },
+   "explanation": "Respuesta correcta: Monitorear la propuesta, evaluar el posible impacto en el alcance y preparar opciones para que el proyecto pueda responder con rapidez si se aprueba\nLas propuestas de cambio se monitorean y se evalúa su posible impacto para que el proyecto pueda responder de forma proporcional.\nPor qué las otras opciones son incorrectas:\n- Rediseñar de inmediato el producto para una ley que quizá no se apruebe: Rediseñar ahora puede desperdiciar esfuerzo si la propuesta cambia.\n- Ignorarla por completo: Ignorarla puede dejar al proyecto sin preparación.\n- Cancelar el lanzamiento en ese país: Cancelar es prematuro sin análisis."
+  },
+  "pmp-2026-ai-original-business-environment-t08-08": {
+   "question": "Un director del proyecto debe decidir cómo priorizar el impacto de varios cambios externos en un backlog: una regulación, el lanzamiento de un competidor y una variación de la moneda. ¿Qué debe guiar la prioridad?",
+   "options": {
+    "A": "El efecto de cada cambio en el valor, el plazo y el riesgo para el proyecto",
+    "B": "El que más le guste al equipo, porque las personas motivadas entregan más rápido y con menos errores",
+    "C": "El orden en que se informaron los cambios",
+    "D": "El que sea más fácil de implementar"
+   },
+   "explanation": "Respuesta correcta: El efecto de cada cambio en el valor, el plazo y el riesgo para el proyecto\nLos cambios externos se priorizan por su efecto en el valor, el tiempo y el riesgo, lo que ofrece una base coherente para las decisiones.\nPor qué las otras opciones son incorrectas:\n- El orden en que se informaron los cambios: El orden de reporte no refleja la importancia.\n- El que sea más fácil de implementar: La facilidad de implementación no refleja el efecto en el valor.\n- El que más le guste al equipo, porque las personas motivadas entregan más rápido y con menos errores: La preferencia del equipo no es una medida de impacto."
+  },
+  "pmp-2026-ai-original-business-environment-t08-09": {
+   "question": "El gobierno anuncia nuevos aranceles de importación que aumentarán el precio del acero en alrededor de doce por ciento en tres meses. Un proyecto predictivo para construir un almacén aún no ha comprado su acero. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Esperar a que los aranceles entren en vigor y luego pedir al patrocinador fondos adicionales para cubrir la diferencia, y recortar el alcance si se rechaza",
+    "B": "Ignorar el anuncio porque los aranceles suelen modificarse o cancelarse antes de entrar en vigor",
+    "C": "Reemplazar el acero por un material más barato de inmediato, sin consultar al equipo de diseño ni al cliente",
+    "D": "Revisar el anuncio y evaluar su efecto en el costo, el cronograma y el alcance, y luego discutir con el patrocinador opciones como la compra anticipada"
+   },
+   "explanation": "Respuesta correcta: Revisar el anuncio y evaluar su efecto en el costo, el cronograma y el alcance, y luego discutir con el patrocinador opciones como la compra anticipada\nLos cambios en el entorno externo, como la regulación o la política comercial, se examinan y se evalúa su efecto en el alcance y el costo.\nPor qué las otras opciones son incorrectas:\n- Esperar a que los aranceles entren en vigor y luego pedir al patrocinador fondos adicionales para cubrir la diferencia, y recortar el alcance si se rechaza: Esperar elimina opciones, como comprar con anticipación, que dependen de actuar antes de que se apliquen los aranceles.\n- Ignorar el anuncio porque los aranceles suelen modificarse o cancelarse antes de entrar en vigor: Ignorar un anuncio creíble deja el presupuesto expuesto sin ningún análisis ni plan.\n- Reemplazar el acero por un material más barato de inmediato, sin consultar al equipo de diseño ni al cliente: Cambiar el material sin consultar puede romper los requisitos de diseño y seguridad y causar retrabajo."
+  },
+  "pmp-2026-ai-original-business-environment-t08-10": {
+   "question": "Un competidor lanza una función basada en una nueva tecnología que los clientes elogian en las reseñas. El propietario del producto de un proyecto ágil no ha cambiado el orden del backlog desde el último trimestre. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Decir al propietario del producto que mantenga el orden del backlog porque el plan fue aprobado por los interesados",
+    "B": "Pedir al equipo que agregue la misma función al próximo sprint sin evaluar si los clientes la necesitan, y que abandone otro trabajo en curso",
+    "C": "Ayudar al propietario del producto a evaluar la función del competidor frente al valor para el cliente y la urgencia, y repriorizar el backlog si es necesario",
+    "D": "Esperar a que bajen las cifras de ventas y entonces discutir la función del competidor con el propietario del producto"
+   },
+   "explanation": "Respuesta correcta: Ayudar al propietario del producto a evaluar la función del competidor frente al valor para el cliente y la urgencia, y repriorizar el backlog si es necesario\nSe evalúa y se prioriza el impacto de los cambios externos en el backlog, de modo que el producto conserve su valor.\nPor qué las otras opciones son incorrectas:\n- Pedir al equipo que agregue la misma función al próximo sprint sin evaluar si los clientes la necesitan, y que abandone otro trabajo en curso: Copiar una función sin evaluarla puede gastar capacidad en algo que no sirve a los clientes del producto.\n- Decir al propietario del producto que mantenga el orden del backlog porque el plan fue aprobado por los interesados: Un orden aprobado no sigue siendo válido cuando cambia el mercado, y los planes rígidos pierden su valor.\n- Esperar a que bajen las cifras de ventas y entonces discutir la función del competidor con el propietario del producto: Esperar a que bajen las ventas significa que la respuesta llega después de que el daño ya ocurrió."
+  }
+ }
+}

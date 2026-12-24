@@ -1,0 +1,256 @@
+{
+ "questions": {
+  "pmp-2026-ai-original-business-environment-t05-08": {
+   "question": "Un proyecto que involucra servicios en la nube tiene un riesgo de seguridad informática deficiente. El equipo ha implementado las respuestas planificadas. El director del proyecto quiere saber si las respuestas funcionan. ¿Qué debe hacerse?",
+   "options": {
+    "A": "Suponer que los controles son eficaces",
+    "B": "Cerrar el riesgo después de implementar la respuesta",
+    "C": "Monitorear los indicadores del riesgo, probar los controles y comunicar el estado del riesgo a los interesados",
+    "D": "Dejar de monitorear para ahorrar esfuerzo"
+   },
+   "explanation": "Respuesta correcta: Monitorear los indicadores del riesgo, probar los controles y comunicar el estado del riesgo a los interesados\nEjecutar el plan incluye comprobar que las respuestas funcionan y comunicar el estado del riesgo.\nPor qué las otras opciones son incorrectas:\n- Suponer que los controles son eficaces: Suponer la eficacia ignora la necesidad de verificar.\n- Cerrar el riesgo después de implementar la respuesta: Cerrar tras la implementación puede pasar por alto el riesgo residual.\n- Dejar de monitorear para ahorrar esfuerzo: Dejar de monitorear deja el riesgo sin control."
+  },
+  "pmp-2026-ai-original-business-environment-t05-09": {
+   "question": "Un equipo de producto identifica que usar una herramienta de IA para procesar datos de clientes podría crear un riesgo de privacidad. La herramienta ofrece grandes beneficios de productividad. ¿Cómo debe tratar este riesgo el director del proyecto?",
+   "options": {
+    "A": "Analizar el riesgo, decidir respuestas como controles o límites a los datos, y registrarlo y monitorearlo",
+    "B": "Dejar que cada miembro del equipo decida por su cuenta",
+    "C": "Prohibir la herramienta sin análisis",
+    "D": "Ignorar el riesgo por los beneficios"
+   },
+   "explanation": "Respuesta correcta: Analizar el riesgo, decidir respuestas como controles o límites a los datos, y registrarlo y monitorearlo\nLos riesgos de las nuevas tecnologías se manejan como cualquier riesgo: se analizan, se eligen respuestas, y se registran y monitorean.\nPor qué las otras opciones son incorrectas:\n- Ignorar el riesgo por los beneficios: Ignorar el riesgo podría causar daño y exposición legal.\n- Prohibir la herramienta sin análisis: Una prohibición sin análisis puede eliminar beneficios que podrían obtenerse de forma segura.\n- Dejar que cada miembro del equipo decida por su cuenta: Las decisiones individuales llevan a una exposición inconsistente."
+  },
+  "pmp-2026-ai-original-business-environment-t05-10": {
+   "question": "Un patrocinador quiere entender cuánta contingencia reservar para el riesgo del cronograma en un proyecto predictivo. ¿Qué enfoque ofrece la respuesta más defendible?",
+   "options": {
+    "A": "Usar la reserva del proyecto anterior",
+    "B": "Agregar un 10 por ciento al cronograma de cada proyecto",
+    "C": "Cuantificar los riesgos por probabilidad e impacto, por ejemplo con una simulación, y fijar la reserva según los resultados",
+    "D": "Fijar la reserva en el monto que el patrocinador acepte"
+   },
+   "explanation": "Respuesta correcta: Cuantificar los riesgos por probabilidad e impacto, por ejemplo con una simulación, y fijar la reserva según los resultados\nCuantificar el riesgo da una base defendible para la contingencia y apoya la comunicación con el patrocinador.\nPor qué las otras opciones son incorrectas:\n- Agregar un 10 por ciento al cronograma de cada proyecto: Un porcentaje fijo ignora el perfil de riesgo propio del proyecto.\n- Usar la reserva del proyecto anterior: La reserva de otro proyecto puede no coincidir con los riesgos de este.\n- Fijar la reserva en el monto que el patrocinador acepte: Una cifra elegida por aceptación no tiene fundamento en los riesgos."
+  },
+  "pmp-2026-ai-original-business-environment-t05-11": {
+   "question": "Un proyecto predictivo para instalar un nuevo sistema eléctrico entra en la planificación. El director del proyecto solo tiene su propia lista de tres riesgos y quiere una visión más amplia. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Copiar la lista de riesgos de un proyecto similar de otra organización y usarla sin ningún cambio",
+    "B": "Esperar a que ocurran problemas durante la ejecución y registrarlos en el registro de riesgos a medida que ocurran",
+    "C": "Agregar los riesgos que mencione el patrocinador en la reunión de inicio y considerar completa la lista, y actualizarla solo cuando se pida",
+    "D": "Usar talleres con miembros del equipo y expertos, listas de verificación, lecciones de proyectos similares y la revisión de supuestos para identificar riesgos"
+   },
+   "explanation": "Respuesta correcta: Usar talleres con miembros del equipo y expertos, listas de verificación, lecciones de proyectos similares y la revisión de supuestos para identificar riesgos\nLos riesgos se identifican recurriendo a varias fuentes y perspectivas, de modo que la lista cubra las incertidumbres de este proyecto en particular.\nPor qué las otras opciones son incorrectas:\n- Agregar los riesgos que mencione el patrocinador en la reunión de inicio y considerar completa la lista, y actualizarla solo cuando se pida: La visión de una persona o de un interesado pasa por alto riesgos que podrían ver quienes están más cerca del trabajo.\n- Esperar a que ocurran problemas durante la ejecución y registrarlos en el registro de riesgos a medida que ocurran: Esperar a que ocurran problemas convierte los riesgos en problemas y elimina la oportunidad de preparar respuestas.\n- Copiar la lista de riesgos de un proyecto similar de otra organización y usarla sin ningún cambio: Una lista ajena puede no ajustarse al contexto de este proyecto y oculta los riesgos específicos de este sistema."
+  },
+  "pmp-2026-ai-original-business-environment-t05-12": {
+   "question": "Un equipo ágil ha enumerado veinticinco riesgos para la próxima versión, y el propietario del producto pregunta cuáles requieren acción primero. El equipo no puede atenderlos todos. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir al propietario del producto que elimine la mitad de los riesgos de la lista para que sea manejable",
+    "B": "Ayudar al equipo a evaluar la probabilidad y el impacto de cada riesgo, clasificarlos por exposición y planificar trabajo para los más altos",
+    "C": "Tratar los veinticinco riesgos por igual y asignar una parte igual de la capacidad de cada sprint a cada uno, durante los próximos cuatro sprints",
+    "D": "Elegir los riesgos que a los miembros del equipo les parezcan más interesantes y dejar el resto sin examinar"
+   },
+   "explanation": "Respuesta correcta: Ayudar al equipo a evaluar la probabilidad y el impacto de cada riesgo, clasificarlos por exposición y planificar trabajo para los más altos\nEl análisis de riesgos clasifica los riesgos por probabilidad e impacto, lo que muestra dónde debe dirigirse el esfuerzo limitado.\nPor qué las otras opciones son incorrectas:\n- Tratar los veinticinco riesgos por igual y asignar una parte igual de la capacidad de cada sprint a cada uno, durante los próximos cuatro sprints: Un esfuerzo igual desperdicia capacidad en riesgos de baja exposición mientras los graves reciben muy poca atención.\n- Elegir los riesgos que a los miembros del equipo les parezcan más interesantes y dejar el resto sin examinar: El interés no mide la exposición, y los riesgos importantes pueden quedar sin ninguna respuesta.\n- Pedir al propietario del producto que elimine la mitad de los riesgos de la lista para que sea manejable: Eliminar riesgos arbitrariamente deja incertidumbres reales sin gestionar y no ofrece un criterio para la elección."
+  },
+  "pmp-2026-ai-original-business-environment-t05-13": {
+   "question": "Un proyecto híbrido registró el riesgo de que un proveedor clave abandone el mercado. Nadie ha definido qué señales mostrarían que el riesgo se está volviendo real, y las revisiones del registro son irregulares. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Revisar el registro de riesgos solo cuando un interesado pregunte por el estado del proveedor, y dejar los demás elementos sin revisar hasta el final",
+    "B": "Pedir al proveedor que avise al proyecto cuando planee abandonar el mercado y confiar en su aviso",
+    "C": "Eliminar el riesgo del proveedor porque no ha ocurrido en varios meses y el proveedor sigue entregando",
+    "D": "Definir condiciones disparadoras para el riesgo, revisar el registro a intervalos regulares y vigilar los riesgos nuevos y los que cambian"
+   },
+   "explanation": "Respuesta correcta: Definir condiciones disparadoras para el riesgo, revisar el registro a intervalos regulares y vigilar los riesgos nuevos y los que cambian\nMonitorear los riesgos implica revisiones periódicas y disparadores acordados, para que los cambios se vean a tiempo y se pueda responder.\nPor qué las otras opciones son incorrectas:\n- Revisar el registro de riesgos solo cuando un interesado pregunte por el estado del proveedor, y dejar los demás elementos sin revisar hasta el final: Revisar solo cuando lo piden hace que el riesgo pueda crecer sin que nadie lo note entre una pregunta y otra.\n- Eliminar el riesgo del proveedor porque no ha ocurrido en varios meses y el proveedor sigue entregando: No haber ocurrido no significa que la probabilidad haya bajado, y eliminarlo hace perder la preparación.\n- Pedir al proveedor que avise al proyecto cuando planee abandonar el mercado y confiar en su aviso: Es posible que el proveedor no avise a tiempo, y el proyecto no tendría una señal independiente."
+  },
+  "pmp-2026-ai-original-business-environment-t05-14": {
+   "question": "Un director del proyecto inicia un proyecto predictivo grande y quiere preparar cómo manejará el riesgo el proyecto. El patrocinador tiene opiniones firmes sobre cuánto riesgo aceptará la organización. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Omitir el plan y gestionar los riesgos en el orden en que aparezcan, ya que cada riesgo es diferente",
+    "B": "Pedir al equipo que decida los umbrales de riesgo sin el patrocinador, ya que conoce mejor el trabajo",
+    "C": "Elaborar un plan de gestión de riesgos que defina roles, categorías, umbrales e informes, basado en el apetito de riesgo del patrocinador",
+    "D": "Usar un plan de la oficina de gestión de proyectos sin discutir las opiniones del patrocinador sobre el apetito de riesgo"
+   },
+   "explanation": "Respuesta correcta: Elaborar un plan de gestión de riesgos que defina roles, categorías, umbrales e informes, basado en el apetito de riesgo del patrocinador\nEl plan de gestión de riesgos establece cómo se manejará el riesgo y refleja el apetito de riesgo de quienes gobiernan el proyecto.\nPor qué las otras opciones son incorrectas:\n- Omitir el plan y gestionar los riesgos en el orden en que aparezcan, ya que cada riesgo es diferente: Sin un plan no hay roles ni umbrales, y las respuestas se vuelven inconsistentes y lentas.\n- Usar un plan de la oficina de gestión de proyectos sin discutir las opiniones del patrocinador sobre el apetito de riesgo: Un plan tomado sin cambios puede no reflejar el apetito de riesgo del patrocinador ni las características del proyecto.\n- Pedir al equipo que decida los umbrales de riesgo sin el patrocinador, ya que conoce mejor el trabajo: Los umbrales fijados sin el patrocinador pueden chocar con el nivel de riesgo que la organización aceptará."
+  },
+  "pmp-2026-ai-original-business-environment-t05-15": {
+   "question": "Un equipo ágil discutió varios riesgos nuevos en las dos últimas retrospectivas, pero el registro de riesgos sigue mostrando la versión del inicio del proyecto. Un interesado pide los principales riesgos actuales. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Decir al interesado que las notas de la retrospectiva son el registro y que no se requiere una lista aparte",
+    "B": "Actualizar el registro con los riesgos nuevos y los que cambiaron, cerrar los que ya no son relevantes y compartir los principales riesgos actuales",
+    "C": "Agregar los riesgos nuevos al registro pero dejar sin cambios los anteriores, sigan o no vigentes, y actualizarlos más tarde",
+    "D": "Responder de memoria y actualizar el registro solo cuando el proyecto haya terminado y los archivos estén archivados"
+   },
+   "explanation": "Respuesta correcta: Actualizar el registro con los riesgos nuevos y los que cambiaron, cerrar los que ya no son relevantes y compartir los principales riesgos actuales\nEl registro de riesgos se mantiene actualizado con riesgos nuevos, modificados y cerrados, de modo que apoye las decisiones y la comunicación.\nPor qué las otras opciones son incorrectas:\n- Responder de memoria y actualizar el registro solo cuando el proyecto haya terminado y los archivos estén archivados: Las respuestas de memoria son inconsistentes, y un registro actualizado al final no apoya las decisiones.\n- Decir al interesado que las notas de la retrospectiva son el registro y que no se requiere una lista aparte: Las notas de la retrospectiva no son un registro estructurado y no muestran responsables, calificaciones ni respuestas.\n- Agregar los riesgos nuevos al registro pero dejar sin cambios los anteriores, sigan o no vigentes, y actualizarlos más tarde: Dejar entradas desactualizadas mezcla riesgos reales con irrelevantes y vuelve poco fiable la lista."
+  },
+  "pmp-2026-ai-original-business-environment-t05-16": {
+   "question": "Un proyecto híbrido asignó hace tres semanas una respuesta de mitigación a un responsable del riesgo. En la revisión, el director del proyecto ve que no se ha tomado ninguna acción y que la probabilidad del riesgo ha aumentado. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Hablar con el responsable del riesgo para averiguar por qué, eliminar obstáculos o reasignar la respuesta, y comprobar que la acción se lleve a cabo",
+    "B": "Completar la respuesta personalmente sin informar al responsable del riesgo ni registrar el cambio de responsabilidad, y cerrar el elemento de inmediato",
+    "C": "Cancelar la respuesta porque no ha comenzado y el equipo quizá ya haya aceptado el riesgo",
+    "D": "Subir la calificación del riesgo en el registro y no tomar ninguna otra acción hasta la próxima reunión de revisión programada"
+   },
+   "explanation": "Respuesta correcta: Hablar con el responsable del riesgo para averiguar por qué, eliminar obstáculos o reasignar la respuesta, y comprobar que la acción se lleve a cabo\nLas respuestas a los riesgos deben llevarse a cabo realmente, y el director del proyecto da seguimiento a los responsables y comprueba su efecto.\nPor qué las otras opciones son incorrectas:\n- Subir la calificación del riesgo en el registro y no tomar ninguna otra acción hasta la próxima reunión de revisión programada: Cambiar solo la calificación no ejecuta la respuesta y deja crecer la exposición.\n- Cancelar la respuesta porque no ha comenzado y el equipo quizá ya haya aceptado el riesgo: Cancelar la respuesta sin una decisión elimina el control que se había planificado para el riesgo.\n- Completar la respuesta personalmente sin informar al responsable del riesgo ni registrar el cambio de responsabilidad, y cerrar el elemento de inmediato: Actuar sin informar al responsable confunde las responsabilidades y no corrige la causa del retraso."
+  },
+  "pmp-2026-ai-original-business-environment-t05-17": {
+   "question": "El patrocinador de un proyecto ágil pregunta cómo están afectando los riesgos a la próxima versión. ¿Qué dos acciones comunican mejor el estado del impacto del riesgo? Elija DOS.",
+   "options": {
+    "A": "Esperar a la próxima reunión del comité directivo antes de compartir algo con el patrocinador sobre los riesgos",
+    "B": "Mostrar el efecto de los principales riesgos en el cronograma, el costo y el alcance, e indicar las decisiones que se necesitan",
+    "C": "Informar la exposición actual y la tendencia de los principales riesgos en el formato acordado en el plan",
+    "D": "Enviar el registro de riesgos completo con todos los detalles y dejar que el patrocinador decida qué es importante",
+    "E": "Informar solo los riesgos que ya se han convertido en problemas y omitir los que aún pueden ocurrir, hasta que sean seguros"
+   },
+   "explanation": "Respuestas correctas: Informar la exposición actual y la tendencia de los principales riesgos en el formato acordado en el plan; Mostrar el efecto de los principales riesgos en el cronograma, el costo y el alcance, e indicar las decisiones que se necesitan\nComunicar el impacto del riesgo significa informar la exposición y los efectos de una forma que apoye las decisiones de los interesados.\nPor qué las otras opciones son incorrectas:\n- Enviar el registro de riesgos completo con todos los detalles y dejar que el patrocinador decida qué es importante: Un registro completo sin análisis deja al patrocinador la tarea de encontrar lo que importa.\n- Informar solo los riesgos que ya se han convertido en problemas y omitir los que aún pueden ocurrir, hasta que sean seguros: Omitir los riesgos abiertos elimina la alerta temprana que la gobernanza necesita para decidir a tiempo.\n- Esperar a la próxima reunión del comité directivo antes de compartir algo con el patrocinador sobre los riesgos: Esperar a una reunión retrasa la información cuando el patrocinador la ha pedido ahora."
+  },
+  "pmp-2026-ai-original-business-environment-t06-01": {
+   "question": "Un director del proyecto inicia un proyecto nuevo en una organización que mantiene un repositorio de lecciones de proyectos anteriores. El director del proyecto nunca lo ha usado. ¿Qué debe hacer el director del proyecto durante la planificación?",
+   "options": {
+    "A": "Esperar a que termine el proyecto para leerlo",
+    "B": "Revisar las lecciones aprendidas de proyectos similares y aplicarlas al plan y a los riesgos",
+    "C": "Pedir al equipo que encuentre sus propios ejemplos",
+    "D": "Ignorar el repositorio porque cada proyecto es diferente y las lecciones pasadas no se aplicarán a este"
+   },
+   "explanation": "Respuesta correcta: Revisar las lecciones aprendidas de proyectos similares y aplicarlas al plan y a los riesgos\nLas lecciones de proyectos anteriores se usan al planificar, y así el aprendizaje organizacional mejora los resultados.\nPor qué las otras opciones son incorrectas:\n- Ignorar el repositorio porque cada proyecto es diferente y las lecciones pasadas no se aplicarán a este: Las diferencias no eliminan el valor de la experiencia de trabajos similares.\n- Esperar a que termine el proyecto para leerlo: Leerlo después del proyecto es demasiado tarde para aplicar las lecciones.\n- Pedir al equipo que encuentre sus propios ejemplos: Los ejemplos personales son menos completos que los registros de la organización."
+  },
+  "pmp-2026-ai-original-business-environment-t06-02": {
+   "question": "Las acciones de mejora de las retrospectivas de un equipo ágil se registran en una lista, pero nunca se implementan. El proceso del equipo no ha cambiado en seis meses. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Agregar más acciones a la lista",
+    "B": "Pedir a la dirección que redacte las acciones",
+    "C": "Ayudar al equipo a elegir unas pocas acciones de alto valor, asignar responsables e incluirlas en el plan de la siguiente iteración",
+    "D": "Cancelar las retrospectivas"
+   },
+   "explanation": "Respuesta correcta: Ayudar al equipo a elegir unas pocas acciones de alto valor, asignar responsables e incluirlas en el plan de la siguiente iteración\nLa mejora continua requiere que las acciones se elijan, tengan un responsable y se incluyan en el trabajo.\nPor qué las otras opciones son incorrectas:\n- Cancelar las retrospectivas: Cancelar elimina el mecanismo de mejora.\n- Agregar más acciones a la lista: Más acciones sin seguimiento repiten el problema.\n- Pedir a la dirección que redacte las acciones: La dirección no es dueña de las mejoras del equipo."
+  },
+  "pmp-2026-ai-original-business-environment-t06-03": {
+   "question": "Al final de una fase, el director del proyecto recopila lecciones que muestran que una plantilla usada por la organización causa confusión. ¿A quién debe informarse para que la organización pueda mejorar?",
+   "options": {
+    "A": "Solo al equipo del proyecto, ya que es el que usa la plantilla durante todo el proyecto",
+    "B": "A nadie, porque es solo una plantilla",
+    "C": "Al responsable de los activos de los procesos de la organización, para que la plantilla pueda revisarse y actualizarse",
+    "D": "Al cliente"
+   },
+   "explanation": "Respuesta correcta: Al responsable de los activos de los procesos de la organización, para que la plantilla pueda revisarse y actualizarse\nActualizar los activos de los procesos de la organización con las lecciones de los proyectos permite que la organización mejore para el trabajo futuro.\nPor qué las otras opciones son incorrectas:\n- Solo al equipo del proyecto, ya que es el que usa la plantilla durante todo el proyecto: Informar solo al equipo no mejora la plantilla para los demás.\n- A nadie, porque es solo una plantilla: Las plantillas afectan a muchos proyectos, e ignorar el problema lo deja vigente.\n- Al cliente: El cliente no es dueño de las plantillas de la organización."
+  },
+  "pmp-2026-ai-original-business-environment-t06-04": {
+   "question": "El equipo de un proyecto híbrido ha recopilado lecciones, pero están en documentos que pocas personas conocen. ¿Qué dos acciones ayudan a que la organización se beneficie de ellas? Elija DOS.",
+   "options": {
+    "A": "Enviar las lecciones por correo a una persona y pedirle que decida quién más debe leerlas",
+    "B": "Eliminar las lecciones al cerrar el proyecto para evitar conservar información desactualizada en el archivo",
+    "C": "Guardar las lecciones en la carpeta del proyecto, donde los miembros del equipo puedan encontrarlas durante el proyecto",
+    "D": "Compartir las lecciones clave con otros directores de proyecto en foros periódicos",
+    "E": "Almacenar las lecciones en el repositorio de conocimiento accesible de la organización"
+   },
+   "explanation": "Respuestas correctas: Almacenar las lecciones en el repositorio de conocimiento accesible de la organización; Compartir las lecciones clave con otros directores de proyecto en foros periódicos\nLas lecciones ayudan a otros solo si se almacenan donde las personas buscan y se comparten en foros.\nPor qué las otras opciones son incorrectas:\n- Guardar las lecciones en la carpeta del proyecto, donde los miembros del equipo puedan encontrarlas durante el proyecto: La carpeta del proyecto suele cerrarse al terminar el proyecto y no es ampliamente visible.\n- Enviar las lecciones por correo a una persona y pedirle que decida quién más debe leerlas: Un solo destinatario limita el alcance de las lecciones.\n- Eliminar las lecciones al cerrar el proyecto para evitar conservar información desactualizada en el archivo: Eliminarlas destruye el valor que se había recogido."
+  },
+  "pmp-2026-ai-original-business-environment-t06-05": {
+   "question": "Un director del proyecto descubre que el proceso de cambios de la organización no se ha actualizado en años, aunque los proyectos ágiles ya constituyen la mayor parte de su portafolio. ¿Cuál es la mejor acción?",
+   "options": {
+    "A": "Esperar a que la organización lo note",
+    "B": "Pedir al equipo que deje de usar métodos ágiles",
+    "C": "Ignorar el proceso y usar uno personal que los miembros del equipo consideren más práctico",
+    "D": "Proponer la actualización del proceso a partir de las lecciones y discutirla con los responsables del proceso"
+   },
+   "explanation": "Respuesta correcta: Proponer la actualización del proceso a partir de las lecciones y discutirla con los responsables del proceso\nLa mejora continua incluye proponer cambios en los procesos de la organización a partir de la evidencia de los proyectos.\nPor qué las otras opciones son incorrectas:\n- Ignorar el proceso y usar uno personal que los miembros del equipo consideren más práctico: Un proceso personal rompe la consistencia y la gobernanza.\n- Esperar a que la organización lo note: Esperar deja vigente el desajuste.\n- Pedir al equipo que deje de usar métodos ágiles: Dejar los métodos ágiles elimina beneficios que el portafolio necesita."
+  },
+  "pmp-2026-ai-original-business-environment-t06-06": {
+   "question": "Una retrospectiva muestra que el mismo problema ocurrió en los últimos tres proyectos. El director del proyecto quiere prevenirlo en el futuro. ¿Qué debe hacerse?",
+   "options": {
+    "A": "Analizar la causa raíz, proponer un cambio al proceso o a los activos de la organización y dar seguimiento a si se adopta",
+    "B": "Registrar el problema y seguir adelante",
+    "C": "Agregar el problema solo al registro de riesgos del proyecto actual",
+    "D": "Culpar a los equipos de los proyectos"
+   },
+   "explanation": "Respuesta correcta: Analizar la causa raíz, proponer un cambio al proceso o a los activos de la organización y dar seguimiento a si se adopta\nLos problemas repetidos indican una causa sistémica. La mejora debe dirigirse entonces al proceso y a los activos que usan muchos proyectos.\nPor qué las otras opciones son incorrectas:\n- Registrar el problema y seguir adelante: Registrar sin actuar permite que el problema se repita.\n- Culpar a los equipos de los proyectos: Culpar a los equipos no atiende una causa sistémica.\n- Agregar el problema solo al registro de riesgos del proyecto actual: Limitarlo a un proyecto deja expuestos a los demás proyectos."
+  },
+  "pmp-2026-ai-original-business-environment-t06-07": {
+   "question": "Un proyecto predictivo entra en una nueva fase. El director del proyecto quiere usar las lecciones aprendidas durante el proyecto, no solo al final. ¿Cuál es la mejor práctica?",
+   "options": {
+    "A": "Capturar las lecciones en puntos definidos, como el final de cada fase, y aplicarlas a la siguiente fase",
+    "B": "Confiar en que los miembros del equipo las recordarán",
+    "C": "Registrar solo los éxitos",
+    "D": "Recopilar todas las lecciones únicamente después de que termine el proyecto, cuando el equipo haya tenido tiempo de reflexionar sobre ellas"
+   },
+   "explanation": "Respuesta correcta: Capturar las lecciones en puntos definidos, como el final de cada fase, y aplicarlas a la siguiente fase\nCapturar las lecciones en puntos regulares permite que el proyecto y la organización las apliquen mientras todavía importan.\nPor qué las otras opciones son incorrectas:\n- Recopilar todas las lecciones únicamente después de que termine el proyecto, cuando el equipo haya tenido tiempo de reflexionar sobre ellas: Recopilar al final pierde la oportunidad de aplicarlas durante el proyecto.\n- Confiar en que los miembros del equipo las recordarán: La memoria es incompleta y no se puede compartir.\n- Registrar solo los éxitos: Ignorar los fracasos hace perder las lecciones más valiosas."
+  },
+  "pmp-2026-ai-original-business-environment-t06-08": {
+   "question": "Un director del proyecto nota que las prácticas de mejora continua del equipo se definieron al inicio del proyecto y que nadie las ha mirado desde entonces. El director quiere que se mantengan vigentes. ¿Qué enfoque es el mejor?",
+   "options": {
+    "A": "Dejar que cada miembro del equipo decida qué prácticas seguir según su propia experiencia y preferencias",
+    "B": "Mantener las mismas prácticas durante todo el proyecto",
+    "C": "Reemplazar todas las prácticas al final de cada fase",
+    "D": "Revisar las prácticas de mejora con regularidad, retirar las que ya no ayudan y ajustar el resto"
+   },
+   "explanation": "Respuesta correcta: Revisar las prácticas de mejora con regularidad, retirar las que ya no ayudan y ajustar el resto\nLas prácticas de mejora necesitan su propia revisión para seguir siendo útiles a medida que evolucionan los proyectos.\nPor qué las otras opciones son incorrectas:\n- Mantener las mismas prácticas durante todo el proyecto: Las prácticas sin cambios quedan desactualizadas cuando cambian las condiciones.\n- Dejar que cada miembro del equipo decida qué prácticas seguir según su propia experiencia y preferencias: Las decisiones individuales eliminan la consistencia.\n- Reemplazar todas las prácticas al final de cada fase: Reemplazar todas las prácticas a la vez genera trastornos y hace perder lo que funciona."
+  },
+  "pmp-2026-ai-original-business-environment-t06-09": {
+   "question": "Un proyecto predictivo acaba de completar su fase de diseño, y el equipo encontró varias cosas que frenaron el trabajo. La fase de construcción comienza en dos semanas con en parte el mismo equipo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Esperar a que cierre el proyecto y reunir todas las lecciones en un solo documento para la organización",
+    "B": "Omitir la sesión, porque la fase de construcción es un trabajo distinto y las lecciones no se aplicarán, ya que el equipo está muy ocupado",
+    "C": "Pedir a cada miembro del equipo que escriba notas privadas y las guarde para usarlas en su próximo proyecto",
+    "D": "Realizar una sesión de lecciones aprendidas sobre la fase de diseño y aplicar los hallazgos a los planes de la fase de construcción"
+   },
+   "explanation": "Respuesta correcta: Realizar una sesión de lecciones aprendidas sobre la fase de diseño y aplicar los hallazgos a los planes de la fase de construcción\nLas lecciones se reúnen durante el proyecto y se usan de inmediato, lo que mejora el trabajo que queda.\nPor qué las otras opciones son incorrectas:\n- Esperar a que cierre el proyecto y reunir todas las lecciones en un solo documento para la organización: Esperar al final pierde la oportunidad de usar las lecciones mientras el proyecto aún puede beneficiarse de ellas.\n- Pedir a cada miembro del equipo que escriba notas privadas y las guarde para usarlas en su próximo proyecto: Las notas privadas no se comparten, por lo que el equipo y la organización no pueden aprender de ellas.\n- Omitir la sesión, porque la fase de construcción es un trabajo distinto y las lecciones no se aplicarán, ya que el equipo está muy ocupado: Las fases suelen compartir causas de retraso, como los traspasos y las aprobaciones, por lo que es probable que las lecciones se apliquen."
+  },
+  "pmp-2026-ai-original-business-environment-t06-10": {
+   "question": "Las retrospectivas de un equipo ágil generan largas listas de ideas, pero nada cambia porque nadie da seguimiento. Los miembros empiezan a ver las reuniones como una pérdida de tiempo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Detener las retrospectivas, porque no han producido mejoras en los últimos sprints",
+    "B": "Asignar todas las acciones de mejora a los miembros del equipo sin pedir su acuerdo",
+    "C": "Ayudar al equipo a elegir unas pocas mejoras, hacerlas visibles en el backlog con responsables y revisar sus resultados en retrospectivas posteriores",
+    "D": "Reunir todas las ideas en un documento largo para la organización y pasar al siguiente sprint"
+   },
+   "explanation": "Respuesta correcta: Ayudar al equipo a elegir unas pocas mejoras, hacerlas visibles en el backlog con responsables y revisar sus resultados en retrospectivas posteriores\nLas lecciones se convierten en mejoras cuando son pocas, tienen responsable, son visibles y se revisan, de modo que el equipo vea el resultado de su aprendizaje.\nPor qué las otras opciones son incorrectas:\n- Detener las retrospectivas, porque no han producido mejoras en los últimos sprints: Detenerlas elimina el principal mecanismo de mejora en lugar de corregir el seguimiento que falta.\n- Asignar todas las acciones de mejora a los miembros del equipo sin pedir su acuerdo: Asignar acciones sin acuerdo reduce la apropiación y hace menos probable el cumplimiento.\n- Reunir todas las ideas en un documento largo para la organización y pasar al siguiente sprint: Un documento largo no es un cambio en la práctica y no demuestra que el equipo use sus lecciones."
+  },
+  "pmp-2026-ai-original-business-environment-t06-11": {
+   "question": "La organización exige que los proyectos híbridos registren las lecciones aprendidas con un formulario en papel al cierre del proyecto. Los equipos dicen que el formulario está obsoleto y que casi no lo usan. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Seguir usando el formulario, ya que la organización lo exige desde hace años y cambiarlo no es función del proyecto",
+    "B": "Revisar el proceso de mejora con los equipos y proponer actualizaciones para que se ajuste a la forma en que trabajan hoy los proyectos",
+    "C": "Pedir al equipo que complete el formulario después de que termine el proyecto, de memoria, y lo archive en el gabinete",
+    "D": "Dejar de registrar las lecciones aprendidas del proyecto, porque los demás equipos no usan el proceso"
+   },
+   "explanation": "Respuesta correcta: Revisar el proceso de mejora con los equipos y proponer actualizaciones para que se ajuste a la forma en que trabajan hoy los proyectos\nLos propios procesos de mejora continua se revisan y actualizan para que sigan siendo eficaces con la forma en que trabajan los proyectos.\nPor qué las otras opciones son incorrectas:\n- Seguir usando el formulario, ya que la organización lo exige desde hace años y cambiarlo no es función del proyecto: Seguir un formulario obsoleto sin comentarios mantiene un proceso que no produce lecciones útiles.\n- Dejar de registrar las lecciones aprendidas del proyecto, porque los demás equipos no usan el proceso: Dejar de registrar elimina todo aprendizaje de este proyecto e ignora el requisito de la organización.\n- Pedir al equipo que complete el formulario después de que termine el proyecto, de memoria, y lo archive en el gabinete: Los formularios completados de memoria después del proyecto pierden detalle y rara vez llegan a quienes podrían usarlos."
+  },
+  "pmp-2026-ai-original-business-environment-t06-12": {
+   "question": "Un equipo ágil creó una lista de verificación de estimación que redujo en un tercio sus errores de planificación en seis sprints. Otros equipos del programa tienen problemas similares y no cuentan con una herramienta así. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Mantener la lista de verificación dentro del equipo, para que siga siendo una ventaja en el programa",
+    "B": "Publicar la lista de verificación en la carpeta propia del equipo y dar el asunto por concluido",
+    "C": "Compartir la lista de verificación con la oficina de gestión de proyectos para que pueda añadirse a los activos de los procesos de la organización",
+    "D": "Pedir a los otros equipos que se la soliciten a este equipo cuando vean que la necesitan, y enseñarla solo si la piden"
+   },
+   "explanation": "Respuesta correcta: Compartir la lista de verificación con la oficina de gestión de proyectos para que pueda añadirse a los activos de los procesos de la organización\nLas mejoras probadas se devuelven a los activos de los procesos de la organización para que los equipos futuros puedan usarlas.\nPor qué las otras opciones son incorrectas:\n- Mantener la lista de verificación dentro del equipo, para que siga siendo una ventaja en el programa: Mantenerla en privado impide que la organización se beneficie de una mejora probada.\n- Pedir a los otros equipos que se la soliciten a este equipo cuando vean que la necesitan, y enseñarla solo si la piden: Depender de que otros equipos la pidan significa que la mayoría nunca sabrá que la lista existe.\n- Publicar la lista de verificación en la carpeta propia del equipo y dar el asunto por concluido: Una carpeta que pocos ven deja sin cambios los activos de la organización y mantiene local la mejora."
+  },
+  "pmp-2026-ai-original-business-environment-t06-13": {
+   "question": "Un proyecto híbrido está por repetir un error de traspaso a un proveedor que proyectos anteriores documentaron en el repositorio de lecciones de la organización. Nadie en el equipo conocía esa entrada. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Continuar según lo planificado y agregar al repositorio el resultado de este traspaso cuando termine el proyecto",
+    "B": "Pedir a la oficina de gestión de proyectos que elimine la entrada, ya que deja mal a los proyectos anteriores, y pedir al equipo que evite el tema",
+    "C": "Ignorar la entrada, porque los proyectos anteriores tenían proveedores distintos y la situación no es la misma",
+    "D": "Consultar el repositorio ahora, aplicar las lecciones pertinentes al plan y animar al equipo a revisarlo en cada paso de la planificación"
+   },
+   "explanation": "Respuesta correcta: Consultar el repositorio ahora, aplicar las lecciones pertinentes al plan y animar al equipo a revisarlo en cada paso de la planificación\nUsar las lecciones de la organización en la planificación, y mantener activo el proceso de mejora, evita repetir errores conocidos.\nPor qué las otras opciones son incorrectas:\n- Ignorar la entrada, porque los proyectos anteriores tenían proveedores distintos y la situación no es la misma: Ignorar la entrada arriesga un error que ya demostró causar problemas en situaciones similares.\n- Pedir a la oficina de gestión de proyectos que elimine la entrada, ya que deja mal a los proyectos anteriores, y pedir al equipo que evite el tema: Eliminar entradas destruye el aprendizaje de la organización y no es una forma ética de tratar el registro.\n- Continuar según lo planificado y agregar al repositorio el resultado de este traspaso cuando termine el proyecto: Continuar según lo planificado repite el error conocido y solo lo documenta de nuevo después."
+  },
+  "pmp-2026-ai-original-business-environment-t06-14": {
+   "question": "Las retrospectivas de un equipo ágil han usado el mismo formato durante un año, y la asistencia y la energía están bajando. El equipo dice que no sale nada nuevo de ellas. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Reemplazar la retrospectiva con una encuesta escrita que los miembros completen por su cuenta y envíen al director del proyecto",
+    "B": "Invitar al equipo a inspeccionar la propia retrospectiva y probar nuevos formatos, y luego decidir qué conservar y qué compartir con otros equipos",
+    "C": "Reducir la retrospectiva a una vez por trimestre para que el equipo dedique menos tiempo a reuniones",
+    "D": "Hacer obligatoria la asistencia y mantener el mismo formato para restablecer la disciplina en las reuniones"
+   },
+   "explanation": "Respuesta correcta: Invitar al equipo a inspeccionar la propia retrospectiva y probar nuevos formatos, y luego decidir qué conservar y qué compartir con otros equipos\nEl propio proceso de mejora se inspecciona y se adapta, y lo que funciona se comparte para actualizar las prácticas de la organización.\nPor qué las otras opciones son incorrectas:\n- Hacer obligatoria la asistencia y mantener el mismo formato para restablecer la disciplina en las reuniones: La asistencia obligatoria no atiende por qué fallan las reuniones y puede aumentar la resistencia.\n- Reemplazar la retrospectiva con una encuesta escrita que los miembros completen por su cuenta y envíen al director del proyecto: Una encuesta individual elimina la discusión compartida que genera ideas y acuerdos en el equipo.\n- Reducir la retrospectiva a una vez por trimestre para que el equipo dedique menos tiempo a reuniones: Reunirse con menos frecuencia retrasa el ciclo de retroalimentación y no hace más valiosas las sesiones."
+  },
+  "pmp-2026-ai-original-business-environment-t06-15": {
+   "question": "Un proyecto híbrido está cerrando, y el equipo produjo un conjunto sólido de lecciones aprendidas. Los archivos están en la carpeta del proyecto, que se archivará y rara vez se abrirá. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Enviar las lecciones al repositorio de la organización, informar a la oficina de gestión de proyectos y compartir los puntos clave con los próximos directores de proyecto",
+    "B": "Enviar las lecciones solo al patrocinador, ya que es quien aprobó el proyecto",
+    "C": "Dejar las lecciones en la carpeta del proyecto, porque ahí es donde corresponden los registros del proyecto tras el cierre",
+    "D": "Guardar las lecciones en el archivo personal del director del proyecto por si se necesitan en un proyecto posterior"
+   },
+   "explanation": "Respuesta correcta: Enviar las lecciones al repositorio de la organización, informar a la oficina de gestión de proyectos y compartir los puntos clave con los próximos directores de proyecto\nLas lecciones se almacenan donde los proyectos futuros las encontrarán y se comunican, lo que actualiza los activos de los procesos de la organización.\nPor qué las otras opciones son incorrectas:\n- Dejar las lecciones en la carpeta del proyecto, porque ahí es donde corresponden los registros del proyecto tras el cierre: Una carpeta de proyecto archivada rara vez se consulta, por lo que el aprendizaje queda fuera del alcance de otros proyectos.\n- Enviar las lecciones solo al patrocinador, ya que es quien aprobó el proyecto: Un solo destinatario no pone las lecciones a disposición de quienes planifican proyectos similares.\n- Guardar las lecciones en el archivo personal del director del proyecto por si se necesitan en un proyecto posterior: Un archivo personal beneficia a una sola persona y no mejora los activos de la organización."
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://certification-practice-hub/schema/lifecycle.schema.json",
+  "title": "Bank lifecycle manifest",
+  "type": "object",
+  "required": ["version", "banks"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "description": { "type": ["string", "null"] },
+    "banks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "bankId",
+          "certificationId",
+          "language",
+          "version",
+          "lifecycle",
+          "reason",
+          "deactivatedAt",
+          "questionCount",
+          "path"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "bankId": { "type": "string", "minLength": 1 },
+          "certificationId": { "type": "string", "minLength": 1 },
+          "language": { "type": "string", "minLength": 1 },
+          "version": { "type": ["string", "null"] },
+          "lifecycle": { "enum": ["ACTIVE", "INACTIVE", "ARCHIVED", "QUARANTINE"] },
+          "reason": { "type": ["string", "null"] },
+          "deactivatedAt": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "questionCount": { "type": "integer", "minimum": 0 },
+          "path": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

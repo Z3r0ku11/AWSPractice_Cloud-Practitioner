@@ -1,0 +1,552 @@
+{"questions": [
+{
+  "id": "pm05-026",
+  "d": "people",
+  "t": "people-t07",
+  "a": "p",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Una empresa de seguros inicia un proyecto predictivo para migrar su sistema heredado de pólizas. Solo tres empleados conocen las reglas de negocio que nunca se documentaron. ¿Qué debe hacer primero el director del proyecto con respecto al conocimiento crítico?",
+  "o": [
+    "Inventariar las reglas de negocio que el proyecto necesita y determinar cuáles personas las conocen",
+    "Migrar primero los módulos más sencillos y descubrir las reglas de negocio a medida que aparezcan errores",
+    "Pedir a los tres empleados que documenten las reglas de todo el sistema durante el primer mes del proyecto",
+    "Contratar a una consultora para que reescriba el sistema sin depender de las reglas heredadas de la empresa"
+  ],
+  "m": 1,
+  "w": [
+    "Descubrir reglas a partir de errores es costoso y tardío; el conocimiento crítico debe identificarse antes de que su ausencia cause fallas.",
+    "Documentar todo el sistema sin saber qué conocimiento es crítico agota el tiempo de los expertos en reglas de poco impacto y retrasa el proyecto.",
+    "Reescribir sin las reglas vigentes arriesga perder requisitos del negocio que aún se aplican y cambia el alcance acordado del proyecto."
+  ],
+  "e": "Identificar el conocimiento crítico consiste en determinar qué necesita saber el proyecto y quién lo posee. Ese inventario inicial permite planificar la captura de forma dirigida, antes de que el conocimiento se pierda o aparezcan fallas por su ausencia."
+},
+{
+  "id": "pm05-027",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Un equipo ágil de soporte quiere decidir qué conocimiento necesita atención especial, porque varias personas rotarán pronto a otros proyectos. ¿Cuál de los siguientes ejemplos es conocimiento tácito que merece más atención para su transferencia?",
+  "o": [
+    "El criterio de una analista para reconocer, por casos previos, qué fallas menores anticipan una caída mayor",
+    "El manual de usuario del sistema de monitoreo, que ya está actualizado y almacenado en el repositorio del equipo",
+    "El diagrama de arquitectura de la red, aprobado y publicado en la wiki del proyecto para consulta de todos los integrantes",
+    "La lista de contactos de los proveedores, que se mantiene en una hoja de cálculo compartida y actualizada"
+  ],
+  "m": 1,
+  "w": [
+    "El manual ya está documentado y accesible; es conocimiento explícito, que se puede consultar sin depender de ninguna persona.",
+    "Un diagrama publicado es conocimiento explícito y está disponible; su transferencia es sencilla comparada con la de un criterio basado en experiencia.",
+    "Una lista compartida de contactos es información explícita, fácil de actualizar y consultar; perderla por la rotación sería poco riesgoso."
+  ],
+  "e": "El conocimiento tácito se basa en experiencia, intuición y juicio, y es difícil de expresar en documentos. Por eso exige atención especial mediante mentoría y observación, mientras que el explícito, ya documentado, se transfiere consultándolo."
+},
+{
+  "id": "pm05-028",
+  "d": "people",
+  "t": "people-t07",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Un consultor que lleva dos años en un proyecto híbrido de comercio electrónico se irá en dos semanas. El director del proyecto identificó cinco áreas de conocimiento que él domina y solo hay tiempo para profundizar en dos. ¿Cuáles debe priorizar?",
+  "o": [
+    "Las que más afectan los hitos próximos del proyecto y que ninguna otra persona ni documento puede cubrir",
+    "Las que el consultor considera más complejas, porque son las que más tiempo le tomó llegar a dominar",
+    "Las que ya tienen documentación parcial, porque se completan con menos esfuerzo y permiten cubrir más áreas",
+    "Las que corresponden al trabajo ya terminado, porque son las únicas cuyos resultados pueden verificarse"
+  ],
+  "m": 1,
+  "w": [
+    "La complejidad percibida por el consultor no equivale a criticidad para el proyecto; algo difícil de aprender podría no afectar los próximos hitos.",
+    "Elegir por facilidad maximiza la cantidad de áreas cubiertas, no la reducción del riesgo; las áreas críticas sin documentación quedarían sin atender.",
+    "El trabajo ya terminado no se ve afectado por su salida; el riesgo está en lo que viene, y priorizar lo pasado deja sin protección lo que se necesitará."
+  ],
+  "e": "Con tiempo limitado, se prioriza según el impacto sobre los objetivos próximos y la dificultad de obtener ese conocimiento de otra fuente. Evaluar ambos criterios en conjunto concentra el esfuerzo donde la pérdida causaría mayor daño."
+},
+{
+  "id": "pm05-029",
+  "d": "people",
+  "t": "people-t07",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Un proyecto predictivo de un nuevo sistema de pagos está por entregarse al equipo de operaciones que lo mantendrá. El director del proyecto quiere asegurar que se transfiera el conocimiento que realmente importa. ¿Qué debe hacer?",
+  "o": [
+    "Consultar al equipo de operaciones qué necesita saber para operar y dar soporte, y contrastarlo con lo que sabe el equipo",
+    "Entregar toda la documentación generada durante el proyecto y confirmar su recepción mediante una firma del receptor",
+    "Dejar que el equipo del proyecto decida qué considera relevante, pues es quien mejor conoce el sistema construido",
+    "Programar una capacitación general de un día sobre las funciones del sistema para los equipos de proyecto y de operaciones"
+  ],
+  "m": 1,
+  "w": [
+    "Entregar todo sin filtrar abruma a operaciones, y la firma solo confirma la recepción, no que se haya comprendido ni que contenga lo que necesitan.",
+    "Quien construye el sistema puede omitir lo que para él es obvio; la perspectiva de quien recibirá la responsabilidad es indispensable para saber qué es crítico.",
+    "Una capacitación general cubre las funciones, pero no los detalles de operación ni las fallas conocidas que operaciones necesita para dar soporte."
+  ],
+  "e": "El conocimiento crítico también se define desde las necesidades de quien lo recibirá. Preguntar a operaciones qué requiere para operar y dar soporte, y compararlo con lo que sabe el equipo, revela vacíos que una entrega masiva de documentos no detecta."
+},
+{
+  "id": "pm05-030",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Un equipo ágil de desarrollo móvil afirma que, por valorar el software funcionando por encima de la documentación exhaustiva, no necesita registrar nada. Cuando se incorpora una persona nueva, tarda semanas en comprender el producto. ¿Qué debe recomendar el director del proyecto?",
+  "o": [
+    "Documentar de forma breve y oportuna lo que necesitan quienes consultan, como guías de inicio y decisiones clave",
+    "Aceptar la postura del equipo y cubrir cada incorporación con sesiones individuales de preguntas y respuestas con los veteranos",
+    "Exigir que cada historia de usuario se acompañe de un documento de diseño completo antes de comenzar su desarrollo",
+    "Posponer la documentación hasta el cierre del proyecto, cuando el producto ya sea estable y su diseño no cambie"
+  ],
+  "m": 1,
+  "w": [
+    "Depender solo de sesiones con los veteranos recrea la concentración del conocimiento y consume su tiempo; cada incorporación repetirá la misma demora.",
+    "Un diseño completo por historia vuelve a la documentación exhaustiva que el enfoque busca evitar y frena la entrega; el valor está en documentar lo útil.",
+    "Posponer la documentación al cierre mantiene el problema durante todo el proyecto, y al final el contexto ya se habrá olvidado."
+  ],
+  "e": "Los valores ágiles no eliminan la documentación, sino que priorizan la suficiente y útil. Registrar de manera ligera lo que necesitan quienes se incorporan o dan soporte recopila el conocimiento con poco costo y sin frenar la entrega."
+},
+{
+  "id": "pm05-031",
+  "d": "people",
+  "t": "people-t07",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En un proyecto híbrido de automatización de una línea de empaque, el único técnico que conoce la calibración de los sensores dice que no tiene tiempo para documentar porque debe cumplir los hitos de la fase actual. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Asignar a un integrante que lo acompañe y registre su trabajo con observación, notas y grabaciones, sin recargarlo",
+    "Exigirle que dedique las tardes de la semana a escribir la documentación hasta completarla antes del siguiente hito del proyecto",
+    "Dejar la recopilación para la fase de cierre, cuando el técnico tenga menos carga de trabajo y pueda dedicarle atención",
+    "Pedirle que anote en un correo los puntos que considere más importantes cuando tenga un momento libre entre sus tareas"
+  ],
+  "m": 1,
+  "w": [
+    "Cargar más trabajo sobre una persona ya saturada pone en riesgo los hitos y su bienestar, y la documentación apresurada suele quedar incompleta.",
+    "Esperar al cierre expone el proyecto, durante toda la ejecución, a perder a la persona sin que su conocimiento esté capturado; después puede no estar disponible.",
+    "Una nota improvisada no registra el conocimiento tácito de la calibración ni sus matices, y depende de un tiempo libre que el técnico no tiene."
+  ],
+  "e": "Cuando el experto no puede dedicar tiempo a documentar, se reduce su carga acompañándolo con otra persona que observe, pregunte y registre. Así se captura conocimiento tácito sin poner en riesgo los hitos, y además se inicia la transferencia al acompañante."
+},
+{
+  "id": "pm05-032",
+  "d": "people",
+  "t": "people-t07",
+  "a": "p",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Al cerrar la fase de diseño de un proyecto predictivo, el equipo anota lecciones como «la comunicación fue mala» o «hubo retrasos». ¿Qué debe cambiar el director del proyecto para que el registro de lecciones aprendidas sea útil en futuros proyectos?",
+  "o": [
+    "Registrar para cada lección el contexto, la causa, el impacto y una recomendación concreta que otro equipo pueda aplicar",
+    "Limitar el registro a los éxitos del proyecto, que son los que otros equipos desean replicar en sus propios trabajos",
+    "Sustituir las lecciones por una lista de los problemas con el nombre de la persona responsable de cada uno de ellos",
+    "Agregar a cada lección una calificación de gravedad del uno al cinco y archivarla en el expediente de la fase"
+  ],
+  "m": 1,
+  "w": [
+    "Los problemas y fracasos suelen ser la fuente de aprendizaje más valiosa; registrar solo éxitos sesga el conocimiento y permite repetir errores.",
+    "Señalar responsables convierte el registro en una herramienta de culpa, desalienta la sinceridad y no explica las causas ni cómo evitarlas.",
+    "Una calificación numérica no describe qué pasó ni qué hacer distinto; sin contexto, causa y recomendación, la lección sigue siendo vaga."
+  ],
+  "e": "Una lección aprendida reutilizable describe el contexto, la causa raíz, el impacto y la acción recomendada. Frases generales como «la comunicación fue mala» no permiten que otro equipo entienda qué ocurrió ni qué hacer de otra manera."
+},
+{
+  "id": "pm05-033",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En un equipo ágil, una desarrolladora senior toma casi todas las decisiones técnicas y los integrantes más nuevos esperan sus indicaciones sin aprender el porqué. ¿Qué debe hacer el director del proyecto para fomentar la transferencia de conocimiento?",
+  "o": [
+    "Establecer mentoría y rotar la facilitación de las discusiones técnicas, con ella apoyando a quien asuma el rol",
+    "Pedirle que reduzca su participación en las decisiones hasta que los demás se animen a tomarlas por iniciativa propia",
+    "Asignar a los integrantes nuevos las tareas de menor complejidad para que no se equivoquen en decisiones importantes",
+    "Programar una capacitación formal sobre las decisiones técnicas del proyecto, impartida por un instructor externo"
+  ],
+  "m": 1,
+  "w": [
+    "Retirarla de las decisiones sin acompañamiento deja a los nuevos sin guía y pierde su criterio; lo útil es que enseñe mientras ellos asumen responsabilidad.",
+    "Limitar a los nuevos a tareas simples mantiene la dependencia y les quita oportunidades de aprender; el aprendizaje exige participar en decisiones reales.",
+    "Un instructor externo desconoce las decisiones propias del proyecto, y una capacitación formal no reemplaza el aprendizaje en el trabajo diario."
+  ],
+  "e": "La mentoría y la rotación de responsabilidades con apoyo de la persona experta permiten aprender el razonamiento detrás de las decisiones, no solo el resultado. Estas prácticas generan un entorno donde el conocimiento fluye y se reduce la dependencia de una sola persona."
+},
+{
+  "id": "pm05-034",
+  "d": "people",
+  "t": "people-t07",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Una empresa contrató a una firma externa para implementar un sistema de planificación de recursos en un proyecto predictivo. El contrato establece que la firma entregue documentación y capacite al personal interno durante el último mes. ¿Qué debe hacer el director del proyecto para fomentar una transferencia de conocimiento efectiva?",
+  "o": [
+    "Integrar al personal interno desde el inicio en el trabajo de la firma, con tareas compartidas y tiempo en el cronograma",
+    "Mantener el esquema del contrato y reforzar la capacitación del último mes con más horas y material de apoyo para el personal",
+    "Pedir a la firma informes semanales detallados que el personal interno revise con calma al cierre de la implementación",
+    "Designar a un único empleado interno para que reciba toda la capacitación y la comparta luego con los demás empleados"
+  ],
+  "m": 1,
+  "w": [
+    "Concentrar la transferencia en el último mes la comprime cuando ya no quedan oportunidades de práctica ni de corrección; más horas no sustituyen la experiencia compartida.",
+    "Los informes semanales documentan avances, pero leerlos no equivale a practicar junto a quienes saben; el personal interno no aprende haciendo.",
+    "Concentrar todo en una persona crea un nuevo punto único de falla; si esa persona se va, el conocimiento se pierde de nuevo."
+  ],
+  "e": "La transferencia con proveedores es más efectiva cuando el personal interno trabaja junto a ellos durante la ejecución y el cronograma reserva tiempo para ello. Aprender haciendo con acompañamiento transmite conocimiento tácito que una capacitación final no logra."
+},
+{
+  "id": "pm05-035",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En las retrospectivas de un equipo ágil, nadie reconoce errores propios y los fallos se atribuyen a causas externas, por lo que las lecciones nunca se comparten. Un integrante comentó que la última vez que informó un error fue criticado ante todos. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Fomentar un entorno donde reconocer errores sea seguro y valorado, empezando por compartir él mismo los suyos",
+    "Recoger los errores de forma anónima en un formulario para que el director los consolide y comunique sin nombres al equipo",
+    "Reemplazar la retrospectiva por reuniones individuales con cada integrante, para que los errores se traten en privado",
+    "Pedir al integrante que fue criticado que presente su error ante el equipo como ejemplo de lo que debe hacerse"
+  ],
+  "m": 1,
+  "w": [
+    "El anonimato permite saber qué falló, pero no construye seguridad; el equipo seguiría sin hablar abiertamente y los aprendizajes no se discutirían en conjunto.",
+    "Las conversaciones privadas evitan la exposición, pero eliminan el aprendizaje colectivo: la lección de una persona no llega a las demás.",
+    "Exponer a quien fue criticado lo vuelve a poner en una situación de riesgo y confirma el temor de que reconocer errores se castiga."
+  ],
+  "e": "Compartir aprendizajes requiere seguridad psicológica: las personas deben sentir que reconocer errores no tiene castigo. El liderazgo que modela la vulnerabilidad y se enfoca en aprender y no en culpar favorece una cultura donde el conocimiento fluye."
+},
+{
+  "id": "pm05-036",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Un líder técnico de un equipo ágil dice que no puede dedicar horas a enseñar a otros porque la presión por entregar más historias de usuario es muy alta. ¿Qué debe hacer el director del proyecto para fomentar la transferencia de conocimiento?",
+  "o": [
+    "Reservar capacidad en cada iteración para compartir conocimiento y tenerla en cuenta al planificar la carga",
+    "Pedirle que enseñe fuera del horario de trabajo, para no afectar el compromiso de la iteración en curso con el equipo",
+    "Posponer cualquier actividad de enseñanza hasta que el backlog del producto esté prácticamente terminado y el equipo tenga holgura",
+    "Indicar al equipo que aprenda por su cuenta mediante la lectura del código fuente y de la wiki disponible del producto"
+  ],
+  "m": 1,
+  "w": [
+    "Pedir trabajo fuera del horario no es sostenible, afecta el bienestar y señala que compartir conocimiento no se valora como trabajo real.",
+    "Posponer la enseñanza hasta terminar el backlog mantiene el conocimiento concentrado durante todo el proyecto y llega cuando ya es tarde.",
+    "Leer código y wiki sin acompañamiento no transmite el razonamiento ni los matices; el aprendizaje queda a cargo de cada persona sin apoyo."
+  ],
+  "e": "La transferencia de conocimiento necesita tiempo explícito: si no se planifica, la presión por entregar la desplaza. Incluir capacidad para ella en cada iteración demuestra que el equipo la valora como parte del trabajo y no como una carga adicional."
+},
+{
+  "id": "pm05-037",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "A mitad de un proyecto predictivo de renovación de oficinas, entra un nuevo gerente regional que debe aprobar los entregables, y varios interesados antiguos cambian de funciones. El plan de comunicaciones se redactó hace ocho meses. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Actualizar el análisis de interesados y revisar el plan para reflejar nuevas necesidades, canales y responsables",
+    "Mantener el plan vigente, ya que fue aprobado, y atender las necesidades del nuevo gerente de manera informal",
+    "Agregar al nuevo gerente a la lista de distribución de todos los informes, sin cambiar el resto del plan de comunicaciones",
+    "Esperar a la siguiente revisión de fase programada para actualizar el plan junto con la planificación general del proyecto"
+  ],
+  "m": 1,
+  "w": [
+    "Atender al nuevo gerente de manera informal deja sin documentar sus necesidades y no corrige a los interesados que cambiaron de funciones; el plan queda desfasado.",
+    "Incluirlo en todos los informes solo aumenta lo que recibe y no determina qué necesita; tampoco resuelve los cambios de los otros interesados.",
+    "Esperar a la revisión de fase deja a los interesados nuevos sin comunicación adecuada mientras se toman decisiones, y pierde la oportunidad de actuar a tiempo."
+  ],
+  "e": "El plan de gestión de las comunicaciones debe revisarse cuando cambian los interesados, sus roles o sus necesidades. Actualizar el análisis de interesados y el plan mantiene la comunicación pertinente y evita que personas clave reciban información inadecuada."
+},
+{
+  "id": "pm05-038",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "El propietario del producto de un equipo ágil recibe cada día solicitudes de más de veinte interesados por correo, mensajes y llamadas, y no logra mantener ordenado el backlog del producto. ¿Qué debe hacer el director del proyecto para definir una estrategia de comunicación adecuada?",
+  "o": [
+    "Acordar con los interesados un canal único para las solicitudes y una cadencia fija de revisión, e integrarlos al plan de comunicaciones",
+    "Indicar al propietario del producto que ignore las solicitudes que no lleguen por la vía formal y atienda solo las del patrocinador",
+    "Designar a un integrante del equipo para que filtre las solicitudes y las presente al propietario del producto cuando lo estime oportuno",
+    "Pedir a los interesados que reduzcan sus solicitudes y que las dirijan al patrocinador para que este las consolide por ellos"
+  ],
+  "m": 1,
+  "w": [
+    "Ignorar solicitudes y atender solo las del patrocinador deja sin voz a otros interesados y genera resentimiento; no define una estrategia acordada.",
+    "Un filtro informal traslada la priorización del propietario del producto a otra persona sin criterios acordados y oculta información que el propietario necesita.",
+    "Trasladar la consolidación al patrocinador lo sobrecarga y no da canal ni ritmo a los interesados; el problema de comunicación persiste."
+  ],
+  "e": "Una estrategia de comunicación define canales, frecuencias y responsables. Acordar con los interesados un canal único y una cadencia de revisión reduce la dispersión, protege el tiempo del propietario del producto y mantiene atendidos a todos los interesados."
+},
+{
+  "id": "pm05-039",
+  "d": "people",
+  "t": "people-t08",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Un proveedor de un proyecto híbrido de modernización de un centro de datos informa «verde» en todos sus reportes semanales, pero el equipo interno detecta retrasos en las pruebas. ¿Qué debe hacer el director del proyecto para promover transparencia con el proveedor?",
+  "o": [
+    "Acordar con el proveedor indicadores objetivos y revisiones conjuntas de avance y riesgos, donde se traten los problemas sin culpas",
+    "Reemplazar de inmediato al proveedor por faltar a la transparencia y buscar otro con mejor historial de reportes de estado",
+    "Pedir que el equipo interno elabore sus propios reportes del trabajo del proveedor y los use como únicos datos oficiales",
+    "Invocar las cláusulas penales del contrato para que el proveedor entienda la gravedad de ocultar los retrasos detectados"
+  ],
+  "m": 1,
+  "w": [
+    "Reemplazarlo sin haber dialogado ni definido indicadores comunes es una medida drástica y costosa, tomada antes de agotar la colaboración.",
+    "Los reportes unilaterales del equipo interno ignoran al proveedor y generan versiones contrapuestas de la realidad, en lugar de una visión compartida.",
+    "Aplicar penalidades como primer paso deteriora la relación y alienta a ocultar más información en lugar de abrirla; aún no se verificó el contexto."
+  ],
+  "e": "La transparencia con proveedores se construye con indicadores objetivos acordados y revisiones conjuntas donde se discutan los problemas abiertamente. Esto sustituye impresiones subjetivas, como un estado verde, por datos compartidos y facilita corregir a tiempo."
+},
+{
+  "id": "pm05-040",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Durante la reunión diaria de un equipo ágil, cada integrante dirige su informe al director del proyecto, que anota las respuestas, y casi nunca hablan entre sí sobre los obstáculos. ¿Cómo debe cambiar el director la dinámica para promover la colaboración?",
+  "o": [
+    "Dejar que los integrantes se coordinen entre sí sobre el trabajo y los obstáculos, y limitarse a facilitar y quitar impedimentos",
+    "Pedir que envíen su estado por escrito antes de la reunión, para que esta se dedique a las decisiones del director del proyecto",
+    "Añadir una ronda con un informe de métricas individuales, para que todos conozcan el rendimiento de cada integrante",
+    "Alargar la reunión y exigir a cada integrante que detalle por completo las tareas que realizó el día anterior"
+  ],
+  "m": 1,
+  "w": [
+    "Los informes escritos para que decida el director refuerzan un control jerárquico; la reunión busca que el equipo se autoorganice, no que el director decida.",
+    "Exponer métricas individuales genera comparaciones y temor, y no estimula que los integrantes se ayuden a resolver obstáculos.",
+    "Alargarla con el detalle de lo hecho convierte la reunión en un informe de estado para el director y desvía la atención de coordinar lo que viene."
+  ],
+  "e": "La reunión diaria es un espacio de coordinación entre los integrantes del equipo, no un reporte al director. Un liderazgo servicial facilita la conversación entre pares y remueve impedimentos, lo que aumenta la colaboración y la transparencia del equipo."
+},
+{
+  "id": "pm05-041",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "El propietario del producto avisó por mensaje de texto un cambio de prioridades en el backlog del producto, y dos desarrolladores siguieron trabajando en la historia de usuario anterior durante la iteración. ¿Qué práctica debe incorporar el director del proyecto en la comunicación del equipo?",
+  "o": [
+    "Confirmar la comprensión de los cambios importantes pidiendo que los reformulen o con una breve sincronización",
+    "Enviar los cambios de prioridad por varios canales a la vez para aumentar la probabilidad de que se lean a tiempo",
+    "Responsabilizar a los desarrolladores por no leer el mensaje y recordarles que deben revisar sus mensajes con más atención",
+    "Utilizar solo el correo electrónico para los cambios, ya que deja un registro formal de lo que se comunicó al equipo"
+  ],
+  "m": 1,
+  "w": [
+    "Enviar el mensaje por más canales aumenta los envíos, pero recibirlo no demuestra comprenderlo; el problema fue que no se verificó la comprensión.",
+    "Culpar al receptor ignora que la responsabilidad de comunicar incluye comprobar que el mensaje se entendió, y no mejora el proceso.",
+    "El correo deja registro, pero no confirma que el mensaje se haya leído o entendido; un medio escrito unidireccional no cierra el ciclo."
+  ],
+  "e": "Una comunicación eficaz necesita retroalimentación: confirmar que el receptor entendió, por ejemplo pidiendo que reformule o conversando brevemente. Que un mensaje se haya enviado o recibido no garantiza que se haya comprendido."
+},
+{
+  "id": "pm05-042",
+  "d": "people",
+  "t": "people-t08",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "En un programa híbrido, el comité directivo aprobó el alcance de una función en su reunión trimestral, pero en la revisión de la iteración los usuarios piden modificarla de forma significativa. El equipo no sabe cómo incorporar esa retroalimentación sin saltarse la gobernanza. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Crear una vía para llevar la retroalimentación de la revisión al comité con análisis de impacto, y decidir según los niveles de autoridad",
+    "Incorporar de inmediato los cambios solicitados por los usuarios y notificar al comité en su siguiente reunión trimestral con los resultados",
+    "Rechazar los cambios porque el comité ya aprobó el alcance, con el fin de proteger la línea base que se acordó",
+    "Pedir que los usuarios envíen sus solicitudes directamente al comité para que decida sin intervención del equipo del proyecto"
+  ],
+  "m": 1,
+  "w": [
+    "Aplicar los cambios sin pasar por la gobernanza vulnera la autoridad del comité sobre el alcance aprobado y puede afectar costo y cronograma sin autorización.",
+    "Rechazar toda retroalimentación por existir una aprobación previa ignora el valor de aprender con los usuarios y puede entregar algo que no les sirve.",
+    "Que los usuarios vayan directo al comité salta el análisis del equipo, y el comité decidiría sin conocer el impacto ni las alternativas."
+  ],
+  "e": "En entornos híbridos conviven dos cadencias de retroalimentación. El director las conecta definiendo una vía para llevar lo aprendido en las revisiones a la gobernanza, con análisis de impacto, de modo que se capture el valor sin perder el control sobre el alcance."
+},
+{
+  "id": "pm05-043",
+  "d": "people",
+  "t": "people-t08",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "En un proyecto híbrido, el patrocinador solicita un informe semanal de avance y el comité directivo uno mensual con indicadores financieros. El equipo gasta casi dos días por semana preparando ambos. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Documentar las necesidades de ambos y reunir los datos una sola vez para generar las dos vistas con su frecuencia",
+    "Pedir al comité directivo que acepte el informe semanal del patrocinador y así eliminar el informe mensual de indicadores financieros",
+    "Reducir el informe semanal a una mención verbal para dedicar el tiempo al informe mensual, que es el más formal de los dos",
+    "Contratar a una persona dedicada a preparar cada informe de manera independiente, con sus propias fuentes de datos para cada uno"
+  ],
+  "m": 1,
+  "w": [
+    "Sustituir un informe por otro sin consultar ignora que el comité necesita indicadores financieros que el informe semanal puede no tener.",
+    "Dejar el informe semanal en lo verbal elimina el registro que el patrocinador pidió y no atiende su requisito; ambos requisitos son legítimos.",
+    "Preparar los informes de forma independiente mantiene el trabajo duplicado y arriesga cifras inconsistentes entre ambos."
+  ],
+  "e": "Comprender los requisitos de reporte incluye ver qué tienen en común. Si distintos interesados piden contenidos y frecuencias diferentes, se recopilan los datos una vez y se generan vistas distintas, de modo que se atienden ambas necesidades sin duplicar esfuerzo ni crear inconsistencias."
+},
+{
+  "id": "pm05-044",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Después de tres informes de avance de una iniciativa ágil, la directora de operaciones sigue pidiendo cambios en el formato y los datos, y el equipo ya perdió varias horas rehaciéndolos. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Mostrarle un borrador o maqueta del informe y acordar con ella el contenido y el formato antes de reproducirlo cada semana",
+    "Congelar el formato actual y comunicarle que los cambios solicitados se evaluarán al cierre de la iniciativa completa",
+    "Preparar una versión más extensa que incluya todos los datos disponibles para que ella elija lo que necesite de cada uno",
+    "Delegar en la oficina de proyectos la definición del formato para evitar nuevas discusiones con la directora de operaciones"
+  ],
+  "m": 1,
+  "w": [
+    "Congelar el formato no resuelve que el informe no le sirve y posterga una necesidad legítima hasta que ya no sea útil.",
+    "Un informe más extenso aumenta el esfuerzo del equipo y puede ocultar lo importante; no se aclaró qué necesita ella.",
+    "Delegar la definición en la oficina de proyectos pierde el contacto con quien usa el informe, y los requisitos de la directora seguirán sin entenderse."
+  ],
+  "e": "Para comprender los requisitos de reporte conviene iterar con el usuario: un borrador permite validar qué datos y formato necesita antes de producirlo de forma repetida. Ese ciclo corto evita retrabajo y asegura que el informe sirva a quien lo utiliza."
+},
+{
+  "id": "pm05-045",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "El informe de iteración de un equipo ágil habla de puntos de historia, deuda técnica y tasa de defectos, y la gerente comercial que patrocina el producto confiesa que no lo entiende ni lo usa. ¿Cómo debe adaptarlo el director del proyecto?",
+  "o": [
+    "Expresar el avance en términos de negocio, como funciones disponibles y valor entregado, y dejar el detalle técnico en un anexo",
+    "Capacitar a la gerente en los términos técnicos del equipo para que pueda interpretar el informe tal como está hoy, sin modificarlo",
+    "Eliminar los indicadores técnicos y presentar solo un semáforo general del estado del proyecto, sin más explicación",
+    "Sustituir el informe escrito por una demostración del software en cada iteración, sin información de avance ni de riesgos"
+  ],
+  "m": 1,
+  "w": [
+    "La capacitación traslada el esfuerzo a la patrocinadora; el informe debe adaptarse a su audiencia en lugar de exigirle que aprenda la jerga del equipo.",
+    "Un semáforo sin valor ni explicación elimina información útil para decidir y oculta tendencias; el problema era el lenguaje, no la profundidad.",
+    "La demostración muestra valor, pero sin avance ni riesgos la patrocinadora carece de lo necesario para decidir sobre el calendario y la inversión."
+  ],
+  "e": "Los reportes deben alinearse con las expectativas y el lenguaje de sus lectores. Traducir las métricas técnicas a resultados de negocio, como valor entregado y próximos hitos, hace que el informe sirva para decidir sin perder el detalle técnico para quien lo necesite."
+},
+{
+  "id": "pm05-046",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Un proyecto predictivo de construcción de un hospital tiene un índice de desempeño del costo de 0.85 y un índice de desempeño del cronograma de 1.05. El patrocinador espera ver todo en verde en la presentación al directorio. ¿Cuál es la MEJOR forma de reportar?",
+  "o": [
+    "Presentar el estado real, el pronóstico del costo final, las causas del sobrecosto y las acciones correctivas",
+    "Resaltar el buen desempeño del cronograma y mencionar el costo solo si algún miembro del directorio lo pregunta",
+    "Ajustar la línea base de costos para que el índice se acerque a uno y presentar un estado verde con una nota aclaratoria",
+    "Presentar el índice de costo como una desviación temporal que se corregirá, sin cuantificar un pronóstico del costo final"
+  ],
+  "m": 1,
+  "w": [
+    "Resaltar solo lo positivo y omitir el sobrecosto es presentar información sesgada; el directorio debe poder decidir con el panorama completo.",
+    "Modificar la línea base solo para mejorar el índice oculta la desviación real y elude el control integrado de cambios; sería manipular el reporte.",
+    "Afirmar que se corregirá sin un pronóstico fundamentado es optimismo sin sustento; el reporte debe dar a quienes deciden información medible y verificable."
+  ],
+  "e": "Un índice de desempeño del costo menor que 1 indica que se gasta más de lo que vale el trabajo realizado. El director del proyecto debe reportar con honestidad, incluyendo pronóstico, causas y acciones, para que patrocinador y directorio decidan con información confiable, aunque sea incómoda."
+},
+{
+  "id": "pm05-047",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Un proyecto predictivo de desarrollo de una planta solar llega a la revisión de fase previa al inicio de la construcción. El comité de gobernanza decidirá si autoriza continuar. ¿Cómo debe apoyar el director del proyecto este proceso?",
+  "o": [
+    "Presentar la evidencia frente a los criterios de aprobación acordados, con los riesgos abiertos y el estado de los entregables",
+    "Presentar el resumen más favorable posible para aumentar la probabilidad de que el comité autorice avanzar sin demoras ni condiciones",
+    "Limitar la presentación a lo ya completado y dejar fuera los riesgos abiertos mientras el comité todavía no los haya preguntado",
+    "Pedir que el comité autorice la fase y que defina después los criterios con los que se evaluará el desempeño del proyecto"
+  ],
+  "m": 1,
+  "w": [
+    "Un resumen sesgado hacia lo favorable priva al comité de información para decidir y expone al proyecto a problemas que se habrían podido ver.",
+    "Omitir riesgos abiertos lleva a una decisión incompleta del comité; informar los riesgos es parte de apoyar la gobernanza, no una respuesta a preguntas.",
+    "Los criterios de aprobación se acuerdan antes de la revisión; definirlos después impide decidir con objetividad y debilita la gobernanza."
+  ],
+  "e": "Apoyar la gobernanza implica entregar al comité información veraz y completa frente a criterios acordados previamente, incluidos riesgos y estado de los entregables. Así la decisión de continuar, corregir o detener se basa en evidencia y no en impresiones."
+},
+{
+  "id": "pm05-048",
+  "d": "people",
+  "t": "people-t08",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "En un proyecto híbrido, el comité directivo recibe cifras de avance de dos fuentes: la herramienta de cronograma del equipo predictivo y el tablero del equipo ágil. Los números no coinciden y el comité ya cuestionó la fiabilidad de los reportes. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Conciliar las cifras, acordar con ambos equipos definiciones y una fuente única de datos, y reportar con trazabilidad",
+    "Explicar al comité que cada equipo mide con su método y que las diferencias son normales en un modelo híbrido",
+    "Pedir al equipo ágil que adopte el cronograma predictivo como única herramienta de seguimiento del proyecto completo",
+    "Presentar el promedio de ambas fuentes como cifra oficial y aclarar al comité que se trata de una estimación"
+  ],
+  "m": 1,
+  "w": [
+    "Normalizar la diferencia no resuelve la desconfianza del comité, que necesita cifras consistentes; los métodos distintos deben conciliarse, no solo explicarse.",
+    "Obligar a un equipo a abandonar su herramienta elimina su forma de trabajo ágil sin necesidad; lo que falta es acordar definiciones y una fuente de datos.",
+    "Promediar mezcla medidas distintas y produce un número sin significado real, no rastreable a ninguna fuente, que debilita aún más la confianza."
+  ],
+  "e": "La gobernanza depende de reportes consistentes y confiables. Cuando coexisten métodos, el director del proyecto concilia las definiciones, acuerda una fuente única y hace rastreable el origen de cada cifra, de modo que el comité confíe en los datos sin eliminar la forma de trabajo de cada equipo."
+},
+{
+  "id": "pm05-049",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "La organización exige a un equipo ágil una aprobación mensual del comité de gobernanza, con un documento extenso de estado que el equipo considera una carga porque casi no deja tiempo para construir. ¿Cómo debe apoyar el director del proyecto este proceso de gobernanza?",
+  "o": [
+    "Acordar con el comité usar la evidencia que el equipo ya genera, como incrementos demostrados y métricas del backlog",
+    "Pedir que se exima al equipo del proceso mensual, argumentando que la agilidad no necesita control de la gobernanza",
+    "Asignar a un integrante a tiempo completo para preparar el documento a tiempo y así no afectar el trabajo del resto",
+    "Preparar el documento extenso una sola vez cada tres meses y mantener informado al comité de manera informal entre tanto"
+  ],
+  "m": 1,
+  "w": [
+    "La agilidad no elimina la gobernanza; pedir una exención ignora la necesidad legítima de supervisión de la organización y rompe la colaboración con el comité.",
+    "Dedicar a una persona a tiempo completo reduce la capacidad del equipo y sostiene un proceso que no agrega valor, en lugar de adaptarlo.",
+    "Reducir unilateralmente la frecuencia incumple lo que exige la organización, y la información informal no deja constancia para los procesos de gobernanza."
+  ],
+  "e": "El director del proyecto apoya la gobernanza adaptando la evidencia a la forma de trabajo, sin eliminar el control. Los incrementos demostrados y las métricas del backlog ya existen y satisfacen la necesidad de supervisión con menos esfuerzo que un documento extenso."
+},
+{
+  "id": "pm05-050",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Seis meses después de aprobar un cambio en un proyecto predictivo de infraestructura de red, la auditoría interna solicita evidencia de quién lo autorizó y con qué análisis. ¿Qué práctica del director del proyecto permite responder con facilidad?",
+  "o": [
+    "Mantener al día y accesibles los registros de solicitudes de cambio, las actas y los análisis de respaldo del comité",
+    "Conservar los correos electrónicos en los que el patrocinador aprobó el cambio de manera informal en su momento",
+    "Recordar de memoria las decisiones y reconstruirlas con el equipo cuando la auditoría las solicite formalmente",
+    "Documentar los cambios solo cuando superen un valor monetario fijado por el propio director del proyecto"
+  ],
+  "m": 1,
+  "w": [
+    "Los correos informales y dispersos no demuestran un proceso de control: no incluyen el análisis ni la decisión formal, y son difíciles de rastrear.",
+    "Reconstruir de memoria produce información incompleta y poco fiable, sin evidencia verificable para una auditoría.",
+    "Un umbral arbitrario deja sin registro cambios menores que igual afectan el alcance o los riesgos; los registros deben cubrir todas las decisiones de cambio."
+  ],
+  "e": "La gobernanza exige trazabilidad: los registros de cambios, las actas y los análisis de respaldo demuestran que las decisiones siguieron el proceso definido. Mantenerlos al día facilita las auditorías y respalda la rendición de cuentas."
+}
+]}

@@ -1,0 +1,554 @@
+{
+  "questions": [
+    {
+      "id": "pr06-026",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Al cierre del trimestre de un proyecto de instalación de una red de fibra óptica, el director del proyecto registra un valor planificado de 100, un valor ganado de 90 y un costo real de 95. ¿Cómo debe evaluar el estado del proyecto?",
+      "o": [
+        "Está atrasado respecto del cronograma y excede el costo previsto para el trabajo realizado",
+        "Está atrasado respecto del cronograma, pero dentro del presupuesto, porque el costo real es menor que el valor planificado",
+        "Está adelantado en el cronograma y excede el presupuesto, porque el costo real supera al valor ganado",
+        "Está en cronograma y en presupuesto, porque las tres cifras son cercanas y las diferencias pequeñas se toleran"
+      ],
+      "m": 1,
+      "w": [
+        "Compara el costo real con el valor planificado, cuando el costo se evalúa contra el valor ganado: 95 frente a 90 indica sobrecosto.",
+        "La variación del cronograma es 90 menos 100, es decir negativa; un valor ganado menor que el planificado indica atraso, no adelanto.",
+        "Existen variaciones negativas de cronograma y de costo; que las cifras sean cercanas no las elimina y deben analizarse con sus índices."
+      ],
+      "e": "La variación del cronograma (SV = EV − PV = −10) es negativa, por lo que hay atraso. La variación del costo (CV = EV − AC = −5) también es negativa, por lo que hay sobrecosto. El costo se evalúa siempre comparando lo ganado con lo realmente gastado."
+    },
+    {
+      "id": "pr06-027",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En la construcción de una subestación eléctrica, el índice de desempeño del cronograma (SPI) es 0,90. El análisis muestra que las actividades atrasadas acumulan seis días de atraso, tienen 15 días de holgura total y no están en la ruta crítica. El patrocinador pregunta si la fecha de término está en riesgo. ¿Qué conclusión es la más adecuada?",
+      "o": [
+        "Por ahora el atraso no amenaza la fecha de término, aunque debe vigilarse la holgura restante y la ruta crítica",
+        "La fecha está en riesgo, porque un SPI menor que 1 implica necesariamente que el proyecto terminará tarde",
+        "No hay ningún riesgo, por lo que puede dejarse de monitorear las actividades atrasadas hasta el cierre",
+        "La fecha no puede evaluarse hasta el final de la fase, porque el valor ganado no permite pronosticar el cronograma"
+      ],
+      "m": 1,
+      "w": [
+        "El SPI mide valor, no tiempo; un atraso de seis días en actividades con 15 días de holgura no desplaza la fecha de término del proyecto.",
+        "Dejar de monitorear es incorrecto: la holgura puede consumirse y esas actividades pasarían a ser críticas si el atraso crece más allá de 15 días.",
+        "El análisis de la ruta crítica y de la holgura permite evaluar la fecha en cualquier momento; no hay que esperar al final de la fase."
+      ],
+      "e": "Un SPI inferior a 1 indica menos valor ganado que el planificado, pero no implica por sí solo un retraso en la fecha final. Las actividades fuera de la ruta crítica pueden atrasarse hasta consumir su holgura sin afectar el término, aunque el director del proyecto debe seguir monitoreándolas."
+    },
+    {
+      "id": "pr06-028",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En el sexto día de una iteración de diez días, el gráfico de trabajo pendiente del equipo se mantiene casi plano: varias historias están 'en progreso' y ninguna se ha completado. ¿Qué debe hacer primero el director del proyecto?",
+      "o": [
+        "Conversar con el equipo para identificar qué bloquea el flujo de trabajo y ayudar a remover los impedimentos",
+        "Informar al patrocinador de que la iteración fracasará y proponer ampliar su duración para completar las historias",
+        "Pedir a los desarrolladores que trabajen horas extra para recuperar el avance antes de que termine la iteración",
+        "Reasignar las historias a personas distintas según la carga de trabajo que él considere más conveniente"
+      ],
+      "m": 1,
+      "w": [
+        "Es prematuro escalar y alterar la duración de la iteración en curso; primero hay que entender la causa junto con el equipo.",
+        "El tiempo extra atiende el síntoma, no es sostenible y puede esconder el impedimento real que frena el flujo.",
+        "En un equipo que se autoorganiza, quien asigna el trabajo es el propio equipo; reasignar desde afuera reduce su responsabilidad."
+      ],
+      "e": "Ante un avance estancado, el director del proyecto actúa como líder servicial: primero indaga con el equipo la causa, por ejemplo dependencias, bloqueos o demasiado trabajo en paralelo, y remueve los impedimentos. Escalar, imponer horas extra o asignar tareas son respuestas posteriores o contrarias a la autoorganización."
+    },
+    {
+      "id": "pr06-029",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un equipo ha completado 30, 32, 28 y 31 puntos de historia en sus últimas cuatro iteraciones. El backlog del producto tiene 240 puntos pendientes y el patrocinador espera el lanzamiento dentro de seis iteraciones. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Presentar el pronóstico de unas ocho iteraciones y acordar con el propietario del producto qué alcance de menor valor se pospone",
+        "Confirmar las seis iteraciones, porque la velocidad puede aumentar si el equipo se esfuerza más en las próximas semanas de trabajo",
+        "Pedir al equipo que reestime con valores menores los puntos pendientes para ajustarlos al plazo esperado",
+        "Sumar de inmediato personas nuevas al equipo para elevar la velocidad desde la siguiente iteración"
+      ],
+      "m": 1,
+      "w": [
+        "Prometer seis iteraciones sin respaldo en los datos es optimismo; al ritmo promedio de unos 30 puntos se necesitan cerca de ocho.",
+        "Reestimar a la baja para que cuadre el plazo manipula la medición, no cambia el trabajo real y erosiona la confianza en los datos.",
+        "Incorporar personas nuevas suele reducir la velocidad al inicio por la curva de aprendizaje; no es una acción inmediata ni asegurada."
+      ],
+      "e": "La velocidad promedio ronda los 30 puntos por iteración, por lo que 240 puntos requieren unas ocho iteraciones. En lugar de presionar al equipo, el director del proyecto transparenta el pronóstico y trabaja con el propietario del producto para ajustar el alcance según el valor."
+    },
+    {
+      "id": "pr06-030",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En un proyecto híbrido de plataforma de pagos, los paquetes de trabajo predictivos de integración aparecen como completados al 100 % en el informe semanal, pero en cada iteración de pruebas se detectan defectos que obligan a repetir trabajo. ¿Cómo debe evaluar el avance real el director del proyecto?",
+      "o": [
+        "Medir el avance por entregables aceptados que cumplan los criterios de aceptación, y no por actividades terminadas",
+        "Mantener el porcentaje de los paquetes de trabajo y agregar una nota aparte con la cantidad de defectos encontrados",
+        "Descartar el informe de los paquetes y evaluar solo con la velocidad de las iteraciones de pruebas",
+        "Reducir en un 20 % fijo el porcentaje completado de cada paquete para compensar el retrabajo esperado"
+      ],
+      "m": 1,
+      "w": [
+        "El indicador seguiría sobrestimando el avance; la nota con defectos no corrige la cifra que ven los directivos.",
+        "La velocidad de las pruebas no representa el avance de los paquetes de integración, y se perdería la comparación con la línea base.",
+        "Un descuento fijo es arbitrario: no refleja los defectos reales de cada paquete ni distingue el trabajo realmente aceptado."
+      ],
+      "e": "Evaluar el avance con base en entregables que cumplen los criterios de aceptación refleja valor real, en lugar de actividad. En proyectos híbridos esta regla permite integrar los informes predictivos y los resultados de las iteraciones, y evita declarar terminado lo que genera retrabajo."
+    },
+    {
+      "id": "pr06-031",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un proyecto tiene un presupuesto al finalizar (BAC) de 500, un valor ganado acumulado de 200 y un costo real acumulado de 250. El patrocinador exige terminar sin exceder el BAC y pregunta qué significa el índice de desempeño del trabajo por completar (TCPI) que calcula el director del proyecto. ¿Cuál es la interpretación correcta?",
+      "o": [
+        "Con un TCPI de 1,2, el trabajo restante debe rendir 1,2 de valor por cada unidad de costo, una eficiencia superior a la actual",
+        "Con un TCPI de 0,83, el proyecto puede terminar con un gasto menor al presupuesto al finalizar",
+        "Con un TCPI de 1,2, el proyecto va adelantado y puede reasignarse parte del presupuesto restante",
+        "Con un TCPI de 0,8, el equipo mantiene su desempeño actual y alcanzará el BAC sin cambios"
+      ],
+      "m": 1,
+      "w": [
+        "0,83 resulta de invertir la fracción (250 / 300); el TCPI correcto es (500 − 200) / (500 − 250) = 1,2, que exige más eficiencia y no menos.",
+        "El TCPI no mide el cronograma; un valor mayor que 1 indica que el trabajo restante será más difícil de realizar con el presupuesto disponible.",
+        "0,8 es el índice de desempeño del costo actual; mantenerlo llevaría a superar el BAC, porque para cumplirlo se requiere 1,2."
+      ],
+      "e": "El TCPI para cumplir el BAC se calcula como (BAC − EV) / (BAC − AC), es decir 300 / 250 = 1,2. Un valor mayor que 1 indica que, para no exceder el presupuesto, el trabajo restante debe ejecutarse con mayor eficiencia que la lograda hasta ahora (CPI = 0,8), lo que es difícil de sostener."
+    },
+    {
+      "id": "pr06-032",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "La gerencia comenzó a comparar la velocidad de tres equipos ágiles para decidir bonificaciones. En dos meses, la velocidad de dos equipos casi se duplicó, pero la cantidad de funcionalidades útiles entregadas a los clientes no cambió. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Explicar que la velocidad es una herramienta de planificación de cada equipo y proponer medir valor entregado y calidad",
+        "Establecer una escala de puntos única para todos los equipos y auditar que la apliquen de igual manera",
+        "Aumentar la proporción de la bonificación asociada a la velocidad para premiar a los equipos que entregan más puntos",
+        "Dejar de medir la velocidad y no usar ninguna métrica de avance, para evitar comportamientos no deseados"
+      ],
+      "m": 1,
+      "w": [
+        "Unificar la escala sigue usando la velocidad como medida de desempeño; los puntos son relativos al equipo y seguirían inflándose.",
+        "Reforzar el incentivo atado a los puntos estimula aún más la inflación de las estimaciones, sin entregar más valor.",
+        "La velocidad sirve para pronosticar dentro del equipo; suprimirla sin reemplazo deja a la organización sin una base para planificar."
+      ],
+      "e": "La velocidad es una medida interna de capacidad que permite pronosticar, no un indicador de productividad comparable entre equipos. Cuando se usa para evaluar o premiar, se infla. Conviene complementarla con métricas de valor entregado y calidad, que reflejan resultados."
+    },
+    {
+      "id": "pr06-033",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En las últimas tres liberaciones de un producto de comercio electrónico, los defectos reportados por clientes tras el despliegue pasaron de 4 a 7 y luego a 12, mientras que la velocidad del equipo se mantuvo estable. ¿Cuál es la MEJOR acción del director del proyecto?",
+      "o": [
+        "Llevar la tendencia a la retrospectiva para analizar causas y reforzar prácticas como pruebas automatizadas y definición de terminado",
+        "Mantener la velocidad como indicador principal, porque su estabilidad demuestra que el equipo trabaja con normalidad y calidad adecuada",
+        "Asignar a una persona externa de calidad para que revise manualmente todo el producto antes de cada liberación",
+        "Agregar al final de cada versión una iteración de estabilización para corregir los defectos acumulados"
+      ],
+      "m": 1,
+      "w": [
+        "La velocidad no mide calidad; un valor estable puede coexistir con un deterioro que ya afecta a los clientes.",
+        "Inspeccionar al final quita la responsabilidad de la calidad al equipo y no ataca las causas que generan los defectos.",
+        "Reservar una iteración de estabilización normaliza los defectos y posterga la mejora de las prácticas que los originan."
+      ],
+      "e": "Una tendencia ascendente de defectos que llegan a producción es una señal que debe analizarse con el equipo. La retrospectiva permite encontrar causas raíz y adaptar prácticas, como las pruebas automatizadas o la definición de terminado, en lugar de depender de inspecciones finales."
+    },
+    {
+      "id": "pr06-034",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un equipo Kanban de mantenimiento de aplicaciones acordó con el cliente que el 85 % de los elementos se completaría en ocho días o menos. En el gráfico de control de las últimas semanas, el tiempo de ciclo supera ese límite de forma sostenida. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Analizar con el equipo dónde se acumulan las esperas del flujo y ajustar políticas, como los límites de trabajo en curso",
+        "Renegociar de inmediato con el cliente un compromiso de 15 días para que las métricas vuelvan a cumplirse sin cambiar el proceso",
+        "Excluir los valores extremos y calcular el límite solo con las semanas favorables para mostrar el cumplimiento",
+        "Elevar el límite de trabajo en curso para que el equipo inicie más elementos al mismo tiempo"
+      ],
+      "m": 1,
+      "w": [
+        "Cambiar el acuerdo sin entender la causa oculta el problema de flujo y no mejora el servicio que recibe el cliente.",
+        "Descartar datos incómodos falsea la métrica y elimina la información necesaria para mejorar el proceso.",
+        "Más trabajo en curso alarga el tiempo de ciclo, pues los elementos esperan más; es lo contrario de lo que se necesita."
+      ],
+      "e": "Cuando el tiempo de ciclo excede de forma sostenida el nivel de servicio acordado, la métrica señala un problema de flujo. El análisis con el equipo de los cuellos de botella y los ajustes de política, como reducir el trabajo en curso, mejora el desempeño; ocultar datos o relajar el acuerdo no."
+    },
+    {
+      "id": "pr06-035",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Tras aprobarse una solicitud de cambio que agrega un módulo de reportes, un proyecto híbrido muestra una caída de su índice de desempeño del cronograma de 1,0 a 0,8, aunque el equipo trabaja al mismo ritmo. ¿Qué debe hacer el director del proyecto para que las métricas sean confiables?",
+      "o": [
+        "Actualizar las líneas base con el control integrado de cambios y recalcular los indicadores con ellas",
+        "Mantener la línea base original para que el patrocinador vea el efecto completo del cambio sobre el desempeño del proyecto",
+        "Excluir el nuevo módulo del cálculo de los indicadores hasta que esté terminado, para no distorsionarlos",
+        "Pedir al equipo que acelere su ritmo hasta que el índice vuelva a 1,0, sin ajustar ninguna línea base"
+      ],
+      "m": 1,
+      "w": [
+        "Medir el alcance aprobado contra una línea base que ya no lo incluye produce una variación artificial que no representa el desempeño real.",
+        "Dejar fuera trabajo aprobado distorsiona el valor ganado y el valor planificado, y los indicadores dejan de representar el proyecto.",
+        "Presionar para corregir un índice que es consecuencia de una línea base desactualizada genera sobrecarga sin resolver el problema de medición."
+      ],
+      "e": "Cuando un cambio aprobado modifica el alcance, el cronograma o el costo, se actualizan las líneas base mediante el control integrado de cambios. Los indicadores se miden contra la línea base vigente, de modo que reflejen el desempeño real y no el efecto contable del cambio."
+    },
+    {
+      "id": "pr06-036",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "El director de un proyecto de implementación de un sistema logístico presenta cada mes a la alta gerencia un informe de 40 páginas con el detalle de todas las actividades. La gerencia suele leer solo la primera hoja y toma decisiones tardías. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Adaptar el informe a la audiencia con un resumen ejecutivo de desempeño, desviaciones, riesgos y decisiones, y el detalle como anexo",
+        "Mantener el formato de 40 páginas, porque la información completa protege al director del proyecto ante futuras auditorías internas",
+        "Enviar solo los indicadores que estén en verde para que la gerencia no se distraiga con los problemas",
+        "Sustituir el informe por una llamada mensual de diez minutos, sin ninguna documentación escrita"
+      ],
+      "m": 1,
+      "w": [
+        "Conservar un formato que la audiencia no usa no cumple el propósito de informar; la comunicación debe servir a quien toma las decisiones.",
+        "Ocultar los problemas priva a la gerencia de información para decidir y quebranta la transparencia que se espera del director del proyecto.",
+        "Prescindir de todo registro escrito elimina la trazabilidad de lo informado y de las decisiones solicitadas a la gerencia."
+      ],
+      "e": "Comunicar el estado del proyecto implica adaptar el contenido y el formato a las necesidades de cada audiencia. Un resumen ejecutivo con desempeño, desviaciones, riesgos y decisiones pendientes facilita decidir a tiempo, y el detalle queda disponible para quien lo necesite."
+    },
+    {
+      "id": "pr06-037",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Los interesados del área comercial de un proyecto ágil se quejan de que no saben cómo avanza el producto, porque el equipo no elabora informes de estado. El equipo trabaja con iteraciones de dos semanas. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Invitarlos a la revisión de cada iteración y publicar el avance del backlog en un radiador de información visible",
+        "Pedir al equipo que redacte cada semana un informe formal con el porcentaje de avance de cada tarea del backlog del producto",
+        "Indicar a los interesados que consulten el tablero cuando quieran, sin explicarles cómo interpretarlo",
+        "Reunir al comité comercial al terminar el proyecto para presentarle todo lo que se desarrolló"
+      ],
+      "m": 1,
+      "w": [
+        "Un informe semanal por porcentaje de tareas añade carga al equipo y mide actividad, no producto funcionando; ya existen mecanismos de transparencia.",
+        "Dar acceso sin contexto no basta: los interesados necesitan explicaciones y espacios de diálogo para entender el avance y opinar.",
+        "Esperar al final elimina la retroalimentación temprana y permite descubrir tarde que el producto no cubre las necesidades comerciales."
+      ],
+      "e": "En proyectos ágiles el estado se comunica con transparencia continua: la revisión de la iteración muestra producto funcionando y recoge retroalimentación, mientras que los radiadores de información, como el tablero y los gráficos de avance, hacen visible el progreso sin informes adicionales."
+    },
+    {
+      "id": "pr06-038",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En la iteración cinco, el equipo descubre que una funcionalidad crítica para el lanzamiento requiere casi el doble del esfuerzo previsto y no cabrá en la fecha comprometida. El director del proyecto debe informar al patrocinador y al propietario del producto. ¿Qué enfoque de comunicación es el más adecuado?",
+      "o": [
+        "Informar de inmediato con los datos del equipo y presentar opciones de alcance, fecha o apoyo para que decidan",
+        "Esperar a la próxima revisión de la iteración para comprobar si el equipo logra recuperar el desfase",
+        "Informar solo del problema y dejar que el patrocinador proponga la solución, pues administra el presupuesto",
+        "Reducir por su cuenta el alcance de la funcionalidad y comunicarlo cuando se complete la iteración"
+      ],
+      "m": 1,
+      "w": [
+        "Esperar reduce el margen de maniobra: cuanto más tarde se informe, menos opciones habrá para ajustar alcance, fecha o recursos.",
+        "Llegar solo con el problema traslada el análisis a los demás; el director del proyecto debe ser proactivo y proponer alternativas.",
+        "Las decisiones sobre el alcance del producto corresponden al propietario del producto; recortar sin consultar rompe la colaboración."
+      ],
+      "e": "Las malas noticias se comunican de inmediato, con datos y con opciones. Así el patrocinador y el propietario del producto pueden decidir con tiempo si ajustan el alcance, la fecha o los recursos, en consonancia con la transparencia que se espera en los equipos ágiles."
+    },
+    {
+      "id": "pr06-039",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "El comité directivo pide una fecha exacta de lanzamiento de un producto en desarrollo ágil. Con 14 iteraciones de datos históricos, la velocidad del equipo varía entre 24 y 38 puntos. El director del proyecto no quiere comprometerse con una cifra poco realista. ¿Cómo debe comunicar el pronóstico?",
+      "o": [
+        "Presentar un rango de fechas basado en la variabilidad de la velocidad y explicar cómo se estrechará con cada iteración",
+        "Dar la fecha calculada con la velocidad promedio como compromiso firme, para ofrecer certeza al comité",
+        "Negarse a dar fechas hasta que el equipo termine todo el backlog, porque los métodos ágiles no pronostican",
+        "Usar la velocidad más alta registrada para fijar una fecha optimista y ajustarla después si fuera necesario"
+      ],
+      "m": 1,
+      "w": [
+        "Una fecha única con la velocidad promedio oculta la variabilidad y tiene alta probabilidad de incumplirse, lo que daña la confianza.",
+        "Los enfoques ágiles sí pronostican con datos históricos; negarse a hacerlo impide al comité planificar y reduce su confianza.",
+        "Basarse en el valor máximo ignora la variabilidad observada y comunica un optimismo que los datos no sustentan."
+      ],
+      "e": "Cuando la velocidad es variable, el pronóstico honesto es un rango de fechas con su nivel de confianza. Se actualiza en cada iteración con datos nuevos y el rango se estrecha. Esto da al comité información útil para decidir sin falsear la incertidumbre."
+    },
+    {
+      "id": "pr06-040",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En un programa híbrido, el equipo de obras civiles califica su estado como 'verde' si cumple los hitos del cronograma, y el equipo de software lo califica como 'verde' si su velocidad se mantiene estable. El comité ve ambos en verde, pero hay problemas de integración. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Acordar en el plan de comunicaciones criterios comunes y medibles para cada color del estado, aplicables a ambos enfoques",
+        "Pedir a ambos equipos que califiquen todo en amarillo hasta que se resuelvan los problemas de integración",
+        "Dejar los criterios de cada equipo y agregar una columna con los comentarios del director del proyecto",
+        "Sustituir los colores por un solo porcentaje de avance que el director calcule por su cuenta"
+      ],
+      "m": 1,
+      "w": [
+        "Bajar la calificación de forma arbitraria distorsiona la información y no corrige que los criterios de cada color sean distintos.",
+        "Los comentarios subjetivos del director compensan la inconsistencia, pero no la eliminan y siguen mostrando señales contradictorias.",
+        "Un único porcentaje calculado de forma individual pierde matices y carece de un método acordado con los equipos."
+      ],
+      "e": "Un estado confiable requiere que los términos y umbrales tengan el mismo significado para todos. En proyectos híbridos, el director del proyecto establece con los equipos criterios comunes para cada nivel de estado y los documenta en el plan de comunicaciones, de modo que el comité interprete lo mismo."
+    },
+    {
+      "id": "pr06-041",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Después de dos fases de un proyecto de implantación de un sistema de salud, el director del proyecto observa que el registro de incidentes casi no se consulta, que sus entradas se duplican en el registro de riesgos y que el equipo dedica tres horas semanales a mantenerlo. ¿Qué debe hacer?",
+      "o": [
+        "Consultar a quienes lo usan y, según su valor, simplificarlo, fusionarlo con otro artefacto o dejar de usarlo con aprobación",
+        "Exigir que todos consulten el registro cada semana para justificar el tiempo que se invierte en mantenerlo",
+        "Eliminar el registro de inmediato y sin consultar, porque su baja consulta demuestra que no tiene utilidad",
+        "Mantener el registro igual hasta el cierre, ya que cambiar artefactos a mitad del proyecto genera inconsistencias en los datos"
+      ],
+      "m": 1,
+      "w": [
+        "Forzar el uso de un artefacto sin valor aumenta el esfuerzo y no mejora la gestión; el problema está en el artefacto, no en el equipo.",
+        "Eliminarlo sin consultar puede dejar sin cubrir una necesidad, como la auditoría o el seguimiento, que alguien aún requiere.",
+        "Evaluar y mejorar la gestión de artefactos es continuo; mantener un esfuerzo inútil hasta el cierre desperdicia recursos."
+      ],
+      "e": "La eficacia de los artefactos se evalúa de forma continua con quienes los usan. Si aportan poco valor se simplifican, fusionan o descontinúan, dejando constancia, con el fin de liberar esfuerzo del equipo sin perder los controles que sí se necesitan."
+    },
+    {
+      "id": "pr06-042",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En una retrospectiva, un equipo ágil observa que su tablero tiene siete columnas, que dos de ellas casi nunca contienen tarjetas y que se pierde tiempo moviendo tarjetas sin que eso aporte información al equipo. ¿Qué debe facilitar el director del proyecto?",
+      "o": [
+        "Revisar el tablero con el equipo y simplificar las columnas que no reflejan el flujo real, evaluando el cambio después",
+        "Mantener las siete columnas, porque se aprobaron en la planificación inicial y cambiarlas generaría inconsistencias en el historial",
+        "Eliminar por decisión propia las columnas vacías y comunicar el nuevo tablero al equipo al día siguiente",
+        "Agregar columnas adicionales para registrar con más detalle las esperas de cada tarjeta en cada etapa"
+      ],
+      "m": 1,
+      "w": [
+        "Los artefactos ágiles se adaptan continuamente; conservar columnas sin uso solo porque se aprobaron antes mantiene un costo sin valor.",
+        "El tablero pertenece al equipo; decidir por él sin consultar reduce su compromiso y puede eliminar columnas que cumplen una función.",
+        "Más columnas aumentan la gestión de tarjetas que ya consume tiempo, sin resolver que el tablero no refleja el flujo real."
+      ],
+      "e": "Evaluar continuamente la eficacia de los artefactos significa inspeccionarlos en la retrospectiva y adaptarlos. Simplificar el tablero junto con el equipo y probar el cambio en la siguiente iteración sigue el ciclo de inspección y adaptación propio del enfoque ágil."
+    },
+    {
+      "id": "pr06-043",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un proyecto híbrido de gran tamaño produce en cada fase informes y registros que la PMO considera esenciales, mientras que el equipo opina que el costo de mantenerlos supera su valor. El director del proyecto quiere decidir con datos. ¿Qué enfoque debe aplicar?",
+      "o": [
+        "Medir el uso de cada artefacto, el retrabajo por información desactualizada y el tiempo de mantenimiento, y revisarlo con la PMO",
+        "Hacer una encuesta anual a todos los interesados del proyecto y conservar solo los artefactos que mencione más de la mitad de los consultados",
+        "Aceptar la postura de la PMO, porque la gobernanza organizacional prevalece sobre la opinión del equipo",
+        "Aceptar la postura del equipo y eliminar los artefactos que este considera de bajo valor"
+      ],
+      "m": 1,
+      "w": [
+        "Una encuesta anual es demasiado espaciada para mejorar de manera continua, y la popularidad de un artefacto no mide su valor ni su necesidad de control.",
+        "Adoptar la posición de la PMO sin evidencia ignora el costo real que reporta el equipo y no se aprovecha la adaptación de artefactos.",
+        "Aceptar la opinión del equipo sin datos puede eliminar artefactos que la PMO u otros interesados necesitan para cumplimiento y control."
+      ],
+      "e": "Cuando hay posturas enfrentadas sobre la utilidad de los artefactos, se decide con evidencia: uso real, retrabajo por información obsoleta y esfuerzo de mantenimiento. Compartir esos datos con la PMO permite ajustar los artefactos de forma objetiva, conservando los controles que aportan valor."
+    },
+    {
+      "id": "pr06-044",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En una auditoría de calidad de un proyecto híbrido de telecomunicaciones se determina que los artefactos del equipo ágil no siguen las plantillas corporativas de planes y que tres documentos carecen de aprobación. El auditor propone calificar el desempeño como deficiente. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Analizar con el auditor las causas y proponer criterios de evaluación adaptados a cada enfoque, manteniendo los controles necesarios",
+        "Pedir al equipo ágil que rehaga todos sus artefactos con las plantillas corporativas antes de la próxima auditoría",
+        "Cuestionar la auditoría ante el comité de calidad, porque los criterios corporativos no aplican a ningún proyecto híbrido de la organización",
+        "Completar las aprobaciones faltantes con fechas anteriores para que el informe no registre incumplimientos"
+      ],
+      "m": 1,
+      "w": [
+        "Rehacer artefactos con plantillas predictivas genera trabajo sin valor para el equipo ágil y no examina si el criterio de auditoría es adecuado.",
+        "Descalificar toda la auditoría es confrontativo e ignora que algunos controles, como las aprobaciones, sí aplican al proyecto.",
+        "Alterar fechas de aprobación falsea los registros y viola la ética profesional; el incumplimiento debe tratarse de forma transparente."
+      ],
+      "e": "La evaluación de los artefactos en proyectos híbridos debe considerar la finalidad de cada uno. El director del proyecto analiza las causas con el auditor y acuerda criterios adaptados a cada enfoque, conservando los controles necesarios y corrigiendo lo realmente faltante con integridad."
+    },
+    {
+      "id": "pr06-045",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Hace seis semanas, un equipo ágil pasó de un tablero físico a una herramienta digital para gestionar el backlog y el flujo de trabajo. El director del proyecto quiere saber si este nuevo artefacto mejora la transparencia. ¿Qué debe hacer?",
+      "o": [
+        "Recoger la opinión del equipo y de los interesados en una retrospectiva y observar indicadores como consultas de estado y retrabajo",
+        "Contar cuántas tarjetas se crearon en la herramienta durante estas semanas y concluir que un mayor uso significa mayor transparencia",
+        "Esperar al cierre del proyecto para evaluar la herramienta junto con el resto de las lecciones aprendidas",
+        "Pedir al proveedor de la herramienta un informe de satisfacción de sus clientes y usarlo como evidencia"
+      ],
+      "m": 1,
+      "w": [
+        "La cantidad de tarjetas mide actividad, no si los interesados entienden mejor el estado; un uso alto puede coexistir con poca transparencia.",
+        "Evaluar al final impide ajustar la herramienta mientras todavía puede beneficiar al proyecto; la evaluación debe ser continua.",
+        "La satisfacción general de otros clientes no refleja el contexto, las necesidades ni los resultados de este equipo y sus interesados."
+      ],
+      "e": "La eficacia de un artefacto se evalúa de manera continua con evidencia del propio contexto: opiniones de quienes lo usan y resultados observables, como menos consultas sobre el estado o menos retrabajo. La retrospectiva ofrece el espacio para analizar esos datos y adaptar."
+    },
+    {
+      "id": "pr06-046",
+      "d": "process",
+      "t": "process-t10",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "Un proyecto híbrido de fábrica inteligente incluye una obra civil con aceptación contractual por hitos y un software desarrollado por iteraciones. El director del proyecto debe definir los criterios para cerrar el proyecto. ¿Cuál es el enfoque más adecuado?",
+      "o": [
+        "Combinar la aceptación contractual de lo físico con la definición de terminado y los objetivos de liberación del software",
+        "Aplicar solo los criterios contractuales de la obra civil, porque el contrato es lo que obliga legalmente",
+        "Aplicar solo la definición de terminado del software, porque es el componente que genera más valor",
+        "Dejar que cada equipo aplique los criterios que considere razonables y cerrar cada componente en fechas independientes según su avance"
+      ],
+      "m": 1,
+      "w": [
+        "Ignorar el componente de software deja sin verificar una parte esencial del resultado que el patrocinador espera recibir.",
+        "La aceptación contractual de la obra física sigue siendo obligatoria; atender solo el software dejaría incumplido el contrato.",
+        "Criterios dispares y cierres independientes no aseguran que el proyecto, como conjunto integrado, cumpla su objetivo de negocio."
+      ],
+      "e": "En un proyecto híbrido, los criterios de cierre integran los de cada componente: la aceptación formal que exige el contrato para lo predictivo y la definición de terminado y los objetivos de liberación para lo adaptativo. Así se valida que el conjunto cumpla lo que el patrocinador espera."
+    },
+    {
+      "id": "pr06-047",
+      "d": "process",
+      "t": "process-t10",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "Faltan dos semanas para la puesta en marcha de un sistema de facturación. El equipo de operaciones que lo mantendrá aún no ha recibido capacitación ni los manuales de procedimiento. ¿Qué debe hacer el director del proyecto para validar que la transición esté lista?",
+      "o": [
+        "Verificar con operaciones una lista de preparación con capacitación, documentación y soporte, y corregir brechas antes del traspaso",
+        "Transferir el sistema en la fecha prevista y atender las consultas de operaciones durante el primer mes",
+        "Enviar los manuales por correo electrónico a los técnicos de operaciones y dar por cumplida la transición cuando los hayan recibido todos",
+        "Asumir que operaciones se capacitará por su cuenta, porque el sistema pasa a ser su responsabilidad"
+      ],
+      "m": 1,
+      "w": [
+        "Traspasar sin preparación expone la operación a fallas y convierte al equipo del proyecto en soporte improvisado durante semanas.",
+        "Enviar documentos no demuestra que operaciones esté en condiciones de operar; la preparación debe verificarse, no suponerse.",
+        "La responsabilidad futura de operaciones no exime al director del proyecto de asegurar que la transición esté lista antes de cerrar."
+      ],
+      "e": "Validar la preparación para la transición implica comprobar con quien recibirá el producto que cuenta con capacitación, documentación y soporte suficientes. Las brechas se corrigen antes del traspaso formal; entregar documentos o suponer la preparación no la garantiza."
+    },
+    {
+      "id": "pr06-048",
+      "d": "process",
+      "t": "process-t10",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "Una aplicación desarrollada por un equipo ágil pasará a ser mantenida por un proveedor externo de soporte. El equipo de desarrollo se disolverá en cuatro semanas. ¿Qué evidencia demuestra mejor que la transición está lista?",
+      "o": [
+        "Que el proveedor resuelva incidentes reales durante un período acompañado por el equipo de desarrollo, usando la documentación",
+        "Que el proveedor haya firmado la recepción de los documentos técnicos y los manuales del producto",
+        "Que el equipo de desarrollo haya realizado una presentación de dos horas sobre la arquitectura del sistema a los técnicos del proveedor",
+        "Que el backlog del producto no tenga historias pendientes de prioridad alta en el momento del traspaso"
+      ],
+      "m": 1,
+      "w": [
+        "Firmar la recepción prueba la entrega de documentos, no que el proveedor sepa operar y resolver problemas con ellos.",
+        "Una presentación unidireccional no demuestra aprendizaje ni capacidad práctica de los técnicos que darán soporte.",
+        "El estado del backlog mide la completitud del producto, no la capacidad del proveedor para sostenerlo en operación."
+      ],
+      "e": "La preparación de la transición se valida con evidencia de capacidad real: que quien recibe el producto resuelva incidentes verdaderos con apoyo del equipo saliente. Una firma o una presentación demuestran entrega de información, pero no que el conocimiento se haya transferido."
+    },
+    {
+      "id": "pr06-049",
+      "d": "process",
+      "t": "process-t10",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "A 60 % de avance, el cliente cancela el contrato de un proyecto de instalación de equipos por un cambio en su estrategia. El equipo propone dispersarse de inmediato y 'dejar todo como está'. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Realizar el cierre formal: documentar estado y razones de la terminación, cerrar adquisiciones, registrar lecciones y liberar recursos",
+        "Omitir el cierre formal, porque sin entregables finales no hay nada que aceptar, archivar ni documentar en el expediente completo del proyecto cancelado",
+        "Mantener al equipo asignado hasta que el cliente confirme si el proyecto se reanudará más adelante",
+        "Transferir de inmediato los entregables parciales al cliente y concluir sin documentar las razones"
+      ],
+      "m": 1,
+      "w": [
+        "Un proyecto cancelado también requiere cierre: hay que documentar el estado, resolver contratos y reclamos, y conservar los aprendizajes.",
+        "Retener al equipo sin una decisión firme genera costos y bloquea recursos que la organización puede asignar a otros proyectos.",
+        "Entregar parciales sin documentar el motivo de la terminación deja sin registro lo ocurrido y expone a la organización a disputas."
+      ],
+      "e": "La terminación anticipada exige igualmente concluir las actividades de cierre: dejar constancia del estado del trabajo y de las razones, cerrar contratos y adquisiciones, capturar lecciones aprendidas y liberar los recursos. Así se protege a la organización y se preserva el conocimiento."
+    },
+    {
+      "id": "pr06-050",
+      "d": "process",
+      "t": "process-t10",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "Es la última iteración de un proyecto ágil de seis meses. Los entregables fueron aceptados y el área de operaciones ya recibió el producto. ¿Qué actividades de cierre debe asegurar el director del proyecto antes de liberar al equipo?",
+      "o": [
+        "Una retrospectiva final con registro de lecciones aprendidas, el archivo de los artefactos y la liberación formal de los recursos",
+        "Una iteración adicional para que el equipo siga refinando el backlog restante del producto",
+        "La disolución inmediata del equipo, dejando el archivo de los artefactos a cargo del propietario del producto",
+        "Un informe final extenso redactado por el director, sin retrospectiva, porque esta solo se hace en las iteraciones en curso del proyecto"
+      ],
+      "m": 1,
+      "w": [
+        "El refinamiento del backlog restante corresponde a la continuidad del producto, no al cierre del proyecto, que ya cumplió sus entregables.",
+        "Disolver el equipo sin lecciones aprendidas pierde el conocimiento, y dejar el archivo sin formalizar puede extraviar registros del proyecto.",
+        "Una retrospectiva final es valiosa para capturar aprendizajes; omitirla y centrarse en un informe extenso desperdicia ese conocimiento."
+      ],
+      "e": "El cierre de un proyecto ágil incluye concluir sus actividades: una retrospectiva final que capture lecciones, el archivo ordenado de los artefactos y la liberación formal de los recursos. Estas acciones preservan el conocimiento y dejan el proyecto cerrado de manera ordenada."
+    }
+  ]
+}

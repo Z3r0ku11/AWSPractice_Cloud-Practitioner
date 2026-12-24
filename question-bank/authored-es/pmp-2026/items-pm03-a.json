@@ -1,0 +1,554 @@
+{
+  "questions": [
+    {
+      "id": "pm03-001",
+      "d": "people",
+      "t": "people-t04",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "En la construcción de un puente carretero, el contratista afirma que los comerciantes del pueblo vecino no son interesados del proyecto porque no firmaron contrato alguno ni aportan recursos. Al identificar a los interesados, ¿cómo debe considerarse a ese grupo?",
+      "o": [
+        "Como interesados, porque pueden verse afectados por el cierre de vías aunque no tengan relación contractual",
+        "Como interesados únicamente si aportan financiamiento, mano de obra o materiales, ya que solo ellos pueden influir en el resultado",
+        "Como interesados solo cuando el patrocinador los nombre por escrito en el acta de constitución del proyecto, que es el documento rector",
+        "Como parte del entorno externo, que se atiende únicamente cuando presenten reclamos formales ante la organización ejecutora de la obra"
+      ],
+      "m": 1,
+      "w": [
+        "Aportar recursos no define a un interesado: los grupos que sufren los efectos del proyecto, como el cierre de vías, también lo son.",
+        "La condición de interesado no depende de que el patrocinador la escriba en el acta; depende de si el grupo puede afectar o ser afectado por el proyecto.",
+        "Atender a un grupo solo cuando reclama es una postura reactiva; identificarlo a tiempo permite gestionar su impacto antes de que genere oposición."
+      ],
+      "e": "Un interesado es cualquier persona, grupo u organización que puede afectar, verse afectada o percibirse afectada por una decisión, actividad o resultado del proyecto. Identificarlos de forma amplia al inicio evita sorpresas posteriores, como la oposición de la comunidad."
+    },
+    {
+      "id": "pm03-002",
+      "d": "people",
+      "t": "people-t04",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "En un producto de banca digital, el propietario del producto revisa la matriz de evaluación del involucramiento y observa que la jefa de atención al cliente figura como neutral, cuando se necesita que apoye activamente porque sus agentes probarán cada versión. ¿Qué debe hacer el equipo primero?",
+      "o": [
+        "Conversar con ella para entender sus preocupaciones y motivaciones, y definir acciones de involucramiento que cierren la brecha",
+        "Invitarla a todas las revisiones de la iteración y registrar su asistencia como evidencia de que el producto ya cuenta con su apoyo",
+        "Reducir el alcance de la primera versión para que su área no tenga que participar en las pruebas, evitando así depender de ella",
+        "Pedir al patrocinador que le ordene participar activamente en las pruebas y en las revisiones de cada iteración del producto"
+      ],
+      "m": 1,
+      "w": [
+        "Asistir a las reuniones no equivale a apoyar; sin conocer sus motivos, su nivel de involucramiento seguirá siendo neutral aunque aumente su presencia.",
+        "Recortar el alcance para evitar su participación elimina el aporte de los usuarios reales y deja sin validar el producto con quienes lo usarán.",
+        "Una orden del patrocinador puede producir cumplimiento formal, pero no compromiso genuino; primero hay que comprender y atender sus inquietudes."
+      ],
+      "e": "La matriz de evaluación del involucramiento compara el nivel actual con el deseado de cada interesado. Cuando existe una brecha, el siguiente paso es analizar sus causas mediante el diálogo y luego planificar acciones concretas, en lugar de imponer la participación o evitarla."
+    },
+    {
+      "id": "pm03-003",
+      "d": "people",
+      "t": "people-t03",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t03"],
+      "q": "En una organización matricial, usted dirige el proyecto de modernización de una planta embotelladora. Dos ingenieros de procesos asumieron que el otro aprobaría los cambios en las instrucciones de operación, y una validación ya se retrasó. ¿Cuál es la MEJOR acción para evitar que se repita?",
+      "o": [
+        "Elaborar con el equipo y los gerentes funcionales una matriz de asignación de responsabilidades que aclare quién ejecuta, aprueba y es consultado",
+        "Pedir a cada gerente funcional que redacte por separado las funciones de sus ingenieros y dejar que cada uno interprete su alcance según su área de trabajo y su experiencia",
+        "Dejar que los ingenieros resuelvan entre ellos quién aprueba cada cambio, porque en equipos con experiencia los roles se aclaran con la práctica",
+        "Asumir personalmente todas las aprobaciones técnicas del proyecto para controlar el flujo y no depender de las decisiones de los ingenieros"
+      ],
+      "m": 1,
+      "w": [
+        "Descripciones separadas por área mantienen interpretaciones distintas y no aclaran quién aprueba cada actividad del proyecto, que es el origen de la brecha.",
+        "Esperar a que los roles se aclaren solos repite la omisión que ya generó un retraso; las responsabilidades deben acordarse de forma explícita.",
+        "Centralizar todas las aprobaciones en el director crea un cuello de botella y debilita la responsabilidad del equipo sobre sus decisiones técnicas."
+      ],
+      "e": "Una matriz de asignación de responsabilidades (como RACI) deja explícito quién ejecuta, quién rinde cuentas, quién es consultado y quién es informado. En estructuras matriciales, donde las personas responden a varios jefes, acordar roles y expectativas con todos previene vacíos y duplicidades."
+    },
+    {
+      "id": "pm03-004",
+      "d": "people",
+      "t": "people-t04",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Usted dirige un proyecto predictivo de migración de centros de datos. El director general abre los informes semanales de 25 páginas solo un minuto y luego pide resúmenes por teléfono, mientras el comité técnico exige todo el detalle. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Preguntar a cada audiencia qué necesita y ajustar el plan de comunicaciones: resumen breve para la dirección general e informe detallado para el comité técnico",
+        "Mantener el informe único de 25 páginas para todos, porque unificar el formato garantiza que cada interesado reciba exactamente la misma información y se eviten malentendidos",
+        "Enviar al director general el informe completo con las secciones críticas resaltadas y pedirle que lea esas partes cada semana sin excepción",
+        "Reducir el informe a una página para todos los interesados, de modo que la información sea uniforme y las distintas áreas la lean con facilidad"
+      ],
+      "m": 1,
+      "w": [
+        "El formato único ignora que el comité técnico necesita detalle y la dirección general necesita síntesis; el problema es la falta de adaptación a cada audiencia.",
+        "Pedir que el director general se adapte al informe traslada el esfuerzo al interesado y no atiende su necesidad real de información breve para decidir.",
+        "Recortar todo a una página priva al comité técnico de la información que necesita para decidir, de modo que cambia un problema por otro."
+      ],
+      "e": "La comunicación efectiva se ajusta al interesado: contenido, nivel de detalle, medio y frecuencia se definen según sus necesidades y se registran en el plan de gestión de las comunicaciones. Preguntar a cada audiencia evita suposiciones y mejora la utilidad de la información."
+    },
+    {
+      "id": "pm03-005",
+      "d": "people",
+      "t": "people-t04",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "En un proyecto híbrido de facturación electrónica, el módulo regulatorio sigue un plan predictivo y el portal de clientes se desarrolla por iteraciones. El plan de involucramiento prevé talleres mensuales con la jefa fiscal, pero tras tres meses asistió a uno solo y envió observaciones tardías que obligaron a rehacer trabajo. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Reunirse con ella para entender sus restricciones y ajustar el plan de involucramiento con formatos y momentos que pueda atender, ligados a los hitos regulatorios",
+        "Mantener los talleres mensuales tal como figuran en el plan y documentar sus ausencias para justificar ante el patrocinador cualquier retraso futuro del proyecto",
+        "Escalar de inmediato al patrocinador para que exija su asistencia a todos los talleres programados hasta el cierre del proyecto, sin hablar antes con ella",
+        "Delegar la relación en un analista de su oficina que sí pueda asistir, y que le informe después las decisiones que se vayan tomando en los talleres"
+      ],
+      "m": 1,
+      "w": [
+        "Documentar ausencias protege al equipo, pero no atiende el problema: la jefa seguirá sin participar a tiempo y el retrabajo continuará.",
+        "Exigir asistencia a través del patrocinador es una escalación prematura; antes se debe entender por qué no participa y ajustar el plan.",
+        "Delegar en un analista sin su acuerdo no garantiza que sus criterios regulatorios lleguen a tiempo y puede debilitar la relación con quien decide."
+      ],
+      "e": "Ejecutar el plan de involucramiento implica monitorear la participación real y adaptarla. Cuando una acción no logra el compromiso deseado, se dialoga con el interesado para entender las barreras y se ajustan frecuencia, formato y momento, en lugar de insistir con tácticas que no funcionan o escalar sin necesidad."
+    },
+    {
+      "id": "pm03-006",
+      "d": "people",
+      "t": "people-t04",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Durante la planificación de la liberación de una plataforma de reservas, el director comercial pide agregar un módulo de fidelización que no figura en la visión del producto. El propietario del producto teme perder el apoyo del director si lo rechaza. ¿Cuál es la MEJOR acción del líder del proyecto?",
+      "o": [
+        "Explorar con el director qué necesidad de negocio busca cubrir y evaluar con el propietario del producto cómo encaja en la visión y el valor frente al backlog",
+        "Incluir el módulo en la primera iteración de la liberación para asegurar el apoyo del director comercial y negociar su alcance más adelante",
+        "Rechazar el pedido indicando que la visión del producto es fija y que solo podrá modificarse una vez finalizada la liberación en curso",
+        "Pedir al equipo que construya un prototipo del módulo en paralelo sin registrarlo, para mostrar disposición sin comprometer el alcance formal"
+      ],
+      "m": 1,
+      "w": [
+        "Incluir el módulo para complacer al director prioriza por presión y no por valor, y desplaza trabajo que sí contribuye a la visión.",
+        "Una negativa rígida, sin explorar la necesidad, daña la relación con un interesado clave y puede perder una oportunidad de valor legítima.",
+        "El trabajo oculto fuera del backlog consume capacidad sin transparencia y contradice la visibilidad en la que se apoya la gestión ágil."
+      ],
+      "e": "Optimizar la alineación entre necesidades, expectativas y objetivos exige entender la necesidad detrás de cada pedido y evaluarla contra la visión y el valor esperado. El backlog del producto se ordena por valor y no por la presión del interesado, y las decisiones se toman con el propietario del producto."
+    },
+    {
+      "id": "pm03-007",
+      "d": "people",
+      "t": "people-t04",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Usted asume la dirección de un proyecto de renovación de una red eléctrica rural cuya primera fase terminó con retrasos y sobrecostos bajo otro director. El representante del cliente desconfía y cuestiona cada informe. ¿Qué debe hacer para recuperar su confianza e influir de forma constructiva?",
+      "o": [
+        "Reunirse con él para escuchar sus preocupaciones, comprometerse solo con lo que el equipo pueda cumplir y compartir con transparencia avances y desviaciones",
+        "Presentarle un cronograma optimista con fechas ambiciosas que demuestre el cambio de rumbo y revierta de entrada la percepción negativa sobre el proyecto y su gestión anterior",
+        "Documentar cada cuestionamiento y responderlo solo por escrito, para dejar constancia formal y evitar interpretaciones distintas en las reuniones",
+        "Pedir al patrocinador que le recuerde al representante lo que establece el contrato y su obligación de aceptar los informes de avance del proyecto"
+      ],
+      "m": 1,
+      "w": [
+        "Prometer fechas ambiciosas sin respaldo repite el patrón que originó la desconfianza; la credibilidad se construye cumpliendo compromisos realistas.",
+        "Comunicarse solo por escrito crea distancia y formalismo, cuando la confianza requiere diálogo directo, escucha y cercanía.",
+        "Apelar a la autoridad contractual puede lograr una aceptación formal, pero no confianza, y escala un problema relacional sin haber intentado resolverlo."
+      ],
+      "e": "La confianza se construye con escucha activa, transparencia, integridad y cumplimiento de compromisos realistas. La influencia basada en la credibilidad y en la relación es más duradera que la basada en la autoridad o en promesas que no se pueden sostener."
+    },
+    {
+      "id": "pm03-008",
+      "d": "people",
+      "t": "people-t05",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-people-t05"],
+      "q": "Al comenzar un proyecto de implementación de un sistema de nómina, usted tiene una lista de 60 interesados y poco tiempo para reunirse con cada uno. Para alinear expectativas con eficiencia, ¿qué debe hacer primero con esa lista?",
+      "o": [
+        "Clasificarlos según criterios como poder, interés e impacto, para decidir con quiénes conversar primero y con qué profundidad",
+        "Reunirse con los 60 por orden alfabético y con la misma duración en cada reunión, para tratar a todos de manera equitativa y sin favoritismos",
+        "Reunirse solo con quienes firmaron el acta de constitución, porque son los únicos con autoridad suficiente para fijar las expectativas del proyecto",
+        "Enviar a todos un cuestionario idéntico y agrupar a los interesados según la cantidad de respuestas que cada uno devuelva en la primera semana"
+      ],
+      "m": 1,
+      "w": [
+        "Tratar a todos igual desperdicia tiempo en interesados de bajo impacto y retrasa la atención a quienes más influyen en el éxito.",
+        "Limitarse a quienes firmaron deja fuera a usuarios e interesados afectados, cuyas expectativas pueden generar rechazo si no se conocen.",
+        "La cantidad de respuestas indica disposición a responder, no poder ni impacto, así que no sirve como criterio para categorizar."
+      ],
+      "e": "Categorizar a los interesados con criterios como poder, interés, influencia o impacto permite priorizar esfuerzos y adaptar la profundidad de las conversaciones. Es la base para alinear expectativas de forma eficiente cuando hay muchos interesados y el tiempo es limitado."
+    },
+    {
+      "id": "pm03-009",
+      "d": "people",
+      "t": "people-t05",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t05"],
+      "q": "Una tienda en línea se rediseña con un enfoque híbrido. El gerente de ventas espera que todas las funciones estén listas antes de la campaña de fin de año, pero el equipo de desarrollo entregará por incrementos y solo una parte estará disponible. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Facilitar una conversación conjunta para presentar lo viable por incrementos y acordar qué estará disponible antes de la campaña",
+        "Informar por escrito al gerente de ventas que el enfoque por incrementos es una decisión del equipo y no admite cambios en sus expectativas",
+        "Pedir al equipo que acelere el ritmo para llegar al alcance completo, aun si deben reducir las pruebas y las revisiones de calidad previstas",
+        "Dejar que el gerente descubra el alcance real al ver las demostraciones, para que ajuste por sí mismo sus expectativas sobre la campaña"
+      ],
+      "m": 1,
+      "w": [
+        "Una comunicación unilateral por escrito no abre un diálogo y deteriora la relación con un interesado clave sin alinear su expectativa.",
+        "Sacrificar pruebas para cumplir una expectativa irreal compromete la calidad y traslada el riesgo a la campaña de fin de año.",
+        "Esperar a que descubra la brecha en las demostraciones deja que la expectativa errónea persista hasta tarde, cuando hay menos margen para decidir alternativas."
+      ],
+      "e": "Alinear expectativas requiere facilitar una conversación en la que se exponga lo que es posible y se acuerde un resultado común. Dejar que la brecha se descubra sola o responder con imposiciones no corrige la expectativa y amplía el riesgo de insatisfacción."
+    },
+    {
+      "id": "pm03-010",
+      "d": "people",
+      "t": "people-t04",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "A tres iteraciones del primer lanzamiento de una aplicación de telemedicina, un integrante del equipo descubre que el área de cumplimiento regulatorio debe aprobar el manejo de datos de pacientes y que nadie la había contactado. ¿Qué debe hacer el equipo?",
+      "o": [
+        "Contactar de inmediato al área de cumplimiento, entender sus requisitos, incorporarlos al backlog del producto y revisar si faltan otros interesados",
+        "Continuar con el lanzamiento y tratar los requisitos de cumplimiento como mejoras para una versión posterior, sin interrumpir el ritmo del equipo ni replanificar la liberación",
+        "Pedir al patrocinador que gestione la relación con cumplimiento y esperar su informe antes de continuar con el desarrollo del producto",
+        "Registrar al área en el registro de interesados y enviarle los informes de avance, dado que el producto aún no ha sido lanzado al público"
+      ],
+      "m": 1,
+      "w": [
+        "Diferir los requisitos regulatorios arriesga bloquear el lanzamiento y generar retrabajo, porque son una restricción que puede impedir la salida a producción.",
+        "Detener el desarrollo a la espera de un informe externo es innecesario; el equipo puede dialogar directamente y avanzar en lo que no depende de la aprobación.",
+        "Enviar informes sin conversar solo informa; no capta los requisitos del área, que es lo que el equipo necesita para planificar las historias necesarias."
+      ],
+      "e": "La identificación de interesados es continua, no un hecho único. Al descubrir a un interesado con autoridad regulatoria, se dialoga de inmediato para conocer sus requisitos, se traducen en trabajo priorizado del backlog y se revisa si existen otros interesados no considerados."
+    },
+    {
+      "id": "pm03-011",
+      "d": "people",
+      "t": "people-t04",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "En una obra de ampliación de un puerto, la autoridad ambiental exige modificar el plan de dragado y advierte que paralizará los trabajos si no se atiende su pedido esta semana. Su exigencia está respaldada por la normativa y tiene la facultad de imponer la paralización. Según el modelo de prominencia, ¿cómo debe analizarse a este interesado?",
+      "o": [
+        "Como definitivo, porque reúne poder, legitimidad y urgencia, por lo que exige atención inmediata y prioritaria del director del proyecto",
+        "Como peligroso, porque tiene poder y urgencia pero carece de legitimidad, por lo que conviene monitorearlo sin dar una respuesta formal",
+        "Como latente, porque su poder aún no se ejerce y basta con mantenerlo informado mediante los informes periódicos del proyecto",
+        "Como dependiente, porque su legitimidad y urgencia requieren el apoyo de otros interesados para que su pedido tenga efecto en el proyecto"
+      ],
+      "m": 1,
+      "w": [
+        "Peligroso implica poder y urgencia sin legitimidad; aquí la exigencia está respaldada por la normativa, así que sí posee legitimidad.",
+        "Latente es poder sin legitimidad ni urgencia; la autoridad ya manifestó una demanda urgente con un plazo definido.",
+        "Dependiente carece de poder y necesita a otros para ser atendido; la autoridad ambiental puede paralizar los trabajos por sí misma."
+      ],
+      "e": "El modelo de prominencia evalúa tres atributos: poder, legitimidad y urgencia. Un interesado que reúne los tres es definitivo y exige atención prioritaria. Identificar la combinación correcta orienta la intensidad y la rapidez de la respuesta."
+    },
+    {
+      "id": "pm03-012",
+      "d": "people",
+      "t": "people-t04",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Un patrocinador acostumbrado a los diagramas de Gantt pregunta cada semana qué porcentaje del proyecto está terminado, en un desarrollo ágil que entrega por iteraciones. ¿Cómo debe adaptar la comunicación el director del proyecto?",
+      "o": [
+        "Mostrarle un gráfico de avance de la liberación y demostraciones de lo ya entregado, explicando qué significan para sus decisiones y fechas",
+        "Convertir el backlog del producto en un diagrama de Gantt con fechas fijas para cada historia de usuario y actualizarlo cada semana con el equipo",
+        "Explicarle que el enfoque ágil no mide el avance y que debe esperar a la entrega final para evaluar el resultado del producto",
+        "Enviarle cada semana el tablero completo del equipo, con todas las tareas técnicas, para que interprete el avance por sí mismo"
+      ],
+      "m": 1,
+      "w": [
+        "Fijar fechas por historia contradice la naturaleza adaptativa del backlog y genera una falsa precisión que se desactualiza en cada iteración.",
+        "Afirmar que no se mide el avance es incorrecto: se mide con producto funcional entregado y gráficos de avance, y negarlo genera desconfianza.",
+        "El tablero técnico completo sobrecarga al patrocinador con detalles que no necesita y no responde a su pregunta sobre avance y fechas."
+      ],
+      "e": "La comunicación se adapta a lo que el interesado necesita saber y a cómo lo entiende. En un enfoque ágil, el avance se muestra con incrementos funcionales y gráficos de la liberación, traducidos al lenguaje de decisiones y fechas que el patrocinador maneja."
+    },
+    {
+      "id": "pm03-013",
+      "d": "people",
+      "t": "people-t03",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-people-t03"],
+      "q": "En un equipo ágil que desarrolla un portal de proveedores, los desarrolladores piden al director del proyecto la aprobación de cada decisión técnica menor, y las historias de usuario se detienen mientras esperan su respuesta. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Acordar con el equipo los límites dentro de los cuales puede decidir por sí mismo y alentarlo a resolver las decisiones técnicas del día a día",
+        "Mantener la aprobación centralizada para controlar la calidad técnica, pero comprometerse a responder en un máximo de dos horas hábiles cada vez",
+        "Designar al integrante más experimentado como único responsable de aprobar todas las decisiones técnicas del equipo de aquí en adelante",
+        "Pedir al equipo que documente cada decisión técnica y la envíe para su visto bueno antes de implementarla, a fin de conservar el control"
+      ],
+      "m": 1,
+      "w": [
+        "Responder rápido sigue siendo un cuello de botella centralizado y mantiene al equipo dependiente; no desarrolla su autonomía.",
+        "Centralizar en una sola persona traslada el cuello de botella del director a un individuo y limita la responsabilidad compartida del equipo.",
+        "Exigir un visto bueno previo conserva el control antes de actuar; empoderar es confiar en el equipo y revisar resultados, no pedir permiso."
+      ],
+      "e": "Empoderar al equipo significa definir con claridad los límites de decisión y confiar en que el equipo decida dentro de ellos. El líder de servicio quita impedimentos y revisa resultados, en lugar de aprobar cada paso, y así el flujo de trabajo no depende de su disponibilidad."
+    },
+    {
+      "id": "pm03-014",
+      "d": "people",
+      "t": "people-t04",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Un proyecto predictivo para reemplazar el sistema de control de una planta tiene un plan de involucramiento que prevé capacitar a los supervisores antes de la puesta en marcha. A mitad del proyecto, un cambio aprobado modifica el manejo del sistema y los supervisores se muestran inquietos. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Evaluar cómo afecta el cambio a los supervisores, actualizar las actividades de involucramiento y comunicarles el efecto y el apoyo previsto",
+        "Mantener el plan original porque fue aprobado, e informar a los supervisores del cambio durante las sesiones de capacitación ya programadas",
+        "Postergar toda comunicación sobre el cambio hasta que el sistema esté terminado, para evitar que aumente la inquietud y la resistencia de los supervisores",
+        "Pedir al gerente de operaciones que tranquilice personalmente a los supervisores, ya que tiene autoridad directa sobre ellos y su confianza"
+      ],
+      "m": 1,
+      "w": [
+        "Un plan aprobado debe actualizarse cuando cambian las circunstancias; informar el cambio recién en la capacitación puede llegar demasiado tarde.",
+        "Ocultar el cambio hasta el final deteriora la confianza y alimenta la resistencia, porque los supervisores se enterarían tarde de algo que los afecta.",
+        "Delegar la tranquilización en el gerente sin conocer las inquietudes específicas no atiende la causa; el director debe evaluar el impacto y actuar."
+      ],
+      "e": "El plan de involucramiento es un documento vivo: cuando un cambio modifica el impacto sobre un grupo, se reevalúa y se actualizan las acciones. Ejecutarlo con eficacia significa monitorear las reacciones y adaptar la comunicación y el apoyo en lugar de seguir el plan original sin cambios."
+    },
+    {
+      "id": "pm03-015",
+      "d": "people",
+      "t": "people-t04",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "En el proyecto de un edificio de oficinas, el área de seguridad exige tornos de acceso en todas las entradas, mientras que el área de experiencia del empleado pide accesos libres para facilitar el flujo de personas. Ambas áreas pesan en el comité y el diseño está por cerrarse. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Reunirlas para entender el objetivo detrás de cada pedido, explorar diseños que atiendan ambos y alinear la solución con los objetivos del proyecto",
+        "Aplicar la exigencia del área de seguridad, porque los riesgos de acceso no autorizado pesan más que la comodidad, y comunicar la decisión al comité",
+        "Instalar tornos solo en algunas entradas como punto medio, sin analizar con las áreas las implicaciones para la seguridad ni para el flujo de personas",
+        "Remitir el conflicto al patrocinador junto con ambas posturas para que decida cuál prevalece, y cerrar el diseño de inmediato con su respuesta"
+      ],
+      "m": 1,
+      "w": [
+        "Imponer una postura sin analizar las necesidades de fondo deja insatisfecha a la otra área y pierde la oportunidad de una solución que beneficie a ambas.",
+        "Un punto medio sin análisis puede dejar a ambas áreas con una solución que no cubre ni su necesidad de seguridad ni la de circulación.",
+        "Escalar sin que el director haya intentado facilitar un acuerdo es prematuro; el patrocinador interviene solo cuando no se logra una solución."
+      ],
+      "e": "Alinear necesidades, expectativas y objetivos exige explorar los intereses subyacentes y buscar soluciones que los integren, en lugar de elegir ganadores o diluir ambas posiciones. La escalación corresponde cuando el director ya agotó la facilitación y no hay acuerdo."
+    },
+    {
+      "id": "pm03-016",
+      "d": "people",
+      "t": "people-t04",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Un equipo ágil que desarrolla un sistema de inventarios arrastra dos iteraciones sin cumplir su compromiso, y el gerente de almacenes, principal usuario, ha dejado de asistir a las revisiones. ¿Qué acción es la MEJOR para recuperar su confianza?",
+      "o": [
+        "Compartir con transparencia las causas del incumplimiento y el plan de mejora, e invitarlo a conversar sobre cómo hacer más visible el avance",
+        "Retirar de las revisiones la sección sobre los retrasos para centrar la reunión en los logros recientes del equipo y evitar discusiones largas",
+        "Reducir las revisiones a una por mes para no exponerlo a informes que no reflejan todo el trabajo que el equipo ha completado hasta ahora",
+        "Pedir al propietario del producto que lo reemplace como representante de los usuarios por otro miembro del equipo del almacén más participativo"
+      ],
+      "m": 1,
+      "w": [
+        "Ocultar los retrasos erosiona aún más la confianza; la transparencia es un valor central del trabajo ágil y los usuarios notarán la omisión.",
+        "Espaciar las revisiones reduce la visibilidad y la retroalimentación, justo lo que el gerente necesita para recuperar la confianza.",
+        "Reemplazar al gerente evita el problema sin resolverlo y puede ofender a un interesado clave con influencia en la adopción del sistema."
+      ],
+      "e": "La confianza se recupera con transparencia sobre lo ocurrido, un plan creíble de mejora y un canal abierto para que el interesado vea el avance real. Ocultar información o reducir el contacto aumenta la distancia y refuerza la desconfianza existente."
+    },
+    {
+      "id": "pm03-017",
+      "d": "people",
+      "t": "people-t05",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t05"],
+      "q": "El propietario del producto de una aplicación para repartidores sospecha que los repartidores, el área de soporte y los comercios afiliados esperan cosas distintas del próximo lanzamiento. Antes de refinar el backlog del producto, ¿qué debe hacer para identificar esas expectativas?",
+      "o": [
+        "Realizar entrevistas y observación con representantes de cada grupo, y contrastar lo que esperan con la visión del producto y los resultados buscados",
+        "Deducir las expectativas a partir de las métricas de uso de la versión actual y priorizar las funciones que más utilizan los repartidores hoy en sus entregas diarias",
+        "Pedir al equipo de desarrollo que estime lo que querrá cada grupo según su experiencia previa y registrar esas hipótesis como historias de usuario",
+        "Enviar por correo la lista de funciones previstas y considerar como expectativas las respuestas que lleguen durante la semana siguiente al envío"
+      ],
+      "m": 1,
+      "w": [
+        "Las métricas de uso muestran comportamiento actual, no lo que cada grupo espera, e ignoran a soporte y a los comercios, que no usan la aplicación como los repartidores.",
+        "Las suposiciones del equipo no sustituyen la voz de los interesados; registrar hipótesis como historias genera trabajo basado en conjeturas.",
+        "Una lista cerrada de funciones sesga las respuestas, y las pocas que lleguen no representan las expectativas de todos los grupos."
+      ],
+      "e": "Las expectativas se identifican hablando directamente con los interesados mediante entrevistas, observación o talleres, y luego se contrastan con la visión y los objetivos. Las métricas o las suposiciones del equipo sirven de contexto, pero no reemplazan la voz de cada grupo."
+    },
+    {
+      "id": "pm03-018",
+      "d": "people",
+      "t": "people-t04",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Una empresa de energía lanza un proyecto híbrido: el montaje de medidores inteligentes sigue un plan predictivo y la aplicación para clientes se desarrolla por iteraciones. El director del proyecto debe elaborar el registro de interesados para ambos componentes. ¿Cuál es la mejor forma de proceder?",
+      "o": [
+        "Identificar a los interesados de ambos componentes con entrevistas y talleres, y reunirlos en un registro único que se revise en cada fase y liberación",
+        "Elaborar dos registros independientes, uno por componente, y no compartirlos entre sí para evitar mezclar los dos enfoques de gestión del proyecto",
+        "Registrar solo a los interesados del componente predictivo, ya que su planificación es más formal y su información se conserva mejor con el tiempo y es más fácil de auditar",
+        "Registrar a los interesados una sola vez al inicio y revisar el registro únicamente cuando se presente una solicitud de cambio aprobada formalmente"
+      ],
+      "m": 1,
+      "w": [
+        "Registros separados ocultan a los interesados comunes, como clientes que usan los medidores y la aplicación, y duplican el esfuerzo de comunicación.",
+        "Excluir el componente ágil deja fuera a los usuarios de la aplicación, que tienen necesidades y expectativas relevantes para el éxito del proyecto.",
+        "Revisar el registro solo ante cambios formales ignora que los interesados y su influencia evolucionan, y no se ajusta a una identificación continua."
+      ],
+      "e": "En un proyecto híbrido conviene una visión única de los interesados, porque los mismos grupos suelen verse afectados por ambos componentes. La identificación se hace con técnicas colaborativas y se revisa en los puntos naturales del ciclo, como el cambio de fase o la planificación de cada liberación."
+    },
+    {
+      "id": "pm03-019",
+      "d": "people",
+      "t": "people-t03",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-people-t03"],
+      "q": "En un proyecto de construcción de una subestación eléctrica, dos ingenieros senior discuten sobre el método de cimentación, y la discusión ya retrasó una actividad de la ruta crítica. Ambos argumentan con datos válidos y piden al director del proyecto que decida a favor de uno. ¿Qué debe hacer el director?",
+      "o": [
+        "Reunir a ambos para acordar criterios de decisión como costo, plazo y riesgo, analizar juntos los datos y buscar una solución que los dos acepten",
+        "Decidir de inmediato por el método del ingeniero con mayor antigüedad, ya que la ruta crítica no admite más retrasos en esta actividad, sin esperar más datos",
+        "Proponer un punto medio que combine ambos métodos en proporciones iguales, para que ninguno de los dos sienta que perdió la discusión técnica",
+        "Aplazar el tema hasta la próxima reunión de avance y mantener detenida la actividad mientras cada ingeniero reúne más evidencia de su postura"
+      ],
+      "m": 1,
+      "w": [
+        "Decidir por antigüedad no se basa en el mérito técnico y deja desmotivado al otro ingeniero; la autoridad es el último recurso, no el primero.",
+        "Combinar métodos a partes iguales es un compromiso que puede resultar técnicamente inviable y no evalúa cuál responde mejor a los criterios del proyecto.",
+        "Dejar la actividad detenida agrava el retraso en la ruta crítica; el director debe facilitar una resolución de forma oportuna."
+      ],
+      "e": "Resolver problemas dentro del equipo implica facilitar la colaboración: acordar criterios objetivos, analizar la evidencia en conjunto y buscar una solución aceptable para ambas partes. Imponer una decisión o proponer un punto medio sin análisis debilita el compromiso y puede ignorar la mejor opción técnica."
+    },
+    {
+      "id": "pm03-020",
+      "d": "people",
+      "t": "people-t04",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "En un proyecto híbrido para implantar el expediente clínico electrónico, el análisis de interesados ubica al personal de enfermería con poco poder en la organización, pero con altísimo impacto porque usará el sistema todo el día. El equipo propone clasificarlo como de baja prioridad. ¿Qué recomienda el director del proyecto?",
+      "o": [
+        "Analizar también el impacto del cambio y la influencia en la adopción, y elevar su prioridad con consultas y participación en las pruebas",
+        "Mantener la baja prioridad, porque el poder dentro de la organización es el criterio principal para decidir cuánto esfuerzo dedicar a cada interesado",
+        "Informarles solo al final del proyecto mediante un comunicado general, ya que no tienen capacidad de frenar las decisiones del proyecto",
+        "Delegar la relación con enfermería en su jefatura y dedicar el esfuerzo del equipo a los interesados que tienen mayor poder en la institución"
+      ],
+      "m": 1,
+      "w": [
+        "Priorizar solo por poder ignora que su rechazo o mal uso del sistema puede hacer fracasar la adopción; el impacto también cuenta.",
+        "Un comunicado final no da tiempo de recoger necesidades ni de preparar al personal, y la falta de involucramiento temprano aumenta la resistencia al cambio.",
+        "Delegar todo en la jefatura puede filtrar o perder las necesidades del personal que usa el sistema y desaprovecha su aporte directo."
+      ],
+      "e": "El análisis de interesados considera varias dimensiones: poder, interés, influencia, impacto y actitud. Un grupo con poco poder formal pero alto impacto es crítico para la adopción de la solución, por lo que requiere consulta y participación activa, no solo información."
+    },
+    {
+      "id": "pm03-021",
+      "d": "people",
+      "t": "people-t04",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Un proyecto híbrido de modernización de un ERP reúne a un equipo en Santiago, un proveedor en Manila y usuarios clave en Ciudad de México. Las reuniones diarias se fijaron en un horario que obliga al proveedor a conectarse de madrugada, y los usuarios han dejado de asistir. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Acordar con todos un esquema que combine una reunión corta en un horario común, canales asincrónicos y resúmenes escritos, y revisar su eficacia cada cierto tiempo",
+        "Mantener las reuniones diarias y grabarlas para que el proveedor y los usuarios las revisen cuando puedan, sin pedir ajustes al formato ni al horario",
+        "Programar las reuniones en el horario del equipo de Santiago, porque concentra la mayor parte del trabajo, y enviar las minutas al resto de los participantes",
+        "Reducir la comunicación con el proveedor y con los usuarios a un informe mensual, para evitar los problemas de horario que provocan las reuniones diarias"
+      ],
+      "m": 1,
+      "w": [
+        "Solo grabar traslada la carga a los demás y elimina la interacción; los usuarios no podrían aportar ni aclarar dudas en el momento oportuno.",
+        "Fijar el horario según la mayoría deja de lado a los otros dos grupos y aumenta el riesgo de que dejen de participar del todo.",
+        "Un informe mensual reduce la comunicación y la visibilidad justo cuando la coordinación distribuida exige interacción frecuente."
+      ],
+      "e": "La comunicación debe adaptarse a las condiciones de los interesados, como husos horarios y disponibilidad. Combinar un espacio sincrónico breve en horario compartido con canales asincrónicos mantiene la interacción sin cargar siempre el costo en el mismo grupo, y se ajusta según los resultados."
+    },
+    {
+      "id": "pm03-022",
+      "d": "people",
+      "t": "people-t05",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t05"],
+      "q": "El nuevo patrocinador de un proyecto de expansión de sucursales proviene del área comercial y espera aprobar cada tarea y recibir reportes diarios, algo inviable bajo el plan de gobernanza. ¿Qué acción de mentoría resulta más apropiada para el director del proyecto?",
+      "o": [
+        "Proponerle una mentoría con un patrocinador experimentado de otro proyecto, para que comprenda su rol en la gobernanza y las decisiones que le corresponden",
+        "Invitarlo a todas las reuniones del equipo durante un mes, para que vea el detalle del trabajo y concluya por sí mismo que no necesita aprobar cada tarea",
+        "Enviarle el plan de gobernanza y el acta de constitución, y dar por alineadas sus expectativas cuando confirme por escrito que los leyó completamente, sin reunirse con él",
+        "Aceptar su pedido de reportes diarios mientras se acostumbra al proyecto, y retomar el tema de la gobernanza cuando surja algún conflicto concreto"
+      ],
+      "m": 1,
+      "w": [
+        "Asistir a todas las reuniones sobrecarga al patrocinador y al equipo, y refuerza su idea de controlar el detalle en lugar de aclarar su rol.",
+        "Confirmar la lectura de documentos no garantiza comprensión; las expectativas sobre su rol se alinean con orientación personalizada y diálogo.",
+        "Aceptar reportes diarios consolida una expectativa inviable y crea una carga que costará más corregir cuando surja el conflicto."
+      ],
+      "e": "La mentoría transmite experiencia de manera personalizada. Con un patrocinador nuevo, un par experimentado ayuda a comprender su rol, el alcance de sus decisiones y la gobernanza esperada, y así se alinean las expectativas de forma duradera y sin confrontación."
+    },
+    {
+      "id": "pm03-023",
+      "d": "people",
+      "t": "people-t04",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "El propietario del producto de una plataforma de seguros nota que, en las revisiones de iteración, el director técnico del cliente asiste pero casi no opina, y luego envía objeciones fuera de tiempo que obligan a rehacer historias de usuario. ¿Qué acción de involucramiento es la MÁS efectiva?",
+      "o": [
+        "Ofrecerle una revisión previa de los cambios con el equipo y hacerle preguntas dirigidas, para obtener su retroalimentación a tiempo",
+        "Pedirle que envíe sus objeciones por escrito dentro de un plazo fijo y descartar las que lleguen después de la revisión de cada iteración",
+        "Dejar de invitarlo a las revisiones y consultarlo únicamente cuando el equipo tenga dudas técnicas puntuales sobre el funcionamiento del producto",
+        "Registrar sus objeciones tardías como defectos del producto y atenderlas en la iteración de estabilización prevista antes de la liberación final"
+      ],
+      "m": 1,
+      "w": [
+        "Descartar objeciones por plazo puede perder información valiosa y daña la relación; no resuelve por qué no participa en la reunión.",
+        "Excluirlo de las revisiones elimina el canal de retroalimentación y puede convertirlo en un interesado resistente.",
+        "Clasificar las objeciones como defectos distorsiona la medición de calidad y no corrige el patrón de retroalimentación tardía."
+      ],
+      "e": "Ejecutar el plan de involucramiento exige ajustar las tácticas cuando el interesado no participa como se espera. Preparar sesiones previas y hacer preguntas dirigidas facilita aportes oportunos y evita el retrabajo que provoca la retroalimentación tardía."
+    },
+    {
+      "id": "pm03-024",
+      "d": "people",
+      "t": "people-t04",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Un nuevo centro de distribución se construye con un enfoque híbrido. El gerente de logística espera reducir el tiempo de despacho en 30 %, pero el acta de constitución solo menciona aumentar la capacidad de almacenamiento, y las obras avanzan según la línea base. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Analizar con el gerente y el patrocinador si esa expectativa forma parte de los objetivos, y gestionarla mediante un cambio formal o aclarando que queda fuera",
+        "Incluir la reducción del tiempo de despacho en el diseño del almacenamiento sin mayor trámite, para mantener satisfecho al gerente de logística y evitar discusiones",
+        "Informar al gerente que solo se atenderá lo escrito en el acta de constitución y dar por cerrada la conversación sobre su expectativa",
+        "Esperar a la entrega del centro de distribución y evaluar entonces si el desempeño real satisface la expectativa que manifestó el gerente"
+      ],
+      "m": 1,
+      "w": [
+        "Agregar el requisito sin evaluarlo ni someterlo al control de cambios genera crecimiento descontrolado del alcance y afecta el costo y el cronograma.",
+        "Cerrar la conversación ignora una expectativa legítima; el director debe gestionarla, aunque la conclusión sea que queda fuera del alcance.",
+        "Esperar a la entrega deja que la brecha se descubra cuando ya es costoso corregirla y probablemente genere insatisfacción."
+      ],
+      "e": "Las expectativas que no coinciden con los objetivos aprobados se analizan con el interesado y el patrocinador para decidir si pasan al alcance mediante control de cambios o se aclara que quedan fuera. Gestionarlas a tiempo evita descubrir la brecha cuando ya es costoso corregirla."
+    },
+    {
+      "id": "pm03-025",
+      "d": "people",
+      "t": "people-t04",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-people-t04"],
+      "q": "Usted necesita que el jefe de mantenimiento de una planta libere a dos técnicos durante la parada programada, pero él prioriza sus propias metas y no depende de su proyecto. Usted no tiene autoridad formal sobre su área. ¿Qué estrategia de influencia es la más apropiada?",
+      "o": [
+        "Vincular el pedido con sus objetivos, mostrando cómo una parada bien ejecutada reduce fallas futuras en sus equipos, y negociar un beneficio mutuo",
+        "Solicitar al director de planta que ordene la liberación de los técnicos, dado que el proyecto es una prioridad declarada para toda la planta",
+        "Recordarle los compromisos previos que asumió con el proyecto y advertirle que registrará su incumplimiento en los informes de avance semanales",
+        "Ofrecerle un favor personal a cambio de que autorice a los técnicos, sin entrar a discutir los objetivos de mantenimiento de su área"
+      ],
+      "m": 1,
+      "w": [
+        "Una orden a través del director de planta puede conseguir los técnicos, pero daña la relación y el compromiso; usar la autoridad ajena es el último recurso.",
+        "Amenazar con exponerlo en los informes es una táctica coercitiva que erosiona la confianza necesaria para colaborar durante la parada.",
+        "Intercambiar favores personales no vincula el pedido con objetivos de la organización y puede percibirse como manipulación o conducta poco ética."
+      ],
+      "e": "Influir sin autoridad formal se basa en comprender los intereses del otro y mostrar el beneficio mutuo, construyendo una relación de confianza. Las tácticas coercitivas o basadas en favores personales logran un cumplimiento limitado y perjudican la relación a largo plazo."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "certifications": {
+    "clf-c02": {
+      "original": {
+        "files": 23,
+        "records_read": 1142
+      },
+      "cloudcertprep": {
+        "files": 4,
+        "records_read": 1050
+      },
+      "aws-ccp-trainer": {
+        "files": 1,
+        "records_read": 400
+      },
+      "awsPractice": {
+        "files": 19,
+        "records_read": 1235
+      }
+    },
+    "aif-c01": {
+      "cloudcertprep": {
+        "files": 5,
+        "records_read": 419
+      }
+    },
+    "saa-c03": {
+      "cloudcertprep": {
+        "files": 4,
+        "records_read": 20
+      },
+      "ai-original": {
+        "files": 20,
+        "records_read": 500
+      }
+    },
+    "pmp-2026": {
+      "ai-original": {
+        "files": 51,
+        "records_read": 500
+      }
+    }
+  }
+}

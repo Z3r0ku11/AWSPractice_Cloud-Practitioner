@@ -1,0 +1,14 @@
+{
+  "release": "sprint03-spanish-first-750",
+  "bankVersion": "1.0.0",
+  "questionCount": 750,
+  "certifications": {
+    "clf-c02": 200,
+    "aif-c01": 150,
+    "saa-c03": 200,
+    "pmp-2026": 200
+  },
+  "language": "es",
+  "baseCommit": "b964bf44a5e22a25f0206b39fd77b73fac94f174",
+  "generatedAt": "2026-12-08"
+}

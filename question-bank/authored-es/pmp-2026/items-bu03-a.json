@@ -1,0 +1,232 @@
+{"questions": [
+{
+"id": "bu03-001", "d": "business-environment", "t": "business-environment-t04", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "Un equipo ágil de ocho personas que desarrolla una plataforma de reservas para hoteles termina la tercera iteración con solo la mitad de las historias de usuario comprometidas. En la reunión diaria varios integrantes mencionan trabas sueltas sin precisar sus efectos. ¿Qué debe hacer primero el director del proyecto para evaluar el impacto de estos impedimentos?",
+"o": ["Cuantificar con el equipo cuántos días lleva detenido cada trabajo, qué historias afecta y cuánto valor retrasa, para decidir qué atender primero", "Pedir al equipo que reduzca las historias comprometidas en la siguiente iteración, de modo que las trabas dejen de afectar la velocidad del equipo", "Escalar todas las trabas al patrocinador en un informe único para que él decida cuáles deben resolverse y en qué orden se atenderán", "Resolver primero las trabas más fáciles de eliminar para mostrar resultados rápidos en la próxima revisión de la iteración y ganar confianza"],
+"m": 1,
+"w": ["Reducir el compromiso sin entender las trabas solo maquilla la velocidad: los impedimentos siguen ahí y el equipo no sabe cuáles son realmente costosos.", "Escalar todo sin dimensionar el efecto de cada traba es prematuro; el patrocinador recibiría un listado sin datos para decidir y el director aún puede resolver varias.", "La facilidad de eliminación no equivale a impacto; atender lo sencillo puede dejar sin resolver los bloqueos que más valor retrasan."],
+"e": "Evaluar un impedimento implica estimar cuánto trabajo detiene, durante cuánto tiempo y qué valor retrasa. Con esos datos el director compara los impedimentos de forma objetiva, elige la intervención adecuada y decide si resolverlo con el equipo o escalarlo."
+},
+{
+"id": "bu03-002", "d": "business-environment", "t": "business-environment-t04", "a": "h", "df": "h",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En un proyecto híbrido que desarrolla un medidor eléctrico inteligente, el equipo de hardware sigue un plan predictivo con hitos de prueba en la línea base y el equipo de firmware trabaja por iteraciones. Ambos dependen del único banco de pruebas, que está averiado. ¿Cuál es la MEJOR forma de evaluar el impacto de este impedimento?",
+"o": ["Estimar el efecto en ambos equipos: historias del backlog sin validar y holgura de los hitos de prueba de la línea base, y reunirlo en una sola vista", "Medir el efecto solo sobre los hitos de la línea base, porque son los compromisos formales con el cliente y los únicos con fecha contractual definida", "Pedir a cada equipo que informe el impacto con sus propias métricas y entregar los dos informes por separado al comité, sin consolidarlos ni compararlos con una escala común", "Esperar a que los técnicos confirmen la fecha de reparación y evaluar el impacto cuando se conozca, ya que antes no hay datos suficientes"],
+"m": 1,
+"w": ["Ignorar el backlog subestima el efecto en firmware: las historias sin validar acumulan trabajo no probado y afectan el valor que cada iteración puede entregar.", "Informes separados con métricas distintas impiden ver el efecto combinado de un recurso compartido y dificultan decidir su prioridad frente a otras demandas.", "Esperar la fecha de reparación retrasa la decisión; el impacto puede estimarse con escenarios de duración y así elegir una intervención a tiempo."],
+"e": "En un entorno híbrido el impedimento compartido afecta artefactos de ambos enfoques: ítems del backlog y holgura de hitos de la línea base. Evaluarlo en una vista consolidada permite estimar el efecto total y priorizar la intervención con criterios comunes."
+},
+{
+"id": "bu03-003", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "m",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En un proyecto predictivo para implantar un sistema de facturación electrónica, el director de finanzas del cliente no ha asistido a las últimas tres reuniones de aprobación de diseño y los entregables están detenidos. El gerente del contratista opina que es un retraso menor. ¿Qué debe hacer el director del proyecto antes de decidir cómo intervenir?",
+"o": ["Analizar qué entregables y actividades dependen de esas aprobaciones y estimar su efecto en cronograma, costo y beneficios esperados con datos del plan", "Aceptar la valoración del gerente del contratista, que conoce el trabajo diario, y continuar con las actividades que no requieren aprobación", "Solicitar al patrocinador que reemplace al director de finanzas por otro representante del cliente que sí asista a las reuniones de aprobación", "Registrar el retraso como un cambio ya aprobado en la línea base para que el cronograma refleje la nueva situación y evitar discusiones posteriores con el cliente"],
+"m": 1,
+"w": ["Una opinión no sustituye un análisis: sin cuantificar las dependencias, el director no sabe si el retraso es realmente menor ni qué intervención corresponde.", "Pedir un reemplazo es una intervención aún no justificada; primero se debe medir el impacto y conversar con el interesado para entender por qué no asiste.", "Modificar la línea base antes de evaluar el efecto y sin pasar por el control integrado de cambios legitima el retraso en lugar de atender su causa."],
+"e": "El primer paso ante un impedimento es evaluarlo con datos: qué dependencias bloquea y cómo afecta cronograma, costo, alcance y beneficios. Solo con ese análisis puede elegir entre resolverlo, negociar o escalar, en lugar de reaccionar por opinión."
+}
+,
+{
+"id": "bu03-004", "d": "business-environment", "t": "business-environment-t04", "a": "a", "df": "e",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "Durante la reunión diaria de un equipo ágil, una desarrolladora dice: «No puedo avanzar con mi historia, estoy bloqueada». El director del proyecto quiere ayudarla. ¿Cuál es la MEJOR primera acción para dimensionar el impacto de este impedimento?",
+"o": ["Preguntarle qué la bloquea exactamente, desde cuándo y qué otras historias o tareas dependen de la suya", "Asignar su historia a otro desarrollador de inmediato para que la iteración no pierda velocidad por esta situación", "Pedirle que continúe con otra historia y que vuelva a mencionar el bloqueo en la próxima retrospectiva del equipo", "Anotar el impedimento en el tablero sin más detalle y esperar a que el propietario del producto lo reprioritice"],
+"m": 1,
+"w": ["Reasignar sin conocer la causa del bloqueo puede trasladar el problema a otra persona y oculta el impedimento en lugar de dimensionarlo.", "Esperar a la retrospectiva deja el bloqueo sin atención durante días; la reunión diaria existe justamente para que los impedimentos se atiendan de inmediato.", "Un registro sin detalle no da información sobre efecto ni urgencia, y esperar a que otro rol lo reprioritice demora la intervención del director."],
+"e": "Dimensionar un impedimento exige conocer su causa, su antigüedad y qué trabajo depende de él. Esa conversación breve con la persona afectada da al director la información necesaria para priorizar y elegir una intervención."
+},
+{
+"id": "bu03-005", "d": "business-environment", "t": "business-environment-t04", "a": "a", "df": "h",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "El equipo ágil de un banco digital tiene tres impedimentos abiertos: una licencia pendiente que bloquea una historia de bajo valor, una aprobación de seguridad detenida hace nueve días que bloquea un cambio de colores de la interfaz, y un ambiente de pruebas inestable que retrasa una función exigida por un regulador con fecha límite en tres semanas. ¿Cuál debe priorizar el director del proyecto?",
+"o": ["El ambiente de pruebas inestable, porque amenaza una función con fecha regulatoria y su costo de retraso es el mayor", "La aprobación de seguridad, porque es el impedimento más antiguo y lleva más días sin recibir atención del equipo ni de la gerencia", "La licencia pendiente, porque es la más sencilla de resolver y libera una historia de inmediato para el equipo", "Los tres a la vez, repartiendo el esfuerzo por igual para que ninguno siga abierto al terminar la iteración"],
+"m": 1,
+"w": ["La antigüedad por sí sola no define la prioridad: esa aprobación bloquea una mejora de interfaz sin fecha límite y su costo de retraso es bajo.", "La facilidad no equivale a valor; liberar una historia de poco valor no reduce el riesgo de incumplir la fecha del regulador.", "Repartir el esfuerzo por igual diluye la capacidad; priorizar implica atender primero lo que más valor o cumplimiento normativo pone en riesgo."],
+"e": "Los impedimentos se priorizan por su efecto en el valor y en los plazos críticos, es decir, por el costo del retraso, y no por antigüedad ni por facilidad. Un vencimiento regulatorio eleva la urgencia del impedimento que lo amenaza."
+},
+{
+"id": "bu03-006", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "e",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En un proyecto predictivo de ampliación de una red de fibra óptica, el director lleva un registro de incidencias en una hoja de cálculo que solo él consulta. En la última reunión de seguimiento, el comité directivo se sorprendió por un retraso causado por una incidencia abierta hace un mes. ¿Qué acción mejora MEJOR la visibilidad de las incidencias?",
+"o": ["Incluir las incidencias abiertas, con responsable, antigüedad y efecto, en el informe de estado y revisarlas en cada reunión de seguimiento", "Enviar al comité directivo el registro completo, con todos los detalles técnicos, al final de cada mes para que lo analicen por su cuenta y decidan qué atender", "Reducir el número de incidencias registradas, dejando solo las que el director considere críticas para no saturar de información al comité", "Esperar a que el equipo técnico resuelva las incidencias abiertas y reportar solo las que sigan sin cerrarse después de dos meses"],
+"m": 1,
+"w": ["Un envío mensual con todo el detalle técnico llega tarde y es difícil de interpretar; la visibilidad requiere información resumida y frecuente.", "Filtrar según el criterio personal del director oculta información que el comité necesita para decidir y reduce la transparencia.", "Reportar solo después de dos meses repite el problema: el comité se enterará tarde de efectos que ya afectan el cronograma."],
+"e": "Visibilizar las incidencias significa comunicarlas de forma regular, resumida y con responsable, antigüedad e impacto, dentro de los reportes del proyecto. Así los interesados pueden decidir a tiempo y la transparencia se sostiene."
+},
+{
+"id": "bu03-007", "d": "business-environment", "t": "business-environment-t04", "a": "h", "df": "m",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "Un programa híbrido de modernización bancaria combina un equipo ágil de aplicaciones y un equipo de infraestructura con plan predictivo. Cada uno registra sus impedimentos con formatos y escalas de gravedad distintos, y el patrocinador no logra ver cuáles son los más graves del programa. ¿Qué debe hacer el director del proyecto?",
+"o": ["Acordar con ambos equipos una escala común de gravedad y una vista consolidada de impedimentos que el patrocinador pueda revisar con regularidad", "Exigir que el equipo ágil adopte el formato del registro de incidencias del equipo de infraestructura para unificar todo el reporte del programa y evitar duplicidades entre registros", "Pedir al patrocinador que revise por separado el tablero del equipo ágil y el registro del equipo predictivo en cada reunión de seguimiento", "Reportar al patrocinador únicamente los impedimentos que cada equipo clasifique como críticos según sus propios criterios de gravedad"],
+"m": 1,
+"w": ["Imponer el formato de un solo enfoque ignora la forma de trabajo del equipo ágil y genera resistencia; se necesita un criterio común, no una herramienta única.", "Trasladar al patrocinador la tarea de consolidar la información aumenta su carga y no resuelve que las escalas no sean comparables.", "Si cada equipo usa sus propios criterios de criticidad, la lista resultante seguirá siendo incomparable y puede omitir impedimentos relevantes."],
+"e": "La visibilidad en un programa híbrido requiere criterios comunes de gravedad y una vista integrada, sin obligar a cada equipo a abandonar su método. Así el patrocinador compara y prioriza impedimentos de ambos enfoques con la misma escala."
+}
+,
+{
+"id": "bu03-008", "d": "business-environment", "t": "business-environment-t04", "a": "a", "df": "h",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "El equipo ágil de una aseguradora debe pasar cada funcionalidad por una revisión de seguridad corporativa que tarda diez días hábiles, y las iteraciones duran dos semanas. La política es obligatoria y el director no puede eliminarla. ¿Qué estrategia de intervención es la MÁS adecuada para minimizar el efecto de este impedimento?",
+"o": ["Involucrar al área de seguridad desde el refinamiento del backlog y acordar revisiones tempranas e incrementales de cada funcionalidad", "Solicitar al patrocinador que exceptúe al equipo de la revisión de seguridad para recuperar el ritmo de entrega de cada iteración", "Alargar las iteraciones a cuatro semanas para que cada funcionalidad incluya la revisión de seguridad completa dentro de la misma iteración", "Programar todas las revisiones de seguridad al final de la versión para evitar interrupciones frecuentes durante el desarrollo del producto"],
+"m": 1,
+"w": ["Una excepción a una política obligatoria expone a la organización a riesgos de seguridad y no es una intervención que el patrocinador deba aceptar como solución habitual.", "Alargar las iteraciones reduce la frecuencia de retroalimentación y no disminuye el tiempo de revisión; solo cambia el calendario del problema.", "Concentrar las revisiones al final acumula hallazgos tardíos de seguridad que provocan retrabajo masivo justo antes de la entrega."],
+"e": "Cuando un impedimento no puede eliminarse, la intervención consiste en minimizar su efecto. Involucrar temprano al área revisora y revisar de forma incremental distribuye la carga, adelanta los hallazgos y mantiene el flujo de entrega."
+},
+{
+"id": "bu03-009", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "m",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "En la construcción de un puente, la única grúa de gran capacidad del contratista se avería y su reparación tomará tres semanas, lo que detiene el montaje de vigas de la ruta crítica. El director identifica dos opciones: arrendar otra grúa con un costo adicional o esperar la reparación. ¿Qué debe hacer?",
+"o": ["Comparar el costo del arriendo con el costo del retraso de la ruta crítica y, si la mejor opción afecta la línea base, tramitarla por el control integrado de cambios", "Arrendar la grúa de inmediato y regularizar el gasto después, porque cualquier retraso en la ruta crítica resulta inaceptable para el proyecto", "Esperar la reparación para no exceder el presupuesto y reprogramar las demás actividades alrededor del montaje de las vigas del puente", "Pedir al contratista que absorba el costo del arriendo sin revisar el contrato, puesto que la avería es un problema de su equipo"],
+"m": 1,
+"w": ["Gastar primero y regularizar después elude la autoridad y el control de cambios; además no se sabe si el arriendo compensa el retraso.", "Esperar sin cuantificar acepta tres semanas de atraso en la ruta crítica sin comparar su costo con el del arriendo, y puede resultar más caro.", "Exigir que el contratista pague sin revisar lo que establece el contrato puede generar una disputa y no resuelve el problema de la obra."],
+"e": "Para remover o reducir un impedimento se evalúan alternativas comparando su costo con el del retraso. Si la mejor alternativa modifica la línea base, debe pasar por el control integrado de cambios para que la decisión quede autorizada y trazable."
+},
+{
+"id": "bu03-010", "d": "business-environment", "t": "business-environment-t04", "a": "a", "df": "e",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "Un equipo ágil que desarrolla una aplicación de logística pierde horas cada día esperando respuestas del propietario del producto, quien está en reuniones con clientes casi todo el día. Las historias quedan detenidas por dudas de aceptación. ¿Qué acción debe tomar el director del proyecto para remover este impedimento?",
+"o": ["Acordar con el propietario del producto horarios fijos de disponibilidad y un canal rápido para resolver las dudas de las historias", "Autorizar que los desarrolladores decidan por su cuenta los criterios de aceptación mientras el propietario del producto está ocupado", "Dejar de refinar historias hasta que el propietario del producto tenga un espacio libre en su agenda de reuniones con clientes", "Reemplazar al propietario del producto por el director del proyecto, que sí está disponible durante todo el día de trabajo"],
+"m": 1,
+"w": ["Los criterios de aceptación expresan lo que el negocio considera valor; si los define el equipo solo, pueden desviarse de lo que el cliente espera.", "Detener el refinamiento agrava la falta de historias listas y multiplica el tiempo ocioso en lugar de remover la causa.", "El director del proyecto no representa al negocio ni decide el valor del producto; sustituir al propietario rompe la responsabilidad del rol."],
+"e": "El director, como líder servidor, remueve impedimentos facilitando acuerdos. Fijar ventanas de disponibilidad y un canal ágil conserva la autoridad del propietario del producto sobre el valor y reduce las esperas del equipo."
+},
+{
+"id": "bu03-011", "d": "business-environment", "t": "business-environment-t04", "a": "p", "df": "h",
+"r": ["eco-url", "eco-business-environment-t04"],
+"q": "Un proyecto predictivo de construcción de un centro logístico espera el permiso de operación de una autoridad municipal que no tiene plazo de respuesta definido. El director no puede acelerar el trámite y teme que la inactividad eleve los costos. ¿Qué estrategia de intervención es la MÁS apropiada?",
+"o": ["Reunirse con la autoridad para aclarar requisitos pendientes, reorganizar las actividades no dependientes del permiso y mantener informado al patrocinador", "Presionar a la autoridad mediante cartas formales del patrocinador para obtener una fecha límite que garantice la emisión del permiso", "Detener todo el trabajo hasta que se emita el permiso, para evitar actividades que podrían rehacerse si la autoridad cambia criterios", "Reducir el alcance del centro logístico para que el permiso deje de ser necesario y retomar así el cronograma original del proyecto"],
+"m": 1,
+"w": ["Presionar con cartas puede deteriorar la relación con una autoridad que el director no controla; primero conviene entender los requisitos pendientes.", "Detener todo el trabajo sin distinguir actividades independientes genera ociosidad y costos que podrían evitarse con una reprogramación.", "Recortar el alcance sin análisis ni control de cambios modifica lo que el cliente espera y no garantiza que el permiso deje de exigirse."],
+"e": "Si el impedimento depende de un tercero fuera del control del proyecto, la estrategia es minimizar su efecto: colaborar con ese tercero para despejar requisitos, reorganizar el trabajo no dependiente y mantener informados a los interesados."
+}
+,
+{
+"id": "bu03-012", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Un equipo ágil comenzará a integrar su aplicación con un proveedor de pagos cuya interfaz ninguno ha utilizado. El propietario del producto quiere iniciar de inmediato el desarrollo de las historias asociadas. ¿Qué debe hacer el director del proyecto para identificar los riesgos de esta integración?",
+"o": ["Facilitar una sesión con el equipo durante el refinamiento del backlog para discutir qué podría fallar en cada historia y registrar los riesgos resultantes", "Esperar a que aparezcan problemas durante la iteración y tratarlos después como impedimentos en la reunión diaria del equipo", "Encargar a un solo especialista externo un informe de riesgos que el equipo deba aceptar sin cuestionarlo ni complementarlo", "Copiar la lista de riesgos de otro proyecto de pagos de la organización y asumir que describe por completo esta integración"],
+"m": 1,
+"w": ["Esperar a que los problemas ocurran es reaccionar; los riesgos se identifican antes para poder planificar respuestas y evitar impedimentos previsibles.", "Un informe de una sola persona omite el conocimiento técnico del equipo, que es quien mejor puede anticipar fallas de la integración.", "Una lista de otro proyecto sirve como punto de partida, pero no refleja las particularidades de este proveedor ni de esta interfaz."],
+"e": "La identificación de riesgos es más efectiva cuando participa el equipo que conoce el trabajo, y en entornos ágiles se integra a eventos recurrentes como el refinamiento. Así los riesgos se registran antes de construir y se revisan en cada iteración."
+},
+{
+"id": "bu03-013", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "e",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Un equipo ágil planifica una versión de una aplicación de reservas. En la sesión de planificación asumió que el proveedor de mapas entregará su servicio nuevo antes de la tercera iteración y que dos desarrolladores clave no tendrán vacaciones. ¿Qué debe hacer el director del proyecto con estas suposiciones para identificar riesgos?",
+"o": ["Analizar qué pasaría si cada suposición resultara falsa y registrar como riesgo las que podrían afectar la versión", "Considerarlas hechos confirmados, ya que el equipo las acordó por consenso durante la sesión de planificación de la versión", "Eliminarlas del plan para que este contenga solo información verificada con documentos del proveedor y del área de personal", "Trasladarlas al registro de incidencias porque ya forman parte de la planificación vigente de la versión del producto"],
+"m": 1,
+"w": ["Una suposición acordada sigue siendo un supuesto sin verificar; tratarla como hecho oculta la incertidumbre que debe gestionarse.", "Eliminar suposiciones no las hace desaparecer; la planificación siempre las requiere y lo que corresponde es analizarlas.", "Una incidencia es algo que ya ocurrió; las suposiciones inciertas son fuente de riesgos futuros, no de incidencias."],
+"e": "Las suposiciones son condiciones que se consideran verdaderas sin comprobación; si resultan falsas pueden amenazar los objetivos. Analizarlas es una técnica para identificar riesgos, y las que son sensibles se registran con su evaluación."
+},
+{
+"id": "bu03-014", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Después de una sesión de identificación, el equipo ágil de una aplicación de telemedicina tiene dieciocho riesgos en el registro y solo dispone de la próxima retrospectiva para decidir en cuáles actuar. ¿Qué debe proponer el director del proyecto para analizarlos con rapidez?",
+"o": ["Valorar con el equipo la probabilidad y el impacto de cada riesgo con una escala simple y concentrar las respuestas en los de mayor exposición", "Asignar una respuesta a los dieciocho riesgos por igual para que ninguno quede sin tratamiento al terminar la retrospectiva del equipo y se cumpla el proceso", "Calcular el valor monetario esperado de los dieciocho riesgos mediante simulación antes de decidir cuáles requieren atención del equipo", "Aceptar todos los riesgos hasta que alguno ocurra y entonces analizar solo el que haya causado un efecto visible en el producto"],
+"m": 1,
+"w": ["Responder a todos por igual consume tiempo y esfuerzo en riesgos poco relevantes; el análisis existe para enfocar los recursos.", "Una simulación cuantitativa de dieciocho riesgos exige datos y tiempo que no hay en esta sesión; el análisis cualitativo basta para priorizar.", "Aceptar sin analizar abandona la gestión proactiva y deja que los riesgos más graves se descubran cuando ya causaron daño al producto."],
+"e": "El análisis cualitativo de riesgos prioriza valorando probabilidad e impacto con escalas definidas. Es rápido y barato, adecuado para equipos ágiles, y permite concentrar la planificación de respuestas en los riesgos de mayor exposición."
+},
+{
+"id": "bu03-015", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Al planificar las últimas cuatro iteraciones antes de un lanzamiento, el propietario del producto propone construir primero las funciones más sencillas. El equipo advierte que la integración con un sistema heredado, de alto valor, tiene mucha incertidumbre técnica. ¿Qué recomienda el director del proyecto?",
+"o": ["Ajustar la priorización del backlog para abordar temprano la integración incierta, de modo que el equipo aprenda y reduzca el riesgo mientras aún hay margen", "Mantener las funciones sencillas primero para asegurar entregas visibles y dejar la integración con el sistema heredado para la última iteración", "Retirar la integración con el sistema heredado del alcance del lanzamiento para evitar cualquier incertidumbre técnica en la versión", "Contratar un seguro que cubra el posible fracaso de la integración y mantener el orden de iteraciones propuesto por el propietario"],
+"m": 1,
+"w": ["Dejar lo incierto para el final concentra el riesgo cuando ya no queda tiempo para reaccionar y puede comprometer el lanzamiento.", "Retirar un elemento de alto valor sin analizar alternativas reduce el valor entregado; el riesgo puede gestionarse sin renunciar a él.", "Un seguro no suele cubrir la incertidumbre técnica de una integración, y no sustituye el aprendizaje temprano que reduce la exposición."],
+"e": "La priorización del backlog puede considerar la exposición al riesgo además del valor: abordar pronto los ítems de alto valor e incertidumbre genera aprendizaje temprano y reduce la probabilidad de sorpresas cuando ya hay poco margen para reaccionar."
+},
+{
+"id": "bu03-016", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "El patrocinador de un proyecto ágil de comercio electrónico pregunta si la exposición total a riesgos disminuye conforme avanzan las iteraciones. El equipo registra cada riesgo con un puntaje de probabilidad por impacto. ¿Qué herramienta de monitoreo debería usar el director del proyecto para mostrarlo?",
+"o": ["Un gráfico de reducción de riesgos que muestre la exposición total abierta al cierre de cada iteración", "Un gráfico de trabajo restante del backlog que muestre las historias pendientes de construir en cada iteración", "Un diagrama de causa y efecto que muestre las causas raíz de los defectos encontrados en cada iteración", "Una matriz de asignación de responsabilidades que muestre quién ejecuta cada actividad del plan del proyecto"],
+"m": 1,
+"w": ["El gráfico de trabajo restante del backlog muestra el avance del alcance, no la evolución de la exposición a riesgos.", "Un diagrama de causa y efecto sirve para analizar causas de problemas, pero no muestra la tendencia de la exposición en el tiempo.", "La matriz de asignación de responsabilidades define quién hace qué; no mide el nivel de riesgo del proyecto."],
+"e": "Un gráfico de reducción de riesgos suma la exposición de los riesgos abiertos en cada punto de control y muestra su tendencia. Permite comprobar con evidencia si las respuestas funcionan y comunicar el avance de forma sencilla a los interesados."
+}
+,
+{
+"id": "bu03-017", "d": "business-environment", "t": "business-environment-t05", "a": "a", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "El registro de riesgos de un equipo ágil de una aplicación bancaria indica que, si la tasa de defectos supera el 5 % durante dos iteraciones seguidas, se debe activar el plan de contingencia de pruebas adicionales. Al cierre de la segunda iteración la tasa fue del 6 %. ¿Qué debe hacer el director del proyecto?",
+"o": ["Reconocer que se alcanzó el desencadenante, activar la respuesta planificada con su responsable y actualizar el registro de riesgos", "Esperar otra iteración para confirmar la tendencia antes de ejecutar cualquier respuesta, porque el 6 % está muy cerca del umbral definido", "Cerrar el riesgo en el registro, ya que el evento ocurrió y por lo tanto deja de ser un evento incierto para el equipo", "Replantear los umbrales para que el 6 % quede dentro del rango aceptable y evitar los costos de las pruebas adicionales"],
+"m": 1,
+"w": ["El desencadenante ya se cumplió tal como se definió; esperar más tiempo anula el propósito de un indicador de alerta temprana.", "Cerrar el riesgo sin ejecutar la respuesta olvida que sus efectos persisten; el cierre se hace cuando ya no hay exposición, no cuando se activa.", "Modificar el umbral para evitar actuar manipula el indicador y oculta una deficiencia de calidad que ya se presenta."],
+"e": "Los desencadenantes son indicadores acordados de que un riesgo se materializa o está por hacerlo. Cuando se cumplen, corresponde ejecutar la respuesta prevista, asignar su responsable y reflejar el cambio de estado en el registro de riesgos."
+},
+{
+"id": "bu03-018", "d": "business-environment", "t": "business-environment-t05", "a": "p", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Un proyecto predictivo de instalación de una línea de producción reúne a expertos de tres países para identificar riesgos técnicos. En las reuniones virtuales, un experto sénior domina la conversación y los demás evitan contradecirlo. ¿Qué técnica de identificación debería emplear el director del proyecto?",
+"o": ["La técnica Delphi, con rondas anónimas de cuestionarios y retroalimentación hasta alcanzar consenso", "Una tormenta de ideas en una sola sesión de video, moderada por el propio experto sénior para agilizar el consenso", "Una lista de verificación de riesgos de proyectos anteriores completada de forma individual por el director del proyecto", "Un análisis de fortalezas y debilidades elaborado por el director con base en su experiencia, para validarlo luego con el patrocinador"],
+"m": 1,
+"w": ["Moderada por el experto sénior, la tormenta de ideas mantiene la misma influencia que se quiere evitar y sesga las opiniones de los demás.", "La lista de verificación aporta riesgos conocidos, pero no recoge el conocimiento especializado de los expertos ni resuelve el sesgo por jerarquía.", "Un análisis hecho por una sola persona descarta la experiencia de los expertos y no reduce la influencia del sénior sobre el grupo."],
+"e": "La técnica Delphi recoge opiniones de expertos mediante rondas de cuestionarios anónimos y resúmenes de retroalimentación. Al ser anónima, reduce el sesgo por jerarquía o por personalidad dominante y permite identificar riesgos con mayor independencia."
+},
+{
+"id": "bu03-019", "d": "business-environment", "t": "business-environment-t05", "a": "p", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Al planificar la ampliación de una planta con enfoque predictivo, el director analiza dos eventos inciertos: una amenaza con 25 % de probabilidad y pérdida de 80 000 unidades monetarias, y una oportunidad con 40 % de probabilidad y ahorro de 30 000 unidades monetarias. ¿Cuál es el valor monetario esperado neto de ambos eventos?",
+"o": ["Una pérdida neta esperada de 8 000 unidades monetarias", "Una pérdida esperada de 20 000 unidades monetarias, que corresponde únicamente a la amenaza", "Una ganancia esperada de 12 000 unidades monetarias, que corresponde únicamente a la oportunidad", "Una pérdida neta de 50 000 unidades monetarias, resultado de restar el ahorro a la pérdida sin ponderar por la probabilidad"],
+"m": 1,
+"w": ["Esa cifra ignora la oportunidad; el valor esperado neto debe incluir tanto amenazas como oportunidades ponderadas por su probabilidad.", "Esa cifra ignora la amenaza; el valor monetario esperado neto debe considerar las pérdidas y también las ganancias esperadas.", "Restar los impactos sin multiplicar por la probabilidad no calcula un valor esperado; supone que ambos eventos ocurren con certeza."],
+"e": "El valor monetario esperado de cada evento es probabilidad por impacto: −20 000 para la amenaza y +12 000 para la oportunidad. La suma es −8 000, cifra que sirve de referencia para dimensionar la reserva para contingencias."
+},
+{
+"id": "bu03-020", "d": "business-environment", "t": "business-environment-t05", "a": "p", "df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "A mitad de ejecución de un proyecto predictivo de construcción de un hospital, el avance físico es del 45 %, pero ya se consumió el 80 % de la reserva para contingencias. El registro de riesgos aún tiene varias amenazas de alta exposición que no han ocurrido. ¿Qué debe hacer el director del proyecto?",
+"o": ["Realizar un análisis de reservas que compare la reserva restante con la exposición de los riesgos pendientes y presentar al patrocinador las opciones para cubrir la brecha", "Excluir los riesgos pendientes del informe de desempeño para que la reserva restante parezca suficiente ante el comité", "Usar la reserva de gestión sin informar al patrocinador, puesto que el director ya la tiene a su disposición para imprevistos", "Esperar a que los riesgos ocurran para solicitar los fondos adicionales, ya que antes no es posible demostrar la necesidad"],
+"m": 1,
+"w": ["Ocultar riesgos pendientes distorsiona el estado real del proyecto y priva al patrocinador de información para decidir.", "La reserva de gestión no queda a discreción del director: su uso exige autorización y se tramita mediante el control de cambios.", "Esperar a que los riesgos ocurran deja al proyecto sin fondos cuando se necesiten; el análisis de reservas existe para anticiparlo."],
+"e": "El análisis de reservas compara la reserva para contingencias restante con la exposición de los riesgos que aún pueden materializarse. Si es insuficiente, el director informa y gestiona opciones, como solicitar fondos, ajustar respuestas o replantear el alcance."
+},
+{
+"id": "bu03-021", "d": "business-environment", "t": "business-environment-t05", "a": "p", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Dos analistas del mismo proyecto predictivo de telecomunicaciones califican de forma muy distinta la probabilidad y el impacto de los mismos riesgos, y el comité no puede comparar los resultados. El plan de gestión de riesgos solo menciona «alta, media y baja», sin más detalle. ¿Qué debe hacer el director del proyecto?",
+"o": ["Definir en el plan escalas de probabilidad e impacto con rangos concretos por objetivo y acordarlas con los interesados clave", "Pedir a ambos analistas que se reúnan y lleguen a un acuerdo sobre cada calificación pendiente, sin documentar los criterios que utilicen para ello", "Designar a un único analista para todos los riesgos, de manera que los criterios dependan de una sola persona", "Eliminar la calificación cualitativa y evaluar todos los riesgos solo mediante simulación cuantitativa del cronograma"],
+"m": 1,
+"w": ["Un acuerdo caso por caso sin criterios documentados resuelve esta calificación, pero no evita que la inconsistencia reaparezca con nuevos riesgos.", "Concentrar el juicio en una sola persona traslada la subjetividad a un individuo sin hacerla explícita ni comparable.", "La simulación necesita datos y estimaciones que también requieren definiciones previas; no sustituye la valoración cualitativa que la mayoría de los riesgos necesita."],
+"e": "El plan de gestión de riesgos debe definir escalas de probabilidad e impacto con descripciones concretas, para que distintas personas califiquen igual. Esa definición previa vuelve comparables los resultados y alinea la evaluación con el apetito de riesgo."
+}
+,
+{
+"id": "bu03-022", "d": "business-environment", "t": "business-environment-t05", "a": "h", "df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Para lanzar un dispositivo médico con una tecnología de sensores nueva para la organización, un proyecto híbrido necesita identificar riesgos. El director propone usar solo la lista de verificación basada en proyectos anteriores, pero un miembro del equipo objeta que esa lista no cubre el sensor. ¿Qué debe hacer el director?",
+"o": ["Usar la lista como punto de partida y complementarla con entrevistas a expertos y una sesión de ideas centrada en los elementos nuevos del sensor", "Mantener solo la lista de verificación, porque las lecciones de proyectos anteriores son la fuente más confiable de riesgos", "Descartar la lista y confiar únicamente en la intuición del equipo, ya que el dispositivo es completamente distinto de lo anterior", "Postergar la identificación de riesgos del sensor hasta que el fabricante entregue las primeras unidades para realizar pruebas"],
+"m": 1,
+"w": ["Una lista basada en el pasado no puede contemplar riesgos de una tecnología que la organización nunca ha usado; limitarse a ella deja puntos ciegos.", "Descartar las lecciones aprendidas desperdicia riesgos ya conocidos y activos de la organización que sí aplican a otras partes del proyecto.", "Postergar la identificación elimina la posibilidad de planificar respuestas antes de las pruebas, cuando cambiar el diseño aún es barato."],
+"e": "Ninguna técnica basta por sí sola. Las listas y las lecciones aprendidas capturan riesgos conocidos, mientras que las entrevistas y las sesiones de ideas con expertos revelan los propios de elementos nuevos. Combinarlas mejora la cobertura de la identificación."
+},
+{
+"id": "bu03-023", "d": "business-environment", "t": "business-environment-t05", "a": "h", "df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En un programa híbrido de modernización de una planta, el director ejecutó una simulación de Monte Carlo sobre el cronograma de la parte predictiva, con doce actividades de duración incierta. El patrocinador quiere saber cuáles de esas incertidumbres influyen más en la fecha de término para enfocar las respuestas. ¿Qué debe presentar el director?",
+"o": ["Un diagrama de tornado de análisis de sensibilidad que ordene las incertidumbres según su influencia en la fecha final", "Una matriz de probabilidad e impacto con las doce actividades ubicadas según una calificación subjetiva del equipo", "Un árbol de decisión con las alternativas de ejecución del cronograma y sus valores monetarios esperados", "Una repetición de la simulación con más iteraciones para obtener una curva de distribución más suave de la fecha final del programa"],
+"m": 1,
+"w": ["La matriz usa juicios cualitativos sobre cada riesgo; no mide cuánto contribuye cada incertidumbre a la variación de la fecha en el modelo.", "El árbol de decisión compara alternativas y sus resultados esperados; no clasifica las incertidumbres según su influencia en una variable de salida.", "Más iteraciones mejoran la precisión de la distribución, pero no revelan qué actividades la generan."],
+"e": "El análisis de sensibilidad, que se muestra con un diagrama de tornado, estima cuánto varía el resultado cuando cambia cada incertidumbre y las ordena por influencia. Complementa la simulación al indicar dónde enfocar las respuestas."
+},
+{
+"id": "bu03-024", "d": "business-environment", "t": "business-environment-t05", "a": "h", "df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En un programa híbrido de una cadena de supermercados, varias respuestas a riesgos se ejecutaron sin lograr el efecto esperado y algunos riesgos se repiten entre equipos. El director del programa quiere saber si el proceso de gestión de riesgos se aplica como fue definido y si funciona. ¿Qué actividad conviene realizar?",
+"o": ["Una auditoría de riesgos que examine la eficacia del proceso y de las respuestas, con hallazgos y recomendaciones de mejora", "Una nueva sesión de identificación de riesgos para ampliar el registro con la mayor cantidad posible de riesgos adicionales en cada equipo", "Una revisión de las reservas del programa para constatar el saldo disponible en cada uno de los equipos", "Una actualización de las escalas de probabilidad e impacto para volver a calificar todos los riesgos con criterios nuevos"],
+"m": 1,
+"w": ["Más riesgos en el registro no responden a la duda sobre si el proceso actual se aplica y funciona; es una actividad de identificación distinta.", "Revisar saldos de reservas mide recursos disponibles, no la eficacia de las respuestas ni el cumplimiento del proceso.", "Cambiar las escalas sin diagnóstico previo no explica por qué las respuestas fallan y puede invalidar comparaciones ya hechas."],
+"e": "La auditoría de riesgos evalúa la eficacia del proceso de gestión de riesgos y de las respuestas aplicadas, y verifica que se cumplan los procedimientos definidos. Sus hallazgos orientan acciones correctivas y mejoras para el resto del proyecto."
+},
+{
+"id": "bu03-025", "d": "business-environment", "t": "business-environment-t05", "a": "h", "df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En un proyecto híbrido de implantación de un sistema logístico, el proveedor principal incumplió una entrega y se activó el plan de contingencia: recurrir a un proveedor alterno. Dos semanas después, el alterno también falla y el riesgo sigue afectando el cronograma. El registro incluye un plan de respaldo. ¿Qué debe hacer el director del proyecto?",
+"o": ["Activar el plan de respaldo con su responsable, evaluar los efectos acumulados y actualizar el registro de riesgos y el cronograma", "Repetir el plan de contingencia con un tercer proveedor, sin evaluar otro enfoque, puesto que es la respuesta ya aprobada por el patrocinador y el comité", "Cerrar el riesgo en el registro, porque la contingencia ya fue ejecutada y no es posible aplicar otra respuesta", "Solicitar al patrocinador que cancele el proyecto por la acumulación de incumplimientos de proveedores"],
+"m": 1,
+"w": ["Repetir una respuesta que ya fracasó sin evaluar alternativas desperdicia tiempo; el plan de respaldo existe precisamente para este caso.", "El riesgo sigue activo y afectando; cerrarlo solo por haber ejecutado una respuesta ineficaz oculta una exposición vigente.", "Proponer la cancelación sin haber agotado el plan de respaldo es desproporcionado y deja de lado una respuesta ya aprobada."],
+"e": "El plan de contingencia se ejecuta cuando ocurre el desencadenante; el plan de respaldo se usa si la contingencia no resulta eficaz. Ejecutarlo requiere responsable, evaluación del efecto acumulado y actualización del registro y del cronograma."
+}
+]}

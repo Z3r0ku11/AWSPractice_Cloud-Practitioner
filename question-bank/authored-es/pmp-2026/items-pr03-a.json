@@ -1,0 +1,557 @@
+{"questions": [
+{
+  "id": "pr03-001",
+  "d": "process",
+  "t": "process-t04",
+  "a": "p",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "En un proyecto de construcción de una planta de tratamiento de agua, los equipos de ingeniería y de compras se disputan la responsabilidad de aprobar las especificaciones de varios paquetes de trabajo de la EDT. ¿Qué herramienta debe usar el director del proyecto para dejar claro quién ejecuta, quién rinde cuentas y quién es consultado en cada paquete?",
+  "o": [
+    "Una matriz de asignación de responsabilidades en formato RACI",
+    "Un histograma de recursos con la carga mensual de cada área",
+    "Una matriz de trazabilidad de requisitos hacia los entregables",
+    "Un diagrama de afinidad para agrupar los paquetes de trabajo"
+  ],
+  "m": 1,
+  "w": [
+    "El histograma muestra las horas por recurso a lo largo del tiempo, pero no define quién es responsable ni quién aprueba cada paquete de trabajo.",
+    "La matriz de trazabilidad vincula requisitos con entregables y pruebas; no distribuye responsabilidades entre ingeniería y compras.",
+    "El diagrama de afinidad agrupa ideas por similitud y no asigna roles ni niveles de participación a cada paquete de trabajo."
+  ],
+  "e": "La matriz de asignación de responsabilidades (RAM), con su variante RACI (responsable, quien rinde cuentas, consultado, informado), cruza paquetes de trabajo con roles para evitar solapamientos y vacíos de autoridad. Es un componente habitual del plan de gestión de recursos."
+},
+{
+  "id": "pr03-002",
+  "d": "process",
+  "t": "process-t04",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "El director de un proyecto de migración de centros de datos prepara el plan de gestión de recursos y el patrocinador le pide que incluya cuándo y cómo se liberará a cada integrante del equipo al terminar su parte del trabajo, para reasignarlo a otras iniciativas. ¿Dónde debe documentarse esto?",
+  "o": [
+    "En el plan de gestión de recursos, en los criterios de liberación del equipo",
+    "En el registro de lecciones aprendidas, que se actualiza al cerrar cada una de las fases",
+    "En el plan de gestión de las comunicaciones, en la sección de frecuencia de reportes",
+    "En el acta de constitución, junto con el resumen del presupuesto"
+  ],
+  "m": 1,
+  "w": [
+    "El registro de lecciones aprendidas recoge conocimiento para mejorar trabajos futuros; no define cuándo ni bajo qué condiciones se libera a cada persona.",
+    "El plan de comunicaciones define qué información se distribuye, a quién y con qué frecuencia; la liberación de personas pertenece a la planificación de recursos.",
+    "El acta de constitución contiene información de alto nivel, como objetivos, hitos y presupuesto resumido, no el detalle de cómo se libera al equipo."
+  ],
+  "e": "El plan de gestión de recursos describe cómo se identifican, adquieren, desarrollan y gestionan los recursos del equipo, e incluye los criterios y el momento de su liberación. Planificarlo desde el inicio permite reasignar personas a otras iniciativas sin dejar trabajo sin cubrir."
+},
+{
+  "id": "pr03-003",
+  "d": "process",
+  "t": "process-t04",
+  "a": "p",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "En un proyecto con fecha de entrega inamovible, el cronograma muestra a una ingeniera de calidad asignada a doce horas diarias durante una semana. Las actividades involucradas no están en la ruta crítica y tienen holgura suficiente. ¿Qué técnica debe aplicar el director del proyecto para resolver la sobreasignación sin cambiar la fecha de fin?",
+  "o": [
+    "Suavizado de recursos, desplazando actividades dentro de su holgura",
+    "Nivelación de recursos, aceptando que la fecha de fin se desplace",
+    "Compresión del cronograma, agregando recursos a la ruta crítica",
+    "Ejecución rápida, solapando actividades secuenciales de la ruta crítica"
+  ],
+  "m": 1,
+  "w": [
+    "La nivelación ajusta el cronograma a la disponibilidad del recurso y suele extender la fecha de fin, lo que contradice la restricción de entrega inamovible.",
+    "La compresión agrega recursos a actividades críticas para acortar el plazo; aquí las actividades no son críticas y el problema es de sobreasignación, no de duración.",
+    "La ejecución rápida solapa actividades para acortar el cronograma, lo que aumenta el riesgo de retrabajo y no corrige la sobreasignación de la ingeniera."
+  ],
+  "e": "El suavizado de recursos ajusta las actividades dentro de su holgura, de modo que la ruta crítica y la fecha de fin no cambian. La nivelación, en cambio, prioriza la disponibilidad del recurso y puede modificar la ruta crítica y retrasar el fin del proyecto."
+},
+{
+  "id": "pr03-004",
+  "d": "process",
+  "t": "process-t04",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "En una organización de matriz débil, el director de un proyecto de implementación de un ERP necesita a un analista financiero senior que depende del gerente funcional de Finanzas, quien ya lo tiene asignado al cierre trimestral durante las mismas semanas. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Negociar con el gerente funcional las fechas y la dedicación del analista según el cronograma",
+    "Solicitar de inmediato al patrocinador que ordene la reasignación del analista al proyecto",
+    "Contratar a un consultor externo para el módulo financiero sin consultar al gerente funcional",
+    "Retirar del alcance los módulos financieros del ERP hasta que el analista esté disponible"
+  ],
+  "m": 1,
+  "w": [
+    "Escalar sin haber negociado salta el diálogo con el gerente funcional y daña la relación; el patrocinador interviene si la negociación directa no resuelve el conflicto.",
+    "Contratar a un consultor sin explorar primero la disponibilidad parcial del analista eleva el costo y no aprovecha el conocimiento interno que el proyecto necesita.",
+    "Eliminar módulos del alcance cambia la línea base y los objetivos del patrocinador por un problema de disponibilidad que aún no se intentó resolver negociando."
+  ],
+  "e": "En estructuras funcionales y de matriz débil el director del proyecto tiene poca autoridad directa sobre los recursos, por lo que debe influir y negociar con los gerentes funcionales la disponibilidad y la dedicación. Se recurre a la escalación solo cuando esa negociación no logra un acuerdo."
+}
+,
+{
+  "id": "pr03-005",
+  "d": "process",
+  "t": "process-t04",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "Al planificar la próxima iteración, el propietario del producto pide comprometer 42 puntos de historia, aunque el equipo ha completado en promedio 30 puntos por iteración y dos de sus siete integrantes estarán de vacaciones la mitad del periodo. ¿Cómo debe proceder el equipo?",
+  "o": [
+    "Calcular su capacidad con la velocidad histórica y la disponibilidad, y comprometer un alcance acorde",
+    "Aceptar los 42 puntos y pedir al equipo horas extra sostenidas para cubrir la ausencia de sus compañeros",
+    "Comprometer 30 puntos sin descontar las vacaciones, porque la velocidad promedio siempre se mantiene",
+    "Aceptar los 42 puntos y recortar las pruebas para compensar la menor disponibilidad del equipo"
+  ],
+  "m": 1,
+  "w": [
+    "Las horas extra sostenidas erosionan el ritmo sostenible del equipo y no corrigen una expectativa que excede su capacidad real.",
+    "La velocidad promedio supone al equipo completo; con dos integrantes ausentes la mitad del periodo, comprometer 30 puntos ignora la disponibilidad real.",
+    "Recortar las pruebas sacrifica la calidad y acumula deuda técnica; en un entorno ágil la calidad no se negocia para encajar más alcance."
+  ],
+  "e": "En la planificación de la iteración el equipo se compromete según su capacidad, estimada con la velocidad histórica ajustada por la disponibilidad, y no por la presión del propietario del producto. Un pronóstico realista mantiene un ritmo sostenible y da transparencia sobre lo que se puede entregar."
+},
+{
+  "id": "pr03-006",
+  "d": "process",
+  "t": "process-t04",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "Un equipo ágil que desarrolla una aplicación móvil debe esperar varios días cada vez que una historia de usuario requiere cambios en la base de datos, porque el único especialista pertenece a otra área. Al replanificar los recursos del producto, ¿qué debe hacer el director del proyecto?",
+  "o": [
+    "Formar un equipo multifuncional que incorpore las habilidades de base de datos que el producto requiere",
+    "Crear un equipo especializado de base de datos que atienda las solicitudes por orden de llegada",
+    "Aumentar el tamaño de las estimaciones de las historias que dependan del especialista externo",
+    "Registrar la espera como riesgo y revisarla en cada retrospectiva sin modificar la composición del equipo"
+  ],
+  "m": 1,
+  "w": [
+    "Un equipo de servicio aparte mantiene la cola de dependencias y los tiempos de espera; el problema persiste porque las historias siguen dependiendo de otra área.",
+    "Inflar las estimaciones oculta la demora en lugar de eliminarla y distorsiona la velocidad del equipo sin resolver la dependencia.",
+    "Registrar y revisar la espera sirve para darle seguimiento, pero sin cambiar la composición del equipo la dependencia sigue frenando cada historia."
+  ],
+  "e": "Los equipos ágiles son multifuncionales: reúnen las habilidades necesarias para llevar una historia de usuario de la idea al incremento sin depender de otras áreas. Al planificar recursos, eliminar dependencias externas recurrentes reduce los tiempos de espera y mejora el flujo de entrega."
+},
+{
+  "id": "pr03-007",
+  "d": "process",
+  "t": "process-t04",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "Durante la retrospectiva, un equipo ágil reconoce que solo una persona sabe configurar el entorno de integración continua, y cada vez que está ausente las historias quedan detenidas. ¿Qué acción optimiza mejor la disponibilidad de ese conocimiento a mediano plazo?",
+  "o": [
+    "Practicar trabajo en parejas y rotar tareas para que más integrantes dominen esa configuración",
+    "Contratar de inmediato a un segundo especialista externo para que cubra las ausencias",
+    "Escribir un manual detallado y exigir que lo lean todos antes de la siguiente iteración",
+    "Dedicar al especialista únicamente a esa tarea para que nunca se vea interrumpido"
+  ],
+  "m": 1,
+  "w": [
+    "Sumar un especialista externo es costoso y lento, y deja el conocimiento fuera del equipo; no reduce la dependencia interna de una sola persona.",
+    "Un manual por sí solo transmite poco conocimiento tácito; leerlo no capacita a nadie para resolver los problemas reales de configuración.",
+    "Dedicar al especialista a una sola tarea refuerza el cuello de botella y no distribuye el conocimiento entre los demás integrantes."
+  ],
+  "e": "La formación cruzada y el trabajo en parejas difunden el conocimiento tácito dentro del equipo y reducen el riesgo de depender de una sola persona. Así se optimiza la disponibilidad efectiva de habilidades y se favorece un equipo con perfiles más versátiles."
+},
+{
+  "id": "pr03-008",
+  "d": "process",
+  "t": "process-t04",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "A mitad de un lanzamiento, la organización reasigna a dos de los seis desarrolladores de un equipo ágil a otro programa. El patrocinador espera mantener la fecha y el alcance comprometidos en el plan de lanzamientos. ¿Cuál es la MEJOR acción del director del proyecto?",
+  "o": [
+    "Reestimar la capacidad con la velocidad reducida y plantear al patrocinador opciones de alcance y fecha",
+    "Conservar el plan de lanzamientos y pedir al equipo reducido que eleve su velocidad hasta compensar la pérdida",
+    "Incorporar de inmediato a personas nuevas sin inducción para recuperar la capacidad que se perdió",
+    "Esperar a la próxima retrospectiva para decidir cómo absorber la reducción de capacidad del equipo"
+  ],
+  "m": 1,
+  "w": [
+    "La velocidad refleja la capacidad real del equipo; exigir que aumente sin cambios de contexto no es sostenible y oculta el riesgo para la fecha comprometida.",
+    "Sumar personas sin inducción suele reducir la productividad a corto plazo mientras aprenden el producto y las prácticas del equipo, y no recupera la capacidad perdida.",
+    "Esperar a una retrospectiva retrasa una decisión urgente; el patrocinador debe conocer el impacto en cuanto se confirma la reasignación."
+  ],
+  "e": "Cuando cambia la capacidad del equipo, el director del proyecto actúa de forma proactiva y transparente: reestima el pronóstico con datos reales y negocia con el patrocinador y el propietario del producto las alternativas (reducir alcance, mover la fecha o aumentar recursos). No promete lo que el equipo no puede cumplir."
+},
+{
+  "id": "pr03-009",
+  "d": "process",
+  "t": "process-t04",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "Un proyecto combina el diseño y la fabricación de un equipo médico, con fases secuenciales y fechas contractuales fijas, y el desarrollo de su software embebido, con alcance incierto que se descubre por iteraciones. ¿Cómo debe el director del proyecto planificar los recursos?",
+  "o": [
+    "Estimar por actividad la parte secuencial y asignar al software un equipo estable de capacidad conocida",
+    "Estimar por actividad toda la solución, fijando desde el inicio las horas de cada integrante del software",
+    "Planificar por capacidad de iteración toda la solución, incluida la fabricación con fechas contractuales",
+    "Esperar a que el alcance del software esté definido para comenzar a planificar sus recursos"
+  ],
+  "m": 1,
+  "w": [
+    "Fijar horas detalladas para un alcance que se descubre por iteraciones genera estimaciones poco confiables y obliga a replanificar con frecuencia.",
+    "La fabricación tiene fases secuenciales y fechas contractuales; planificarla por capacidad de iteración no permite asegurar los recursos y los plazos comprometidos.",
+    "Postergar la planificación del software deja sin dimensionar el equipo y el presupuesto, y pone en riesgo la integración con las fases del hardware."
+  ],
+  "e": "En un enfoque híbrido se adapta la planificación de recursos a la naturaleza de cada componente: estimación por actividad donde el trabajo es predecible, y equipos estables con capacidad conocida donde el alcance emerge. Se revisa periódicamente para integrar ambos planes."
+},
+{
+  "id": "pr03-010",
+  "d": "process",
+  "t": "process-t04",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t04"],
+  "q": "Un proyecto híbrido de dispositivos médicos tiene un laboratorio de pruebas único. El equipo ágil de software lo necesita en cada iteración de dos semanas, mientras que el grupo de hardware, con un plan predictivo, debe ocuparlo cuatro semanas seguidas para una certificación. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Elaborar un calendario compartido del laboratorio y alinear las iteraciones con la ventana de certificación",
+    "Asignar el laboratorio al grupo de hardware y suspender las pruebas del equipo de software",
+    "Reservar el laboratorio para el equipo ágil y posponer la certificación de manera indefinida",
+    "Contratar de inmediato un laboratorio externo para ambos grupos sin revisar antes la disponibilidad actual"
+  ],
+  "m": 1,
+  "w": [
+    "Suspender las pruebas del software durante cuatro semanas rompe el ritmo de las iteraciones y retrasa la retroalimentación sin analizar alternativas de calendario.",
+    "Posponer la certificación indefinidamente pone en riesgo hitos contractuales y regulatorios del plan predictivo.",
+    "Contratar un laboratorio externo agrega costo y logística antes de intentar optimizar la disponibilidad del recurso físico que ya existe."
+  ],
+  "e": "Los recursos físicos compartidos se gestionan con calendarios de recursos y coordinación entre los planes de ambos enfoques. Alinear la cadencia de iteraciones con las ventanas fijas del plan predictivo optimiza el uso del recurso antes de evaluar alternativas costosas."
+}
+,
+{
+  "id": "pr03-011",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Una entidad de salud necesita comprar 300 monitores de signos vitales con especificaciones técnicas cerradas y homologadas; el precio será el factor decisivo y no se esperan propuestas de soluciones distintas. ¿Qué documento de licitación debe emitir el director del proyecto?",
+  "o": [
+    "Una solicitud de cotización, para comparar precios de un producto estandarizado",
+    "Una solicitud de propuesta, para evaluar soluciones técnicas diferenciadas entre sí",
+    "Una solicitud de información, para explorar qué soluciones ofrece el mercado actual",
+    "Una invitación a negociar el contrato directamente con un solo proveedor preferido"
+  ],
+  "m": 1,
+  "w": [
+    "La solicitud de propuesta se usa cuando el comprador espera soluciones técnicas diferentes y evalúa más que el precio; aquí las especificaciones están cerradas.",
+    "La solicitud de información sirve en una etapa exploratoria para conocer opciones del mercado; ya se conocen las especificaciones y se necesita comparar precios.",
+    "Negociar con un solo proveedor elimina la competencia, que es justo lo que permite obtener el mejor precio para un producto estandarizado."
+  ],
+  "e": "La solicitud de cotización se utiliza para bienes o servicios estandarizados cuyas especificaciones ya están definidas y donde el precio es el criterio principal. La solicitud de propuesta se reserva para necesidades en que el comprador evalúa soluciones, enfoque técnico y precio."
+},
+{
+  "id": "pr03-012",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un equipo ágil desarrolla una plataforma de comercio electrónico y debe incorporar pagos con tarjeta. El propietario del producto duda entre construir el módulo con el equipo o adquirir un servicio de un proveedor especializado. ¿Qué análisis debe respaldar la decisión?",
+  "o": [
+    "Un análisis de hacer o comprar que compare costo, plazo, riesgo y capacidad del equipo",
+    "Un análisis de varianza del cronograma que compare el avance real con el planificado",
+    "Una auditoría de adquisiciones sobre los contratos que la organización ya tiene firmados",
+    "Un análisis de supuestos y restricciones que valide los requisitos ya aprobados del producto"
+  ],
+  "m": 1,
+  "w": [
+    "El análisis de varianza compara avance real y planificado durante la ejecución; no ayuda a decidir si el módulo debe construirse o comprarse antes de empezar.",
+    "La auditoría de adquisiciones revisa procesos de contratos existentes, y aquí todavía no hay una compra decidida que auditar.",
+    "Validar supuestos y restricciones mejora la calidad de los requisitos, pero no compara las alternativas de construir internamente o adquirir el servicio."
+  ],
+  "e": "El análisis de hacer o comprar es una técnica de planificación de adquisiciones que compara desarrollar internamente o contratar externamente según costo, plazo, riesgo, capacidad y control. En entornos ágiles también se aplica al decidir si un incremento se construye o se adquiere."
+},
+{
+  "id": "pr03-013",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "El plan de lanzamientos de un producto digital indica que en la iteración 6 el equipo necesitará un servicio de verificación de identidad que aún no se ha contratado. La organización tarda unas ocho semanas en formalizar un contrato, las iteraciones duran dos semanas y el equipo trabaja hoy en la iteración 3. ¿Cuál es la MEJOR acción del director del proyecto?",
+  "o": [
+    "Iniciar ya la contratación, alineada con el plan de lanzamientos, para tener el servicio a tiempo",
+    "Esperar a que la historia de usuario llegue al tope del backlog del producto para iniciar la contratación",
+    "Mover la historia a una iteración posterior y retrasar el lanzamiento hasta contar con el contrato",
+    "Construir de forma provisional una solución interna propia y descartar la contratación del servicio"
+  ],
+  "m": 1,
+  "w": [
+    "Esperar a que la historia llegue al tope del backlog haría que el contrato se formalice semanas después de que el equipo lo necesite, bloqueando la iteración 6.",
+    "Aplazar el lanzamiento por no anticipar el contrato es una consecuencia evitable; el plazo de contratación se conoce de antemano y puede gestionarse a tiempo.",
+    "Desarrollar una solución provisional desperdicia capacidad del equipo en algo que se reemplazará y no atiende la necesidad que el proveedor cubre."
+  ],
+  "e": "Los tiempos de contratación suelen ser mayores que la duración de una iteración, por lo que en proyectos adaptativos las adquisiciones se planifican con anticipación según la hoja de ruta y el plan de lanzamientos. Iniciar el proceso con el plazo requerido evita bloqueos cuando el elemento llegue a la iteración."
+},
+{
+  "id": "pr03-014",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Para seleccionar al proveedor de un sistema de logística en un proyecto híbrido, el comité quiere que las propuestas se evalúen con objetividad y que se premie a quienes demuestren prácticas de reducción de huella de carbono. ¿Qué debe definir el director del proyecto antes de emitir la solicitud de propuesta?",
+  "o": [
+    "Criterios de selección ponderados, que incluyan un peso explícito para la sostenibilidad",
+    "Criterios de selección que se darán a conocer a los oferentes después de recibir las propuestas",
+    "Una lista de proveedores preferidos para que se evalúe únicamente su precio unitario",
+    "Un presupuesto de referencia confidencial que sirva como único criterio de adjudicación"
+  ],
+  "m": 1,
+  "w": [
+    "Definir los criterios después de ver las propuestas compromete la objetividad y la transparencia; los oferentes deben conocerlos desde la solicitud.",
+    "Evaluar solo el precio unitario deja fuera los criterios técnicos y de sostenibilidad que el comité quiere premiar.",
+    "Un presupuesto de referencia sirve para contrastar ofertas, pero un solo valor no permite evaluar de forma objetiva la calidad ni la huella de carbono."
+  ],
+  "e": "Los criterios de selección ponderados, definidos y comunicados antes de solicitar propuestas, hacen que la evaluación sea objetiva y transparente. Pueden incluir factores técnicos, de costo, de gestión y de sostenibilidad, según los requisitos y la estrategia de adquisiciones de la organización."
+},
+{
+  "id": "pr03-015",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Tras publicar la solicitud de propuesta de una obra civil, cinco posibles oferentes envían por separado preguntas muy parecidas sobre el alcance y el formato de la oferta. ¿Qué actividad debe realizar el director del proyecto para garantizar que todos reciban la misma información?",
+  "o": [
+    "Convocar una conferencia de oferentes y emitir por escrito las respuestas a todos los participantes",
+    "Responder cada consulta únicamente a quien la envió, por correo y en el orden de llegada",
+    "Reunirse en privado con el oferente favorito para aclarar con detalle sus dudas sobre el alcance",
+    "Ignorar las preguntas repetidas y aclarar los vacíos solo al evaluar las propuestas recibidas"
+  ],
+  "m": 1,
+  "w": [
+    "Responder de forma individual puede dar información distinta, o en distinto momento, a cada oferente, lo que rompe la igualdad de trato.",
+    "Dar información privilegiada a un oferente compromete la imparcialidad del proceso y puede invalidar la licitación.",
+    "No aclarar dudas antes de las propuestas genera ofertas poco comparables, con supuestos diferentes sobre el alcance."
+  ],
+  "e": "La conferencia de oferentes reúne a los posibles proveedores antes de que presenten ofertas para aclarar los requisitos y asegurar que todos reciban la misma información al mismo tiempo. Las respuestas se documentan por escrito, a veces como adenda, para mantener un trato justo."
+}
+,
+{
+  "id": "pr03-016",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Una empresa quiere contratar a un proveedor para desarrollar una aplicación cuyos requisitos detallados todavía no existen y evolucionarán durante el proyecto. Al preparar la solicitud de propuesta, ¿qué debe incluir el director del proyecto para que los oferentes puedan cotizar de manera comparable?",
+  "o": [
+    "La visión del producto, un backlog inicial priorizado y la forma de trabajo por iteraciones esperada",
+    "Una especificación funcional exhaustiva, firmada antes de la licitación para congelar el alcance",
+    "Únicamente el presupuesto máximo disponible, para que cada oferente decida el alcance que entregará",
+    "Una EDT detallada hasta el nivel de actividades, junto con el cronograma completo del proyecto"
+  ],
+  "m": 1,
+  "w": [
+    "Congelar una especificación exhaustiva contradice la naturaleza cambiante del producto; el esfuerzo de definirla de antemano se perdería al evolucionar los requisitos.",
+    "Publicar solo el presupuesto máximo impide comparar las ofertas, porque cada proveedor interpretaría un alcance distinto.",
+    "Una EDT detallada y un cronograma completo suponen un alcance estable que este producto no tiene y no reflejan cómo se entregará el valor."
+  ],
+  "e": "En adquisiciones para trabajo adaptativo, la solicitud describe la visión, los objetivos y un backlog inicial priorizado, junto con el modo de trabajo, en lugar de una especificación cerrada. Así los oferentes cotizan sobre la misma base y el comprador conserva la flexibilidad para reprioritizar."
+},
+{
+  "id": "pr03-017",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Al evaluar tres propuestas para un equipo externo que trabajará con el propietario del producto en iteraciones de dos semanas, el director del proyecto nota que una de ellas tiene el precio más bajo, pero no describe cómo colaborará, demostrará avances ni se adaptará a cambios de prioridad. ¿Cómo debe proceder?",
+  "o": [
+    "Evaluar también la forma de trabajo ágil de cada oferente y pedir aclaraciones antes de adjudicar",
+    "Adjudicar a la oferta de menor precio, porque las formas de colaboración se pueden acordar durante el contrato",
+    "Descalificar de inmediato esa propuesta por omitir información, sin solicitar aclaraciones",
+    "Seleccionar la propuesta más cara, ya que un precio mayor asegura una colaboración mejor"
+  ],
+  "m": 1,
+  "w": [
+    "El precio más bajo no garantiza valor si el proveedor no puede colaborar ni adaptarse; dejar la colaboración para después traslada el riesgo al proyecto.",
+    "Descartar sin pedir aclaraciones puede eliminar a un proveedor capaz; primero se analiza la información faltante con base en los criterios publicados.",
+    "El precio alto no demuestra capacidad ni colaboración; la decisión debe basarse en los criterios de evaluación, no en suposiciones sobre el precio."
+  ],
+  "e": "En contratos para entregas iterativas, además del precio y la capacidad técnica se evalúan la colaboración, la transparencia del avance y la capacidad de adaptarse a cambios de prioridad. Cuando una oferta es ambigua, se piden aclaraciones conforme a los criterios publicados antes de adjudicar."
+},
+{
+  "id": "pr03-018",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un proveedor externo acaba de ser adjudicado para desarrollar el módulo de reportes de un proyecto híbrido, donde otras áreas siguen un plan predictivo y el equipo del proveedor trabajará con tableros ágiles. ¿Qué debe hacer primero el director del proyecto tras la firma del contrato?",
+  "o": [
+    "Hacer una reunión de arranque para alinear expectativas, canales de comunicación y cadencia de informes",
+    "Esperar al primer informe mensual del proveedor para identificar posibles desalineaciones en la entrega",
+    "Enviar al proveedor el plan completo de dirección del proyecto sin una reunión de explicación",
+    "Exigir que el proveedor adopte de inmediato todas las herramientas internas de la organización"
+  ],
+  "m": 1,
+  "w": [
+    "Esperar un mes antes de alinear expectativas permite que el proveedor trabaje con supuestos distintos, y las diferencias aparecen cuando ya hay retrabajo.",
+    "Enviar documentos sin explicarlos deja la interpretación al proveedor; la comunicación directa asegura que ambos equipos entiendan roles, canales y reportes.",
+    "Imponer todas las herramientas internas sin analizar su necesidad genera fricción y costos de adaptación; se acuerda lo mínimo necesario para integrar la información."
+  ],
+  "e": "La reunión de arranque con el proveedor establece una comprensión compartida de los objetivos, roles, canales de comunicación, cadencia de reportes y forma de trabajo. En entornos híbridos es clave acordar cómo se integrará la información del equipo ágil con el plan predictivo."
+},
+{
+  "id": "pr03-019",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Una compañía de biotecnología contratará a un laboratorio para un estudio de desarrollo cuyo alcance exacto es incierto. Quiere reembolsar los costos reales del laboratorio y pagarle una ganancia equivalente a una cifra fija, que no varíe aunque los costos cambien. ¿Qué tipo de contrato corresponde?",
+  "o": [
+    "Costo más honorarios fijos",
+    "Precio fijo cerrado",
+    "Costo más honorarios por incentivos",
+    "Tiempo y materiales"
+  ],
+  "m": 1,
+  "w": [
+    "En el precio fijo cerrado el vendedor asume el riesgo de sobrecosto y no se le reembolsan costos reales; el alcance incierto lo hace inviable.",
+    "En este tipo de contrato la ganancia varía según el desempeño frente a metas de costo; aquí la ganancia es una cifra fija independiente de los costos.",
+    "Tiempo y materiales paga por tarifas de hora y materiales, con el margen incluido en la tarifa; no reembolsa costos reales más una cifra fija de honorarios."
+  ],
+  "e": "En un contrato de costo más honorarios fijos el comprador reembolsa los costos permitidos del vendedor y le paga un honorario fijo, calculado sobre el costo estimado inicial, que no cambia aunque los costos reales sí lo hagan. Es útil cuando el alcance no puede definirse con precisión."
+},
+{
+  "id": "pr03-020",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Una autoridad portuaria contratará durante cuatro años el suministro de acero para ampliar un muelle, y los precios del metal han fluctuado mucho. El vendedor se resiste a firmar un precio fijo por todo el periodo. ¿Qué tipo de contrato protege a ambas partes de la inflación y de los cambios del mercado?",
+  "o": [
+    "Precio fijo con ajuste económico de precio",
+    "Precio fijo cerrado, con el valor acordado para los cuatro años completos",
+    "Precio fijo con incentivos, con un precio techo estricto para el vendedor",
+    "Costo más porcentaje del costo, con ganancia proporcional al gasto"
+  ],
+  "m": 1,
+  "w": [
+    "Un precio fijo cerrado congela el valor por cuatro años; si el metal sube, el vendedor absorbe la pérdida, y por eso se resiste a firmarlo.",
+    "El precio fijo con incentivos premia o penaliza el desempeño en costos hasta un precio techo, pero no ajusta el precio por variaciones del mercado ni por inflación.",
+    "El costo más porcentaje del costo no incentiva el control del gasto y no está diseñado para cubrir la inflación con ajustes predefinidos."
+  ],
+  "e": "El contrato de precio fijo con ajuste económico de precio mantiene un valor fijo, pero incluye ajustes predefinidos por inflación o por cambios en el costo de insumos específicos. Se usa en contratos de varios años, donde el riesgo de mercado no puede recaer sobre una sola parte."
+}
+,
+{
+  "id": "pr03-021",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "El patrocinador de un producto digital quiere contratar a un proveedor para desarrollarlo por iteraciones, con un backlog del producto que cambiará de prioridades con frecuencia, pero exige un control claro del gasto máximo. ¿Qué modalidad contractual es la más adecuada?",
+  "o": [
+    "Tiempo y materiales con un monto máximo y revisión al final de cada iteración",
+    "Precio fijo cerrado calculado sobre el backlog inicial y sin posibilidad de ajuste",
+    "Costo más porcentaje del costo, sin un límite para el gasto total del proyecto",
+    "Precio fijo cerrado con penalización por cada cambio de prioridad solicitado"
+  ],
+  "m": 1,
+  "w": [
+    "Un precio fijo cerrado sobre el backlog inicial no admite los cambios de prioridad previstos y obliga a renegociar cada cambio, lo que choca con la forma de trabajo.",
+    "Sin límite de gasto el patrocinador no controla el presupuesto; además, pagar un porcentaje del costo no incentiva la eficiencia.",
+    "Penalizar los cambios de prioridad desalienta justamente la adaptación que el producto requiere y convierte cada reordenamiento en un conflicto."
+  ],
+  "e": "Para trabajo iterativo con alcance cambiante, el tiempo y materiales con un tope combina flexibilidad con control del gasto, y la revisión al cierre de cada iteración permite decidir si se continúa, se ajusta el alcance o se termina. Los precios fijos rígidos suelen trasladar fricción a los cambios."
+},
+{
+  "id": "pr03-022",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un proyecto híbrido de modernización de una planta requiere instalar equipos con especificaciones completamente definidas y, luego, personalizar un software de control cuyo alcance se afinará mediante pruebas con los operadores. Se contratará a un único proveedor para ambos trabajos. ¿Qué estructura contractual es la más adecuada?",
+  "o": [
+    "Un acuerdo marco con precio fijo para la instalación y tiempo y materiales con tope para el software",
+    "Un contrato único de precio fijo cerrado para toda la modernización, instalación y software incluidos",
+    "Un contrato único de tiempo y materiales sin tope para todo el trabajo, de instalación y de software",
+    "Un acuerdo de costo más porcentaje del costo para la instalación y precio fijo para el software"
+  ],
+  "m": 1,
+  "w": [
+    "Un precio fijo cerrado para el software trasladaría al proveedor un riesgo de alcance incierto, que suele cubrir con sobreprecio o con disputas por cambios.",
+    "Usar tiempo y materiales sin tope para la instalación pierde la certeza de costo que el alcance definido permite, y deja sin límite el gasto del software.",
+    "Invertir las modalidades asigna el riesgo en sentido contrario: el trabajo definido no necesita reembolso de costos y el incierto no se ajusta a un precio fijo."
+  ],
+  "e": "Los proyectos híbridos suelen combinar tipos de contrato dentro de un acuerdo marco: precio fijo para el trabajo bien definido, que da certeza de costo, y modalidades flexibles con límite para el trabajo incierto. Así el riesgo se asigna según el grado de definición del alcance de cada parte."
+},
+{
+  "id": "pr03-023",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un contrato de costo reembolsable para la construcción de un puente indica, en el informe del proveedor a la fecha de corte, un valor planificado de 450, un valor ganado de 400 y un costo real de 500 (en miles). ¿Qué indican estos datos sobre el desempeño del proveedor?",
+  "o": [
+    "Está sobre el costo previsto y atrasado respecto del cronograma",
+    "Está bajo el costo previsto y adelantado respecto del cronograma",
+    "Está sobre el costo previsto, pero adelantado respecto del cronograma",
+    "Está bajo el costo previsto, pero atrasado respecto del cronograma"
+  ],
+  "m": 1,
+  "w": [
+    "Un costo real mayor que el valor ganado implica un índice de desempeño del costo menor que 1, es decir, un gasto por encima del previsto.",
+    "El índice de desempeño del cronograma es menor que 1 (400 entre 450), por lo que el proveedor está atrasado y no adelantado.",
+    "El costo real (500) excede el valor ganado (400): el índice de desempeño del costo es 0.8, lo que indica sobrecosto y no ahorro."
+  ],
+  "e": "El índice de desempeño del costo es valor ganado entre costo real: 400/500 = 0.8; el del cronograma es valor ganado entre valor planificado: 400/450, cerca de 0.89. Ambos son menores que 1, así que hay sobrecosto y atraso. En un contrato reembolsable el comprador asume el sobrecosto, por lo que debe vigilar estas variaciones."
+},
+{
+  "id": "pr03-024",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un proveedor aporta dos equipos a un producto ágil y durante tres iteraciones seguidas no ha cumplido el objetivo de la iteración. El contrato permite aplicar sanciones económicas. ¿Qué debe hacer primero el director del proyecto?",
+  "o": [
+    "Analizar los datos con el proveedor en una retrospectiva conjunta y acordar acciones de mejora",
+    "Aplicar de inmediato la sanción económica que el contrato prevé por incumplir el objetivo de la iteración",
+    "Reemplazar a los dos equipos del proveedor sin analizar las causas del incumplimiento",
+    "Solicitar un plan de entrega detallado por escrito y esperar tres iteraciones adicionales para evaluarlo"
+  ],
+  "m": 1,
+  "w": [
+    "Sancionar sin analizar las causas puede ser prematuro y deteriora la colaboración; las sanciones son un recurso posterior si fallan las acciones de mejora.",
+    "Reemplazar equipos sin conocer la causa, como dependencias o historias mal refinadas, puede repetir el problema y cuesta tiempo de reincorporación.",
+    "Esperar tres iteraciones más prolonga un desvío ya evidente; los datos disponibles permiten actuar de inmediato."
+  ],
+  "e": "En entornos ágiles el desempeño del proveedor se revisa con transparencia, usando datos como el cumplimiento de los objetivos de iteración, y se atiende primero con inspección y adaptación en conjunto con el proveedor. Las medidas contractuales, como las sanciones, se reservan para cuando no se logra mejorar."
+},
+{
+  "id": "pr03-025",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "El proveedor que desarrolla un producto afirma haber entregado a tiempo todas las historias de usuario de las últimas cuatro iteraciones y presenta su velocidad como evidencia. Sin embargo, el propietario del producto ya rechazó varias entregas en las pruebas de aceptación por defectos. ¿Qué enfoque debe usar el director del proyecto para evaluar objetivamente al proveedor?",
+  "o": [
+    "Medir calidad y valor entregado: defectos tras la aceptación y cumplimiento de la definición de terminado",
+    "Usar la velocidad del proveedor como medida principal, porque refleja el volumen de trabajo que completa en cada iteración",
+    "Comparar las horas facturadas por el proveedor con las horas estimadas en el contrato",
+    "Evaluar el desempeño según el número de historias comprometidas, sin considerar su aceptación"
+  ],
+  "m": 1,
+  "w": [
+    "La velocidad mide volumen de trabajo y es fácil de inflar; no demuestra que lo entregado cumpla la definición de terminado ni que genere valor.",
+    "Comparar horas facturadas con las estimadas mide esfuerzo, no resultados; un proveedor puede cumplir las horas y aun así entregar incrementos defectuosos.",
+    "Contar historias comprometidas premia la cantidad prometida; lo relevante es cuántas se aceptan sin defectos."
+  ],
+  "e": "En el trabajo ágil, el valor y la calidad de los incrementos son mejores indicadores del desempeño del proveedor que las medidas de actividad (velocidad, horas, historias comprometidas), que pueden manipularse. Los defectos escapados y el cumplimiento de la definición de terminado muestran si el trabajo está realmente terminado."
+}
+
+]}

@@ -1,0 +1,3553 @@
+{
+ "questions": [
+  {
+   "id": "mass-001-1",
+   "d": "D1",
+   "r": [
+    "vpc"
+   ],
+   "q": "Una organización necesita que los recursos públicos y privados tengan rutas distintas y solo la subred pública tenga una ruta al Internet Gateway. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Subredes públicas y privadas con tablas de rutas separadas",
+    "Poner todas las instancias en una subred pública",
+    "Usar una sola ruta para todos los recursos",
+    "Asignar una IP pública a cada base de datos"
+   ],
+   "e": "Las tablas de rutas separan el acceso y permiten que solo los recursos destinados a Internet sean públicos.",
+   "w": [
+    "No satisface el requisito principal: poner todas las instancias en una subred pública.",
+    "No es la opción adecuada porque usar una sola ruta para todos los recursos.",
+    "No resuelve el escenario descrito: asignar una ip pública a cada base de datos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-2",
+   "d": "D1",
+   "r": [
+    "vpc"
+   ],
+   "q": "Durante el diseño de una solución se establece que los recursos públicos y privados tengan rutas distintas y solo la subred pública tenga una ruta al Internet Gateway. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Subredes públicas y privadas con tablas de rutas separadas",
+    "Poner todas las instancias en una subred pública",
+    "Usar una sola ruta para todos los recursos",
+    "Asignar una IP pública a cada base de datos"
+   ],
+   "e": "Las tablas de rutas separan el acceso y permiten que solo los recursos destinados a Internet sean públicos.",
+   "w": [
+    "No satisface el requisito principal: poner todas las instancias en una subred pública.",
+    "No es la opción adecuada porque usar una sola ruta para todos los recursos.",
+    "No resuelve el escenario descrito: asignar una ip pública a cada base de datos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-3",
+   "d": "D1",
+   "r": [
+    "vpc"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los recursos públicos y privados tengan rutas distintas y solo la subred pública tenga una ruta al Internet Gateway. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Subredes públicas y privadas con tablas de rutas separadas",
+    "Poner todas las instancias en una subred pública",
+    "Usar una sola ruta para todos los recursos",
+    "Asignar una IP pública a cada base de datos"
+   ],
+   "e": "Las tablas de rutas separan el acceso y permiten que solo los recursos destinados a Internet sean públicos.",
+   "w": [
+    "No satisface el requisito principal: poner todas las instancias en una subred pública.",
+    "No es la opción adecuada porque usar una sola ruta para todos los recursos.",
+    "No resuelve el escenario descrito: asignar una ip pública a cada base de datos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-4",
+   "d": "D1",
+   "r": [
+    "vpc"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los recursos públicos y privados tengan rutas distintas y solo la subred pública tenga una ruta al Internet Gateway. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Subredes públicas y privadas con tablas de rutas separadas",
+    "Poner todas las instancias en una subred pública",
+    "Usar una sola ruta para todos los recursos",
+    "Asignar una IP pública a cada base de datos"
+   ],
+   "e": "Las tablas de rutas separan el acceso y permiten que solo los recursos destinados a Internet sean públicos.",
+   "w": [
+    "No satisface el requisito principal: poner todas las instancias en una subred pública.",
+    "No es la opción adecuada porque usar una sola ruta para todos los recursos.",
+    "No resuelve el escenario descrito: asignar una ip pública a cada base de datos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-1",
+   "d": "D1",
+   "r": [
+    "route-table"
+   ],
+   "q": "Una organización necesita que una subred envíe tráfico destinado a otra red mediante el siguiente salto apropiado. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Una tabla de rutas asociada a la subred",
+    "Un grupo de seguridad sin rutas",
+    "Una política de contraseñas",
+    "Un bucket de S3"
+   ],
+   "e": "Las tablas de rutas determinan el siguiente salto de los paquetes.",
+   "w": [
+    "No satisface el requisito principal: un grupo de seguridad sin rutas.",
+    "No es la opción adecuada porque una política de contraseñas.",
+    "No resuelve el escenario descrito: un bucket de s3."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-2",
+   "d": "D1",
+   "r": [
+    "route-table"
+   ],
+   "q": "Durante el diseño de una solución se establece que una subred envíe tráfico destinado a otra red mediante el siguiente salto apropiado. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Una tabla de rutas asociada a la subred",
+    "Un grupo de seguridad sin rutas",
+    "Una política de contraseñas",
+    "Un bucket de S3"
+   ],
+   "e": "Las tablas de rutas determinan el siguiente salto de los paquetes.",
+   "w": [
+    "No satisface el requisito principal: un grupo de seguridad sin rutas.",
+    "No es la opción adecuada porque una política de contraseñas.",
+    "No resuelve el escenario descrito: un bucket de s3."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-3",
+   "d": "D1",
+   "r": [
+    "route-table"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una subred envíe tráfico destinado a otra red mediante el siguiente salto apropiado. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Una tabla de rutas asociada a la subred",
+    "Un grupo de seguridad sin rutas",
+    "Una política de contraseñas",
+    "Un bucket de S3"
+   ],
+   "e": "Las tablas de rutas determinan el siguiente salto de los paquetes.",
+   "w": [
+    "No satisface el requisito principal: un grupo de seguridad sin rutas.",
+    "No es la opción adecuada porque una política de contraseñas.",
+    "No resuelve el escenario descrito: un bucket de s3."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-4",
+   "d": "D1",
+   "r": [
+    "route-table"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una subred envíe tráfico destinado a otra red mediante el siguiente salto apropiado. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Una tabla de rutas asociada a la subred",
+    "Un grupo de seguridad sin rutas",
+    "Una política de contraseñas",
+    "Un bucket de S3"
+   ],
+   "e": "Las tablas de rutas determinan el siguiente salto de los paquetes.",
+   "w": [
+    "No satisface el requisito principal: un grupo de seguridad sin rutas.",
+    "No es la opción adecuada porque una política de contraseñas.",
+    "No resuelve el escenario descrito: un bucket de s3."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-1",
+   "d": "D1",
+   "r": [
+    "internet-gateway"
+   ],
+   "q": "Una organización necesita que las instancias de una subred pública tengan conectividad directa con Internet. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un Internet Gateway asociado a la VPC",
+    "Una NAT Gateway sin ruta pública",
+    "Un volumen EBS",
+    "Una cola SQS"
+   ],
+   "e": "Un Internet Gateway permite comunicación entre la VPC e Internet cuando existen rutas y direcciones adecuadas.",
+   "w": [
+    "No satisface el requisito principal: una nat gateway sin ruta pública.",
+    "No es la opción adecuada porque un volumen ebs.",
+    "No resuelve el escenario descrito: una cola sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-2",
+   "d": "D1",
+   "r": [
+    "internet-gateway"
+   ],
+   "q": "Durante el diseño de una solución se establece que las instancias de una subred pública tengan conectividad directa con Internet. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un Internet Gateway asociado a la VPC",
+    "Una NAT Gateway sin ruta pública",
+    "Un volumen EBS",
+    "Una cola SQS"
+   ],
+   "e": "Un Internet Gateway permite comunicación entre la VPC e Internet cuando existen rutas y direcciones adecuadas.",
+   "w": [
+    "No satisface el requisito principal: una nat gateway sin ruta pública.",
+    "No es la opción adecuada porque un volumen ebs.",
+    "No resuelve el escenario descrito: una cola sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-3",
+   "d": "D1",
+   "r": [
+    "internet-gateway"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las instancias de una subred pública tengan conectividad directa con Internet. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un Internet Gateway asociado a la VPC",
+    "Una NAT Gateway sin ruta pública",
+    "Un volumen EBS",
+    "Una cola SQS"
+   ],
+   "e": "Un Internet Gateway permite comunicación entre la VPC e Internet cuando existen rutas y direcciones adecuadas.",
+   "w": [
+    "No satisface el requisito principal: una nat gateway sin ruta pública.",
+    "No es la opción adecuada porque un volumen ebs.",
+    "No resuelve el escenario descrito: una cola sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-4",
+   "d": "D1",
+   "r": [
+    "internet-gateway"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las instancias de una subred pública tengan conectividad directa con Internet. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un Internet Gateway asociado a la VPC",
+    "Una NAT Gateway sin ruta pública",
+    "Un volumen EBS",
+    "Una cola SQS"
+   ],
+   "e": "Un Internet Gateway permite comunicación entre la VPC e Internet cuando existen rutas y direcciones adecuadas.",
+   "w": [
+    "No satisface el requisito principal: una nat gateway sin ruta pública.",
+    "No es la opción adecuada porque un volumen ebs.",
+    "No resuelve el escenario descrito: una cola sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-1",
+   "d": "D1",
+   "r": [
+    "nat-gateway"
+   ],
+   "q": "Una organización necesita que las instancias privadas inicien conexiones hacia Internet sin aceptar conexiones iniciadas desde Internet. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Una NAT Gateway en una subred pública",
+    "Un Internet Gateway conectado directamente a la subred privada",
+    "Una IP pública en cada instancia privada",
+    "Un bucket público"
+   ],
+   "e": "La NAT Gateway proporciona salida para subredes privadas y no expone directamente sus instancias.",
+   "w": [
+    "No satisface el requisito principal: un internet gateway conectado directamente a la subred privada.",
+    "No es la opción adecuada porque una ip pública en cada instancia privada.",
+    "No resuelve el escenario descrito: un bucket público."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-2",
+   "d": "D1",
+   "r": [
+    "nat-gateway"
+   ],
+   "q": "Durante el diseño de una solución se establece que las instancias privadas inicien conexiones hacia Internet sin aceptar conexiones iniciadas desde Internet. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Una NAT Gateway en una subred pública",
+    "Un Internet Gateway conectado directamente a la subred privada",
+    "Una IP pública en cada instancia privada",
+    "Un bucket público"
+   ],
+   "e": "La NAT Gateway proporciona salida para subredes privadas y no expone directamente sus instancias.",
+   "w": [
+    "No satisface el requisito principal: un internet gateway conectado directamente a la subred privada.",
+    "No es la opción adecuada porque una ip pública en cada instancia privada.",
+    "No resuelve el escenario descrito: un bucket público."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-3",
+   "d": "D1",
+   "r": [
+    "nat-gateway"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las instancias privadas inicien conexiones hacia Internet sin aceptar conexiones iniciadas desde Internet. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Una NAT Gateway en una subred pública",
+    "Un Internet Gateway conectado directamente a la subred privada",
+    "Una IP pública en cada instancia privada",
+    "Un bucket público"
+   ],
+   "e": "La NAT Gateway proporciona salida para subredes privadas y no expone directamente sus instancias.",
+   "w": [
+    "No satisface el requisito principal: un internet gateway conectado directamente a la subred privada.",
+    "No es la opción adecuada porque una ip pública en cada instancia privada.",
+    "No resuelve el escenario descrito: un bucket público."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-4",
+   "d": "D1",
+   "r": [
+    "nat-gateway"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las instancias privadas inicien conexiones hacia Internet sin aceptar conexiones iniciadas desde Internet. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Una NAT Gateway en una subred pública",
+    "Un Internet Gateway conectado directamente a la subred privada",
+    "Una IP pública en cada instancia privada",
+    "Un bucket público"
+   ],
+   "e": "La NAT Gateway proporciona salida para subredes privadas y no expone directamente sus instancias.",
+   "w": [
+    "No satisface el requisito principal: un internet gateway conectado directamente a la subred privada.",
+    "No es la opción adecuada porque una ip pública en cada instancia privada.",
+    "No resuelve el escenario descrito: un bucket público."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-1",
+   "d": "D1",
+   "r": [
+    "sg-nacl"
+   ],
+   "q": "Una organización necesita que las respuestas de una conexión permitida regresen automáticamente sin una regla de entrada adicional. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un grupo de seguridad con estado",
+    "Una NACL sin estado",
+    "Una tabla de rutas",
+    "Una política de bucket"
+   ],
+   "e": "Los grupos de seguridad tienen estado y permiten automáticamente el tráfico de respuesta.",
+   "w": [
+    "No satisface el requisito principal: una nacl sin estado.",
+    "No es la opción adecuada porque una tabla de rutas.",
+    "No resuelve el escenario descrito: una política de bucket."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-2",
+   "d": "D1",
+   "r": [
+    "sg-nacl"
+   ],
+   "q": "Durante el diseño de una solución se establece que las respuestas de una conexión permitida regresen automáticamente sin una regla de entrada adicional. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un grupo de seguridad con estado",
+    "Una NACL sin estado",
+    "Una tabla de rutas",
+    "Una política de bucket"
+   ],
+   "e": "Los grupos de seguridad tienen estado y permiten automáticamente el tráfico de respuesta.",
+   "w": [
+    "No satisface el requisito principal: una nacl sin estado.",
+    "No es la opción adecuada porque una tabla de rutas.",
+    "No resuelve el escenario descrito: una política de bucket."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-3",
+   "d": "D1",
+   "r": [
+    "sg-nacl"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las respuestas de una conexión permitida regresen automáticamente sin una regla de entrada adicional. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un grupo de seguridad con estado",
+    "Una NACL sin estado",
+    "Una tabla de rutas",
+    "Una política de bucket"
+   ],
+   "e": "Los grupos de seguridad tienen estado y permiten automáticamente el tráfico de respuesta.",
+   "w": [
+    "No satisface el requisito principal: una nacl sin estado.",
+    "No es la opción adecuada porque una tabla de rutas.",
+    "No resuelve el escenario descrito: una política de bucket."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-4",
+   "d": "D1",
+   "r": [
+    "sg-nacl"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las respuestas de una conexión permitida regresen automáticamente sin una regla de entrada adicional. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un grupo de seguridad con estado",
+    "Una NACL sin estado",
+    "Una tabla de rutas",
+    "Una política de bucket"
+   ],
+   "e": "Los grupos de seguridad tienen estado y permiten automáticamente el tráfico de respuesta.",
+   "w": [
+    "No satisface el requisito principal: una nacl sin estado.",
+    "No es la opción adecuada porque una tabla de rutas.",
+    "No resuelve el escenario descrito: una política de bucket."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-1",
+   "d": "D1",
+   "r": [
+    "sg-nacl"
+   ],
+   "q": "Una organización necesita que se deniegue explícitamente tráfico de una dirección a nivel de subred. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Una NACL con una regla de denegación",
+    "Un grupo de seguridad, que solo tiene reglas de permiso",
+    "Un registro de Route 53",
+    "Una clave KMS"
+   ],
+   "e": "Las NACL son sin estado y admiten reglas de permiso y denegación a nivel de subred.",
+   "w": [
+    "No satisface el requisito principal: un grupo de seguridad, que solo tiene reglas de permiso.",
+    "No es la opción adecuada porque un registro de route 53.",
+    "No resuelve el escenario descrito: una clave kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-2",
+   "d": "D1",
+   "r": [
+    "sg-nacl"
+   ],
+   "q": "Durante el diseño de una solución se establece que se deniegue explícitamente tráfico de una dirección a nivel de subred. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Una NACL con una regla de denegación",
+    "Un grupo de seguridad, que solo tiene reglas de permiso",
+    "Un registro de Route 53",
+    "Una clave KMS"
+   ],
+   "e": "Las NACL son sin estado y admiten reglas de permiso y denegación a nivel de subred.",
+   "w": [
+    "No satisface el requisito principal: un grupo de seguridad, que solo tiene reglas de permiso.",
+    "No es la opción adecuada porque un registro de route 53.",
+    "No resuelve el escenario descrito: una clave kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-3",
+   "d": "D1",
+   "r": [
+    "sg-nacl"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se deniegue explícitamente tráfico de una dirección a nivel de subred. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Una NACL con una regla de denegación",
+    "Un grupo de seguridad, que solo tiene reglas de permiso",
+    "Un registro de Route 53",
+    "Una clave KMS"
+   ],
+   "e": "Las NACL son sin estado y admiten reglas de permiso y denegación a nivel de subred.",
+   "w": [
+    "No satisface el requisito principal: un grupo de seguridad, que solo tiene reglas de permiso.",
+    "No es la opción adecuada porque un registro de route 53.",
+    "No resuelve el escenario descrito: una clave kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-4",
+   "d": "D1",
+   "r": [
+    "sg-nacl"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se deniegue explícitamente tráfico de una dirección a nivel de subred. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Una NACL con una regla de denegación",
+    "Un grupo de seguridad, que solo tiene reglas de permiso",
+    "Un registro de Route 53",
+    "Una clave KMS"
+   ],
+   "e": "Las NACL son sin estado y admiten reglas de permiso y denegación a nivel de subred.",
+   "w": [
+    "No satisface el requisito principal: un grupo de seguridad, que solo tiene reglas de permiso.",
+    "No es la opción adecuada porque un registro de route 53.",
+    "No resuelve el escenario descrito: una clave kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-1",
+   "d": "D1",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Una organización necesita que las instancias privadas accedan a S3 sin NAT Gateway ni Internet pública. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un punto de enlace de VPC de tipo gateway para S3",
+    "Una IP pública por instancia",
+    "Una VPN a un servidor externo",
+    "Un Internet Gateway sin tabla de rutas"
+   ],
+   "e": "El gateway endpoint ofrece acceso privado a S3 desde la VPC.",
+   "w": [
+    "No satisface el requisito principal: una ip pública por instancia.",
+    "No es la opción adecuada porque una vpn a un servidor externo.",
+    "No resuelve el escenario descrito: un internet gateway sin tabla de rutas."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-2",
+   "d": "D1",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Durante el diseño de una solución se establece que las instancias privadas accedan a S3 sin NAT Gateway ni Internet pública. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un punto de enlace de VPC de tipo gateway para S3",
+    "Una IP pública por instancia",
+    "Una VPN a un servidor externo",
+    "Un Internet Gateway sin tabla de rutas"
+   ],
+   "e": "El gateway endpoint ofrece acceso privado a S3 desde la VPC.",
+   "w": [
+    "No satisface el requisito principal: una ip pública por instancia.",
+    "No es la opción adecuada porque una vpn a un servidor externo.",
+    "No resuelve el escenario descrito: un internet gateway sin tabla de rutas."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-3",
+   "d": "D1",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las instancias privadas accedan a S3 sin NAT Gateway ni Internet pública. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un punto de enlace de VPC de tipo gateway para S3",
+    "Una IP pública por instancia",
+    "Una VPN a un servidor externo",
+    "Un Internet Gateway sin tabla de rutas"
+   ],
+   "e": "El gateway endpoint ofrece acceso privado a S3 desde la VPC.",
+   "w": [
+    "No satisface el requisito principal: una ip pública por instancia.",
+    "No es la opción adecuada porque una vpn a un servidor externo.",
+    "No resuelve el escenario descrito: un internet gateway sin tabla de rutas."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-4",
+   "d": "D1",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las instancias privadas accedan a S3 sin NAT Gateway ni Internet pública. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un punto de enlace de VPC de tipo gateway para S3",
+    "Una IP pública por instancia",
+    "Una VPN a un servidor externo",
+    "Un Internet Gateway sin tabla de rutas"
+   ],
+   "e": "El gateway endpoint ofrece acceso privado a S3 desde la VPC.",
+   "w": [
+    "No satisface el requisito principal: una ip pública por instancia.",
+    "No es la opción adecuada porque una vpn a un servidor externo.",
+    "No resuelve el escenario descrito: un internet gateway sin tabla de rutas."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-1",
+   "d": "D1",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Una organización necesita que una aplicación acceda a un servicio compatible mediante interfaces de red privadas en subredes. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un punto de enlace de VPC de tipo interfaz",
+    "Una NACL como sustituto de DNS",
+    "Una ruta a un bucket público",
+    "Una instancia bastión para cada solicitud"
+   ],
+   "e": "Los interface endpoints usan interfaces de red privadas y PrivateLink.",
+   "w": [
+    "No satisface el requisito principal: una nacl como sustituto de dns.",
+    "No es la opción adecuada porque una ruta a un bucket público.",
+    "No resuelve el escenario descrito: una instancia bastión para cada solicitud."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-2",
+   "d": "D1",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Durante el diseño de una solución se establece que una aplicación acceda a un servicio compatible mediante interfaces de red privadas en subredes. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un punto de enlace de VPC de tipo interfaz",
+    "Una NACL como sustituto de DNS",
+    "Una ruta a un bucket público",
+    "Una instancia bastión para cada solicitud"
+   ],
+   "e": "Los interface endpoints usan interfaces de red privadas y PrivateLink.",
+   "w": [
+    "No satisface el requisito principal: una nacl como sustituto de dns.",
+    "No es la opción adecuada porque una ruta a un bucket público.",
+    "No resuelve el escenario descrito: una instancia bastión para cada solicitud."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-3",
+   "d": "D1",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una aplicación acceda a un servicio compatible mediante interfaces de red privadas en subredes. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un punto de enlace de VPC de tipo interfaz",
+    "Una NACL como sustituto de DNS",
+    "Una ruta a un bucket público",
+    "Una instancia bastión para cada solicitud"
+   ],
+   "e": "Los interface endpoints usan interfaces de red privadas y PrivateLink.",
+   "w": [
+    "No satisface el requisito principal: una nacl como sustituto de dns.",
+    "No es la opción adecuada porque una ruta a un bucket público.",
+    "No resuelve el escenario descrito: una instancia bastión para cada solicitud."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-4",
+   "d": "D1",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una aplicación acceda a un servicio compatible mediante interfaces de red privadas en subredes. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un punto de enlace de VPC de tipo interfaz",
+    "Una NACL como sustituto de DNS",
+    "Una ruta a un bucket público",
+    "Una instancia bastión para cada solicitud"
+   ],
+   "e": "Los interface endpoints usan interfaces de red privadas y PrivateLink.",
+   "w": [
+    "No satisface el requisito principal: una nacl como sustituto de dns.",
+    "No es la opción adecuada porque una ruta a un bucket público.",
+    "No resuelve el escenario descrito: una instancia bastión para cada solicitud."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-1",
+   "d": "D1",
+   "r": [
+    "iam-cross-account"
+   ],
+   "q": "Una organización necesita que una cuenta asuma permisos temporales en otra sin compartir claves de larga duración. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un rol IAM entre cuentas con una política de confianza",
+    "Un usuario raíz compartido",
+    "Una clave de acceso enviada por correo",
+    "Un bucket con credenciales"
+   ],
+   "e": "El rol entre cuentas entrega credenciales temporales y define quién puede asumirlo.",
+   "w": [
+    "No satisface el requisito principal: un usuario raíz compartido.",
+    "No es la opción adecuada porque una clave de acceso enviada por correo.",
+    "No resuelve el escenario descrito: un bucket con credenciales."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-2",
+   "d": "D1",
+   "r": [
+    "iam-cross-account"
+   ],
+   "q": "Durante el diseño de una solución se establece que una cuenta asuma permisos temporales en otra sin compartir claves de larga duración. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un rol IAM entre cuentas con una política de confianza",
+    "Un usuario raíz compartido",
+    "Una clave de acceso enviada por correo",
+    "Un bucket con credenciales"
+   ],
+   "e": "El rol entre cuentas entrega credenciales temporales y define quién puede asumirlo.",
+   "w": [
+    "No satisface el requisito principal: un usuario raíz compartido.",
+    "No es la opción adecuada porque una clave de acceso enviada por correo.",
+    "No resuelve el escenario descrito: un bucket con credenciales."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-3",
+   "d": "D1",
+   "r": [
+    "iam-cross-account"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una cuenta asuma permisos temporales en otra sin compartir claves de larga duración. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un rol IAM entre cuentas con una política de confianza",
+    "Un usuario raíz compartido",
+    "Una clave de acceso enviada por correo",
+    "Un bucket con credenciales"
+   ],
+   "e": "El rol entre cuentas entrega credenciales temporales y define quién puede asumirlo.",
+   "w": [
+    "No satisface el requisito principal: un usuario raíz compartido.",
+    "No es la opción adecuada porque una clave de acceso enviada por correo.",
+    "No resuelve el escenario descrito: un bucket con credenciales."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-4",
+   "d": "D1",
+   "r": [
+    "iam-cross-account"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una cuenta asuma permisos temporales en otra sin compartir claves de larga duración. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un rol IAM entre cuentas con una política de confianza",
+    "Un usuario raíz compartido",
+    "Una clave de acceso enviada por correo",
+    "Un bucket con credenciales"
+   ],
+   "e": "El rol entre cuentas entrega credenciales temporales y define quién puede asumirlo.",
+   "w": [
+    "No satisface el requisito principal: un usuario raíz compartido.",
+    "No es la opción adecuada porque una clave de acceso enviada por correo.",
+    "No resuelve el escenario descrito: un bucket con credenciales."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-1",
+   "d": "D1",
+   "r": [
+    "kms-rotation"
+   ],
+   "q": "Una organización necesita que los datos se cifren con una clave administrada por el cliente y se controle su uso mediante políticas. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Una clave administrada por el cliente en AWS KMS",
+    "Una contraseña en el código",
+    "Un grupo de seguridad",
+    "Una etiqueta de costo"
+   ],
+   "e": "KMS permite controlar claves, permisos y operaciones criptográficas.",
+   "w": [
+    "No satisface el requisito principal: una contraseña en el código.",
+    "No es la opción adecuada porque un grupo de seguridad.",
+    "No resuelve el escenario descrito: una etiqueta de costo."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-2",
+   "d": "D1",
+   "r": [
+    "kms-rotation"
+   ],
+   "q": "Durante el diseño de una solución se establece que los datos se cifren con una clave administrada por el cliente y se controle su uso mediante políticas. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Una clave administrada por el cliente en AWS KMS",
+    "Una contraseña en el código",
+    "Un grupo de seguridad",
+    "Una etiqueta de costo"
+   ],
+   "e": "KMS permite controlar claves, permisos y operaciones criptográficas.",
+   "w": [
+    "No satisface el requisito principal: una contraseña en el código.",
+    "No es la opción adecuada porque un grupo de seguridad.",
+    "No resuelve el escenario descrito: una etiqueta de costo."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-3",
+   "d": "D1",
+   "r": [
+    "kms-rotation"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los datos se cifren con una clave administrada por el cliente y se controle su uso mediante políticas. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Una clave administrada por el cliente en AWS KMS",
+    "Una contraseña en el código",
+    "Un grupo de seguridad",
+    "Una etiqueta de costo"
+   ],
+   "e": "KMS permite controlar claves, permisos y operaciones criptográficas.",
+   "w": [
+    "No satisface el requisito principal: una contraseña en el código.",
+    "No es la opción adecuada porque un grupo de seguridad.",
+    "No resuelve el escenario descrito: una etiqueta de costo."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-4",
+   "d": "D1",
+   "r": [
+    "kms-rotation"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los datos se cifren con una clave administrada por el cliente y se controle su uso mediante políticas. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Una clave administrada por el cliente en AWS KMS",
+    "Una contraseña en el código",
+    "Un grupo de seguridad",
+    "Una etiqueta de costo"
+   ],
+   "e": "KMS permite controlar claves, permisos y operaciones criptográficas.",
+   "w": [
+    "No satisface el requisito principal: una contraseña en el código.",
+    "No es la opción adecuada porque un grupo de seguridad.",
+    "No resuelve el escenario descrito: una etiqueta de costo."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-1",
+   "d": "D1",
+   "r": [
+    "secrets-manager"
+   ],
+   "q": "Una organización necesita que las credenciales de una base de datos se almacenen y roten sin ponerlas en el código. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS Secrets Manager",
+    "Variables de entorno sin cifrar",
+    "Un archivo en una AMI pública",
+    "Un bucket público"
+   ],
+   "e": "Secrets Manager protege secretos y puede automatizar su rotación.",
+   "w": [
+    "No satisface el requisito principal: variables de entorno sin cifrar.",
+    "No es la opción adecuada porque un archivo en una ami pública.",
+    "No resuelve el escenario descrito: un bucket público."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-2",
+   "d": "D1",
+   "r": [
+    "secrets-manager"
+   ],
+   "q": "Durante el diseño de una solución se establece que las credenciales de una base de datos se almacenen y roten sin ponerlas en el código. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS Secrets Manager",
+    "Variables de entorno sin cifrar",
+    "Un archivo en una AMI pública",
+    "Un bucket público"
+   ],
+   "e": "Secrets Manager protege secretos y puede automatizar su rotación.",
+   "w": [
+    "No satisface el requisito principal: variables de entorno sin cifrar.",
+    "No es la opción adecuada porque un archivo en una ami pública.",
+    "No resuelve el escenario descrito: un bucket público."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-3",
+   "d": "D1",
+   "r": [
+    "secrets-manager"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las credenciales de una base de datos se almacenen y roten sin ponerlas en el código. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS Secrets Manager",
+    "Variables de entorno sin cifrar",
+    "Un archivo en una AMI pública",
+    "Un bucket público"
+   ],
+   "e": "Secrets Manager protege secretos y puede automatizar su rotación.",
+   "w": [
+    "No satisface el requisito principal: variables de entorno sin cifrar.",
+    "No es la opción adecuada porque un archivo en una ami pública.",
+    "No resuelve el escenario descrito: un bucket público."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-4",
+   "d": "D1",
+   "r": [
+    "secrets-manager"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las credenciales de una base de datos se almacenen y roten sin ponerlas en el código. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS Secrets Manager",
+    "Variables de entorno sin cifrar",
+    "Un archivo en una AMI pública",
+    "Un bucket público"
+   ],
+   "e": "Secrets Manager protege secretos y puede automatizar su rotación.",
+   "w": [
+    "No satisface el requisito principal: variables de entorno sin cifrar.",
+    "No es la opción adecuada porque un archivo en una ami pública.",
+    "No resuelve el escenario descrito: un bucket público."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-1",
+   "d": "D1",
+   "r": [
+    "waf"
+   ],
+   "q": "Una organización necesita que se filtren solicitudes HTTP maliciosas antes de que lleguen a la aplicación. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS WAF asociado al punto de entrada",
+    "AWS CloudTrail",
+    "Amazon EBS",
+    "AWS Artifact"
+   ],
+   "e": "WAF inspecciona solicitudes web y aplica reglas para bloquear patrones no deseados.",
+   "w": [
+    "No satisface el requisito principal: aws cloudtrail.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: aws artifact."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-2",
+   "d": "D1",
+   "r": [
+    "waf"
+   ],
+   "q": "Durante el diseño de una solución se establece que se filtren solicitudes HTTP maliciosas antes de que lleguen a la aplicación. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS WAF asociado al punto de entrada",
+    "AWS CloudTrail",
+    "Amazon EBS",
+    "AWS Artifact"
+   ],
+   "e": "WAF inspecciona solicitudes web y aplica reglas para bloquear patrones no deseados.",
+   "w": [
+    "No satisface el requisito principal: aws cloudtrail.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: aws artifact."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-3",
+   "d": "D1",
+   "r": [
+    "waf"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se filtren solicitudes HTTP maliciosas antes de que lleguen a la aplicación. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS WAF asociado al punto de entrada",
+    "AWS CloudTrail",
+    "Amazon EBS",
+    "AWS Artifact"
+   ],
+   "e": "WAF inspecciona solicitudes web y aplica reglas para bloquear patrones no deseados.",
+   "w": [
+    "No satisface el requisito principal: aws cloudtrail.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: aws artifact."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-4",
+   "d": "D1",
+   "r": [
+    "waf"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se filtren solicitudes HTTP maliciosas antes de que lleguen a la aplicación. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS WAF asociado al punto de entrada",
+    "AWS CloudTrail",
+    "Amazon EBS",
+    "AWS Artifact"
+   ],
+   "e": "WAF inspecciona solicitudes web y aplica reglas para bloquear patrones no deseados.",
+   "w": [
+    "No satisface el requisito principal: aws cloudtrail.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: aws artifact."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-1",
+   "d": "D2",
+   "r": [
+    "alb-asg"
+   ],
+   "q": "Una organización necesita que las instancias se distribuyan en varias zonas y se reemplacen cuando fallen. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un Application Load Balancer con un Auto Scaling Group multizona",
+    "Una instancia grande en una sola zona",
+    "Un balanceador con todos los destinos en una zona",
+    "Copias de seguridad sin redundancia activa"
+   ],
+   "e": "El balanceador distribuye tráfico y Auto Scaling mantiene capacidad en varias zonas.",
+   "w": [
+    "No satisface el requisito principal: una instancia grande en una sola zona.",
+    "No es la opción adecuada porque un balanceador con todos los destinos en una zona.",
+    "No resuelve el escenario descrito: copias de seguridad sin redundancia activa."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-2",
+   "d": "D2",
+   "r": [
+    "alb-asg"
+   ],
+   "q": "Durante el diseño de una solución se establece que las instancias se distribuyan en varias zonas y se reemplacen cuando fallen. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un Application Load Balancer con un Auto Scaling Group multizona",
+    "Una instancia grande en una sola zona",
+    "Un balanceador con todos los destinos en una zona",
+    "Copias de seguridad sin redundancia activa"
+   ],
+   "e": "El balanceador distribuye tráfico y Auto Scaling mantiene capacidad en varias zonas.",
+   "w": [
+    "No satisface el requisito principal: una instancia grande en una sola zona.",
+    "No es la opción adecuada porque un balanceador con todos los destinos en una zona.",
+    "No resuelve el escenario descrito: copias de seguridad sin redundancia activa."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-3",
+   "d": "D2",
+   "r": [
+    "alb-asg"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las instancias se distribuyan en varias zonas y se reemplacen cuando fallen. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un Application Load Balancer con un Auto Scaling Group multizona",
+    "Una instancia grande en una sola zona",
+    "Un balanceador con todos los destinos en una zona",
+    "Copias de seguridad sin redundancia activa"
+   ],
+   "e": "El balanceador distribuye tráfico y Auto Scaling mantiene capacidad en varias zonas.",
+   "w": [
+    "No satisface el requisito principal: una instancia grande en una sola zona.",
+    "No es la opción adecuada porque un balanceador con todos los destinos en una zona.",
+    "No resuelve el escenario descrito: copias de seguridad sin redundancia activa."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-4",
+   "d": "D2",
+   "r": [
+    "alb-asg"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las instancias se distribuyan en varias zonas y se reemplacen cuando fallen. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un Application Load Balancer con un Auto Scaling Group multizona",
+    "Una instancia grande en una sola zona",
+    "Un balanceador con todos los destinos en una zona",
+    "Copias de seguridad sin redundancia activa"
+   ],
+   "e": "El balanceador distribuye tráfico y Auto Scaling mantiene capacidad en varias zonas.",
+   "w": [
+    "No satisface el requisito principal: una instancia grande en una sola zona.",
+    "No es la opción adecuada porque un balanceador con todos los destinos en una zona.",
+    "No resuelve el escenario descrito: copias de seguridad sin redundancia activa."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-1",
+   "d": "D2",
+   "r": [
+    "rds-multi-az"
+   ],
+   "q": "Una organización necesita que una base de datos relacional conmute automáticamente a una instancia en otra zona. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Una implementación Multi-AZ de Amazon RDS",
+    "Una réplica de lectura en la misma zona",
+    "Un snapshot manual semanal",
+    "Un volumen EBS adicional en la instancia"
+   ],
+   "e": "Multi-AZ mantiene una espera sincrónica y permite failover administrado.",
+   "w": [
+    "No satisface el requisito principal: una réplica de lectura en la misma zona.",
+    "No es la opción adecuada porque un snapshot manual semanal.",
+    "No resuelve el escenario descrito: un volumen ebs adicional en la instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-2",
+   "d": "D2",
+   "r": [
+    "rds-multi-az"
+   ],
+   "q": "Durante el diseño de una solución se establece que una base de datos relacional conmute automáticamente a una instancia en otra zona. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Una implementación Multi-AZ de Amazon RDS",
+    "Una réplica de lectura en la misma zona",
+    "Un snapshot manual semanal",
+    "Un volumen EBS adicional en la instancia"
+   ],
+   "e": "Multi-AZ mantiene una espera sincrónica y permite failover administrado.",
+   "w": [
+    "No satisface el requisito principal: una réplica de lectura en la misma zona.",
+    "No es la opción adecuada porque un snapshot manual semanal.",
+    "No resuelve el escenario descrito: un volumen ebs adicional en la instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-3",
+   "d": "D2",
+   "r": [
+    "rds-multi-az"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una base de datos relacional conmute automáticamente a una instancia en otra zona. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Una implementación Multi-AZ de Amazon RDS",
+    "Una réplica de lectura en la misma zona",
+    "Un snapshot manual semanal",
+    "Un volumen EBS adicional en la instancia"
+   ],
+   "e": "Multi-AZ mantiene una espera sincrónica y permite failover administrado.",
+   "w": [
+    "No satisface el requisito principal: una réplica de lectura en la misma zona.",
+    "No es la opción adecuada porque un snapshot manual semanal.",
+    "No resuelve el escenario descrito: un volumen ebs adicional en la instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-4",
+   "d": "D2",
+   "r": [
+    "rds-multi-az"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una base de datos relacional conmute automáticamente a una instancia en otra zona. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Una implementación Multi-AZ de Amazon RDS",
+    "Una réplica de lectura en la misma zona",
+    "Un snapshot manual semanal",
+    "Un volumen EBS adicional en la instancia"
+   ],
+   "e": "Multi-AZ mantiene una espera sincrónica y permite failover administrado.",
+   "w": [
+    "No satisface el requisito principal: una réplica de lectura en la misma zona.",
+    "No es la opción adecuada porque un snapshot manual semanal.",
+    "No resuelve el escenario descrito: un volumen ebs adicional en la instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-1",
+   "d": "D2",
+   "r": [
+    "rds-replicas"
+   ],
+   "q": "Una organización necesita que las consultas de informes se descarguen de la instancia principal. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Una réplica de lectura de RDS",
+    "Una implementación Multi-AZ usada como lector",
+    "Un bucket S3 público",
+    "Una NAT Gateway"
+   ],
+   "e": "Las réplicas de lectura escalan consultas y se usan para cargas de solo lectura.",
+   "w": [
+    "No satisface el requisito principal: una implementación multi-az usada como lector.",
+    "No es la opción adecuada porque un bucket s3 público.",
+    "No resuelve el escenario descrito: una nat gateway."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-2",
+   "d": "D2",
+   "r": [
+    "rds-replicas"
+   ],
+   "q": "Durante el diseño de una solución se establece que las consultas de informes se descarguen de la instancia principal. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Una réplica de lectura de RDS",
+    "Una implementación Multi-AZ usada como lector",
+    "Un bucket S3 público",
+    "Una NAT Gateway"
+   ],
+   "e": "Las réplicas de lectura escalan consultas y se usan para cargas de solo lectura.",
+   "w": [
+    "No satisface el requisito principal: una implementación multi-az usada como lector.",
+    "No es la opción adecuada porque un bucket s3 público.",
+    "No resuelve el escenario descrito: una nat gateway."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-3",
+   "d": "D2",
+   "r": [
+    "rds-replicas"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las consultas de informes se descarguen de la instancia principal. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Una réplica de lectura de RDS",
+    "Una implementación Multi-AZ usada como lector",
+    "Un bucket S3 público",
+    "Una NAT Gateway"
+   ],
+   "e": "Las réplicas de lectura escalan consultas y se usan para cargas de solo lectura.",
+   "w": [
+    "No satisface el requisito principal: una implementación multi-az usada como lector.",
+    "No es la opción adecuada porque un bucket s3 público.",
+    "No resuelve el escenario descrito: una nat gateway."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-4",
+   "d": "D2",
+   "r": [
+    "rds-replicas"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las consultas de informes se descarguen de la instancia principal. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Una réplica de lectura de RDS",
+    "Una implementación Multi-AZ usada como lector",
+    "Un bucket S3 público",
+    "Una NAT Gateway"
+   ],
+   "e": "Las réplicas de lectura escalan consultas y se usan para cargas de solo lectura.",
+   "w": [
+    "No satisface el requisito principal: una implementación multi-az usada como lector.",
+    "No es la opción adecuada porque un bucket s3 público.",
+    "No resuelve el escenario descrito: una nat gateway."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-1",
+   "d": "D2",
+   "r": [
+    "aurora"
+   ],
+   "q": "Una organización necesita que una base de datos relacional use almacenamiento distribuido y alta disponibilidad administrada. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon Aurora",
+    "Amazon EBS sin base de datos",
+    "Amazon Route 53",
+    "Amazon SQS"
+   ],
+   "e": "Aurora es una base relacional compatible con motores conocidos y con almacenamiento distribuido.",
+   "w": [
+    "No satisface el requisito principal: amazon ebs sin base de datos.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-2",
+   "d": "D2",
+   "r": [
+    "aurora"
+   ],
+   "q": "Durante el diseño de una solución se establece que una base de datos relacional use almacenamiento distribuido y alta disponibilidad administrada. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon Aurora",
+    "Amazon EBS sin base de datos",
+    "Amazon Route 53",
+    "Amazon SQS"
+   ],
+   "e": "Aurora es una base relacional compatible con motores conocidos y con almacenamiento distribuido.",
+   "w": [
+    "No satisface el requisito principal: amazon ebs sin base de datos.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-3",
+   "d": "D2",
+   "r": [
+    "aurora"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una base de datos relacional use almacenamiento distribuido y alta disponibilidad administrada. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon Aurora",
+    "Amazon EBS sin base de datos",
+    "Amazon Route 53",
+    "Amazon SQS"
+   ],
+   "e": "Aurora es una base relacional compatible con motores conocidos y con almacenamiento distribuido.",
+   "w": [
+    "No satisface el requisito principal: amazon ebs sin base de datos.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-4",
+   "d": "D2",
+   "r": [
+    "aurora"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una base de datos relacional use almacenamiento distribuido y alta disponibilidad administrada. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon Aurora",
+    "Amazon EBS sin base de datos",
+    "Amazon Route 53",
+    "Amazon SQS"
+   ],
+   "e": "Aurora es una base relacional compatible con motores conocidos y con almacenamiento distribuido.",
+   "w": [
+    "No satisface el requisito principal: amazon ebs sin base de datos.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-1",
+   "d": "D2",
+   "r": [
+    "ddb-global"
+   ],
+   "q": "Una organización necesita que se escriban datos NoSQL desde varias regiones con replicación administrada. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Tablas globales de DynamoDB",
+    "Una réplica de lectura de RDS",
+    "Un volumen EBS entre regiones",
+    "Un bucket sin replicación"
+   ],
+   "e": "Las tablas globales permiten acceso multirregional con replicación entre regiones.",
+   "w": [
+    "No satisface el requisito principal: una réplica de lectura de rds.",
+    "No es la opción adecuada porque un volumen ebs entre regiones.",
+    "No resuelve el escenario descrito: un bucket sin replicación."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-2",
+   "d": "D2",
+   "r": [
+    "ddb-global"
+   ],
+   "q": "Durante el diseño de una solución se establece que se escriban datos NoSQL desde varias regiones con replicación administrada. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Tablas globales de DynamoDB",
+    "Una réplica de lectura de RDS",
+    "Un volumen EBS entre regiones",
+    "Un bucket sin replicación"
+   ],
+   "e": "Las tablas globales permiten acceso multirregional con replicación entre regiones.",
+   "w": [
+    "No satisface el requisito principal: una réplica de lectura de rds.",
+    "No es la opción adecuada porque un volumen ebs entre regiones.",
+    "No resuelve el escenario descrito: un bucket sin replicación."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-3",
+   "d": "D2",
+   "r": [
+    "ddb-global"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se escriban datos NoSQL desde varias regiones con replicación administrada. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Tablas globales de DynamoDB",
+    "Una réplica de lectura de RDS",
+    "Un volumen EBS entre regiones",
+    "Un bucket sin replicación"
+   ],
+   "e": "Las tablas globales permiten acceso multirregional con replicación entre regiones.",
+   "w": [
+    "No satisface el requisito principal: una réplica de lectura de rds.",
+    "No es la opción adecuada porque un volumen ebs entre regiones.",
+    "No resuelve el escenario descrito: un bucket sin replicación."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-4",
+   "d": "D2",
+   "r": [
+    "ddb-global"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se escriban datos NoSQL desde varias regiones con replicación administrada. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Tablas globales de DynamoDB",
+    "Una réplica de lectura de RDS",
+    "Un volumen EBS entre regiones",
+    "Un bucket sin replicación"
+   ],
+   "e": "Las tablas globales permiten acceso multirregional con replicación entre regiones.",
+   "w": [
+    "No satisface el requisito principal: una réplica de lectura de rds.",
+    "No es la opción adecuada porque un volumen ebs entre regiones.",
+    "No resuelve el escenario descrito: un bucket sin replicación."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-1",
+   "d": "D2",
+   "r": [
+    "s3-versioning"
+   ],
+   "q": "Una organización necesita que se recuperen objetos después de una sobrescritura accidental. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Versionado de S3",
+    "Desactivar todos los controles de acceso",
+    "Un registro DNS",
+    "Una NACL"
+   ],
+   "e": "El versionado conserva versiones anteriores de los objetos.",
+   "w": [
+    "No satisface el requisito principal: desactivar todos los controles de acceso.",
+    "No es la opción adecuada porque un registro dns.",
+    "No resuelve el escenario descrito: una nacl."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-2",
+   "d": "D2",
+   "r": [
+    "s3-versioning"
+   ],
+   "q": "Durante el diseño de una solución se establece que se recuperen objetos después de una sobrescritura accidental. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Versionado de S3",
+    "Desactivar todos los controles de acceso",
+    "Un registro DNS",
+    "Una NACL"
+   ],
+   "e": "El versionado conserva versiones anteriores de los objetos.",
+   "w": [
+    "No satisface el requisito principal: desactivar todos los controles de acceso.",
+    "No es la opción adecuada porque un registro dns.",
+    "No resuelve el escenario descrito: una nacl."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-3",
+   "d": "D2",
+   "r": [
+    "s3-versioning"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se recuperen objetos después de una sobrescritura accidental. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Versionado de S3",
+    "Desactivar todos los controles de acceso",
+    "Un registro DNS",
+    "Una NACL"
+   ],
+   "e": "El versionado conserva versiones anteriores de los objetos.",
+   "w": [
+    "No satisface el requisito principal: desactivar todos los controles de acceso.",
+    "No es la opción adecuada porque un registro dns.",
+    "No resuelve el escenario descrito: una nacl."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-4",
+   "d": "D2",
+   "r": [
+    "s3-versioning"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se recuperen objetos después de una sobrescritura accidental. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Versionado de S3",
+    "Desactivar todos los controles de acceso",
+    "Un registro DNS",
+    "Una NACL"
+   ],
+   "e": "El versionado conserva versiones anteriores de los objetos.",
+   "w": [
+    "No satisface el requisito principal: desactivar todos los controles de acceso.",
+    "No es la opción adecuada porque un registro dns.",
+    "No resuelve el escenario descrito: una nacl."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-1",
+   "d": "D2",
+   "r": [
+    "s3-crr"
+   ],
+   "q": "Una organización necesita que los objetos se repliquen automáticamente a un bucket de otra región para recuperación. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "S3 Cross-Region Replication",
+    "S3 Transfer Acceleration",
+    "S3 Glacier en la misma región",
+    "Un punto de enlace de VPC"
+   ],
+   "e": "CRR copia objetos de forma asíncrona a otra región según reglas de replicación.",
+   "w": [
+    "No satisface el requisito principal: s3 transfer acceleration.",
+    "No es la opción adecuada porque s3 glacier en la misma región.",
+    "No resuelve el escenario descrito: un punto de enlace de vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-2",
+   "d": "D2",
+   "r": [
+    "s3-crr"
+   ],
+   "q": "Durante el diseño de una solución se establece que los objetos se repliquen automáticamente a un bucket de otra región para recuperación. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "S3 Cross-Region Replication",
+    "S3 Transfer Acceleration",
+    "S3 Glacier en la misma región",
+    "Un punto de enlace de VPC"
+   ],
+   "e": "CRR copia objetos de forma asíncrona a otra región según reglas de replicación.",
+   "w": [
+    "No satisface el requisito principal: s3 transfer acceleration.",
+    "No es la opción adecuada porque s3 glacier en la misma región.",
+    "No resuelve el escenario descrito: un punto de enlace de vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-3",
+   "d": "D2",
+   "r": [
+    "s3-crr"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los objetos se repliquen automáticamente a un bucket de otra región para recuperación. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "S3 Cross-Region Replication",
+    "S3 Transfer Acceleration",
+    "S3 Glacier en la misma región",
+    "Un punto de enlace de VPC"
+   ],
+   "e": "CRR copia objetos de forma asíncrona a otra región según reglas de replicación.",
+   "w": [
+    "No satisface el requisito principal: s3 transfer acceleration.",
+    "No es la opción adecuada porque s3 glacier en la misma región.",
+    "No resuelve el escenario descrito: un punto de enlace de vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-4",
+   "d": "D2",
+   "r": [
+    "s3-crr"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los objetos se repliquen automáticamente a un bucket de otra región para recuperación. ¿Qué opción es la más adecuada?",
+   "o": [
+    "S3 Cross-Region Replication",
+    "S3 Transfer Acceleration",
+    "S3 Glacier en la misma región",
+    "Un punto de enlace de VPC"
+   ],
+   "e": "CRR copia objetos de forma asíncrona a otra región según reglas de replicación.",
+   "w": [
+    "No satisface el requisito principal: s3 transfer acceleration.",
+    "No es la opción adecuada porque s3 glacier en la misma región.",
+    "No resuelve el escenario descrito: un punto de enlace de vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-1",
+   "d": "D2",
+   "r": [
+    "route53-failover"
+   ],
+   "q": "Una organización necesita que el DNS responda con un sitio secundario cuando una comprobación de salud detecte la caída del principal. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Enrutamiento de failover de Route 53",
+    "Enrutamiento simple sin comprobación",
+    "Round robin sin health checks",
+    "Una tabla de rutas de VPC"
+   ],
+   "e": "La política failover usa health checks para seleccionar el registro secundario.",
+   "w": [
+    "No satisface el requisito principal: enrutamiento simple sin comprobación.",
+    "No es la opción adecuada porque round robin sin health checks.",
+    "No resuelve el escenario descrito: una tabla de rutas de vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-2",
+   "d": "D2",
+   "r": [
+    "route53-failover"
+   ],
+   "q": "Durante el diseño de una solución se establece que el DNS responda con un sitio secundario cuando una comprobación de salud detecte la caída del principal. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Enrutamiento de failover de Route 53",
+    "Enrutamiento simple sin comprobación",
+    "Round robin sin health checks",
+    "Una tabla de rutas de VPC"
+   ],
+   "e": "La política failover usa health checks para seleccionar el registro secundario.",
+   "w": [
+    "No satisface el requisito principal: enrutamiento simple sin comprobación.",
+    "No es la opción adecuada porque round robin sin health checks.",
+    "No resuelve el escenario descrito: una tabla de rutas de vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-3",
+   "d": "D2",
+   "r": [
+    "route53-failover"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el DNS responda con un sitio secundario cuando una comprobación de salud detecte la caída del principal. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Enrutamiento de failover de Route 53",
+    "Enrutamiento simple sin comprobación",
+    "Round robin sin health checks",
+    "Una tabla de rutas de VPC"
+   ],
+   "e": "La política failover usa health checks para seleccionar el registro secundario.",
+   "w": [
+    "No satisface el requisito principal: enrutamiento simple sin comprobación.",
+    "No es la opción adecuada porque round robin sin health checks.",
+    "No resuelve el escenario descrito: una tabla de rutas de vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-4",
+   "d": "D2",
+   "r": [
+    "route53-failover"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el DNS responda con un sitio secundario cuando una comprobación de salud detecte la caída del principal. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Enrutamiento de failover de Route 53",
+    "Enrutamiento simple sin comprobación",
+    "Round robin sin health checks",
+    "Una tabla de rutas de VPC"
+   ],
+   "e": "La política failover usa health checks para seleccionar el registro secundario.",
+   "w": [
+    "No satisface el requisito principal: enrutamiento simple sin comprobación.",
+    "No es la opción adecuada porque round robin sin health checks.",
+    "No resuelve el escenario descrito: una tabla de rutas de vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-1",
+   "d": "D2",
+   "r": [
+    "sqs"
+   ],
+   "q": "Una organización necesita que los mensajes sobrevivan a una diferencia temporal entre productores y consumidores. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Una cola de Amazon SQS",
+    "Una llamada síncrona directa",
+    "Una variable en memoria",
+    "Un registro DNS"
+   ],
+   "e": "SQS mantiene mensajes hasta que los consumidores los procesan.",
+   "w": [
+    "No satisface el requisito principal: una llamada síncrona directa.",
+    "No es la opción adecuada porque una variable en memoria.",
+    "No resuelve el escenario descrito: un registro dns."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-2",
+   "d": "D2",
+   "r": [
+    "sqs"
+   ],
+   "q": "Durante el diseño de una solución se establece que los mensajes sobrevivan a una diferencia temporal entre productores y consumidores. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Una cola de Amazon SQS",
+    "Una llamada síncrona directa",
+    "Una variable en memoria",
+    "Un registro DNS"
+   ],
+   "e": "SQS mantiene mensajes hasta que los consumidores los procesan.",
+   "w": [
+    "No satisface el requisito principal: una llamada síncrona directa.",
+    "No es la opción adecuada porque una variable en memoria.",
+    "No resuelve el escenario descrito: un registro dns."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-3",
+   "d": "D2",
+   "r": [
+    "sqs"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los mensajes sobrevivan a una diferencia temporal entre productores y consumidores. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Una cola de Amazon SQS",
+    "Una llamada síncrona directa",
+    "Una variable en memoria",
+    "Un registro DNS"
+   ],
+   "e": "SQS mantiene mensajes hasta que los consumidores los procesan.",
+   "w": [
+    "No satisface el requisito principal: una llamada síncrona directa.",
+    "No es la opción adecuada porque una variable en memoria.",
+    "No resuelve el escenario descrito: un registro dns."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-4",
+   "d": "D2",
+   "r": [
+    "sqs"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los mensajes sobrevivan a una diferencia temporal entre productores y consumidores. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Una cola de Amazon SQS",
+    "Una llamada síncrona directa",
+    "Una variable en memoria",
+    "Un registro DNS"
+   ],
+   "e": "SQS mantiene mensajes hasta que los consumidores los procesan.",
+   "w": [
+    "No satisface el requisito principal: una llamada síncrona directa.",
+    "No es la opción adecuada porque una variable en memoria.",
+    "No resuelve el escenario descrito: un registro dns."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-1",
+   "d": "D2",
+   "r": [
+    "dr-whitepaper"
+   ],
+   "q": "Una organización necesita que el negocio acepte recuperar el servicio en horas y quiera el costo más bajo. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Copia de seguridad y restauración",
+    "Activo-activo multirregional",
+    "Warm standby continuo",
+    "Un centro duplicado siempre encendido"
+   ],
+   "e": "Backup and restore cuesta menos, aunque tiene un RTO mayor.",
+   "w": [
+    "No satisface el requisito principal: activo-activo multirregional.",
+    "No es la opción adecuada porque warm standby continuo.",
+    "No resuelve el escenario descrito: un centro duplicado siempre encendido."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-2",
+   "d": "D2",
+   "r": [
+    "dr-whitepaper"
+   ],
+   "q": "Durante el diseño de una solución se establece que el negocio acepte recuperar el servicio en horas y quiera el costo más bajo. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Copia de seguridad y restauración",
+    "Activo-activo multirregional",
+    "Warm standby continuo",
+    "Un centro duplicado siempre encendido"
+   ],
+   "e": "Backup and restore cuesta menos, aunque tiene un RTO mayor.",
+   "w": [
+    "No satisface el requisito principal: activo-activo multirregional.",
+    "No es la opción adecuada porque warm standby continuo.",
+    "No resuelve el escenario descrito: un centro duplicado siempre encendido."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-3",
+   "d": "D2",
+   "r": [
+    "dr-whitepaper"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el negocio acepte recuperar el servicio en horas y quiera el costo más bajo. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Copia de seguridad y restauración",
+    "Activo-activo multirregional",
+    "Warm standby continuo",
+    "Un centro duplicado siempre encendido"
+   ],
+   "e": "Backup and restore cuesta menos, aunque tiene un RTO mayor.",
+   "w": [
+    "No satisface el requisito principal: activo-activo multirregional.",
+    "No es la opción adecuada porque warm standby continuo.",
+    "No resuelve el escenario descrito: un centro duplicado siempre encendido."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-4",
+   "d": "D2",
+   "r": [
+    "dr-whitepaper"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el negocio acepte recuperar el servicio en horas y quiera el costo más bajo. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Copia de seguridad y restauración",
+    "Activo-activo multirregional",
+    "Warm standby continuo",
+    "Un centro duplicado siempre encendido"
+   ],
+   "e": "Backup and restore cuesta menos, aunque tiene un RTO mayor.",
+   "w": [
+    "No satisface el requisito principal: activo-activo multirregional.",
+    "No es la opción adecuada porque warm standby continuo.",
+    "No resuelve el escenario descrito: un centro duplicado siempre encendido."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-1",
+   "d": "D2",
+   "r": [
+    "dr-whitepaper"
+   ],
+   "q": "Una organización necesita que el negocio necesite recuperar más rápido que con copias, pero acepte capacidad reducida en espera. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Warm standby",
+    "Solo copias almacenadas sin infraestructura",
+    "Activo-activo con capacidad completa",
+    "Un único servidor local"
+   ],
+   "e": "Warm standby mantiene una versión reducida del entorno lista para escalar.",
+   "w": [
+    "No satisface el requisito principal: solo copias almacenadas sin infraestructura.",
+    "No es la opción adecuada porque activo-activo con capacidad completa.",
+    "No resuelve el escenario descrito: un único servidor local."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-2",
+   "d": "D2",
+   "r": [
+    "dr-whitepaper"
+   ],
+   "q": "Durante el diseño de una solución se establece que el negocio necesite recuperar más rápido que con copias, pero acepte capacidad reducida en espera. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Warm standby",
+    "Solo copias almacenadas sin infraestructura",
+    "Activo-activo con capacidad completa",
+    "Un único servidor local"
+   ],
+   "e": "Warm standby mantiene una versión reducida del entorno lista para escalar.",
+   "w": [
+    "No satisface el requisito principal: solo copias almacenadas sin infraestructura.",
+    "No es la opción adecuada porque activo-activo con capacidad completa.",
+    "No resuelve el escenario descrito: un único servidor local."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-3",
+   "d": "D2",
+   "r": [
+    "dr-whitepaper"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el negocio necesite recuperar más rápido que con copias, pero acepte capacidad reducida en espera. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Warm standby",
+    "Solo copias almacenadas sin infraestructura",
+    "Activo-activo con capacidad completa",
+    "Un único servidor local"
+   ],
+   "e": "Warm standby mantiene una versión reducida del entorno lista para escalar.",
+   "w": [
+    "No satisface el requisito principal: solo copias almacenadas sin infraestructura.",
+    "No es la opción adecuada porque activo-activo con capacidad completa.",
+    "No resuelve el escenario descrito: un único servidor local."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-4",
+   "d": "D2",
+   "r": [
+    "dr-whitepaper"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el negocio necesite recuperar más rápido que con copias, pero acepte capacidad reducida en espera. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Warm standby",
+    "Solo copias almacenadas sin infraestructura",
+    "Activo-activo con capacidad completa",
+    "Un único servidor local"
+   ],
+   "e": "Warm standby mantiene una versión reducida del entorno lista para escalar.",
+   "w": [
+    "No satisface el requisito principal: solo copias almacenadas sin infraestructura.",
+    "No es la opción adecuada porque activo-activo con capacidad completa.",
+    "No resuelve el escenario descrito: un único servidor local."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-1",
+   "d": "D3",
+   "r": [
+    "s3-cloudfront"
+   ],
+   "q": "Una organización necesita que los usuarios globales descarguen contenido estático con baja latencia. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "CloudFront delante de S3",
+    "Una base de datos RDS delante de S3",
+    "Una conexión Direct Connect para cada usuario",
+    "Una NACL global"
+   ],
+   "e": "CloudFront distribuye contenido desde ubicaciones periféricas.",
+   "w": [
+    "No satisface el requisito principal: una base de datos rds delante de s3.",
+    "No es la opción adecuada porque una conexión direct connect para cada usuario.",
+    "No resuelve el escenario descrito: una nacl global."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-2",
+   "d": "D3",
+   "r": [
+    "s3-cloudfront"
+   ],
+   "q": "Durante el diseño de una solución se establece que los usuarios globales descarguen contenido estático con baja latencia. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "CloudFront delante de S3",
+    "Una base de datos RDS delante de S3",
+    "Una conexión Direct Connect para cada usuario",
+    "Una NACL global"
+   ],
+   "e": "CloudFront distribuye contenido desde ubicaciones periféricas.",
+   "w": [
+    "No satisface el requisito principal: una base de datos rds delante de s3.",
+    "No es la opción adecuada porque una conexión direct connect para cada usuario.",
+    "No resuelve el escenario descrito: una nacl global."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-3",
+   "d": "D3",
+   "r": [
+    "s3-cloudfront"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los usuarios globales descarguen contenido estático con baja latencia. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "CloudFront delante de S3",
+    "Una base de datos RDS delante de S3",
+    "Una conexión Direct Connect para cada usuario",
+    "Una NACL global"
+   ],
+   "e": "CloudFront distribuye contenido desde ubicaciones periféricas.",
+   "w": [
+    "No satisface el requisito principal: una base de datos rds delante de s3.",
+    "No es la opción adecuada porque una conexión direct connect para cada usuario.",
+    "No resuelve el escenario descrito: una nacl global."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-4",
+   "d": "D3",
+   "r": [
+    "s3-cloudfront"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los usuarios globales descarguen contenido estático con baja latencia. ¿Qué opción es la más adecuada?",
+   "o": [
+    "CloudFront delante de S3",
+    "Una base de datos RDS delante de S3",
+    "Una conexión Direct Connect para cada usuario",
+    "Una NACL global"
+   ],
+   "e": "CloudFront distribuye contenido desde ubicaciones periféricas.",
+   "w": [
+    "No satisface el requisito principal: una base de datos rds delante de s3.",
+    "No es la opción adecuada porque una conexión direct connect para cada usuario.",
+    "No resuelve el escenario descrito: una nacl global."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-1",
+   "d": "D3",
+   "r": [
+    "global-accelerator"
+   ],
+   "q": "Una organización necesita que una API TCP/UDP use IP anycast estáticas y failover rápido entre endpoints. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS Global Accelerator",
+    "CloudFront únicamente para contenido en caché",
+    "S3 Transfer Acceleration",
+    "AWS Snowball"
+   ],
+   "e": "Global Accelerator ofrece IP estáticas y usa la red global de AWS para dirigir tráfico.",
+   "w": [
+    "No satisface el requisito principal: cloudfront únicamente para contenido en caché.",
+    "No es la opción adecuada porque s3 transfer acceleration.",
+    "No resuelve el escenario descrito: aws snowball."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-2",
+   "d": "D3",
+   "r": [
+    "global-accelerator"
+   ],
+   "q": "Durante el diseño de una solución se establece que una API TCP/UDP use IP anycast estáticas y failover rápido entre endpoints. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS Global Accelerator",
+    "CloudFront únicamente para contenido en caché",
+    "S3 Transfer Acceleration",
+    "AWS Snowball"
+   ],
+   "e": "Global Accelerator ofrece IP estáticas y usa la red global de AWS para dirigir tráfico.",
+   "w": [
+    "No satisface el requisito principal: cloudfront únicamente para contenido en caché.",
+    "No es la opción adecuada porque s3 transfer acceleration.",
+    "No resuelve el escenario descrito: aws snowball."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-3",
+   "d": "D3",
+   "r": [
+    "global-accelerator"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una API TCP/UDP use IP anycast estáticas y failover rápido entre endpoints. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS Global Accelerator",
+    "CloudFront únicamente para contenido en caché",
+    "S3 Transfer Acceleration",
+    "AWS Snowball"
+   ],
+   "e": "Global Accelerator ofrece IP estáticas y usa la red global de AWS para dirigir tráfico.",
+   "w": [
+    "No satisface el requisito principal: cloudfront únicamente para contenido en caché.",
+    "No es la opción adecuada porque s3 transfer acceleration.",
+    "No resuelve el escenario descrito: aws snowball."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-4",
+   "d": "D3",
+   "r": [
+    "global-accelerator"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una API TCP/UDP use IP anycast estáticas y failover rápido entre endpoints. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS Global Accelerator",
+    "CloudFront únicamente para contenido en caché",
+    "S3 Transfer Acceleration",
+    "AWS Snowball"
+   ],
+   "e": "Global Accelerator ofrece IP estáticas y usa la red global de AWS para dirigir tráfico.",
+   "w": [
+    "No satisface el requisito principal: cloudfront únicamente para contenido en caché.",
+    "No es la opción adecuada porque s3 transfer acceleration.",
+    "No resuelve el escenario descrito: aws snowball."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-1",
+   "d": "D3",
+   "r": [
+    "efs"
+   ],
+   "q": "Una organización necesita que varias instancias Linux compartan archivos con un sistema administrado y elástico. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon EFS",
+    "Un volumen EBS separado por instancia",
+    "S3 Glacier",
+    "DynamoDB"
+   ],
+   "e": "EFS proporciona un sistema de archivos compartido accesible desde varias instancias.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs separado por instancia.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: dynamodb."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-2",
+   "d": "D3",
+   "r": [
+    "efs"
+   ],
+   "q": "Durante el diseño de una solución se establece que varias instancias Linux compartan archivos con un sistema administrado y elástico. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon EFS",
+    "Un volumen EBS separado por instancia",
+    "S3 Glacier",
+    "DynamoDB"
+   ],
+   "e": "EFS proporciona un sistema de archivos compartido accesible desde varias instancias.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs separado por instancia.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: dynamodb."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-3",
+   "d": "D3",
+   "r": [
+    "efs"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que varias instancias Linux compartan archivos con un sistema administrado y elástico. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon EFS",
+    "Un volumen EBS separado por instancia",
+    "S3 Glacier",
+    "DynamoDB"
+   ],
+   "e": "EFS proporciona un sistema de archivos compartido accesible desde varias instancias.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs separado por instancia.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: dynamodb."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-4",
+   "d": "D3",
+   "r": [
+    "efs"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que varias instancias Linux compartan archivos con un sistema administrado y elástico. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon EFS",
+    "Un volumen EBS separado por instancia",
+    "S3 Glacier",
+    "DynamoDB"
+   ],
+   "e": "EFS proporciona un sistema de archivos compartido accesible desde varias instancias.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs separado por instancia.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: dynamodb."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-1",
+   "d": "D3",
+   "r": [
+    "fsx-lustre"
+   ],
+   "q": "Una organización necesita que un procesamiento HPC en Linux use un sistema de archivos de alto rendimiento vinculado con S3. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon FSx for Lustre",
+    "FSx for Windows File Server",
+    "S3 Glacier",
+    "Amazon Route 53"
+   ],
+   "e": "FSx for Lustre está diseñado para cargas de alto rendimiento y se integra con S3.",
+   "w": [
+    "No satisface el requisito principal: fsx for windows file server.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-2",
+   "d": "D3",
+   "r": [
+    "fsx-lustre"
+   ],
+   "q": "Durante el diseño de una solución se establece que un procesamiento HPC en Linux use un sistema de archivos de alto rendimiento vinculado con S3. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon FSx for Lustre",
+    "FSx for Windows File Server",
+    "S3 Glacier",
+    "Amazon Route 53"
+   ],
+   "e": "FSx for Lustre está diseñado para cargas de alto rendimiento y se integra con S3.",
+   "w": [
+    "No satisface el requisito principal: fsx for windows file server.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-3",
+   "d": "D3",
+   "r": [
+    "fsx-lustre"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un procesamiento HPC en Linux use un sistema de archivos de alto rendimiento vinculado con S3. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon FSx for Lustre",
+    "FSx for Windows File Server",
+    "S3 Glacier",
+    "Amazon Route 53"
+   ],
+   "e": "FSx for Lustre está diseñado para cargas de alto rendimiento y se integra con S3.",
+   "w": [
+    "No satisface el requisito principal: fsx for windows file server.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-4",
+   "d": "D3",
+   "r": [
+    "fsx-lustre"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un procesamiento HPC en Linux use un sistema de archivos de alto rendimiento vinculado con S3. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon FSx for Lustre",
+    "FSx for Windows File Server",
+    "S3 Glacier",
+    "Amazon Route 53"
+   ],
+   "e": "FSx for Lustre está diseñado para cargas de alto rendimiento y se integra con S3.",
+   "w": [
+    "No satisface el requisito principal: fsx for windows file server.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-1",
+   "d": "D3",
+   "r": [
+    "fsx-windows"
+   ],
+   "q": "Una organización necesita que una aplicación Windows use recursos compartidos SMB integrados con Active Directory. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon FSx for Windows File Server",
+    "Amazon EFS sin SMB",
+    "Amazon S3 Standard",
+    "Amazon EBS para una sola instancia"
+   ],
+   "e": "FSx for Windows ofrece recursos compartidos SMB administrados e integración con Active Directory.",
+   "w": [
+    "No satisface el requisito principal: amazon efs sin smb.",
+    "No es la opción adecuada porque amazon s3 standard.",
+    "No resuelve el escenario descrito: amazon ebs para una sola instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-2",
+   "d": "D3",
+   "r": [
+    "fsx-windows"
+   ],
+   "q": "Durante el diseño de una solución se establece que una aplicación Windows use recursos compartidos SMB integrados con Active Directory. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon FSx for Windows File Server",
+    "Amazon EFS sin SMB",
+    "Amazon S3 Standard",
+    "Amazon EBS para una sola instancia"
+   ],
+   "e": "FSx for Windows ofrece recursos compartidos SMB administrados e integración con Active Directory.",
+   "w": [
+    "No satisface el requisito principal: amazon efs sin smb.",
+    "No es la opción adecuada porque amazon s3 standard.",
+    "No resuelve el escenario descrito: amazon ebs para una sola instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-3",
+   "d": "D3",
+   "r": [
+    "fsx-windows"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una aplicación Windows use recursos compartidos SMB integrados con Active Directory. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon FSx for Windows File Server",
+    "Amazon EFS sin SMB",
+    "Amazon S3 Standard",
+    "Amazon EBS para una sola instancia"
+   ],
+   "e": "FSx for Windows ofrece recursos compartidos SMB administrados e integración con Active Directory.",
+   "w": [
+    "No satisface el requisito principal: amazon efs sin smb.",
+    "No es la opción adecuada porque amazon s3 standard.",
+    "No resuelve el escenario descrito: amazon ebs para una sola instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-4",
+   "d": "D3",
+   "r": [
+    "fsx-windows"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una aplicación Windows use recursos compartidos SMB integrados con Active Directory. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon FSx for Windows File Server",
+    "Amazon EFS sin SMB",
+    "Amazon S3 Standard",
+    "Amazon EBS para una sola instancia"
+   ],
+   "e": "FSx for Windows ofrece recursos compartidos SMB administrados e integración con Active Directory.",
+   "w": [
+    "No satisface el requisito principal: amazon efs sin smb.",
+    "No es la opción adecuada porque amazon s3 standard.",
+    "No resuelve el escenario descrito: amazon ebs para una sola instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-1",
+   "d": "D3",
+   "r": [
+    "ebs-types"
+   ],
+   "q": "Una organización necesita que una base de datos tenga IOPS aprovisionadas altas y consistentes. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un volumen EBS io2",
+    "Un volumen sc1 para archivado",
+    "Un volumen st1 para secuencias",
+    "Almacenamiento de instancia temporal"
+   ],
+   "e": "io2 está diseñado para cargas críticas que necesitan IOPS provisionadas.",
+   "w": [
+    "No satisface el requisito principal: un volumen sc1 para archivado.",
+    "No es la opción adecuada porque un volumen st1 para secuencias.",
+    "No resuelve el escenario descrito: almacenamiento de instancia temporal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-2",
+   "d": "D3",
+   "r": [
+    "ebs-types"
+   ],
+   "q": "Durante el diseño de una solución se establece que una base de datos tenga IOPS aprovisionadas altas y consistentes. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un volumen EBS io2",
+    "Un volumen sc1 para archivado",
+    "Un volumen st1 para secuencias",
+    "Almacenamiento de instancia temporal"
+   ],
+   "e": "io2 está diseñado para cargas críticas que necesitan IOPS provisionadas.",
+   "w": [
+    "No satisface el requisito principal: un volumen sc1 para archivado.",
+    "No es la opción adecuada porque un volumen st1 para secuencias.",
+    "No resuelve el escenario descrito: almacenamiento de instancia temporal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-3",
+   "d": "D3",
+   "r": [
+    "ebs-types"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una base de datos tenga IOPS aprovisionadas altas y consistentes. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un volumen EBS io2",
+    "Un volumen sc1 para archivado",
+    "Un volumen st1 para secuencias",
+    "Almacenamiento de instancia temporal"
+   ],
+   "e": "io2 está diseñado para cargas críticas que necesitan IOPS provisionadas.",
+   "w": [
+    "No satisface el requisito principal: un volumen sc1 para archivado.",
+    "No es la opción adecuada porque un volumen st1 para secuencias.",
+    "No resuelve el escenario descrito: almacenamiento de instancia temporal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-4",
+   "d": "D3",
+   "r": [
+    "ebs-types"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una base de datos tenga IOPS aprovisionadas altas y consistentes. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un volumen EBS io2",
+    "Un volumen sc1 para archivado",
+    "Un volumen st1 para secuencias",
+    "Almacenamiento de instancia temporal"
+   ],
+   "e": "io2 está diseñado para cargas críticas que necesitan IOPS provisionadas.",
+   "w": [
+    "No satisface el requisito principal: un volumen sc1 para archivado.",
+    "No es la opción adecuada porque un volumen st1 para secuencias.",
+    "No resuelve el escenario descrito: almacenamiento de instancia temporal."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-1",
+   "d": "D3",
+   "r": [
+    "athena"
+   ],
+   "q": "Una organización necesita que se consulten archivos de S3 con SQL sin administrar servidores. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon Athena",
+    "Amazon RDS con carga manual obligatoria",
+    "Amazon ElastiCache",
+    "AWS Direct Connect"
+   ],
+   "e": "Athena consulta datos directamente en S3 sin infraestructura de consulta que administrar.",
+   "w": [
+    "No satisface el requisito principal: amazon rds con carga manual obligatoria.",
+    "No es la opción adecuada porque amazon elasticache.",
+    "No resuelve el escenario descrito: aws direct connect."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-2",
+   "d": "D3",
+   "r": [
+    "athena"
+   ],
+   "q": "Durante el diseño de una solución se establece que se consulten archivos de S3 con SQL sin administrar servidores. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon Athena",
+    "Amazon RDS con carga manual obligatoria",
+    "Amazon ElastiCache",
+    "AWS Direct Connect"
+   ],
+   "e": "Athena consulta datos directamente en S3 sin infraestructura de consulta que administrar.",
+   "w": [
+    "No satisface el requisito principal: amazon rds con carga manual obligatoria.",
+    "No es la opción adecuada porque amazon elasticache.",
+    "No resuelve el escenario descrito: aws direct connect."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-3",
+   "d": "D3",
+   "r": [
+    "athena"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se consulten archivos de S3 con SQL sin administrar servidores. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon Athena",
+    "Amazon RDS con carga manual obligatoria",
+    "Amazon ElastiCache",
+    "AWS Direct Connect"
+   ],
+   "e": "Athena consulta datos directamente en S3 sin infraestructura de consulta que administrar.",
+   "w": [
+    "No satisface el requisito principal: amazon rds con carga manual obligatoria.",
+    "No es la opción adecuada porque amazon elasticache.",
+    "No resuelve el escenario descrito: aws direct connect."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-4",
+   "d": "D3",
+   "r": [
+    "athena"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se consulten archivos de S3 con SQL sin administrar servidores. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon Athena",
+    "Amazon RDS con carga manual obligatoria",
+    "Amazon ElastiCache",
+    "AWS Direct Connect"
+   ],
+   "e": "Athena consulta datos directamente en S3 sin infraestructura de consulta que administrar.",
+   "w": [
+    "No satisface el requisito principal: amazon rds con carga manual obligatoria.",
+    "No es la opción adecuada porque amazon elasticache.",
+    "No resuelve el escenario descrito: aws direct connect."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-031-1",
+   "d": "D3",
+   "r": [
+    "kinesis"
+   ],
+   "q": "Una organización necesita que se ingieran eventos de streaming a gran escala para procesamiento casi en tiempo real. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon Kinesis Data Streams",
+    "AWS Backup",
+    "S3 Glacier",
+    "AWS Config"
+   ],
+   "e": "Kinesis Data Streams captura y procesa flujos de datos en tiempo real.",
+   "w": [
+    "No satisface el requisito principal: aws backup.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: aws config."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-031-2",
+   "d": "D3",
+   "r": [
+    "kinesis"
+   ],
+   "q": "Durante el diseño de una solución se establece que se ingieran eventos de streaming a gran escala para procesamiento casi en tiempo real. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon Kinesis Data Streams",
+    "AWS Backup",
+    "S3 Glacier",
+    "AWS Config"
+   ],
+   "e": "Kinesis Data Streams captura y procesa flujos de datos en tiempo real.",
+   "w": [
+    "No satisface el requisito principal: aws backup.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: aws config."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-031-3",
+   "d": "D3",
+   "r": [
+    "kinesis"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se ingieran eventos de streaming a gran escala para procesamiento casi en tiempo real. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon Kinesis Data Streams",
+    "AWS Backup",
+    "S3 Glacier",
+    "AWS Config"
+   ],
+   "e": "Kinesis Data Streams captura y procesa flujos de datos en tiempo real.",
+   "w": [
+    "No satisface el requisito principal: aws backup.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: aws config."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-031-4",
+   "d": "D3",
+   "r": [
+    "kinesis"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se ingieran eventos de streaming a gran escala para procesamiento casi en tiempo real. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon Kinesis Data Streams",
+    "AWS Backup",
+    "S3 Glacier",
+    "AWS Config"
+   ],
+   "e": "Kinesis Data Streams captura y procesa flujos de datos en tiempo real.",
+   "w": [
+    "No satisface el requisito principal: aws backup.",
+    "No es la opción adecuada porque s3 glacier.",
+    "No resuelve el escenario descrito: aws config."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-032-1",
+   "d": "D3",
+   "r": [
+    "elasticache"
+   ],
+   "q": "Una organización necesita que las lecturas repetitivas se sirvan desde memoria para reducir la latencia de la base. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon ElastiCache",
+    "Amazon S3 Glacier",
+    "AWS Artifact",
+    "Amazon Route 53"
+   ],
+   "e": "ElastiCache mantiene datos frecuentes en memoria y descarga la base de datos.",
+   "w": [
+    "No satisface el requisito principal: amazon s3 glacier.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-032-2",
+   "d": "D3",
+   "r": [
+    "elasticache"
+   ],
+   "q": "Durante el diseño de una solución se establece que las lecturas repetitivas se sirvan desde memoria para reducir la latencia de la base. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon ElastiCache",
+    "Amazon S3 Glacier",
+    "AWS Artifact",
+    "Amazon Route 53"
+   ],
+   "e": "ElastiCache mantiene datos frecuentes en memoria y descarga la base de datos.",
+   "w": [
+    "No satisface el requisito principal: amazon s3 glacier.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-032-3",
+   "d": "D3",
+   "r": [
+    "elasticache"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las lecturas repetitivas se sirvan desde memoria para reducir la latencia de la base. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon ElastiCache",
+    "Amazon S3 Glacier",
+    "AWS Artifact",
+    "Amazon Route 53"
+   ],
+   "e": "ElastiCache mantiene datos frecuentes en memoria y descarga la base de datos.",
+   "w": [
+    "No satisface el requisito principal: amazon s3 glacier.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-032-4",
+   "d": "D3",
+   "r": [
+    "elasticache"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las lecturas repetitivas se sirvan desde memoria para reducir la latencia de la base. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon ElastiCache",
+    "Amazon S3 Glacier",
+    "AWS Artifact",
+    "Amazon Route 53"
+   ],
+   "e": "ElastiCache mantiene datos frecuentes en memoria y descarga la base de datos.",
+   "w": [
+    "No satisface el requisito principal: amazon s3 glacier.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-033-1",
+   "d": "D3",
+   "r": [
+    "ddb-capacity"
+   ],
+   "q": "Una organización necesita que una carga variable pague por capacidad de lectura y escritura sin provisionar picos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Modo bajo demanda de DynamoDB",
+    "Capacidad provisionada fija siempre",
+    "Un volumen EBS",
+    "Una réplica de RDS"
+   ],
+   "e": "El modo bajo demanda adapta capacidad y cobra por solicitudes sin administrar unidades provisionadas.",
+   "w": [
+    "No satisface el requisito principal: capacidad provisionada fija siempre.",
+    "No es la opción adecuada porque un volumen ebs.",
+    "No resuelve el escenario descrito: una réplica de rds."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-033-2",
+   "d": "D3",
+   "r": [
+    "ddb-capacity"
+   ],
+   "q": "Durante el diseño de una solución se establece que una carga variable pague por capacidad de lectura y escritura sin provisionar picos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Modo bajo demanda de DynamoDB",
+    "Capacidad provisionada fija siempre",
+    "Un volumen EBS",
+    "Una réplica de RDS"
+   ],
+   "e": "El modo bajo demanda adapta capacidad y cobra por solicitudes sin administrar unidades provisionadas.",
+   "w": [
+    "No satisface el requisito principal: capacidad provisionada fija siempre.",
+    "No es la opción adecuada porque un volumen ebs.",
+    "No resuelve el escenario descrito: una réplica de rds."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-033-3",
+   "d": "D3",
+   "r": [
+    "ddb-capacity"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una carga variable pague por capacidad de lectura y escritura sin provisionar picos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Modo bajo demanda de DynamoDB",
+    "Capacidad provisionada fija siempre",
+    "Un volumen EBS",
+    "Una réplica de RDS"
+   ],
+   "e": "El modo bajo demanda adapta capacidad y cobra por solicitudes sin administrar unidades provisionadas.",
+   "w": [
+    "No satisface el requisito principal: capacidad provisionada fija siempre.",
+    "No es la opción adecuada porque un volumen ebs.",
+    "No resuelve el escenario descrito: una réplica de rds."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-033-4",
+   "d": "D3",
+   "r": [
+    "ddb-capacity"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una carga variable pague por capacidad de lectura y escritura sin provisionar picos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Modo bajo demanda de DynamoDB",
+    "Capacidad provisionada fija siempre",
+    "Un volumen EBS",
+    "Una réplica de RDS"
+   ],
+   "e": "El modo bajo demanda adapta capacidad y cobra por solicitudes sin administrar unidades provisionadas.",
+   "w": [
+    "No satisface el requisito principal: capacidad provisionada fija siempre.",
+    "No es la opción adecuada porque un volumen ebs.",
+    "No resuelve el escenario descrito: una réplica de rds."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-034-1",
+   "d": "D3",
+   "r": [
+    "lambda"
+   ],
+   "q": "Una organización necesita que se ejecute código en respuesta a eventos sin administrar servidores. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS Lambda",
+    "Amazon EC2 con parches manuales",
+    "Amazon EBS",
+    "AWS Direct Connect"
+   ],
+   "e": "Lambda ejecuta código de forma serverless y escala según eventos.",
+   "w": [
+    "No satisface el requisito principal: amazon ec2 con parches manuales.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: aws direct connect."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-034-2",
+   "d": "D3",
+   "r": [
+    "lambda"
+   ],
+   "q": "Durante el diseño de una solución se establece que se ejecute código en respuesta a eventos sin administrar servidores. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS Lambda",
+    "Amazon EC2 con parches manuales",
+    "Amazon EBS",
+    "AWS Direct Connect"
+   ],
+   "e": "Lambda ejecuta código de forma serverless y escala según eventos.",
+   "w": [
+    "No satisface el requisito principal: amazon ec2 con parches manuales.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: aws direct connect."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-034-3",
+   "d": "D3",
+   "r": [
+    "lambda"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se ejecute código en respuesta a eventos sin administrar servidores. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS Lambda",
+    "Amazon EC2 con parches manuales",
+    "Amazon EBS",
+    "AWS Direct Connect"
+   ],
+   "e": "Lambda ejecuta código de forma serverless y escala según eventos.",
+   "w": [
+    "No satisface el requisito principal: amazon ec2 con parches manuales.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: aws direct connect."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-034-4",
+   "d": "D3",
+   "r": [
+    "lambda"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se ejecute código en respuesta a eventos sin administrar servidores. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS Lambda",
+    "Amazon EC2 con parches manuales",
+    "Amazon EBS",
+    "AWS Direct Connect"
+   ],
+   "e": "Lambda ejecuta código de forma serverless y escala según eventos.",
+   "w": [
+    "No satisface el requisito principal: amazon ec2 con parches manuales.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: aws direct connect."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-035-1",
+   "d": "D4",
+   "r": [
+    "s3-it"
+   ],
+   "q": "Una organización necesita que los patrones de acceso a objetos sean impredecibles y se optimice el costo automáticamente. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "S3 Intelligent-Tiering",
+    "S3 Standard para todos los objetos",
+    "S3 Glacier Deep Archive para acceso frecuente",
+    "EBS"
+   ],
+   "e": "Intelligent-Tiering mueve objetos entre niveles según acceso sin afectar la disponibilidad del objeto.",
+   "w": [
+    "No satisface el requisito principal: s3 standard para todos los objetos.",
+    "No es la opción adecuada porque s3 glacier deep archive para acceso frecuente.",
+    "No resuelve el escenario descrito: ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-035-2",
+   "d": "D4",
+   "r": [
+    "s3-it"
+   ],
+   "q": "Durante el diseño de una solución se establece que los patrones de acceso a objetos sean impredecibles y se optimice el costo automáticamente. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "S3 Intelligent-Tiering",
+    "S3 Standard para todos los objetos",
+    "S3 Glacier Deep Archive para acceso frecuente",
+    "EBS"
+   ],
+   "e": "Intelligent-Tiering mueve objetos entre niveles según acceso sin afectar la disponibilidad del objeto.",
+   "w": [
+    "No satisface el requisito principal: s3 standard para todos los objetos.",
+    "No es la opción adecuada porque s3 glacier deep archive para acceso frecuente.",
+    "No resuelve el escenario descrito: ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-035-3",
+   "d": "D4",
+   "r": [
+    "s3-it"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los patrones de acceso a objetos sean impredecibles y se optimice el costo automáticamente. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "S3 Intelligent-Tiering",
+    "S3 Standard para todos los objetos",
+    "S3 Glacier Deep Archive para acceso frecuente",
+    "EBS"
+   ],
+   "e": "Intelligent-Tiering mueve objetos entre niveles según acceso sin afectar la disponibilidad del objeto.",
+   "w": [
+    "No satisface el requisito principal: s3 standard para todos los objetos.",
+    "No es la opción adecuada porque s3 glacier deep archive para acceso frecuente.",
+    "No resuelve el escenario descrito: ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-035-4",
+   "d": "D4",
+   "r": [
+    "s3-it"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los patrones de acceso a objetos sean impredecibles y se optimice el costo automáticamente. ¿Qué opción es la más adecuada?",
+   "o": [
+    "S3 Intelligent-Tiering",
+    "S3 Standard para todos los objetos",
+    "S3 Glacier Deep Archive para acceso frecuente",
+    "EBS"
+   ],
+   "e": "Intelligent-Tiering mueve objetos entre niveles según acceso sin afectar la disponibilidad del objeto.",
+   "w": [
+    "No satisface el requisito principal: s3 standard para todos los objetos.",
+    "No es la opción adecuada porque s3 glacier deep archive para acceso frecuente.",
+    "No resuelve el escenario descrito: ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-036-1",
+   "d": "D4",
+   "r": [
+    "s3-lifecycle"
+   ],
+   "q": "Una organización necesita que los objetos pasen a archivado después de cierta antigüedad sin intervención manual. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Reglas de ciclo de vida de S3",
+    "Mover objetos manualmente",
+    "Duplicar cada objeto en Standard",
+    "Cambiar S3 por Route 53"
+   ],
+   "e": "Las reglas de ciclo de vida automatizan transiciones y expiraciones.",
+   "w": [
+    "No satisface el requisito principal: mover objetos manualmente.",
+    "No es la opción adecuada porque duplicar cada objeto en standard.",
+    "No resuelve el escenario descrito: cambiar s3 por route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-036-2",
+   "d": "D4",
+   "r": [
+    "s3-lifecycle"
+   ],
+   "q": "Durante el diseño de una solución se establece que los objetos pasen a archivado después de cierta antigüedad sin intervención manual. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Reglas de ciclo de vida de S3",
+    "Mover objetos manualmente",
+    "Duplicar cada objeto en Standard",
+    "Cambiar S3 por Route 53"
+   ],
+   "e": "Las reglas de ciclo de vida automatizan transiciones y expiraciones.",
+   "w": [
+    "No satisface el requisito principal: mover objetos manualmente.",
+    "No es la opción adecuada porque duplicar cada objeto en standard.",
+    "No resuelve el escenario descrito: cambiar s3 por route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-036-3",
+   "d": "D4",
+   "r": [
+    "s3-lifecycle"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los objetos pasen a archivado después de cierta antigüedad sin intervención manual. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Reglas de ciclo de vida de S3",
+    "Mover objetos manualmente",
+    "Duplicar cada objeto en Standard",
+    "Cambiar S3 por Route 53"
+   ],
+   "e": "Las reglas de ciclo de vida automatizan transiciones y expiraciones.",
+   "w": [
+    "No satisface el requisito principal: mover objetos manualmente.",
+    "No es la opción adecuada porque duplicar cada objeto en standard.",
+    "No resuelve el escenario descrito: cambiar s3 por route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-036-4",
+   "d": "D4",
+   "r": [
+    "s3-lifecycle"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los objetos pasen a archivado después de cierta antigüedad sin intervención manual. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Reglas de ciclo de vida de S3",
+    "Mover objetos manualmente",
+    "Duplicar cada objeto en Standard",
+    "Cambiar S3 por Route 53"
+   ],
+   "e": "Las reglas de ciclo de vida automatizan transiciones y expiraciones.",
+   "w": [
+    "No satisface el requisito principal: mover objetos manualmente.",
+    "No es la opción adecuada porque duplicar cada objeto en standard.",
+    "No resuelve el escenario descrito: cambiar s3 por route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-037-1",
+   "d": "D4",
+   "r": [
+    "spot"
+   ],
+   "q": "Una organización necesita que un procesamiento reiniciable use capacidad EC2 con el descuento máximo. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Instancias Spot",
+    "Hosts dedicados",
+    "Instancias bajo demanda",
+    "Una base de datos Multi-AZ"
+   ],
+   "e": "Spot reduce costo para cargas que toleran interrupciones.",
+   "w": [
+    "No satisface el requisito principal: hosts dedicados.",
+    "No es la opción adecuada porque instancias bajo demanda.",
+    "No resuelve el escenario descrito: una base de datos multi-az."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-037-2",
+   "d": "D4",
+   "r": [
+    "spot"
+   ],
+   "q": "Durante el diseño de una solución se establece que un procesamiento reiniciable use capacidad EC2 con el descuento máximo. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Instancias Spot",
+    "Hosts dedicados",
+    "Instancias bajo demanda",
+    "Una base de datos Multi-AZ"
+   ],
+   "e": "Spot reduce costo para cargas que toleran interrupciones.",
+   "w": [
+    "No satisface el requisito principal: hosts dedicados.",
+    "No es la opción adecuada porque instancias bajo demanda.",
+    "No resuelve el escenario descrito: una base de datos multi-az."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-037-3",
+   "d": "D4",
+   "r": [
+    "spot"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un procesamiento reiniciable use capacidad EC2 con el descuento máximo. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Instancias Spot",
+    "Hosts dedicados",
+    "Instancias bajo demanda",
+    "Una base de datos Multi-AZ"
+   ],
+   "e": "Spot reduce costo para cargas que toleran interrupciones.",
+   "w": [
+    "No satisface el requisito principal: hosts dedicados.",
+    "No es la opción adecuada porque instancias bajo demanda.",
+    "No resuelve el escenario descrito: una base de datos multi-az."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-037-4",
+   "d": "D4",
+   "r": [
+    "spot"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un procesamiento reiniciable use capacidad EC2 con el descuento máximo. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Instancias Spot",
+    "Hosts dedicados",
+    "Instancias bajo demanda",
+    "Una base de datos Multi-AZ"
+   ],
+   "e": "Spot reduce costo para cargas que toleran interrupciones.",
+   "w": [
+    "No satisface el requisito principal: hosts dedicados.",
+    "No es la opción adecuada porque instancias bajo demanda.",
+    "No resuelve el escenario descrito: una base de datos multi-az."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-038-1",
+   "d": "D4",
+   "r": [
+    "savings-plans"
+   ],
+   "q": "Una organización necesita que una carga constante tenga descuento y flexibilidad para cambiar tamaño o familia. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Compute Savings Plans",
+    "Spot para una base transaccional",
+    "Pago bajo demanda",
+    "Hosts dedicados"
+   ],
+   "e": "Compute Savings Plans ofrecen flexibilidad a cambio de un compromiso de uso.",
+   "w": [
+    "No satisface el requisito principal: spot para una base transaccional.",
+    "No es la opción adecuada porque pago bajo demanda.",
+    "No resuelve el escenario descrito: hosts dedicados."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-038-2",
+   "d": "D4",
+   "r": [
+    "savings-plans"
+   ],
+   "q": "Durante el diseño de una solución se establece que una carga constante tenga descuento y flexibilidad para cambiar tamaño o familia. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Compute Savings Plans",
+    "Spot para una base transaccional",
+    "Pago bajo demanda",
+    "Hosts dedicados"
+   ],
+   "e": "Compute Savings Plans ofrecen flexibilidad a cambio de un compromiso de uso.",
+   "w": [
+    "No satisface el requisito principal: spot para una base transaccional.",
+    "No es la opción adecuada porque pago bajo demanda.",
+    "No resuelve el escenario descrito: hosts dedicados."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-038-3",
+   "d": "D4",
+   "r": [
+    "savings-plans"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una carga constante tenga descuento y flexibilidad para cambiar tamaño o familia. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Compute Savings Plans",
+    "Spot para una base transaccional",
+    "Pago bajo demanda",
+    "Hosts dedicados"
+   ],
+   "e": "Compute Savings Plans ofrecen flexibilidad a cambio de un compromiso de uso.",
+   "w": [
+    "No satisface el requisito principal: spot para una base transaccional.",
+    "No es la opción adecuada porque pago bajo demanda.",
+    "No resuelve el escenario descrito: hosts dedicados."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-038-4",
+   "d": "D4",
+   "r": [
+    "savings-plans"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una carga constante tenga descuento y flexibilidad para cambiar tamaño o familia. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Compute Savings Plans",
+    "Spot para una base transaccional",
+    "Pago bajo demanda",
+    "Hosts dedicados"
+   ],
+   "e": "Compute Savings Plans ofrecen flexibilidad a cambio de un compromiso de uso.",
+   "w": [
+    "No satisface el requisito principal: spot para una base transaccional.",
+    "No es la opción adecuada porque pago bajo demanda.",
+    "No resuelve el escenario descrito: hosts dedicados."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-039-1",
+   "d": "D4",
+   "r": [
+    "compute-optimizer"
+   ],
+   "q": "Una organización necesita que se reciban recomendaciones de tamaño basadas en métricas reales de utilización. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS Compute Optimizer",
+    "AWS Artifact",
+    "Amazon Route 53",
+    "AWS KMS"
+   ],
+   "e": "Compute Optimizer analiza métricas y recomienda recursos más adecuados.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-039-2",
+   "d": "D4",
+   "r": [
+    "compute-optimizer"
+   ],
+   "q": "Durante el diseño de una solución se establece que se reciban recomendaciones de tamaño basadas en métricas reales de utilización. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS Compute Optimizer",
+    "AWS Artifact",
+    "Amazon Route 53",
+    "AWS KMS"
+   ],
+   "e": "Compute Optimizer analiza métricas y recomienda recursos más adecuados.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-039-3",
+   "d": "D4",
+   "r": [
+    "compute-optimizer"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se reciban recomendaciones de tamaño basadas en métricas reales de utilización. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS Compute Optimizer",
+    "AWS Artifact",
+    "Amazon Route 53",
+    "AWS KMS"
+   ],
+   "e": "Compute Optimizer analiza métricas y recomienda recursos más adecuados.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-039-4",
+   "d": "D4",
+   "r": [
+    "compute-optimizer"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se reciban recomendaciones de tamaño basadas en métricas reales de utilización. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS Compute Optimizer",
+    "AWS Artifact",
+    "Amazon Route 53",
+    "AWS KMS"
+   ],
+   "e": "Compute Optimizer analiza métricas y recomienda recursos más adecuados.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-040-1",
+   "d": "D4",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Una organización necesita que se reduzcan cargos de NAT al transferir grandes volúmenes desde una VPC hacia S3. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un gateway endpoint para S3",
+    "Más NAT Gateways",
+    "Una VPN hacia Internet",
+    "Instancias más grandes"
+   ],
+   "e": "El gateway endpoint evita el procesamiento de NAT para el tráfico hacia S3.",
+   "w": [
+    "No satisface el requisito principal: más nat gateways.",
+    "No es la opción adecuada porque una vpn hacia internet.",
+    "No resuelve el escenario descrito: instancias más grandes."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-040-2",
+   "d": "D4",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Durante el diseño de una solución se establece que se reduzcan cargos de NAT al transferir grandes volúmenes desde una VPC hacia S3. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un gateway endpoint para S3",
+    "Más NAT Gateways",
+    "Una VPN hacia Internet",
+    "Instancias más grandes"
+   ],
+   "e": "El gateway endpoint evita el procesamiento de NAT para el tráfico hacia S3.",
+   "w": [
+    "No satisface el requisito principal: más nat gateways.",
+    "No es la opción adecuada porque una vpn hacia internet.",
+    "No resuelve el escenario descrito: instancias más grandes."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-040-3",
+   "d": "D4",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se reduzcan cargos de NAT al transferir grandes volúmenes desde una VPC hacia S3. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un gateway endpoint para S3",
+    "Más NAT Gateways",
+    "Una VPN hacia Internet",
+    "Instancias más grandes"
+   ],
+   "e": "El gateway endpoint evita el procesamiento de NAT para el tráfico hacia S3.",
+   "w": [
+    "No satisface el requisito principal: más nat gateways.",
+    "No es la opción adecuada porque una vpn hacia internet.",
+    "No resuelve el escenario descrito: instancias más grandes."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-040-4",
+   "d": "D4",
+   "r": [
+    "vpc-endpoints"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se reduzcan cargos de NAT al transferir grandes volúmenes desde una VPC hacia S3. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un gateway endpoint para S3",
+    "Más NAT Gateways",
+    "Una VPN hacia Internet",
+    "Instancias más grandes"
+   ],
+   "e": "El gateway endpoint evita el procesamiento de NAT para el tráfico hacia S3.",
+   "w": [
+    "No satisface el requisito principal: más nat gateways.",
+    "No es la opción adecuada porque una vpn hacia internet.",
+    "No resuelve el escenario descrito: instancias más grandes."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-041-1",
+   "d": "D4",
+   "r": [
+    "data-transfer"
+   ],
+   "q": "Una organización necesita que se reduzcan cargos por transferir grandes volúmenes entre zonas de disponibilidad. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Diseñar la arquitectura para minimizar tráfico entre zonas",
+    "Enviar todo el tráfico por una VPN externa",
+    "Duplicar cada solicitud en tres zonas",
+    "Usar IP públicas para cada salto"
+   ],
+   "e": "El diseño y la localización de componentes pueden reducir transferencias entre zonas y sus cargos.",
+   "w": [
+    "No satisface el requisito principal: enviar todo el tráfico por una vpn externa.",
+    "No es la opción adecuada porque duplicar cada solicitud en tres zonas.",
+    "No resuelve el escenario descrito: usar ip públicas para cada salto."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-041-2",
+   "d": "D4",
+   "r": [
+    "data-transfer"
+   ],
+   "q": "Durante el diseño de una solución se establece que se reduzcan cargos por transferir grandes volúmenes entre zonas de disponibilidad. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Diseñar la arquitectura para minimizar tráfico entre zonas",
+    "Enviar todo el tráfico por una VPN externa",
+    "Duplicar cada solicitud en tres zonas",
+    "Usar IP públicas para cada salto"
+   ],
+   "e": "El diseño y la localización de componentes pueden reducir transferencias entre zonas y sus cargos.",
+   "w": [
+    "No satisface el requisito principal: enviar todo el tráfico por una vpn externa.",
+    "No es la opción adecuada porque duplicar cada solicitud en tres zonas.",
+    "No resuelve el escenario descrito: usar ip públicas para cada salto."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-041-3",
+   "d": "D4",
+   "r": [
+    "data-transfer"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se reduzcan cargos por transferir grandes volúmenes entre zonas de disponibilidad. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Diseñar la arquitectura para minimizar tráfico entre zonas",
+    "Enviar todo el tráfico por una VPN externa",
+    "Duplicar cada solicitud en tres zonas",
+    "Usar IP públicas para cada salto"
+   ],
+   "e": "El diseño y la localización de componentes pueden reducir transferencias entre zonas y sus cargos.",
+   "w": [
+    "No satisface el requisito principal: enviar todo el tráfico por una vpn externa.",
+    "No es la opción adecuada porque duplicar cada solicitud en tres zonas.",
+    "No resuelve el escenario descrito: usar ip públicas para cada salto."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-041-4",
+   "d": "D4",
+   "r": [
+    "data-transfer"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se reduzcan cargos por transferir grandes volúmenes entre zonas de disponibilidad. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Diseñar la arquitectura para minimizar tráfico entre zonas",
+    "Enviar todo el tráfico por una VPN externa",
+    "Duplicar cada solicitud en tres zonas",
+    "Usar IP públicas para cada salto"
+   ],
+   "e": "El diseño y la localización de componentes pueden reducir transferencias entre zonas y sus cargos.",
+   "w": [
+    "No satisface el requisito principal: enviar todo el tráfico por una vpn externa.",
+    "No es la opción adecuada porque duplicar cada solicitud en tres zonas.",
+    "No resuelve el escenario descrito: usar ip públicas para cada salto."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-042-1",
+   "d": "D4",
+   "r": [
+    "lambda"
+   ],
+   "q": "Una organización necesita que una carga esporádica ejecute código y pague según invocaciones y tiempo de ejecución. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Arquitectura serverless con AWS Lambda",
+    "Instancias EC2 encendidas todo el tiempo",
+    "Hosts dedicados",
+    "Capacidad provisionada máxima"
+   ],
+   "e": "Lambda evita pagar servidores ociosos para cargas esporádicas.",
+   "w": [
+    "No satisface el requisito principal: instancias ec2 encendidas todo el tiempo.",
+    "No es la opción adecuada porque hosts dedicados.",
+    "No resuelve el escenario descrito: capacidad provisionada máxima."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-042-2",
+   "d": "D4",
+   "r": [
+    "lambda"
+   ],
+   "q": "Durante el diseño de una solución se establece que una carga esporádica ejecute código y pague según invocaciones y tiempo de ejecución. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Arquitectura serverless con AWS Lambda",
+    "Instancias EC2 encendidas todo el tiempo",
+    "Hosts dedicados",
+    "Capacidad provisionada máxima"
+   ],
+   "e": "Lambda evita pagar servidores ociosos para cargas esporádicas.",
+   "w": [
+    "No satisface el requisito principal: instancias ec2 encendidas todo el tiempo.",
+    "No es la opción adecuada porque hosts dedicados.",
+    "No resuelve el escenario descrito: capacidad provisionada máxima."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-042-3",
+   "d": "D4",
+   "r": [
+    "lambda"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una carga esporádica ejecute código y pague según invocaciones y tiempo de ejecución. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Arquitectura serverless con AWS Lambda",
+    "Instancias EC2 encendidas todo el tiempo",
+    "Hosts dedicados",
+    "Capacidad provisionada máxima"
+   ],
+   "e": "Lambda evita pagar servidores ociosos para cargas esporádicas.",
+   "w": [
+    "No satisface el requisito principal: instancias ec2 encendidas todo el tiempo.",
+    "No es la opción adecuada porque hosts dedicados.",
+    "No resuelve el escenario descrito: capacidad provisionada máxima."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-042-4",
+   "d": "D4",
+   "r": [
+    "lambda"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una carga esporádica ejecute código y pague según invocaciones y tiempo de ejecución. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Arquitectura serverless con AWS Lambda",
+    "Instancias EC2 encendidas todo el tiempo",
+    "Hosts dedicados",
+    "Capacidad provisionada máxima"
+   ],
+   "e": "Lambda evita pagar servidores ociosos para cargas esporádicas.",
+   "w": [
+    "No satisface el requisito principal: instancias ec2 encendidas todo el tiempo.",
+    "No es la opción adecuada porque hosts dedicados.",
+    "No resuelve el escenario descrito: capacidad provisionada máxima."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-042-5",
+   "d": "D4",
+   "r": [
+    "lambda"
+   ],
+   "q": "Al comparar alternativas para un caso real, se confirma que una carga esporádica ejecute código y pague según invocaciones y tiempo de ejecución. ¿Cuál es la recomendación correcta?",
+   "o": [
+    "Arquitectura serverless con AWS Lambda",
+    "Instancias EC2 encendidas todo el tiempo",
+    "Hosts dedicados",
+    "Capacidad provisionada máxima"
+   ],
+   "e": "Lambda evita pagar servidores ociosos para cargas esporádicas.",
+   "w": [
+    "No satisface el requisito principal: instancias ec2 encendidas todo el tiempo.",
+    "No es la opción adecuada porque hosts dedicados.",
+    "No resuelve el escenario descrito: capacidad provisionada máxima."
+   ],
+   "df": "m"
+  }
+ ]
+}

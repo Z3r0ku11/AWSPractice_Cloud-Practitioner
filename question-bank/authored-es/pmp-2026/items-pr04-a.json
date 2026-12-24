@@ -1,0 +1,452 @@
+{"questions": [
+{
+"id": "pr04-001", "d": "process", "t": "process-t06", "a": "p", "df": "e",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Una empresa de ingeniería evalúa construir una planta de tratamiento de agua. El comité de inversión necesita un orden de magnitud del costo para decidir si aprueba la fase de diseño, pero todavía no existe la EDT ni hay especificaciones detalladas. La empresa cuenta con datos de una planta similar terminada hace dos años. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Elaborar una estimación análoga basada en la planta similar, ajustada por tamaño y precios, e informar el rango de precisión esperado",
+"Esperar a completar la EDT para elaborar una estimación ascendente de cada paquete de trabajo y recién entonces entregar una cifra al comité de inversión",
+"Solicitar cotizaciones firmes a tres contratistas por la obra completa antes de presentar cualquier cifra al comité, para que el número sea vinculante",
+"Presentar el costo real de la planta anterior sin ajustes, dado que las plantas de tratamiento de agua tienen costos equivalentes entre sí"
+],
+"m": 1,
+"w": [
+"Una estimación ascendente exige una EDT y especificaciones que aún no existen; esperar retrasaría una decisión que solo requiere un orden de magnitud.",
+"Las cotizaciones firmes requieren diseño y alcance definidos; pedirlas ahora genera esfuerzo y costo para una decisión que no necesita esa precisión.",
+"Ignorar diferencias de tamaño, ubicación y precios actuales produce una cifra sesgada; la estimación análoga solo es útil cuando se ajusta por esas diferencias."
+],
+"e": "La estimación análoga usa el costo real de un proyecto similar como base y se ajusta por las diferencias; es rápida y adecuada en fases tempranas con información limitada, aunque con menor precisión. Esa precisión mejora al refinar la estimación conforme se define el alcance."
+},
+{
+"id": "pr04-002", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Una aseguradora mantiene un equipo estable de ocho personas que desarrolla su aplicación móvil mediante iteraciones de dos semanas. El patrocinador pide conocer el financiamiento necesario para el próximo año, pero el backlog del producto cambia cada trimestre. ¿Qué enfoque debe usar el director del proyecto para analizar la necesidad de fondos?",
+"o": [
+"Calcular el costo del equipo por iteración, multiplicarlo por las iteraciones del año y liberar fondos de forma incremental según el valor entregado",
+"Estimar en horas cada historia del backlog vigente y presentar un presupuesto cerrado para todo el alcance del año, sin posibilidad de revisiones intermedias",
+"Solicitar un presupuesto por cada funcionalidad que se vaya a incorporar y aprobarlo de forma independiente antes de comenzar a trabajar en ella",
+"Pedir al patrocinador que fije primero el alcance completo del año para convertir después ese alcance en un costo total comprometido por contrato"
+],
+"m": 1,
+"w": [
+"Un presupuesto cerrado sobre un backlog que cambia cada trimestre queda obsoleto pronto y obliga a renegociar; el costo del equipo estable es la base más confiable.",
+"Aprobar cada funcionalidad por separado añade trámites y demoras, y no refleja que el costo real lo determina la capacidad fija del equipo y no cada funcionalidad.",
+"Exigir el alcance completo del año contradice la naturaleza adaptativa del producto; el valor se maximiza reordenando el backlog con lo que se aprende."
+],
+"e": "En equipos estables el costo por iteración es conocido y casi fijo, de modo que la necesidad de fondos se calcula a partir de la capacidad del equipo y se financia por incrementos. El alcance se ajusta mediante la priorización del backlog y no mediante un presupuesto cerrado por funcionalidad."
+},
+{
+"id": "pr04-003", "d": "process", "t": "process-t06", "a": "h", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un fabricante de electrodomésticos lanza un termostato inteligente. El hardware sigue un plan predictivo con contratos de manufactura de precio fijo, mientras que la aplicación móvil y el firmware avanzan por iteraciones con un equipo estable. El comité de finanzas solicita un solo análisis de necesidades de fondos. ¿Cuál es la MEJOR forma de elaborarlo?",
+"o": [
+"Presupuestar el hardware con contratos de precio fijo, financiar el software por capacidad del equipo y consolidar ambos en un solo plan financiero",
+"Estimar la aplicación y el firmware historia por historia hasta el final del proyecto y sumarlos a la línea base del hardware para obtener un presupuesto único fijo",
+"Aprobar primero solo el presupuesto del hardware por contar con contratos firmes y postergar la solicitud de fondos del software hasta que sus requisitos estén completos",
+"Aplicar una estimación análoga única, basada en el último producto lanzado, a todo el proyecto y mantenerla sin cambios durante el desarrollo"
+],
+"m": 1,
+"w": [
+"Estimar todo el backlog hasta el final contradice la naturaleza iterativa del software, cuyo alcance se refina; produce una precisión aparente que se pierde con los primeros cambios.",
+"Diferir el financiamiento del software lo deja sin capacidad de arrancar; el equipo estable genera un costo por iteración desde el inicio que debe estar cubierto.",
+"Un solo número análogo ignora que hardware y software tienen estructuras de costo distintas, y congelarlo impide reflejar lo que se aprende en las iteraciones."
+],
+"e": "Un proyecto híbrido combina componentes con costos definidos por contrato y componentes cuyo costo depende de la capacidad de un equipo. Cada parte se presupuesta con la técnica adecuada a su naturaleza y se consolida en un único plan financiero, lo que da visibilidad total sin forzar un método sobre el otro."
+},
+{
+"id": "pr04-004", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "El equipo de producto de una cadena de clínicas debe decidir si construye un módulo de agenda de citas o compra una licencia. La licencia tiene el menor desembolso inicial, pero cobra mantenimiento anual y cada personalización requiere al proveedor. El propietario del producto pide una recomendación financiera a cinco años. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Comparar el costo total de propiedad de ambas alternativas a cinco años, incluyendo desarrollo, licencias, mantenimiento, personalización y soporte",
+"Recomendar la licencia porque su desembolso inicial es menor y el presupuesto aprobado solo cubre el año en curso, y las personalizaciones futuras se pagarán con otro presupuesto",
+"Recomendar el desarrollo propio porque el equipo ya existe, sin contabilizar el costo de mantenerlo después de la primera versión",
+"Elegir la alternativa con menor tiempo de implementación, porque el costo anual de ambas será similar al cabo del periodo"
+],
+"m": 1,
+"w": [
+"El desembolso inicial es solo una parte del costo; ignorar el mantenimiento anual y las personalizaciones puede encarecer la licencia dentro del periodo de cinco años.",
+"Que el equipo ya exista no hace gratuito el desarrollo: su costo, el mantenimiento y la evolución posterior también forman parte de la necesidad de fondos.",
+"Suponer costos anuales similares sin analizarlos es una conjetura; el análisis financiero debe cuantificar cada alternativa antes de decidir por velocidad."
+],
+"e": "El análisis de necesidades financieras considera el costo durante el ciclo de vida del producto y no solo el costo del proyecto. El costo total de propiedad incluye adquisición o desarrollo, operación, mantenimiento y soporte, y permite comparar alternativas con criterios homogéneos."
+},
+{
+"id": "pr04-005", "d": "process", "t": "process-t06", "a": "a", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un equipo ágil debe ejecutar dos funcionalidades en secuencia, cada una con toda su capacidad. La integración de pagos tardaría tres meses y cada mes de retraso cuesta 30 mil en ventas no realizadas. La facturación electrónica tardaría un mes y cada mes de retraso cuesta 20 mil en multas. ¿Cuál conviene realizar primero?",
+"o": [
+"La facturación electrónica, porque su costo de retraso por unidad de duración es mayor y minimiza la pérdida económica total",
+"La integración de pagos, porque su costo de retraso mensual es el más alto y representa más dinero perdido cada mes",
+"Ambas en paralelo con la mitad del equipo en cada una, para que ninguna parte interesada espere más de lo necesario y el riesgo de retraso se reparta por igual",
+"La que el equipo prefiera por su familiaridad técnica, porque eso reducirá el tiempo de entrega de ambas funcionalidades"
+],
+"m": 1,
+"w": [
+"Priorizar por el costo mensual absoluto ignora la duración: pagos ocuparía tres meses y haría esperar a facturación, elevando la pérdida total de 140 mil a 170 mil.",
+"Dividir la capacidad retrasa la entrega de ambas; facturación llegaría al segundo mes y la pérdida total superaría la de hacerlas en el orden de mayor valor por duración.",
+"La preferencia técnica no guarda relación con el valor económico; la priorización debe basarse en el costo de retraso y en la duración del trabajo."
+],
+"e": "Cuando se secuencian trabajos con la misma capacidad, se minimiza la pérdida ejecutando primero el de mayor cociente entre costo de retraso y duración. Facturación genera 20 mil de costo de retraso por cada mes de trabajo y pagos solo 10 mil, por lo que la pérdida total baja a 140 mil frente a 170 mil."
+},
+{
+"id": "pr04-006", "d": "process", "t": "process-t06", "a": "p", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Al elaborar el presupuesto de un proyecto de infraestructura, el patrocinador pide reservar un 8 % adicional para eventos imprevisibles que no figuran en el registro de riesgos y que solo él pueda autorizar. ¿Cómo debe tratar el director del proyecto esa reserva en el presupuesto?",
+"o": [
+"Incluirla como reserva de gestión en el presupuesto, fuera de la línea base de costos, con uso sujeto a aprobación del patrocinador",
+"Incluirla como reserva para contingencias dentro de la línea base de costos, asignada a los paquetes de trabajo con mayor incertidumbre",
+"Distribuirla en partes iguales entre los responsables de cada entregable para que la administren sin necesidad de aprobaciones adicionales",
+"Dejarla fuera de todo documento del proyecto y pedir fondos nuevos al patrocinador cada vez que aparezca un imprevisto"
+],
+"m": 1,
+"w": [
+"Las reservas para contingencias cubren riesgos identificados y forman parte de la línea base; una reserva para imprevistos no identificados con autorización del patrocinador no es de esa categoría.",
+"Repartirla entre los responsables elimina el control de su uso y la convierte en holgura de cada paquete, contra la condición de que solo el patrocinador pueda autorizarla.",
+"Omitirla del presupuesto contradice la solicitud del patrocinador y deja los imprevistos sin una fuente de fondos reconocida ni trazabilidad de su uso."
+],
+"e": "La reserva de gestión cubre trabajo imprevisto dentro del alcance, forma parte del presupuesto del proyecto pero no de la línea base de costos, y su uso requiere aprobación y un cambio de línea base. La reserva para contingencias, en cambio, se asigna a riesgos identificados y sí integra la línea base."
+},
+{
+"id": "pr04-007", "d": "process", "t": "process-t06", "a": "p", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Para calcular la reserva para contingencias de una obra civil, el equipo identificó tres amenazas: A tiene 25 % de probabilidad y un impacto de 120 mil; B, 10 % de probabilidad y 250 mil; C, 40 % de probabilidad y 50 mil. Según el análisis del valor monetario esperado, ¿qué monto debe proponer el director del proyecto como contingencia por estos riesgos?",
+"o": [
+"75 mil, la suma de la probabilidad por el impacto de cada amenaza",
+"420 mil, la suma de los impactos, para cubrir el caso en que todas las amenazas ocurran",
+"30 mil, el mayor valor monetario esperado individual entre las tres amenazas",
+"250 mil, el impacto individual más alto, para cubrir la peor de las amenazas"
+],
+"m": 1,
+"w": [
+"Sumar los impactos supone que las tres amenazas ocurrirán a la vez, lo que contradice las probabilidades dadas (10 % a 40 %) y sobredimensiona la reserva.",
+"Reservar solo el mayor valor esperado (30 mil, de A) deja sin cobertura el valor esperado de B (25 mil) y de C (20 mil), que también deben sumarse.",
+"El impacto más alto (250 mil, de B) solo tiene 10 % de probabilidad; su valor esperado es 25 mil, por lo que reservar el impacto completo sobrefinancia un riesgo y omite los demás."
+],
+"e": "El valor monetario esperado de cada riesgo es la probabilidad por el impacto: A = 30 mil, B = 25 mil y C = 20 mil. La suma, 75 mil, es una base razonable de contingencia porque pondera cada amenaza por su probabilidad en lugar de asumir que ocurren todas o solo la peor."
+},
+{
+"id": "pr04-008", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un equipo ágil estima que construir la versión inicial de un portal de beneficios requiere entre 10 y 14 iteraciones, porque depende de una integración con un sistema de terceros aún poco conocido. El patrocinador exige una cifra única de costo. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Presentar el rango de iteraciones con su costo, asignar una reserva ligada a la integración y refinar el pronóstico con la velocidad real",
+"Comunicar solo el extremo optimista de 10 iteraciones para obtener la aprobación y absorber cualquier diferencia durante las siguientes iteraciones",
+"Multiplicar por dos el costo de cada historia del backlog para garantizar que el presupuesto nunca resulte insuficiente, sin explicar el criterio",
+"Negarse a dar cifras hasta que la integración con el tercero esté completa, porque los métodos ágiles no admiten pronósticos de costo"
+],
+"m": 1,
+"w": [
+"Ocultar la incertidumbre con la cifra optimista traslada el riesgo al equipo y al patrocinador; la transparencia sobre el rango permite decidir con información realista.",
+"Duplicar de forma arbitraria las estimaciones infla el presupuesto sin sustento y no se vincula con la incertidumbre específica ni con datos reales de velocidad.",
+"Los enfoques ágiles sí pronostican: usan la velocidad y los rangos para proyectar costo y fecha; negarse a dar cifras bloquea la decisión de financiamiento."
+],
+"e": "La incertidumbre en enfoques adaptativos se gestiona con rangos y reservas vinculadas a riesgos concretos, y se reduce con datos empíricos como la velocidad. Un pronóstico que se actualiza en cada iteración da al patrocinador la cifra que necesita sin fingir una certeza inexistente."
+},
+{
+"id": "pr04-009", "d": "process", "t": "process-t06", "a": "p", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "En un proyecto ferroviario, la estimación base del costo es de 40 millones. La simulación de Monte Carlo indica que con ese monto hay 35 % de probabilidad de no excederlo, con 44 millones un 50 % y con 49 millones un 80 %. La política de la organización exige financiar los proyectos de riesgo alto con 80 % de confianza. ¿Qué reserva para contingencias debe proponer el director del proyecto?",
+"o": [
+"9 millones, la diferencia entre el costo con 80 % de confianza y la estimación base",
+"4 millones, la diferencia entre el costo con 50 % de confianza y la estimación base",
+"49 millones, el costo con 80 % de confianza, que se sumaría a la estimación base como reserva",
+"5 millones, la diferencia entre los costos con 80 % y con 50 % de confianza"
+],
+"m": 1,
+"w": [
+"Con 50 % de confianza hay una probabilidad entre dos de exceder el presupuesto, lo que incumple la política de financiar al 80 %.",
+"Los 49 millones ya incluyen la estimación base; sumarlos de nuevo como reserva duplicaría la base y financiaría el proyecto casi al doble de lo necesario.",
+"Los 5 millones cubren solo el tramo entre la mediana y el 80 %; omiten los 4 millones entre la estimación base y la mediana, por lo que la reserva sería insuficiente."
+],
+"e": "La simulación de Monte Carlo traduce la incertidumbre en una distribución de costos. La contingencia se define como la diferencia entre el valor del nivel de confianza que exige la política y la estimación base, de modo que base más reserva alcance la probabilidad objetivo."
+},
+{
+"id": "pr04-010", "d": "process", "t": "process-t06", "a": "h", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Una empresa logística ejecuta un proyecto híbrido: la adecuación del centro de distribución sigue un plan predictivo y el software de seguimiento avanza por iteraciones. El riesgo técnico más alto es integrar el software con un sistema heredado poco documentado. Finanzas pide cuantificar la contingencia. ¿Qué debe hacer primero el director del proyecto?",
+"o": [
+"Incluir pronto en el backlog una prueba de concepto de la integración y dimensionar la contingencia con los resultados de esa prueba",
+"Fijar una contingencia de 50 % del costo de la integración, sin análisis previo, para quedar cubierto ante cualquier escenario, aunque no se conozcan la probabilidad ni el impacto",
+"Eliminar la contingencia del software porque las iteraciones permiten corregir cualquier problema sin costo adicional",
+"Postergar la cuantificación hasta terminar la integración, para calcular la reserva con los costos reales ya incurridos"
+],
+"m": 1,
+"w": [
+"Un porcentaje arbitrario sin análisis no refleja la probabilidad ni el impacto reales; puede sobrefinanciar o dejar corto el riesgo, y finanzas no podrá sustentarlo.",
+"Las iteraciones facilitan la corrección, pero cada retrabajo consume capacidad y fondos; eliminar la contingencia deja sin cobertura un riesgo técnico alto.",
+"Esperar a terminar la integración significa cuantificar cuando el riesgo ya ocurrió; la reserva debe dimensionarse antes, para decidir y no para justificar."
+],
+"e": "Cuantificar un riesgo con mucha incertidumbre mejora cuando se genera información empírica de forma temprana. Una prueba de concepto reduce la ignorancia sobre el sistema heredado y permite basar la contingencia en datos, combinando el análisis de riesgos con la entrega iterativa."
+},
+{
+"id": "pr04-011", "d": "process", "t": "process-t06", "a": "p", "df": "e",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Una constructora inicia un proyecto de tres años dividido en fases. El patrocinador quiere saber en cualquier momento si el gasto acumulado es coherente con el trabajo que debía estar terminado. Al planificar el seguimiento del gasto, ¿qué debe establecer el director del proyecto?",
+"o": [
+"Una línea base de costos distribuida en el tiempo y ligada a las cuentas de control de la EDT, para medir el valor ganado",
+"Un registro mensual de las facturas pagadas, ordenado por proveedor, que se compare con el presupuesto anual total del proyecto",
+"Un informe de horas trabajadas por persona, que se contraste con las horas estimadas al inicio del proyecto para cada integrante",
+"Un cálculo del gasto al final de cada fase, comparado con el costo real de las fases anteriores ya terminadas en el proyecto"
+],
+"m": 1,
+"w": [
+"Las facturas pagadas muestran el flujo de caja, no el trabajo completado; sin vincular el gasto al avance no se sabe si el gasto es coherente con lo realizado.",
+"Las horas trabajadas son solo un insumo de costo; no miden el avance ni incluyen materiales ni contratos, por lo que no permiten comparar contra la línea base.",
+"Comparar fases entre sí no usa el plan como referencia y solo detecta desviaciones al final de cada fase, cuando ya es tarde para actuar."
+],
+"e": "Para controlar el gasto se necesita una referencia: la línea base de costos distribuida en el tiempo y asociada a paquetes de trabajo y cuentas de control. Con ella, la gestión del valor ganado compara el trabajo planificado, el realizado y el costo incurrido, y revela desviaciones tempranas."
+},
+{
+"id": "pr04-012", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un producto digital se financia con un presupuesto fijo de 600 mil, y el equipo estable consume 150 mil por mes. Según la velocidad actual, el backlog priorizado necesitaría cinco meses de trabajo. Al planificar el seguimiento del gasto, ¿qué indicador debe incorporar el director del proyecto para anticipar un faltante de fondos?",
+"o": [
+"La autonomía de fondos, es decir, los meses de gasto que cubre el saldo, comparada en cada iteración con el pronóstico de meses restantes",
+"El número de historias terminadas por iteración, sin relacionarlo con el saldo del presupuesto disponible, porque una mayor producción garantiza que el dinero alcance hasta el final del backlog",
+"El porcentaje de horas extra trabajadas por el equipo, porque el sobretiempo es la principal causa de los sobrecostos",
+"El costo acumulado a la fecha, sin proyectarlo, porque en un equipo estable el gasto siempre coincide con el plan"
+],
+"m": 1,
+"w": [
+"La cantidad de historias mide producción, pero sin compararla con los fondos restantes no revela si el dinero alcanzará hasta completar el backlog priorizado.",
+"Las horas extra pueden ser una señal, pero no relacionan el saldo con el trabajo pendiente; el faltante aquí proviene del tamaño del backlog, no del sobretiempo.",
+"Con un equipo estable el costo mensual es constante, pero el costo acumulado sin proyección no indica cuándo se agotarán los fondos frente al trabajo pendiente."
+],
+"e": "La autonomía de fondos (saldo dividido entre el gasto mensual) indica cuánto tiempo puede operar el equipo. Aquí es de cuatro meses frente a cinco de trabajo, un faltante de un mes que se detecta de forma temprana y permite decidir entre reducir alcance, buscar fondos o cerrar antes."
+},
+{
+"id": "pr04-013", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Una fintech financia un equipo ágil con un monto mensual fijo. En las revisiones de iteración, el comité pregunta cuánto se ha gastado y qué valor se ha recibido a cambio, pero el equipo solo presenta su velocidad. ¿Qué debe incorporar el director del proyecto en el seguimiento del gasto?",
+"o": [
+"Un gráfico de avance acumulado del presupuesto gastado junto con el valor o las funcionalidades entregadas en cada iteración",
+"Un informe diario de horas de cada integrante, que se envía al comité para que verifique la dedicación del equipo y el cumplimiento de su jornada",
+"Un valor planificado diario por historia, con ajuste manual cada día para obtener índices de desempeño del cronograma",
+"Un reporte final del gasto total, preparado al cierre del proyecto y comparado con el presupuesto aprobado al inicio"
+],
+"m": 1,
+"w": [
+"Las horas diarias no responden a qué valor se entregó; añaden carga administrativa y llevan a vigilar la dedicación en lugar del resultado.",
+"Asignar valor planificado diario por historia exige una microgestión que el enfoque adaptativo no necesita, y las historias cambian de prioridad y de tamaño.",
+"Un informe al cierre llega demasiado tarde: el comité necesita ver el gasto frente al valor mientras todavía puede reorientar el trabajo."
+],
+"e": "En equipos ágiles el gasto es conocido por iteración; lo que debe mostrarse es su relación con el valor entregado. Un gráfico de avance acumulado que contraste gasto y funcionalidades terminadas da transparencia en cada revisión y permite reordenar el backlog o ajustar los fondos a tiempo."
+},
+{
+"id": "pr04-014", "d": "process", "t": "process-t06", "a": "h", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Una concesionaria ejecuta un proyecto híbrido de modernización de un peaje: las obras civiles tienen EDT, cronograma y línea base, y el sistema de cobro se desarrolla por iteraciones. La directora del proyecto debe diseñar el seguimiento del gasto para ambos componentes. ¿Qué diseño es el MEJOR?",
+"o": [
+"Usar valor ganado en las obras y avance acumulado por iteración en el sistema, consolidando ambos en un tablero expresado en unidades monetarias",
+"Aplicar valor ganado con valor planificado diario por historia al sistema de cobro, para que todo el proyecto se mida con el mismo método y los informes sean comparables",
+"Dar seguimiento solo al gasto contable total de los dos componentes, porque la diferencia de métodos haría inconsistentes los indicadores",
+"Mantener dos informes separados, uno por componente y sin consolidar, para que cada equipo use su propio lenguaje de medición"
+],
+"m": 1,
+"w": [
+"Forzar el valor ganado detallado en historias que cambian de prioridad genera mediciones artificiales y mucha carga administrativa, sin mejorar la decisión.",
+"El gasto contable total no relaciona costo con avance, por lo que oculta si la obra o el sistema están rindiendo menos de lo esperado.",
+"Sin consolidación nadie ve el estado financiero global ni los efectos cruzados entre componentes; el patrocinador necesita una sola imagen de gasto y avance."
+],
+"e": "En proyectos híbridos conviene medir cada componente con la técnica coherente con su enfoque y consolidar los resultados en unidades comunes, de modo que la gobernanza vea el estado financiero global. Así se evita forzar un método sobre un trabajo que no se adapta a él."
+},
+{
+"id": "pr04-015", "d": "process", "t": "process-t06", "a": "p", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "En un proyecto de montaje industrial, los proveedores facturan entre 45 y 60 días después de entregar los equipos, y contabilidad registra el gasto solo cuando paga la factura. El informe mensual muestra costos reales bajos, pero la directora del proyecto sospecha que el gasto está subestimado. Al planificar el seguimiento del gasto, ¿qué debe hacer?",
+"o": [
+"Incluir en el seguimiento los costos devengados y los compromisos contraídos, no solo los pagos contabilizados, y acordar con finanzas cómo se reportan",
+"Esperar a recibir todas las facturas del trimestre y recalcular los indicadores de costo con esos valores al final del periodo, sin cambiar el criterio de registro mensual de pagos",
+"Mantener el seguimiento con los pagos contabilizados, porque son la única cifra auditable, y advertir del retraso en una nota al pie",
+"Pasar a una frecuencia trimestral de informes para que las facturas pendientes queden incluidas antes de analizar las desviaciones"
+],
+"m": 1,
+"w": [
+"Recalcular después de recibir las facturas descubre la desviación tarde; durante 60 días los indicadores de costo y de valor ganado parecen favorables sin serlo.",
+"Una nota al pie no corrige la distorsión; el costo real debe reconocer el trabajo recibido aunque no se haya pagado, para que el índice de desempeño de costos sea válido.",
+"Espaciar los informes reduce la visibilidad en lugar de aumentarla; las desviaciones se detectarían aún más tarde."
+],
+"e": "El costo real que se compara con el valor ganado debe reflejar el trabajo ya recibido o realizado, aunque la factura no se haya pagado. Registrar devengos y compromisos evita índices de costo falsamente favorables y permite alertar sobre desviaciones a tiempo."
+},
+{
+"id": "pr04-016", "d": "process", "t": "process-t06", "a": "h", "df": "e",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un programa híbrido de transformación digital tiene tres audiencias: el comité directivo quiere ver el estado financiero global, el área de finanzas necesita el detalle por cuenta y los equipos ágiles solo requieren conocer el gasto por iteración. Al planificar el reporte financiero, ¿qué debe hacer el director del proyecto?",
+"o": [
+"Definir con cada audiencia el contenido, la frecuencia y el formato del reporte financiero, y documentarlo en el plan de comunicaciones",
+"Enviar a todas las audiencias el mismo informe detallado cada semana, para que nadie reciba menos información que otro y se eviten malentendidos sobre las cifras",
+"Entregar un único resumen trimestral al comité directivo y esperar a que las demás áreas soliciten datos adicionales",
+"Reservar el reporte financiero al área de finanzas para que esta decida qué información comparte con cada audiencia"
+],
+"m": 1,
+"w": [
+"Un informe idéntico y detallado para todos satura al comité directivo y a los equipos con datos que no necesitan, y reduce el uso real de la información.",
+"Un resumen trimestral deja al comité sin visibilidad intermedia y a finanzas y equipos sin información; el reporte se planifica, no se espera a que se pida.",
+"Delegar toda la comunicación en finanzas hace que el director pierda control del mensaje y que los equipos no reciban lo que necesitan para decidir."
+],
+"e": "El reporte financiero se planifica según las necesidades de información de cada audiencia: qué se informa, con qué detalle, periodicidad y medio. Documentarlo en el plan de comunicaciones asegura que cada interesado reciba datos útiles sin sobrecargar a nadie."
+},
+{
+"id": "pr04-017", "d": "process", "t": "process-t07", "a": "a", "df": "e",
+"r": ["eco-url", "eco-process-t07"],
+"q": "En el refinamiento del backlog de una aplicación bancaria, la historia de usuario dice: 'Como cliente, quiero que la consulta de saldo sea rápida'. El equipo discute qué significa rápida y no se pone de acuerdo. ¿Qué debe hacer el director del proyecto para reunir el requisito de calidad?",
+"o": [
+"Facilitar que el propietario del producto y el equipo definan criterios de aceptación medibles, como un tiempo máximo de respuesta en condiciones normales",
+"Dejar que los desarrolladores decidan por su cuenta cuándo la consulta se siente suficientemente rápida durante las pruebas y documenten esa decisión en el informe de pruebas",
+"Mantener el término sin precisar y verificar la percepción de los clientes después del lanzamiento de la aplicación",
+"Trasladar la historia a la última iteración, para definir el requisito cuando el diseño de la aplicación esté terminado"
+],
+"m": 1,
+"w": [
+"Sin un criterio compartido cada persona juzgará distinto y habrá disputas; el requisito debe acordarse con el propietario del producto y los usuarios.",
+"Descubrir tras el lanzamiento que el requisito no se cumplía genera retrabajo costoso; la calidad debe definirse y verificarse antes de entregar.",
+"Aplazar la definición deja al equipo construyendo sin saber qué se espera, con riesgo de rehacer el diseño en la última iteración."
+],
+"e": "Los requisitos de calidad no funcionales deben expresarse de forma medible y verificable para que el equipo pueda construir y probar contra ellos. Los criterios de aceptación acordados en el refinamiento convierten un deseo ambiguo en una condición objetiva de terminado."
+},
+{
+"id": "pr04-018", "d": "process", "t": "process-t07", "a": "h", "df": "m",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Una empresa construye un laboratorio clínico con fases predictivas de obra y un sistema de gestión de muestras desarrollado por iteraciones. El cliente exige una clasificación de limpieza del aire y trazabilidad completa de las muestras. ¿Qué debe hacer el director del proyecto para asegurar que estos requisitos de calidad se verifiquen?",
+"o": [
+"Traducirlos a métricas y criterios de aceptación medibles, y vincularlos con los entregables y las pruebas mediante una matriz de trazabilidad de requisitos",
+"Incluirlos como declaraciones generales en el acta de constitución y confiar en que cada contratista los interprete correctamente, dado que son profesionales con experiencia",
+"Permitir que cada equipo defina su propio criterio de calidad, para respetar la autonomía de la obra y la del software",
+"Verificarlos únicamente en la inspección final de entrega, cuando el laboratorio y el sistema estén completamente terminados"
+],
+"m": 1,
+"w": [
+"Las declaraciones generales no son verificables; sin métricas ni criterios de aceptación cada contratista podría interpretar el requisito de forma distinta.",
+"Criterios dispersos impiden cumplir una exigencia única del cliente; los requisitos de calidad del producto deben ser coherentes en toda la entrega.",
+"Verificar solo al final descubre los incumplimientos cuando corregirlos es costoso, sobre todo en la obra civil ya terminada."
+],
+"e": "Para reunir requisitos de calidad se convierten las necesidades del cliente y las normas aplicables en métricas y criterios de aceptación medibles. La matriz de trazabilidad conecta cada requisito con su entregable y su prueba, de modo que ninguno quede sin verificación, sin importar el enfoque."
+},
+{
+"id": "pr04-019", "d": "process", "t": "process-t07", "a": "h", "df": "h",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Un fabricante desarrolla un dispositivo médico con carcasa y electrónica bajo un plan predictivo, y firmware por iteraciones. La definición de terminado del firmware solo exige pruebas unitarias, pero la función de alarma es crítica para la seguridad del paciente y el cliente espera cero fallas en ella. ¿Cuál es la MEJOR acción del director del proyecto?",
+"o": [
+"Definir con el cliente y con ingeniería de seguridad los requisitos de calidad de la alarma, e incorporarlos a la definición de terminado y al plan de verificación",
+"Mantener la definición de terminado actual del firmware y dejar que la verificación de la alarma ocurra en las pruebas finales del dispositivo",
+"Aplicar a toda la funcionalidad del firmware el mismo nivel de verificación que a la alarma, sin distinguir la criticidad de cada función",
+"Aceptar que las iteraciones no pueden garantizar requisitos de seguridad, por lo que la alarma debe desarrollarse al margen del equipo del firmware y bajo un plan separado"
+],
+"m": 1,
+"w": [
+"Posponer la verificación a las pruebas finales detecta tarde los defectos de una función crítica y obliga a rehacer trabajo; el requisito debe orientar el trabajo desde el inicio.",
+"Aplicar el mismo rigor a todo ignora la criticidad diferenciada y eleva costo y plazo sin necesidad; el esfuerzo de calidad debe ser proporcional al riesgo.",
+"Los enfoques iterativos sí pueden cumplir requisitos de seguridad si se incorporan a los criterios de aceptación; apartar la función rompe la integración del producto."
+],
+"e": "Los requisitos de calidad se determinan según las necesidades del cliente y la criticidad de cada función. En un entorno híbrido deben reflejarse en los artefactos de cada enfoque (definición de terminado, criterios de aceptación y plan de verificación) para que el trabajo iterativo cumpla las exigencias del producto completo."
+},
+{
+"id": "pr04-020", "d": "process", "t": "process-t07", "a": "p", "df": "m",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Una planta de ensamble registró en un mes 1 200 defectos distribuidos en doce categorías. La directora del proyecto de mejora tiene presupuesto para atacar pocas causas y necesita decidir dónde enfocar primero los esfuerzos. ¿Qué herramienta de calidad debe planificar usar?",
+"o": [
+"Un diagrama de Pareto que ordene las categorías por frecuencia y muestre el porcentaje acumulado",
+"Un gráfico de control que muestre la variación de cada categoría de defecto a lo largo del tiempo",
+"Un diagrama de dispersión que relacione cada categoría de defecto con la hora de producción",
+"Un diagrama de flujo que describa todas las etapas del proceso de ensamble de principio a fin"
+],
+"m": 1,
+"w": [
+"El gráfico de control evalúa la estabilidad de un proceso en el tiempo; no ordena las categorías por magnitud para decidir cuáles atacar primero.",
+"El diagrama de dispersión busca correlación entre dos variables y, con doce categorías, generaría doce relaciones sin resolver cuáles priorizar.",
+"El diagrama de flujo ayuda a entender el proceso y detectar puntos de falla, pero no cuantifica qué causas generan más defectos."
+],
+"e": "El diagrama de Pareto ordena los problemas por frecuencia e impacto y muestra el porcentaje acumulado; se apoya en el principio de que pocas causas producen la mayoría de los defectos. Es la herramienta adecuada para priorizar dónde invertir un esfuerzo limitado de mejora."
+},
+{
+"id": "pr04-021", "d": "process", "t": "process-t07", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Un equipo ágil entrega al final de cada iteración funcionalidades que luego fallan en la integración, y el propietario del producto debe rechazarlas. Al planificar los procesos de calidad, ¿qué debe hacer el director del proyecto junto con el equipo?",
+"o": [
+"Acordar una definición de terminado que incluya pruebas automatizadas, revisión por pares e integración continua, y revisarla en las retrospectivas",
+"Reservar una iteración final de pruebas para que un grupo independiente encuentre los defectos acumulados de todas las iteraciones anteriores del proyecto",
+"Escribir un plan de pruebas extenso antes de la primera iteración y exigir su cumplimiento exacto durante todo el proyecto sin ajustes",
+"Designar a una sola persona como responsable de calidad, de modo que el resto del equipo se concentre únicamente en programar"
+],
+"m": 1,
+"w": [
+"Concentrar las pruebas al final acumula defectos y retrasa la retroalimentación; la integración debe verificarse durante cada iteración.",
+"Un plan extenso y rígido no se adapta a lo aprendido en cada iteración y no cambia por sí solo la forma en que el equipo construye y verifica.",
+"En enfoques ágiles la calidad es responsabilidad de todo el equipo; delegarla en una persona genera cuellos de botella y no previene las fallas."
+],
+"e": "La definición de terminado es un acuerdo explícito del equipo sobre los criterios de calidad que debe cumplir cada incremento. Incluir pruebas automatizadas, revisiones e integración continua previene defectos de integración y se mejora al inspeccionar y adaptar en las retrospectivas."
+},
+{
+"id": "pr04-022", "d": "process", "t": "process-t07", "a": "a", "df": "h",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Un equipo de soporte que trabaja con tablero kanban observa que los defectos ya corregidos se acumulan en la columna 'En verificación', mientras el tiempo de entrega promedio aumenta semana a semana. El director del proyecto quiere una herramienta de medición que haga visible el problema y oriente la mejora. ¿Cuál debe planificar usar?",
+"o": [
+"Un diagrama de flujo acumulado que muestre la cantidad de elementos en cada estado a lo largo del tiempo para identificar el cuello de botella",
+"Un diagrama de causa y efecto que clasifique los defectos según su origen en personas, métodos y materiales, para decidir qué área capacitar primero",
+"Un histograma de la velocidad de las últimas diez iteraciones, para estimar la capacidad de entrega del equipo",
+"Una lista de verificación con las tareas del proceso de revisión, para que cada revisor la complete al terminar"
+],
+"m": 1,
+"w": [
+"El diagrama de causa y efecto explora posibles orígenes de un problema, pero no muestra cómo se acumula el trabajo por estado ni dónde se forma la cola.",
+"Un histograma de velocidad describe la capacidad por iteración; el equipo trabaja con flujo continuo y su problema es la acumulación en una sola etapa.",
+"Una lista de verificación estandariza la revisión, pero no revela el cuello de botella ni su evolución en el tiempo."
+],
+"e": "El diagrama de flujo acumulado muestra cuántos elementos hay en cada estado a lo largo del tiempo; el ensanchamiento de una banda indica una cola y, por tanto, un cuello de botella. Es una herramienta de medición del flujo que orienta a limitar el trabajo en curso y mejorar el proceso de verificación."
+},
+{
+"id": "pr04-023", "d": "process", "t": "process-t07", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t07"],
+"q": "En un proyecto ágil, las pruebas detectan una y otra vez los mismos errores de formato de datos en el módulo de reportes, porque los desarrolladores no aplican el estándar de codificación acordado. Los defectos se corrigen en cada iteración, pero reaparecen. ¿Qué debe hacer el director del proyecto al ejecutar el plan de calidad?",
+"o": [
+"Revisar el proceso de trabajo del equipo para entender por qué no se sigue el estándar y ajustarlo con apoyo como capacitación y revisión por pares",
+"Agregar más ciclos de pruebas manuales al final de cada iteración para detectar los errores con mayor seguridad antes de que lleguen a los usuarios finales",
+"Reasignar el módulo a otro equipo, sin analizar por qué el estándar no se aplica en el equipo actual",
+"Aceptar los errores de formato como una característica normal del módulo y corregirlos todos al cierre de la versión"
+],
+"m": 1,
+"w": [
+"Más pruebas detectan los defectos, pero no impiden que se produzcan; el problema es de proceso y volvería a repetirse en cada iteración.",
+"Cambiar de equipo sin analizar la causa traslada el problema; el nuevo equipo podría repetirlo y se perdería el conocimiento acumulado del módulo.",
+"Posponer la corrección acumula deuda técnica y aumenta el costo de arreglar los errores; además, los defectos reiterados siguen afectando a los usuarios."
+],
+"e": "El aseguramiento de la calidad se centra en los procesos: verifica que se usen los estándares y procedimientos para prevenir defectos, mientras que el control de calidad solo los detecta. Un análisis del proceso con acciones como capacitación y revisión por pares ataca la causa y evita la repetición."
+},
+{
+"id": "pr04-024", "d": "process", "t": "process-t07", "a": "p", "df": "e",
+"r": ["eco-url", "eco-process-t07"],
+"q": "En la construcción de un puente, la directora del proyecto quiere comprobar si el contratista de soldadura sigue los procedimientos y políticas de calidad acordados, antes de que se produzcan defectos en las uniones. ¿Qué actividad debe realizar?",
+"o": [
+"Una auditoría de calidad del proceso de soldadura, para verificar el cumplimiento de los procedimientos y detectar mejoras",
+"Una inspección de las soldaduras terminadas, para decidir si cada unión se acepta o se rechaza individualmente según la especificación",
+"Un muestreo estadístico de las uniones ya completadas, para estimar la proporción de defectos que hay en el lote",
+"Una prueba de aceptación del cliente sobre el puente terminado, para validar que cumple con su uso previsto"
+],
+"m": 1,
+"w": [
+"La inspección de soldaduras terminadas es control de calidad: detecta defectos en el producto, pero no verifica si el proceso se sigue ni previene los defectos.",
+"El muestreo de uniones completadas evalúa resultados ya producidos; la directora busca actuar antes de que haya defectos.",
+"La aceptación del cliente ocurre al final y valida el uso previsto; llega cuando corregir una soldadura defectuosa es mucho más costoso."
+],
+"e": "La auditoría de calidad es una actividad de aseguramiento: revisa de forma independiente si los procesos y procedimientos acordados se aplican, e identifica prácticas útiles y brechas. A diferencia del control de calidad, que inspecciona resultados, actúa sobre el proceso para prevenir defectos."
+},
+{
+"id": "pr04-025", "d": "process", "t": "process-t07", "a": "h", "df": "m",
+"r": ["eco-url", "eco-process-t07"],
+"q": "En un proyecto híbrido de un sistema de turnos para hospitales, el módulo de agendas aprobó todas las pruebas internas y cumple la especificación, pero en la demostración los enfermeros lo rechazan porque no se adapta a su flujo real de trabajo. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Reconocer que el entregable fue verificado pero no validado, e involucrar desde el inicio a representantes de los usuarios en los criterios de aceptación",
+"Defender la aceptación formal del módulo, porque aprobó todas las pruebas y cumple con lo especificado en el documento firmado por el cliente al inicio del proyecto",
+"Repetir las pruebas internas con más casos de prueba, hasta que los enfermeros acepten el resultado final",
+"Escalar al patrocinador para exigir a los enfermeros que acepten el módulo y evitar atrasos en el cronograma"
+],
+"m": 1,
+"w": [
+"Cumplir la especificación solo demuestra la verificación; si no sirve para su uso real, el entregable no genera valor y una aceptación formal sería superficial.",
+"Más pruebas internas medirían de nuevo la conformidad con la especificación, que ya se cumple; el problema es que la especificación no recoge el uso real.",
+"Forzar la aceptación mediante escalamiento deteriora la relación con los usuarios y entrega algo inútil; lo colaborativo es corregir el origen del desajuste."
+],
+"e": "La verificación comprueba que el entregable cumple la especificación; la validación comprueba que satisface la necesidad real de los usuarios. Una revisión continua con los usuarios y criterios de aceptación basados en su flujo de trabajo evitan aprobar productos que cumplen el documento pero no sirven."
+}
+]}

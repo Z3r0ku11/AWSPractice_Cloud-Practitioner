@@ -1,0 +1,554 @@
+{
+  "questions": [
+    {
+      "id": "pr06-001",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En un proyecto de montaje de líneas de producción, con un presupuesto al finalizar (BAC) de 1.000.000, el informe del mes muestra un valor planificado de 400.000, un valor ganado de 360.000 y un costo real de 450.000. El director del proyecto considera que la desviación de costo observada es típica y que se mantendrá hasta el final. ¿Qué estimación a la conclusión (EAC) debe reportar al patrocinador?",
+      "o": [
+        "1.250.000, que resulta de dividir el BAC entre el índice de desempeño del costo de 0,80",
+        "1.090.000, que resulta de sumar al costo real el trabajo restante valorado al presupuesto original",
+        "1.111.111, que resulta de dividir el BAC entre el índice de desempeño del cronograma de 0,90",
+        "1.000.000, porque la desviación ya ocurrida no modifica el presupuesto total aprobado"
+      ],
+      "m": 1,
+      "w": [
+        "Esa fórmula supone que la desviación es atípica y no se repetirá; el director parte de lo contrario, así que subestimaría el costo final.",
+        "El índice de desempeño del cronograma proyecta el plazo, no el costo; para el costo con desviación típica se usa el índice de desempeño del costo.",
+        "Reportar el BAC ignora los 90.000 de sobrecosto ya ocurridos y la tendencia de ineficiencia; el EAC existe precisamente para pronosticar sin ese supuesto."
+      ],
+      "e": "Si la desviación de costo se considera típica, el pronóstico es EAC = BAC / CPI. Con un valor ganado de 360.000 y un costo real de 450.000, el CPI es 0,80 y el EAC resulta 1.250.000. La fórmula con costo real más trabajo restante al presupuesto original aplica solo cuando la desviación fue atípica."
+    },
+    {
+      "id": "pr06-002",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un equipo ágil desarrolla una plataforma de reservas y el propietario del producto agrega o retira funcionalidades casi cada iteración. El patrocinador afirma que el avance 'nunca termina', aunque el equipo cumple lo que se compromete en cada iteración. ¿Qué métrica debe adoptar el director del proyecto para que el patrocinador vea a la vez el trabajo completado y los cambios en el alcance?",
+      "o": [
+        "Un gráfico de avance acumulado (burnup), con una línea para el trabajo completado y otra para el alcance total",
+        "Un gráfico de trabajo pendiente (burndown) de la iteración, que desciende hasta cero al final de cada ciclo",
+        "Un informe del porcentaje de horas consumidas frente al total de horas presupuestadas para el equipo en cada iteración completada",
+        "Un diagrama de Gantt con las fechas de inicio y de fin comprometidas para cada historia de usuario"
+      ],
+      "m": 1,
+      "w": [
+        "El burndown de una iteración muestra solo el trabajo restante de ese ciclo y oculta el crecimiento o la reducción del alcance, que es lo que confunde al patrocinador.",
+        "Las horas consumidas miden esfuerzo, no valor entregado ni cambios de alcance, y no explican por qué la meta parece moverse.",
+        "Un Gantt con fechas fijas por historia queda obsoleto con cada reordenamiento del backlog y no distingue el avance de los cambios de alcance."
+      ],
+      "e": "El gráfico burnup traza dos líneas: el trabajo completado y el alcance total. Cuando el alcance cambia, la segunda línea sube o baja y el patrocinador entiende que la meta se movió y que el equipo no es lento. Es una métrica apropiada cuando el alcance es cambiante."
+    },
+    {
+      "id": "pr06-003",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En un proyecto híbrido de modernización de una entidad bancaria, el equipo de infraestructura informa su avance como porcentaje completado de los paquetes de trabajo de la EDT, mientras que el equipo de aplicaciones lo informa en puntos de historia completados. El comité directivo pide una sola cifra de avance del proyecto. ¿Cuál es la MEJOR acción del director del proyecto?",
+      "o": [
+        "Definir con ambos equipos una regla común basada en entregables aceptados y conciliar las fuentes antes de consolidarlas",
+        "Convertir los puntos de historia a horas con un factor fijo y sumarlos al porcentaje de avance de la EDT de infraestructura del programa",
+        "Solicitar al equipo de aplicaciones que deje los puntos de historia y reporte porcentaje completado por tarea",
+        "Presentar al comité ambos informes por separado y dejar que cada integrante los interprete por su cuenta"
+      ],
+      "m": 1,
+      "w": [
+        "Los puntos de historia son estimaciones relativas propias de cada equipo; un factor fijo de conversión es arbitrario y mezcla magnitudes distintas.",
+        "Imponer la medida predictiva al equipo ágil le quita su herramienta de pronóstico y no resuelve la comparabilidad con base en el valor entregado.",
+        "El comité pidió una visión integrada; entregar dos informes sin conciliar traslada el análisis a los interesados y no responde su solicitud."
+      ],
+      "e": "Cuando conviven métricas de enfoques distintos, el director del proyecto debe buscar una base común que tenga sentido para ambos, como los entregables aceptados según criterios acordados, y conciliar las fuentes antes de consolidar. Así la cifra integrada es comparable y defendible ante el comité."
+    },
+    {
+      "id": "pr06-004",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En la construcción de una planta de tratamiento de agua, el informe de costos del director del proyecto muestra un costo real acumulado 8 % menor que el que registra el sistema contable de la organización. El comité de seguimiento se reúne en tres días y usará esa cifra para calcular los indicadores de valor ganado. ¿Qué debe hacer primero el director del proyecto?",
+      "o": [
+        "Conciliar ambas fuentes para identificar las diferencias, como facturas no registradas o cortes de período, antes de calcular indicadores",
+        "Presentar su propio informe porque tiene mayor detalle del proyecto, y aclarar la diferencia con el área de finanzas una vez concluida la reunión del comité",
+        "Adoptar sin análisis la cifra del sistema contable, porque es la fuente oficial y evita discusiones con el área de finanzas",
+        "Pedir al patrocinador que decida cuál de las dos cifras se usará en la reunión y dejar constancia de su decisión"
+      ],
+      "m": 1,
+      "w": [
+        "Presentar una cifra sin conciliar puede llevar al comité a decidir con indicadores erróneos; aclarar después ya no corrige las decisiones tomadas.",
+        "Adoptar la cifra sin entender la diferencia puede ocultar errores propios, como compromisos no registrados, y no explica la brecha del 8 %.",
+        "Elegir entre dos cifras no resuelve el origen de la discrepancia; el director debe analizar primero y escalar solo si la causa está fuera de su alcance."
+      ],
+      "e": "Antes de calcular o comunicar métricas, el director del proyecto concilia los datos de origen para asegurar que sean confiables. Las diferencias suelen venir de facturas pendientes de registro, compromisos o cortes de período, y entenderlas evita decisiones basadas en indicadores distorsionados."
+    },
+    {
+      "id": "pr06-005",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "El cliente de un servicio de soporte tecnológico reclama que las solicitudes de cambio tardan demasiado en llegar a producción. El equipo trabaja con un tablero Kanban y mide solo el tiempo que cada elemento pasa desde que alguien comienza a trabajarlo hasta que se completa. ¿Qué métrica refleja mejor la espera que percibe el cliente?",
+      "o": [
+        "El tiempo de entrega (lead time), desde que se registra la solicitud hasta que se entrega",
+        "El tiempo de ciclo (cycle time), que mide únicamente la fase de trabajo activo",
+        "La velocidad del equipo, medida en puntos de historia completados por iteración",
+        "El límite de trabajo en curso configurado en cada columna del tablero Kanban"
+      ],
+      "m": 1,
+      "w": [
+        "Es la métrica que el equipo ya usa; excluye el tiempo en cola antes de iniciar el trabajo, que forma parte de la espera que sufre el cliente.",
+        "Un flujo Kanban no se organiza por iteraciones, y la velocidad no indica cuánto espera una solicitud específica.",
+        "El límite de trabajo en curso es una política de control del flujo, no una medida de tiempo; puede ayudar a reducir la espera pero no la informa."
+      ],
+      "e": "El tiempo de entrega abarca todo el intervalo entre la solicitud del cliente y su entrega, incluida la espera en cola. El tiempo de ciclo cubre solo desde que el trabajo se inicia. Para evaluar la experiencia del cliente corresponde el primero."
+    },
+    {
+      "id": "pr06-006",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "La PMO de una empresa exige una plantilla de 18 documentos para cualquier proyecto. El director de un proyecto interno de cinco semanas, con cuatro personas y bajo riesgo, observa que más de la mitad de esos documentos no aportaría información útil a nadie. ¿Cuál es la MEJOR acción?",
+      "o": [
+        "Proponer a la PMO una adaptación que conserve los artefactos que aportan valor o cumplimiento y simplifique o combine el resto",
+        "Elaborar los 18 documentos completos para cumplir la política, evitar cuestionamientos de la PMO durante las revisiones y mantener todos los registros al día",
+        "Omitir por su cuenta todos los documentos y conducir el proyecto mediante acuerdos verbales con el equipo",
+        "Pedir al patrocinador que exonere al proyecto de la plantilla para que el equipo no pierda tiempo con ella"
+      ],
+      "m": 1,
+      "w": [
+        "Producir documentos que nadie usará consume esfuerzo de un equipo pequeño sin aportar valor; adaptar al tamaño y al riesgo es una práctica esperada.",
+        "Omitir artefactos por decisión propia ignora la gobernanza de la PMO y elimina registros que pueden ser necesarios, como el alcance o los riesgos.",
+        "Escalar al patrocinador es innecesario: el director puede proponer la adaptación a la PMO, que es quien define qué artefactos aportan valor."
+      ],
+      "e": "Adaptar los artefactos al tamaño, la complejidad y el riesgo del proyecto es parte de la dirección. Se conserva lo que aporta valor o cumplimiento y se simplifica el resto, acordándolo con quien gobierna la metodología, en lugar de aplicar plantillas completas o de omitirlas sin acuerdo."
+    },
+    {
+      "id": "pr06-007",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En la revisión de una iteración, el propietario del producto rechaza tres historias que los desarrolladores consideraban terminadas, porque faltaban pruebas y documentación de usuario. Cada integrante entiende de manera distinta qué significa 'terminado'. ¿Qué artefacto debe crear el equipo, con apoyo del director del proyecto, para evitar que esto se repita?",
+      "o": [
+        "Una definición de terminado acordada y visible, con los criterios de calidad que toda historia debe cumplir",
+        "Un plan de gestión de la calidad formal que el patrocinador apruebe antes de iniciar la siguiente iteración",
+        "Un registro de rechazos donde el propietario del producto anote cada historia incumplida de cada desarrollador",
+        "Una lista de verificación individual que cada desarrollador defina según su propio criterio de calidad"
+      ],
+      "m": 1,
+      "w": [
+        "Un plan formal aprobado por el patrocinador es pesado y no crea el entendimiento compartido entre el equipo y el propietario del producto sobre qué es terminado.",
+        "Un registro de rechazos por persona se orienta a señalar culpables y no genera un criterio común antes de construir.",
+        "Criterios individuales perpetúan justamente la inconsistencia: cada quien seguiría entendiendo 'terminado' a su manera."
+      ],
+      "e": "La definición de terminado es un acuerdo explícito y visible sobre los criterios que debe cumplir un elemento para considerarse completo. Al construirla en equipo con el propietario del producto, todos comparten el mismo estándar y se reducen los rechazos y el retrabajo."
+    },
+    {
+      "id": "pr06-008",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un proyecto de dispositivo médico combina el desarrollo de hardware, con hitos contractuales fijos de certificación, y el de su software embebido, que avanza por iteraciones. La gerencia quiere ver cómo las liberaciones de software dependen de los hitos de hardware. ¿Qué artefacto debe preparar el director del proyecto?",
+      "o": [
+        "Una hoja de ruta integrada que alinee los hitos de hardware con las liberaciones de software y sus dependencias",
+        "Un cronograma detallado con cada historia de usuario asignada a una fecha fija de inicio y de término",
+        "El backlog del producto de software ordenado por valor, sin referencias a los hitos del hardware",
+        "Dos informes independientes, uno con el cronograma de hardware y otro con el tablero de software"
+      ],
+      "m": 1,
+      "w": [
+        "Fijar fechas por historia quita la flexibilidad que el software necesita y queda obsoleto en cada iteración, sin mostrar mejor las dependencias.",
+        "El backlog ordenado por valor no muestra las restricciones de los hitos de certificación, que es justo lo que la gerencia quiere ver.",
+        "Dos informes separados dejan que cada lector deduzca las dependencias y ocultan los riesgos de integración entre los dos componentes."
+      ],
+      "e": "En proyectos híbridos, un artefacto de nivel superior, como una hoja de ruta con hitos y liberaciones, integra los componentes predictivos y adaptativos sin imponer el detalle de uno sobre el otro. Permite visibilizar dependencias y riesgos de integración ante la gerencia."
+    },
+    {
+      "id": "pr06-009",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un proyecto de sistema de control de acceso para un aeropuerto tiene requisitos regulatorios que cambiarán durante la ejecución. El ente regulador exigirá demostrar que cada requisito está cubierto por un entregable y por una prueba de aceptación. ¿Qué artefacto debe identificar y mantener el director del proyecto para poder demostrarlo?",
+      "o": [
+        "La matriz de trazabilidad de requisitos, que vincula cada requisito con su entregable y con su prueba",
+        "La línea base del alcance, con el enunciado del alcance, la EDT y el diccionario de la EDT",
+        "El registro de interesados, con los requisitos principales que expresó cada uno de ellos",
+        "El plan de gestión de la calidad, con las métricas y los procedimientos de inspección definidos"
+      ],
+      "m": 1,
+      "w": [
+        "La línea base define qué se entregará, pero no vincula cada requisito con sus pruebas ni muestra la cobertura cuando los requisitos cambian.",
+        "El registro de interesados describe intereses y expectativas de las personas, no la relación entre requisitos, entregables y pruebas.",
+        "El plan de calidad define cómo se gestiona la calidad, pero no demuestra por sí solo qué requisito cubre cada entregable o prueba."
+      ],
+      "e": "La matriz de trazabilidad de requisitos enlaza cada requisito con su origen, su entregable y las pruebas que lo verifican. Al actualizarla con cada cambio, el director del proyecto puede demostrar cobertura y evaluar el impacto de las modificaciones regulatorias."
+    },
+    {
+      "id": "pr06-010",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un equipo ágil desarrolla un software de apoyo a decisiones clínicas sujeto a auditorías regulatorias que exigen evidencia de pruebas y aprobaciones. El equipo piensa que cualquier documentación adicional contradice los valores ágiles. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Incorporar la evidencia regulatoria a la definición de terminado, generándola junto con el trabajo de cada historia",
+        "Suspender el trabajo ágil y retomar un ciclo en cascada con la documentación completa al cierre de cada fase",
+        "Reunir toda la evidencia al final del proyecto, cuando el producto esté estable y ya no cambie, para no interrumpir al equipo",
+        "Solicitar al ente regulador que acepte las demostraciones de cada iteración como sustituto de la evidencia escrita"
+      ],
+      "m": 1,
+      "w": [
+        "Los auditores exigen evidencia, no un ciclo de vida específico; abandonar el enfoque adaptativo pierde sus beneficios sin necesidad.",
+        "Reconstruir la evidencia al final es propenso a errores y omisiones, y la regulación espera trazabilidad contemporánea al trabajo.",
+        "Los requisitos regulatorios no son negociables por el equipo; pedir que se sustituyan por demostraciones no cumple la obligación de aportar evidencia."
+      ],
+      "e": "La adaptación de artefactos en entornos regulados consiste en integrar la evidencia necesaria al flujo de trabajo, por ejemplo mediante la definición de terminado. Así se cumple con la auditoría sin renunciar a la entrega incremental ni acumular una carga documental al final."
+    },
+    {
+      "id": "pr06-011",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En una reunión de seguimiento de un proyecto de infraestructura vial, el equipo menciona dos riesgos nuevos que no aparecen en el registro de riesgos, cuya última actualización fue hace tres meses. ¿Qué debe hacer el director del proyecto para que este artefacto se mantenga vigente?",
+      "o": [
+        "Registrar los riesgos nuevos, asignarles un responsable y fijar una frecuencia regular de revisión del registro con el equipo",
+        "Esperar a la revisión de fin de fase para actualizar todos los registros del proyecto en una sola sesión de trabajo",
+        "Pedir al patrocinador que ordene a cada integrante informar por escrito cualquier riesgo que logre identificar",
+        "Reemplazar el registro por una conversación mensual sobre riesgos y conservar solamente las actas de la reunión"
+      ],
+      "m": 1,
+      "w": [
+        "Postergar la actualización hasta fin de fase deja riesgos sin responsable ni respuesta durante meses, cuando podrían materializarse.",
+        "Una orden del patrocinador no crea la rutina de revisión; mantener el artefacto vigente es responsabilidad del director del proyecto.",
+        "Las actas no estructuran probabilidad, impacto, responsables ni respuestas; sin el registro se pierde el seguimiento de cada riesgo."
+      ],
+      "e": "Los artefactos como el registro de riesgos solo son útiles si se crean, revisan y actualizan de manera sistemática. Asignar responsables y establecer una cadencia de revisión convierte el registro en una herramienta viva para decidir, no en un documento de cumplimiento."
+    },
+    {
+      "id": "pr06-012",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En la tercera iteración de un proyecto ágil, el equipo descubre que las historias de mayor prioridad del backlog del producto carecen de criterios de aceptación y de estimaciones, y la planificación de la iteración se extendió dos horas más de lo previsto. ¿Qué acción debe promover el director del proyecto?",
+      "o": [
+        "Programar sesiones periódicas de refinamiento del backlog con el propietario del producto y el equipo, antes de cada planificación",
+        "Exigir al propietario del producto que entregue por adelantado todas las historias detalladas y estimadas de toda la versión del producto",
+        "Ampliar el tiempo de la reunión de planificación hasta completar los criterios y las estimaciones de las historias",
+        "Dejar que el equipo elija las historias de menor prioridad que ya estén completamente definidas y estimadas"
+      ],
+      "m": 1,
+      "w": [
+        "Detallar todo por adelantado es un esfuerzo que se desperdicia cuando cambian las prioridades, y deja fuera la colaboración del equipo en el refinamiento.",
+        "Alargar la planificación trata el síntoma, rompe el tiempo acotado de la reunión y no prepara las historias con anticipación.",
+        "Elegir historias de menor prioridad solo por estar bien definidas contradice el orden por valor que determina el propietario del producto."
+      ],
+      "e": "El refinamiento del backlog es una actividad continua en la que el propietario del producto y el equipo aclaran, dividen y estiman las historias próximas. Mantiene el artefacto listo para la planificación y evita improvisar criterios de aceptación durante la reunión."
+    },
+    {
+      "id": "pr06-013",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un proyecto híbrido de implantación de un ERP lleva el registro de cambios del alcance en una hoja de cálculo, mientras que el equipo ágil reordena y modifica historias directamente en su herramienta de backlog. Auditoría interna no logra reconstruir qué cambió ni quién lo aprobó. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Definir qué cambios del backlog se registran solo en la herramienta y cuáles deben pasar por el control integrado de cambios",
+        "Exigir que toda modificación de una historia, sin importar su impacto, sea aprobada por el comité de control de cambios del proyecto",
+        "Eliminar la hoja de cálculo y aceptar el historial de la herramienta como único registro de todos los cambios",
+        "Pedir al equipo ágil que complete cada mes una hoja de cálculo con los cambios realizados en el backlog"
+      ],
+      "m": 1,
+      "w": [
+        "Someter cada ajuste menor al comité vuelve lento el trabajo del equipo ágil y satura al comité con decisiones que el propietario del producto puede tomar.",
+        "El historial del backlog no refleja los cambios que afectan líneas base, como presupuesto o hitos, que requieren aprobación formal y trazable.",
+        "Un registro mensual hecho a posteriori duplica el trabajo, llega tarde y es propenso a errores u omisiones frente a la auditoría."
+      ],
+      "e": "En un modelo híbrido conviene distinguir los cambios que ocurren dentro del alcance aprobado, gestionados mediante el backlog, de los que afectan líneas base y requieren control integrado de cambios. Así hay trazabilidad completa sin burocratizar el trabajo ágil."
+    },
+    {
+      "id": "pr06-014",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Dos subcontratistas de un proyecto de instalaciones eléctricas trabajaron con versiones distintas del enunciado del alcance, y uno de ellos ejecutó trabajo que ya se había descartado. ¿Qué medida evita mejor que el problema se repita?",
+      "o": [
+        "Aplicar gestión de la configuración: un repositorio único con control de versiones y retiro de las versiones obsoletas",
+        "Enviar por correo cada nueva versión a todos los subcontratistas y solicitar confirmación de lectura de cada uno",
+        "Reunir cada semana a los subcontratistas para leer en voz alta el alcance vigente y levantar un acta",
+        "Pedir a cada subcontratista que mantenga su propia copia con la fecha de la última modificación realizada"
+      ],
+      "m": 1,
+      "w": [
+        "El correo multiplica las copias en circulación; una confirmación de lectura no impide que se siga usando una versión antigua guardada.",
+        "Una lectura verbal semanal no deja un artefacto único y vigente; el error de versión puede ocurrir entre una reunión y otra.",
+        "Copias propias fechadas por cada parte garantizan que existan versiones divergentes, justamente la causa del problema."
+      ],
+      "e": "La gestión de la configuración establece una fuente única de verdad, identifica cada versión aprobada y retira las obsoletas. Con ello todos los participantes trabajan sobre el artefacto vigente y se reducen los errores por versiones desactualizadas."
+    },
+    {
+      "id": "pr06-015",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un equipo ágil toma sus decisiones de arquitectura durante la reunión diaria y solo las comenta de forma oral. Cada vez que se suma una persona nueva, se repiten debates ya resueltos y a veces se contradicen decisiones previas. ¿Qué debe promover el director del proyecto?",
+      "o": [
+        "Un registro breve de decisiones, guardado junto al código, que el equipo actualice cuando una decisión cambie",
+        "Un documento completo de arquitectura que el arquitecto redacte y apruebe antes de continuar con el desarrollo",
+        "La grabación de todas las reuniones diarias para que cada persona nueva las escuche al incorporarse al equipo",
+        "Un período de inducción en el que cada persona nueva lea el código y deduzca por sí misma las decisiones tomadas"
+      ],
+      "m": 1,
+      "w": [
+        "Detener el desarrollo para redactar un documento extenso frena el flujo de valor, y ese documento tiende a quedar desactualizado.",
+        "Las grabaciones son largas, no se pueden consultar con facilidad y no distinguen las decisiones vigentes de las superadas.",
+        "El código muestra qué se hizo, pero no por qué se decidió así; sin el motivo, los debates ya resueltos volverían a aparecer."
+      ],
+      "e": "La documentación suficiente y ligera, como un registro de decisiones junto al código, conserva el motivo de cada decisión sin frenar al equipo. Mantenerla actualizada cuando las decisiones cambian evita repetir debates y reduce el tiempo de incorporación de nuevas personas."
+    },
+    {
+      "id": "pr06-016",
+      "d": "process",
+      "t": "process-t09",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En la construcción de un edificio, el equipo de obra utiliza planos que el ingeniero residente recibe por correo y guarda en su computadora. Esta semana una cuadrilla levantó un muro con una revisión anterior de los planos. ¿Qué acción mejora el acceso al artefacto correcto?",
+      "o": [
+        "Publicar los planos vigentes en un repositorio central con permisos por rol, accesible desde la obra en dispositivos móviles",
+        "Imprimir cada revisión y entregarla a los capataces para que la archiven en el contenedor de la obra",
+        "Pedir al ingeniero residente que reenvíe los planos a todo el equipo cada vez que reciba una revisión",
+        "Dar acceso de edición del repositorio a todos los trabajadores para que corrijan los planos que consideren erróneos durante su trabajo"
+      ],
+      "m": 1,
+      "w": [
+        "Las copias impresas se vuelven obsoletas con cada revisión y no garantizan que la cuadrilla consulte la versión vigente.",
+        "Depender de que una sola persona reenvíe los archivos mantiene el cuello de botella y las múltiples copias dispersas por correo.",
+        "El acceso de edición sin control pone en riesgo la integridad de los planos; los trabajadores necesitan lectura de la versión vigente, no modificarla."
+      ],
+      "e": "Asegurar la accesibilidad de los artefactos implica que las personas correctas puedan consultar, cuando lo necesiten, la versión vigente. Un repositorio central con permisos por rol y acceso desde el sitio de trabajo reduce el riesgo de usar información desactualizada."
+    },
+    {
+      "id": "pr06-017",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un equipo ágil distribuido en tres países usa un tablero físico en la oficina central. Los integrantes remotos no ven el estado de las historias y deben preguntarlo a diario por mensajes. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Migrar el tablero a una herramienta digital compartida que sea la fuente única y se actualice en tiempo real",
+        "Tomar una fotografía del tablero físico cada tarde y enviarla al grupo de mensajería del equipo remoto",
+        "Mantener el tablero físico y asignar a una persona de la oficina central el reporte diario por correo a los remotos",
+        "Pedir a los integrantes remotos que lleven su propio tablero y lo sincronicen una vez por semana"
+      ],
+      "m": 1,
+      "w": [
+        "Una fotografía diaria es una imagen desactualizada y unidireccional; los remotos no pueden ver cambios ni actualizar tarjetas.",
+        "Designar a una persona como intermediaria crea un cuello de botella y retrasa la información que el equipo necesita a diario.",
+        "Varios tableros sincronizados cada semana divergen entre sí y eliminan la transparencia que busca un tablero compartido."
+      ],
+      "e": "Un tablero digital compartido garantiza transparencia y acceso simultáneo para un equipo distribuido. Al ser una fuente única y actualizada, evita intermediarios y versiones paralelas, y mantiene el flujo de trabajo visible para todos."
+    },
+    {
+      "id": "pr06-018",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Un proyecto híbrido para una entidad financiera maneja contratos con cláusulas confidenciales, una hoja de ruta que debe conocer toda la organización y datos de pruebas con información de clientes. El patrocinador quiere un único acceso abierto para todos los interesados y el área de seguridad propone restringirlo todo. ¿Qué enfoque debe adoptar el director del proyecto?",
+      "o": [
+        "Clasificar los artefactos según su sensibilidad y asignar permisos por rol, con acceso amplio a los no sensibles",
+        "Abrir todo el repositorio a los interesados, como pide el patrocinador, para favorecer la transparencia",
+        "Restringir todo el contenido al equipo núcleo, como propone seguridad, y entregar resúmenes a quien los pida",
+        "Crear dos repositorios idénticos, uno abierto y otro restringido, y sincronizarlos manualmente cada semana"
+      ],
+      "m": 1,
+      "w": [
+        "Abrir todo expone contratos confidenciales y datos de clientes, lo que viola obligaciones de confidencialidad y de protección de datos.",
+        "Restringir todo impide a los interesados ver artefactos no sensibles, como la hoja de ruta, y convierte al equipo núcleo en un cuello de botella.",
+        "Mantener dos repositorios duplicados con sincronización manual genera errores y puede filtrar información restringida al espacio abierto."
+      ],
+      "e": "La accesibilidad de los artefactos debe equilibrar transparencia y protección. Clasificarlos por sensibilidad y asignar permisos por rol permite que cada interesado vea lo que necesita y asegura que los contenidos confidenciales queden restringidos."
+    },
+    {
+      "id": "pr06-019",
+      "d": "process",
+      "t": "process-t09",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "Una interesada del área de negocio con discapacidad visual, que usa un lector de pantalla, no puede interpretar el tablero de avance de un proyecto ágil porque el estado de cada épica se indica solo con colores. Ella debe aprobar las prioridades en cada iteración. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Agregar etiquetas de texto y un formato compatible con lectores de pantalla, y validar el cambio con la interesada",
+        "Resumirle verbalmente el estado del tablero antes de cada reunión para que pueda decidir las prioridades",
+        "Designar a otra persona del área para que apruebe las prioridades en lugar de la interesada",
+        "Mantener el tablero por colores, por ser una práctica visual habitual, y esperar a que ella lo solicite formalmente"
+      ],
+      "m": 1,
+      "w": [
+        "Un resumen verbal crea dependencia de otra persona y no le da autonomía; el problema está en el artefacto, que debe ser accesible.",
+        "Reemplazarla excluye a una interesada con autoridad de decisión y perjudica su involucramiento en el producto.",
+        "Esperar una solicitud formal es una actitud pasiva; el director del proyecto debe anticiparse y garantizar que los artefactos sean accesibles."
+      ],
+      "e": "Asegurar la accesibilidad incluye que los artefactos sean utilizables por todas las personas que los necesitan, con formatos alternativos al color. Un director del proyecto proactivo corrige el artefacto y valida la solución con la persona afectada."
+    },
+    {
+      "id": "pr06-020",
+      "d": "process",
+      "t": "process-t09",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t09"],
+      "q": "En un proyecto híbrido, los documentos contractuales y el cronograma maestro están en un repositorio documental corporativo, y el backlog y los informes de pruebas están en una herramienta ágil. Los interesados del negocio pierden tiempo buscando información y a veces consultan datos desactualizados. ¿Cuál es la MEJOR acción del director del proyecto?",
+      "o": [
+        "Crear un punto de entrada único con enlaces a cada artefacto en su fuente oficial y definir quién actualiza cada uno",
+        "Migrar todo el contenido de la herramienta ágil al repositorio corporativo para dejar de usar la herramienta ágil",
+        "Copiar cada semana los datos del backlog en un documento del repositorio corporativo como respaldo oficial",
+        "Indicar a los interesados que consulten la fuente que prefieran y que contacten al equipo si tienen dudas"
+      ],
+      "m": 1,
+      "w": [
+        "Eliminar la herramienta ágil interrumpe el flujo de trabajo del equipo y pierde la información en tiempo real del backlog y las pruebas.",
+        "Las copias semanales nacen desactualizadas y duplican la información, con lo que aumentan las inconsistencias que se quieren evitar.",
+        "Trasladar el esfuerzo de búsqueda a los interesados no resuelve la dispersión y aumenta el riesgo de que usen datos obsoletos."
+      ],
+      "e": "Cuando los artefactos viven en sistemas distintos, un índice o punto de acceso único con propietarios definidos facilita encontrarlos sin duplicar información. Cada artefacto se mantiene en su fuente oficial y los interesados llegan a la versión vigente."
+    },
+    {
+      "id": "pr06-021",
+      "d": "process",
+      "t": "process-t10",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "El cliente de un proyecto de construcción de una bodega afirma por teléfono que está conforme con las obras terminadas, pero no firma el acta de aceptación porque 'ya todo está claro'. El contrato exige aceptación formal para el cierre. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Solicitar la aceptación formal documentada según el procedimiento acordado y atender las observaciones pendientes",
+        "Cerrar el proyecto con la conformidad verbal y registrar la llamada en el expediente como respaldo",
+        "Liberar al equipo y al proveedor mientras el cliente decide, para reducir costos hasta que llegue la firma del acta",
+        "Considerar aceptados los entregables tras 30 días sin objeciones y comunicar el cierre de forma unilateral"
+      ],
+      "m": 1,
+      "w": [
+        "Una conformidad verbal no constituye evidencia ni cumple el contrato, que exige aceptación formal; el cierre quedaría expuesto a reclamos.",
+        "Liberar recursos antes de la aceptación impide corregir observaciones que el cliente aún podría presentar y genera retrabajo costoso.",
+        "Declarar una aceptación tácita por el silencio solo procede si el contrato lo prevé; aquí se exige una aprobación formal del cliente."
+      ],
+      "e": "El cierre requiere la aprobación documentada de los interesados sobre la finalización, conforme a los criterios y al procedimiento de aceptación acordados. Mientras no exista, el director del proyecto mantiene los recursos y resuelve las observaciones para evitar disputas posteriores."
+    },
+    {
+      "id": "pr06-022",
+      "d": "process",
+      "t": "process-t10",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "Un producto de software desarrollado con enfoque ágil llegó a la fecha límite de su contrato. El propietario del producto aceptó cada incremento en las revisiones de las iteraciones, pero el patrocinador aún no confirma que el proyecto pueda darse por finalizado. ¿Qué debe hacer el director del proyecto para obtener la aprobación de cierre?",
+      "o": [
+        "Presentar al patrocinador y a los interesados clave la evidencia de los objetivos alcanzados y obtener su conformidad documentada",
+        "Considerar que las aceptaciones del propietario del producto reemplazan la aprobación de cierre del patrocinador",
+        "Esperar a que el patrocinador solicite el cierre, pues en los proyectos ágiles este ocurre de forma natural",
+        "Convocar una nueva iteración para ejecutar los elementos restantes del backlog y mostrar un producto totalmente completo al cliente"
+      ],
+      "m": 1,
+      "w": [
+        "Aceptar incrementos no equivale a la aprobación de que el proyecto está terminado; esta corresponde al patrocinador y a los interesados clave.",
+        "Esperar pasivamente deja el cierre sin gestionar; el director del proyecto debe conducir la obtención de la aprobación.",
+        "Agotar el backlog no es un criterio de cierre; los elementos restantes pueden ser de poco valor y la iteración extra consume recursos sin necesidad."
+      ],
+      "e": "Aunque en el enfoque ágil el propietario del producto acepta los incrementos continuamente, el cierre del proyecto exige la conformidad del patrocinador y de los interesados clave sobre la finalización. El director del proyecto la gestiona presentando evidencia del valor y de los objetivos alcanzados."
+    },
+    {
+      "id": "pr06-023",
+      "d": "process",
+      "t": "process-t10",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "En un proyecto híbrido se cumplieron todos los criterios de aceptación del contrato, pero el patrocinador se niega a firmar la finalización porque quedan cuatro historias de valor bajo en el backlog que considera pendientes. ¿Cuál es la MEJOR acción del director del proyecto?",
+      "o": [
+        "Revisar con él los criterios de finalización acordados, mostrar la evidencia de su cumplimiento y proponer pasar lo restante a mantenimiento",
+        "Completar las cuatro historias antes del cierre, aunque no formen parte de los criterios acordados, para obtener la firma del patrocinador y evitar discusiones",
+        "Cerrar el proyecto sin la firma, porque el contrato ya se cumplió y la opinión del patrocinador es secundaria",
+        "Escalar el desacuerdo al comité directivo para que exija al patrocinador aprobar el cierre"
+      ],
+      "m": 1,
+      "w": [
+        "Agregar trabajo fuera de los criterios acordados amplía el alcance sin autorización formal y retrasa el cierre; el desacuerdo debe resolverse por acuerdo.",
+        "Prescindir de la aprobación del patrocinador ignora a un interesado clave y deja el cierre sin su conformidad.",
+        "Escalar de inmediato es prematuro; primero debe intentarse una conversación colaborativa basada en los criterios y la evidencia."
+      ],
+      "e": "Para obtener la aprobación de finalización, el director del proyecto se apoya en los criterios de éxito acordados y en la evidencia de su cumplimiento. El trabajo restante de poco valor se gestiona fuera del proyecto, por ejemplo en un backlog de mantenimiento, con acuerdo del patrocinador."
+    },
+    {
+      "id": "pr06-024",
+      "d": "process",
+      "t": "process-t10",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "Al preparar el cierre de la segunda fase de un proyecto de desarrollo inmobiliario, el director del proyecto advierte que los interesados tienen ideas diferentes de lo que significa 'fase terminada', y que el acta de constitución solo menciona de manera general el éxito del proyecto. ¿Qué debe hacer primero?",
+      "o": [
+        "Revisar el acta de constitución, el caso de negocio y los criterios de salida, y acordar con los interesados los criterios de cierre",
+        "Cerrar la fase cuando el cronograma indique que las actividades están al 100 %, porque es una referencia objetiva y verificable por cualquier persona del equipo",
+        "Definir los criterios por sí mismo y comunicarlos al finalizar la fase para evitar prolongar las discusiones",
+        "Pasar a la tercera fase sin cerrar la segunda y resolver los criterios durante la ejecución posterior"
+      ],
+      "m": 1,
+      "w": [
+        "Terminar las actividades no demuestra que se cumplan los criterios de salida; el cronograma al 100 % no asegura la aceptación de los interesados.",
+        "Definir los criterios en solitario y comunicarlos al final deja a los interesados sin participación y favorece rechazos en el cierre.",
+        "Avanzar con una fase sin cerrar acumula pendientes y riesgos, y posterga un desacuerdo que conviene resolver ahora."
+      ],
+      "e": "Los criterios de cierre de una fase o proyecto deben determinarse a partir de los documentos fundacionales, como el acta de constitución y el caso de negocio, y acordarse con los interesados antes del cierre. Esto asegura una definición compartida de éxito y reduce discusiones tardías."
+    },
+    {
+      "id": "pr06-025",
+      "d": "process",
+      "t": "process-t10",
+      "a": "a",
+      "df": "h",
+      "r": ["eco-url", "eco-process-t10"],
+      "q": "Un producto digital se desarrolla con un backlog priorizado por valor. Tras la iteración nueve, el propietario del producto estima que los objetivos de beneficio del caso de negocio ya se alcanzaron y que las historias restantes aportan poco valor. El presupuesto aún no se agota. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Proponer al patrocinador y al propietario del producto un cierre anticipado, respaldado con datos de valor entregado",
+        "Continuar hasta agotar el presupuesto, porque el plan aprobado debe ejecutarse por completo antes del cierre",
+        "Cerrar el proyecto de inmediato, ya que el propietario del producto tiene autoridad para decidir sin consultar al patrocinador",
+        "Usar el presupuesto restante para ampliar el alcance con nuevas funcionalidades que mantengan ocupado al equipo"
+      ],
+      "m": 1,
+      "w": [
+        "Gastar el presupuesto completo en historias de poco valor desperdicia recursos cuando los beneficios esperados ya se lograron.",
+        "El propietario del producto decide las prioridades del backlog, pero cerrar el proyecto requiere la conformidad del patrocinador y de los interesados clave.",
+        "Ampliar el alcance solo para ocupar al equipo no responde a valor para el negocio y puede provocar un sobredimensionamiento del producto."
+      ],
+      "e": "En el enfoque adaptativo el cierre puede darse cuando se alcanzó el valor esperado, aunque queden elementos en el backlog. El director del proyecto propone el cierre anticipado y lo respalda con evidencia de los criterios de éxito, obteniendo la aprobación del patrocinador."
+    }
+  ]
+}

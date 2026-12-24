@@ -1,0 +1,505 @@
+{
+  "questions": [
+    {
+      "id": "cl01-001",
+      "d": "D1",
+      "df": "e",
+      "r": ["six-adv"],
+      "q": "El equipo financiero de una empresa nota que, tras migrar a AWS, las compras de servidores que antes se registraban como inversión de capital ahora aparecen como un gasto mensual que varía según el consumo. ¿Qué ventaja de la nube describe este cambio?",
+      "o": [
+        "Cambiar gasto fijo por gasto variable",
+        "Beneficiarse de economías de escala masivas",
+        "Aumentar la velocidad y la agilidad del negocio",
+        "Alcanzar presencia global en pocos minutos"
+      ],
+      "m": 1,
+      "w": [
+        "Las economías de escala explican por qué el precio por unidad es menor, pero no el paso de una inversión de capital a un pago según el consumo.",
+        "La agilidad se refiere a reducir de semanas a minutos el tiempo para obtener recursos, no a la forma contable en que se paga la infraestructura.",
+        "La presencia global trata de desplegar en varias Regiones para reducir la latencia; no cambia el tipo de gasto que registra el área financiera."
+      ],
+      "e": "AWS describe como ventaja el reemplazo de grandes inversiones iniciales en centros de datos y servidores por el pago de lo que realmente se consume. Esto convierte un costo fijo (CapEx) en un costo variable (OpEx) que sube o baja con el uso, sin comprometer capital por adelantado."
+    },
+    {
+      "id": "cl01-002",
+      "d": "D1",
+      "df": "e",
+      "r": ["autoscaling", "six-adv"],
+      "q": "¿Cuál de las siguientes definiciones describe correctamente la elasticidad de una arquitectura en la nube?",
+      "o": [
+        "Aumentar y reducir los recursos de forma automática para ajustarse a la demanda actual",
+        "Seguir funcionando sin interrupción perceptible aunque falle uno de los componentes de la aplicación",
+        "Mantener copias de los datos en otra Región para restaurar el servicio después de un desastre mayor",
+        "Distribuir la aplicación en varias Zonas de Disponibilidad para reducir el tiempo de inactividad"
+      ],
+      "m": 1,
+      "w": [
+        "Esa es la definición de tolerancia a fallos, que busca continuidad ante la falla de componentes y no ajustar la capacidad a la demanda.",
+        "Replicar datos en otra Región es una estrategia de recuperación ante desastres; no cambia la capacidad según la carga.",
+        "Usar varias Zonas de Disponibilidad es un patrón de alta disponibilidad; mejora la resiliencia, pero no aumenta ni reduce los recursos."
+      ],
+      "e": "La elasticidad es la capacidad de adquirir recursos cuando se necesitan y liberarlos cuando ya no hacen falta, normalmente de forma automática, por ejemplo con Amazon EC2 Auto Scaling. Se distingue de la alta disponibilidad, la tolerancia a fallos y la recuperación ante desastres, que persiguen resiliencia y no el ajuste de capacidad."
+    },
+    {
+      "id": "cl01-003",
+      "d": "D1",
+      "df": "e",
+      "r": ["wa-pillars"],
+      "q": "¿Cuál es la lista correcta de los seis pilares del AWS Well-Architected Framework?",
+      "o": [
+        "Excelencia operativa, seguridad, confiabilidad, eficiencia del rendimiento, optimización de costos y sostenibilidad",
+        "Excelencia operativa, seguridad, confiabilidad, eficiencia del rendimiento, optimización de costos y cumplimiento normativo",
+        "Seguridad, confiabilidad, escalabilidad, eficiencia del rendimiento, optimización de costos y sostenibilidad",
+        "Excelencia operativa, seguridad, disponibilidad, rendimiento, gobernanza de datos y sostenibilidad"
+      ],
+      "m": 1,
+      "w": [
+        "El cumplimiento normativo no es un pilar; el sexto pilar es la sostenibilidad, que se enfoca en reducir el impacto ambiental de las cargas de trabajo.",
+        "La escalabilidad no es un pilar propio y falta la excelencia operativa; el ajuste de capacidad se trata dentro de confiabilidad y eficiencia del rendimiento.",
+        "Disponibilidad y gobernanza de datos no son pilares; el Framework usa confiabilidad y optimización de costos como pilares."
+      ],
+      "e": "El Framework organiza sus mejores prácticas en seis pilares: excelencia operativa, seguridad, confiabilidad, eficiencia del rendimiento, optimización de costos y sostenibilidad. Cada pilar incluye principios de diseño y preguntas para evaluar una carga de trabajo."
+    },
+    {
+      "id": "cl01-004",
+      "d": "D1",
+      "df": "e",
+      "r": ["caf"],
+      "q": "¿Qué perspectivas conforman el AWS Cloud Adoption Framework (AWS CAF)?",
+      "o": [
+        "Negocio, personas, gobernanza, plataforma, seguridad y operaciones",
+        "Negocio, personas, procesos, plataforma, cumplimiento y operaciones",
+        "Estrategia, personas, gobernanza, arquitectura, seguridad y costos",
+        "Negocio, tecnología, gobernanza, plataforma, seguridad y soporte"
+      ],
+      "m": 1,
+      "w": [
+        "Procesos y cumplimiento no son perspectivas del CAF; las seis son negocio, personas, gobernanza, plataforma, seguridad y operaciones.",
+        "Estrategia, arquitectura y costos no son perspectivas; la administración de la estrategia, la arquitectura y las finanzas son capacidades dentro de otras perspectivas.",
+        "Tecnología y soporte no son perspectivas; los temas técnicos se agrupan en plataforma, seguridad y operaciones."
+      ],
+      "e": "AWS CAF agrupa sus capacidades en seis perspectivas: negocio, personas, gobernanza, plataforma, seguridad y operaciones. Cada perspectiva reúne las capacidades que gestionan partes interesadas funcionalmente relacionadas durante la transformación hacia la nube."
+    },
+    {
+      "id": "cl01-005",
+      "d": "D1",
+      "df": "e",
+      "r": ["mig-strategies"],
+      "q": "Durante una evaluación de portafolio, una empresa descubre que una aplicación interna no ha recibido conexiones de usuarios en los últimos 90 días y que sus servidores consumen presupuesto. ¿Qué estrategia de migración corresponde aplicar?",
+      "o": [
+        "Retire (retirar), apagando los servidores de esa aplicación",
+        "Rehost (mover sin cambios) a instancias de Amazon EC2",
+        "Retain (retener) la aplicación para migrarla en una fase posterior",
+        "Repurchase (recomprar) una versión SaaS equivalente"
+      ],
+      "m": 1,
+      "w": [
+        "Rehost traslada la aplicación tal cual a AWS; migrar algo que nadie usa solo llevaría ese costo a la nube.",
+        "Retain aplica cuando hay motivos para conservarla en el origen, como dependencias, cumplimiento o riesgo; aquí no hay valor de negocio que justifique conservarla.",
+        "Repurchase sustituye una aplicación que sigue en uso por un producto de proveedor; en este caso no hay usuarios que necesiten el reemplazo."
+      ],
+      "e": "La estrategia Retire se aplica a las aplicaciones que se desea desmantelar o archivar, por ejemplo las que no tienen valor de negocio o no reciben conexiones entrantes durante 90 días. Retirarlas reduce costos y riesgos de seguridad antes de migrar el resto del portafolio."
+    },
+    {
+      "id": "cl01-006",
+      "d": "D1",
+      "df": "m",
+      "r": ["six-adv"],
+      "q": "Una empresa mediana compara el costo por hora de cómputo que podría lograr en su propio centro de datos con el de AWS. ¿Por qué AWS puede ofrecer un costo variable por unidad más bajo?",
+      "o": [
+        "Porque agrega el uso de cientos de miles de clientes y alcanza mayores economías de escala",
+        "Porque asigna a cada cliente un servidor físico dedicado que adquiere una sola vez para él",
+        "Porque cobra una cuota inicial que cubre por adelantado todo el consumo futuro del cliente",
+        "Porque los clientes aceptan interrupciones frecuentes del servicio a cambio de precios menores"
+      ],
+      "m": 1,
+      "w": [
+        "En el modelo estándar de AWS los recursos se ofrecen sobre infraestructura agregada y compartida; el precio bajo no proviene de hardware dedicado por cliente.",
+        "AWS aplica pago por uso sin cuota inicial obligatoria; el precio bajo se debe a la escala y no a un pago anticipado.",
+        "Los precios bajos no se logran sacrificando la disponibilidad; AWS diseña sus Regiones con varias Zonas de Disponibilidad."
+      ],
+      "e": "Al reunir la demanda de cientos de miles de clientes, AWS compra hardware, energía y capacidad de red en gran volumen y reparte los costos fijos entre muchos usuarios. Esa eficiencia se traslada a precios de pago por uso más bajos de los que una empresa lograría por su cuenta."
+    },
+    {
+      "id": "cl01-007",
+      "d": "D1",
+      "df": "m",
+      "r": ["six-adv"],
+      "q": "Una empresa de venta de entradas calculó sus servidores para 10 000 visitantes, pero un concierto atrajo a 80 000 y el sitio dejó de responder. Al año siguiente sobredimensionó la capacidad y los servidores quedaron ociosos casi todo el año. ¿Qué ventaja de la nube resuelve este dilema?",
+      "o": [
+        "Dejar de adivinar la capacidad necesaria",
+        "Dejar de gastar dinero en ejecutar y mantener centros de datos",
+        "Beneficiarse de economías de escala masivas",
+        "Alcanzar presencia global en minutos"
+      ],
+      "m": 1,
+      "w": [
+        "Aun sin centro de datos propio se puede errar en el dimensionamiento; esa ventaja trata de la infraestructura física y no del ajuste a la demanda.",
+        "Las economías de escala reducen el precio por unidad, pero no resuelven la escasez ni el exceso de capacidad.",
+        "Desplegar en varias Regiones acerca la aplicación a los usuarios, pero no ajusta la capacidad al volumen de visitantes."
+      ],
+      "e": "Con la nube se puede obtener tanta o tan poca capacidad como se necesite y escalar hacia arriba o hacia abajo con pocos minutos de aviso. Así se evita tanto la caída por falta de recursos como el gasto en recursos ociosos por sobreaprovisionar."
+    },
+    {
+      "id": "cl01-008",
+      "d": "D1",
+      "df": "m",
+      "r": ["autoscaling", "elb"],
+      "q": "Una aplicación web corre en una sola instancia de Amazon EC2. Para soportar más usuarios, el equipo lanza tres instancias idénticas adicionales y reparte las solicitudes con un Elastic Load Balancing. ¿Qué tipo de escalado se aplicó?",
+      "o": [
+        "Escalado horizontal, al agregar más instancias que comparten la carga",
+        "Escalado vertical, al aumentar el tamaño de la instancia original",
+        "Escalado predictivo, al anticipar la demanda mediante aprendizaje automático",
+        "Escalado programado, al cambiar la capacidad en horarios definidos de antemano"
+      ],
+      "m": 1,
+      "w": [
+        "El tamaño de la instancia original no cambió; se agregaron instancias, que es lo opuesto al escalado vertical.",
+        "El escenario no menciona pronósticos ni una política de Amazon EC2 Auto Scaling; las instancias se lanzaron directamente para repartir la carga.",
+        "No hay un calendario de cambios de capacidad; el aumento fue puntual y no depende de un horario."
+      ],
+      "e": "El escalado horizontal (scale out) agrega más recursos del mismo tipo y reparte la carga entre ellos, a diferencia del escalado vertical, que aumenta el tamaño de un solo recurso. Además de sumar capacidad, el modelo horizontal reduce el impacto de que falle una sola instancia."
+    },
+    {
+      "id": "cl01-009",
+      "d": "D1",
+      "df": "m",
+      "r": ["wa-pillars"],
+      "q": "Una empresa define que, ante un desastre, puede aceptar la pérdida de como máximo 15 minutos de datos transaccionales. ¿Qué métrica de recuperación ante desastres expresa este requisito?",
+      "o": [
+        "Objetivo de punto de recuperación (RPO)",
+        "Objetivo de tiempo de recuperación (RTO)",
+        "Acuerdo de nivel de servicio (SLA)",
+        "Tiempo medio entre fallas (MTBF)"
+      ],
+      "m": 1,
+      "w": [
+        "El RTO mide cuánto tiempo puede tardar el servicio en restablecerse, no cuántos datos se pueden perder.",
+        "Un SLA es un compromiso contractual de disponibilidad del proveedor; no define cuánta pérdida de datos tolera la empresa.",
+        "El MTBF estima el tiempo promedio entre fallas de un componente y no fija un límite de pérdida de datos tras un desastre."
+      ],
+      "e": "El RPO es la cantidad máxima de pérdida de datos, medida en tiempo, que una organización tolera, y determina la frecuencia de copias o replicación necesaria. El RTO, en cambio, es el tiempo máximo aceptable para restaurar el servicio. Ambos guían la elección de la estrategia de recuperación."
+    },
+    {
+      "id": "cl01-010",
+      "d": "D1",
+      "df": "m",
+      "r": ["wa-pillars"],
+      "q": "Un equipo define su infraestructura con plantillas de AWS CloudFormation y publica cambios pequeños, frecuentes y reversibles en lugar de grandes lanzamientos trimestrales. ¿Con qué pilar del Well-Architected Framework se alinean principalmente estas prácticas?",
+      "o": [
+        "Excelencia operativa",
+        "Eficiencia del rendimiento",
+        "Optimización de costos",
+        "Seguridad"
+      ],
+      "m": 1,
+      "w": [
+        "Ese pilar trata de elegir el tipo de recurso y la tecnología adecuados para el rendimiento; no trata de cómo se publican y se revierten los cambios.",
+        "Optimización de costos se enfoca en pagar solo por lo necesario y atribuir el gasto; no define cómo se hacen los despliegues.",
+        "Seguridad se enfoca en proteger identidades y datos; los cambios pequeños y reversibles son prácticas de operación y no de protección."
+      ],
+      "e": "El pilar de excelencia operativa incluye los principios de realizar operaciones como código y hacer cambios pequeños, frecuentes y reversibles, además de refinar los procedimientos y aprender de las fallas. Estas prácticas reducen el riesgo de cada despliegue y aceleran la retroalimentación."
+    },
+    {
+      "id": "cl01-011",
+      "d": "D1",
+      "df": "m",
+      "r": ["wa-pillars"],
+      "q": "Un equipo programa 'días de simulación' periódicos en los que provoca fallas controladas para confirmar que la carga de trabajo se restaura como se espera. ¿Qué principio de diseño del pilar de confiabilidad están aplicando?",
+      "o": [
+        "Probar los procedimientos de recuperación",
+        "Democratizar las tecnologías avanzadas",
+        "Adoptar un modelo de consumo",
+        "Mantener a las personas alejadas de los datos"
+      ],
+      "m": 1,
+      "w": [
+        "Democratizar las tecnologías avanzadas pertenece a eficiencia del rendimiento y consiste en consumir tecnología como servicio, no en validar la recuperación.",
+        "Adoptar un modelo de consumo es un principio de optimización de costos: pagar solo por lo que se usa.",
+        "Mantener a las personas alejadas de los datos es un principio de seguridad; reduce el acceso manual, pero no valida la recuperación."
+      ],
+      "e": "En un entorno local las pruebas suelen demostrar que algo funciona, pero rara vez validan la recuperación. En la nube se pueden simular fallas con automatización para exponer rutas de falla y corregirlas antes de un evento real, lo que reduce el riesgo y es un principio de diseño de confiabilidad."
+    },
+    {
+      "id": "cl01-012",
+      "d": "D1",
+      "df": "m",
+      "r": ["caf"],
+      "q": "La dirección de una aseguradora quiere definir su estrategia de nube, administrar la innovación y los productos digitales y evaluar cómo monetizar sus datos. ¿Qué perspectiva del AWS CAF agrupa principalmente estas capacidades?",
+      "o": [
+        "Negocio",
+        "Gobernanza",
+        "Plataforma",
+        "Operaciones"
+      ],
+      "m": 1,
+      "w": [
+        "Gobernanza orquesta las iniciativas y minimiza los riesgos de la transformación (programas, riesgos, beneficios y finanzas), no define estrategia, innovación ni monetización.",
+        "Plataforma cubre arquitectura, ingeniería y entrega continua del entorno técnico; no la estrategia ni la monetización de datos.",
+        "Operaciones se centra en entregar los servicios de nube al nivel que necesita el negocio, con observabilidad, incidentes y cambios, y no en la estrategia comercial."
+      ],
+      "e": "La perspectiva de Negocio busca que las inversiones en la nube aceleren las ambiciones de transformación digital y los resultados de negocio. Sus capacidades incluyen administración de la estrategia, del portafolio, de la innovación y de los productos, además de monetización de datos y analítica de negocio."
+    },
+    {
+      "id": "cl01-013",
+      "d": "D1",
+      "df": "m",
+      "r": ["mgn", "mig-strategies"],
+      "q": "Una empresa debe trasladar a AWS 300 servidores físicos y virtuales sin cambiar sus aplicaciones y con una ventana de corte de pocos minutos. ¿Qué servicio automatiza la replicación continua a nivel de bloque y el lanzamiento de esos servidores en AWS?",
+      "o": [
+        "AWS Application Migration Service (MGN)",
+        "AWS Database Migration Service (AWS DMS)",
+        "AWS DataSync",
+        "AWS Direct Connect"
+      ],
+      "m": 1,
+      "w": [
+        "AWS DMS migra datos de bases de datos y almacenes de datos; no replica servidores completos con su sistema operativo.",
+        "AWS DataSync transfiere archivos y objetos entre sistemas de almacenamiento; no convierte ni lanza servidores en Amazon EC2.",
+        "AWS Direct Connect provee un enlace de red dedicado hacia AWS, pero no replica ni lanza servidores por sí mismo."
+      ],
+      "e": "AWS Application Migration Service (MGN) realiza replicación continua a nivel de bloque desde servidores físicos, virtuales o de otras nubes y los convierte para lanzarlos en AWS con ventanas de corte de minutos. Es el servicio recomendado para migraciones rehost (lift and shift); la documentación actual lo presenta como AWS Transform MGN."
+    },
+    {
+      "id": "cl01-014",
+      "d": "D1",
+      "df": "m",
+      "r": ["mig-strategies"],
+      "q": "Una planta de manufactura ejecuta una aplicación que controla maquinaria con hardware especializado sin equivalente en la nube. La empresa decide mantenerla donde está por ahora y reevaluarla más adelante. ¿Qué estrategia de migración aplica?",
+      "o": [
+        "Retain (retener)",
+        "Retire (retirar)",
+        "Relocate (reubicar)",
+        "Repurchase (recomprar)"
+      ],
+      "m": 1,
+      "w": [
+        "Retire se usa cuando la aplicación se apaga por falta de valor; aquí sigue siendo necesaria para operar la planta.",
+        "Relocate mueve cargas a una versión en la nube de la misma plataforma o entre VPC o cuentas; el hardware especializado impide trasladarla.",
+        "Repurchase reemplaza la aplicación por un producto de proveedor; el escenario conserva la aplicación actual sin sustituirla."
+      ],
+      "e": "Retain es la estrategia para las aplicaciones que se mantienen en el entorno de origen porque aún no están listas para migrar, por ejemplo por dependencias de hardware especializado, requisitos de residencia de datos o alto riesgo. Pueden evaluarse de nuevo en una fase posterior."
+    },
+    {
+      "id": "cl01-015",
+      "d": "D1",
+      "df": "m",
+      "r": ["six-adv"],
+      "q": "Un equipo de desarrollo esperaba semanas para que el área de TI le entregara servidores en cada experimento. Ahora crea sus entornos de prueba en minutos desde la consola de administración. ¿Qué ventaja de la nube ilustra principalmente este cambio?",
+      "o": [
+        "Aumentar la velocidad y la agilidad",
+        "Cambiar gasto fijo por gasto variable",
+        "Dejar de gastar dinero en ejecutar y mantener centros de datos",
+        "Dejar de adivinar la capacidad necesaria"
+      ],
+      "m": 1,
+      "w": [
+        "El escenario no habla de cómo se paga, sino de cuánto se tarda en obtener la infraestructura; el gasto variable se refiere al modelo de pago por consumo.",
+        "Dejar de gastar en centros de datos trata de liberarse del montaje y el mantenimiento físico; el cambio central aquí es el tiempo de obtención de recursos.",
+        "Dejar de adivinar la capacidad trata de ajustar los recursos a la demanda, y el escenario no menciona variaciones de carga."
+      ],
+      "e": "En la nube los recursos de TI están a un clic de distancia, lo que reduce de semanas a minutos el tiempo para ponerlos a disposición de los desarrolladores. Experimentar cuesta menos y es más rápido, y eso aumenta la agilidad de toda la organización."
+    },
+    {
+      "id": "cl01-016",
+      "d": "D1",
+      "df": "m",
+      "r": ["six-adv"],
+      "q": "¿Cuál de las siguientes opciones NO es una de las seis ventajas de la computación en la nube que describe AWS?",
+      "o": [
+        "Disponer de acceso físico exclusivo a los servidores del proveedor",
+        "Dejar de invertir tiempo y dinero en ejecutar y mantener centros de datos propios",
+        "Aumentar la velocidad y la agilidad de los equipos que desarrollan aplicaciones",
+        "Desplegar aplicaciones en varias Regiones del mundo en cuestión de minutos"
+      ],
+      "m": 1,
+      "w": [
+        "Sí es una ventaja: el cliente se libera del montaje, la energía y el mantenimiento de servidores y se enfoca en lo que diferencia a su negocio.",
+        "Sí es una ventaja: los recursos están a un clic de distancia, lo que baja de semanas a minutos el tiempo para obtenerlos.",
+        "Sí es una ventaja: permite ofrecer menor latencia a clientes de distintos países con unos pocos clics."
+      ],
+      "e": "AWS describe seis ventajas: cambiar gasto fijo por variable, aprovechar economías de escala, dejar de adivinar la capacidad, aumentar la velocidad y la agilidad, dejar de gastar en centros de datos y alcanzar presencia global en minutos. El acceso físico exclusivo a servidores no figura entre ellas, porque AWS opera la infraestructura física."
+    },
+    {
+      "id": "cl01-017",
+      "d": "D1",
+      "df": "m",
+      "r": ["wa-pillars"],
+      "q": "Seleccione DOS prácticas que se alinean con los principios de diseño del pilar de confiabilidad del AWS Well-Architected Framework.",
+      "o": [
+        "Distribuir las solicitudes entre varios recursos pequeños para que una falla afecte menos a la carga de trabajo",
+        "Monitorear indicadores clave y ejecutar automatización de recuperación cuando se supera un umbral",
+        "Concentrar todas las instancias en una sola Zona de Disponibilidad para simplificar la administración del entorno",
+        "Aprovisionar de forma permanente la capacidad máxima estimada para no tener que monitorear la demanda del servicio",
+        "Aplicar los cambios de infraestructura de forma manual para conservar un mayor control sobre cada uno de ellos"
+      ],
+      "m": 2,
+      "w": [
+        "Una sola Zona de Disponibilidad es un punto único de falla; la confiabilidad recomienda distribuir los recursos para evitar fallas compartidas.",
+        "Sobreaprovisionar de forma permanente contradice 'dejar de adivinar la capacidad': desperdicia recursos y no cubre picos imprevistos.",
+        "El pilar recomienda gestionar el cambio mediante automatización; los cambios manuales aumentan el riesgo de error y son más difíciles de revisar."
+      ],
+      "e": "Los principios de diseño de confiabilidad incluyen recuperarse automáticamente de las fallas, probar los procedimientos de recuperación, escalar horizontalmente para aumentar la disponibilidad agregada, dejar de adivinar la capacidad y gestionar el cambio con automatización. Las dos prácticas correctas aplican los principios de escalar horizontalmente y de recuperarse automáticamente."
+    },
+    {
+      "id": "cl01-018",
+      "d": "D1",
+      "df": "h",
+      "r": ["six-adv"],
+      "q": "¿Cuál afirmación distingue correctamente la ventaja 'dejar de adivinar la capacidad' de la ventaja 'cambiar gasto fijo por gasto variable'?",
+      "o": [
+        "La primera busca ajustar los recursos a la demanda real; la segunda busca pagar solo el consumo en lugar de invertir capital por adelantado",
+        "La primera busca pagar solo el consumo en lugar de invertir capital por adelantado; la segunda busca ajustar los recursos a la demanda real y esperada",
+        "Ambas significan lo mismo en la práctica, porque en la nube la capacidad solo puede ajustarse cuando el cliente compra antes un compromiso de uso a largo plazo",
+        "La primera elimina la necesidad de monitorear la demanda; la segunda garantiza que la factura mensual sea siempre exactamente la misma"
+      ],
+      "m": 1,
+      "w": [
+        "Invierte las definiciones: ajustar los recursos a la demanda es dejar de adivinar la capacidad, y pagar por consumo es el gasto variable.",
+        "No son lo mismo y no exigen compromisos de largo plazo; la capacidad se ajusta en minutos y el pago es por uso.",
+        "El gasto variable cambia con el consumo, así que la factura no es constante, y la demanda debe seguir monitoreándose para ajustar los recursos."
+      ],
+      "e": "'Dejar de adivinar la capacidad' evita decidir por adelantado cuántos recursos habrá que tener, porque se pueden ampliar o reducir en minutos según la demanda. 'Gasto variable' se refiere al modelo de pago: se paga por lo consumido y no se compromete capital inicial. Una trata de dimensionamiento y la otra de cómo se paga."
+    },
+    {
+      "id": "cl01-019",
+      "d": "D1",
+      "df": "h",
+      "r": ["rds", "global-infra"],
+      "q": "Una base de datos de Amazon RDS con despliegue Multi-AZ falla en su instancia principal. El servicio conmuta automáticamente a la instancia en espera y se restablece en uno o dos minutos, con una breve interrupción de conexiones. ¿Qué concepto describe mejor este comportamiento?",
+      "o": [
+        "Alta disponibilidad: el sistema se recupera con rapidez, aunque puede haber una breve interrupción",
+        "Tolerancia a fallos: el sistema sigue operando sin ninguna interrupción perceptible",
+        "Elasticidad: los recursos crecen o se reducen automáticamente según la demanda",
+        "Escalabilidad vertical: la base de datos pasa a una clase de instancia de mayor tamaño"
+      ],
+      "m": 1,
+      "w": [
+        "La tolerancia a fallos exige continuidad sin interrupción; aquí hay una breve pérdida de conexiones durante la conmutación.",
+        "La elasticidad ajusta la capacidad a la demanda; la conmutación por falla no cambia la capacidad disponible.",
+        "El escalado vertical cambia el tamaño de la instancia; la conmutación activa una instancia en espera y no modifica el tamaño."
+      ],
+      "e": "La alta disponibilidad busca minimizar el tiempo de inactividad mediante redundancia y recuperación rápida: en Multi-AZ, Amazon RDS conmuta automáticamente a la instancia en espera ubicada en otra Zona de Disponibilidad. La tolerancia a fallos es un objetivo más estricto, porque exige que el servicio continúe sin interrupción aun cuando un componente falle."
+    },
+    {
+      "id": "cl01-020",
+      "d": "D1",
+      "df": "h",
+      "r": ["wa-pillars"],
+      "q": "Dos equipos comparan estrategias de recuperación ante desastres en una segunda Región. ¿Cuál afirmación distingue correctamente 'pilot light' de 'warm standby'?",
+      "o": [
+        "En pilot light solo corren los componentes centrales, como la réplica de datos, y el resto se inicia al declarar el desastre; en warm standby corre una versión reducida pero funcional de toda la carga",
+        "En pilot light corre una versión reducida pero funcional de toda la carga; en warm standby solo se conservan copias de seguridad que se restauran al declarar el desastre en la segunda Región",
+        "Ambas mantienen la carga completa atendiendo tráfico de producción en dos Regiones al mismo tiempo, y se diferencian solamente por el tipo de base de datos que utilizan en cada Región",
+        "En pilot light los recursos de la Región secundaria se crean por primera vez durante el desastre, y en warm standby los datos se replican de forma manual una vez por semana"
+      ],
+      "m": 1,
+      "w": [
+        "Invierte las definiciones: la versión reducida pero funcional es warm standby, y la estrategia que solo conserva copias es backup y restauración.",
+        "Mantener la carga completa activa en dos Regiones es multi-site activo/activo; ni pilot light ni warm standby lo hacen, y el tipo de base de datos no las distingue.",
+        "En pilot light la réplica de datos sí corre de forma continua antes del desastre, y warm standby no depende de una replicación manual semanal."
+      ],
+      "e": "En pilot light se mantiene encendido solo el núcleo (por ejemplo, la réplica de la base de datos) y el resto de la infraestructura se aprovisiona al ocurrir el desastre. En warm standby ya existe una copia reducida pero funcional de todo el entorno que se escala al activarse, lo que ofrece un RTO menor con un costo más alto."
+    },
+    {
+      "id": "cl01-021",
+      "d": "D1",
+      "df": "h",
+      "r": ["wa-tool"],
+      "q": "Antes de rediseñar una carga de trabajo, un equipo quiere conservar en AWS Well-Architected Tool una captura del estado actual de sus respuestas y riesgos para compararla con la revisión posterior. ¿Qué característica debe usar?",
+      "o": [
+        "Hitos (milestones)",
+        "Lentes personalizados (custom lenses)",
+        "Invitaciones para compartir",
+        "Perfiles de la herramienta (tool profiles)"
+      ],
+      "m": 1,
+      "w": [
+        "Los lentes personalizados agregan preguntas propias de la organización; no guardan el estado de una revisión en un momento dado.",
+        "Las invitaciones para compartir otorgan acceso a otras personas o cuentas; no registran el historial de la revisión.",
+        "Los perfiles recopilan información de negocio para priorizar preguntas; no guardan una captura comparable de respuestas y riesgos."
+      ],
+      "e": "Un hito (milestone) registra el estado de una carga de trabajo en un momento concreto, incluidas las respuestas y los riesgos identificados. Permite medir la mejora a lo largo del ciclo de vida de la carga de trabajo al comparar revisiones sucesivas."
+    },
+    {
+      "id": "cl01-022",
+      "d": "D1",
+      "df": "h",
+      "r": ["caf"],
+      "q": "En su transformación en la nube, una organización identifica brechas de capacidades y dependencias entre áreas, define estrategias para mejorar su preparación y planifica actividades de gestión del cambio. ¿Con qué fase iterativa del AWS CAF se corresponde esta actividad?",
+      "o": [
+        "Align (alinear)",
+        "Envision (visualizar)",
+        "Launch (lanzar)",
+        "Scale (escalar)"
+      ],
+      "m": 1,
+      "w": [
+        "Envision identifica y prioriza oportunidades de transformación y las vincula con resultados de negocio medibles; todavía no analiza brechas de capacidades.",
+        "Launch ejecuta pilotos en producción para demostrar valor incremental; ocurre después de identificar las brechas y alinear a las partes interesadas.",
+        "Scale expande los pilotos exitosos y sostiene los beneficios; supone que las brechas de preparación ya fueron atendidas."
+      ],
+      "e": "AWS CAF describe cuatro fases iterativas: Envision, Align, Launch y Scale. En Align se identifican brechas de capacidades y dependencias entre áreas, se crean estrategias para mejorar la preparación para la nube, se asegura la alineación de las partes interesadas y se facilitan actividades de gestión del cambio."
+    },
+    {
+      "id": "cl01-023",
+      "d": "D1",
+      "df": "h",
+      "r": ["mig-strategies"],
+      "q": "Una empresa planea migrar 400 aplicaciones en menos de un año y algunos equipos proponen rediseñar cada una como microservicios durante el traslado. ¿Qué recomendación de AWS aplica a una migración de gran escala?",
+      "o": [
+        "Migrar primero con rehost, replatform o relocate y modernizar las aplicaciones al terminar la migración",
+        "Rediseñar cada aplicación durante el traslado, porque refactor es la estrategia más sencilla de administrar a escala",
+        "Retirar todas las aplicaciones antiguas y recomprar versiones SaaS equivalentes antes de comenzar la migración",
+        "Retener todas las aplicaciones en el centro de datos hasta que cada una pueda refactorizarse por completo"
+      ],
+      "m": 1,
+      "w": [
+        "Refactor es la estrategia más compleja y costosa; en migraciones grandes se recomienda usarla solo si las demás no son aceptables.",
+        "Retirar y recomprar todo no es viable: solo se retiran las aplicaciones sin valor y solo se recompran las que tienen una alternativa SaaS adecuada.",
+        "Retener todo hasta refactorizar pospone indefinidamente la migración y retrasa los beneficios; retain es para casos con motivos específicos."
+      ],
+      "e": "Para migraciones grandes, AWS recomienda estrategias de menor complejidad (rehost, replatform, relocate y retire) y modernizar después de migrar. Refactor es la más compleja y costosa porque rediseña componentes centrales, y administrarla para muchas aplicaciones a la vez agrega riesgo y retrasos."
+    },
+    {
+      "id": "cl01-024",
+      "d": "D1",
+      "df": "h",
+      "r": ["dms"],
+      "q": "Una empresa migrará una base de datos Oracle local a Amazon Aurora PostgreSQL y necesita mantener la base de origen sincronizada hasta el momento del corte para minimizar la interrupción. ¿Qué combinación de herramientas de AWS es la adecuada?",
+      "o": [
+        "AWS DMS para replicar los datos y DMS Schema Conversion (o AWS SCT) para convertir el esquema",
+        "AWS DataSync para copiar los archivos físicos de la base de datos y luego restaurarlos en Aurora",
+        "AWS Application Migration Service para replicar el servidor Oracle completo hacia instancias de Amazon EC2",
+        "AWS Direct Connect para convertir el esquema y sincronizar las tablas de origen con Aurora"
+      ],
+      "m": 1,
+      "w": [
+        "DataSync mueve archivos entre sistemas de almacenamiento; los archivos de Oracle no se pueden restaurar en un motor distinto como PostgreSQL.",
+        "Application Migration Service replica el servidor completo a EC2 y mantendría Oracle; el objetivo es cambiar de motor a Aurora PostgreSQL.",
+        "Direct Connect es solo conectividad de red privada; no convierte esquemas ni replica tablas."
+      ],
+      "e": "AWS DMS soporta migraciones heterogéneas entre motores y puede replicar cambios continuos para mantener sincronizados origen y destino hasta el corte. Para cambiar de motor, el esquema y el código de la base se convierten con DMS Schema Conversion o con AWS Schema Conversion Tool antes de migrar los datos."
+    },
+    {
+      "id": "cl01-025",
+      "d": "D1",
+      "df": "h",
+      "r": ["wa-pillars"],
+      "q": "¿Cuál de las siguientes opciones es uno de los principios de diseño generales del AWS Well-Architected Framework, y no un principio propio de un solo pilar?",
+      "o": [
+        "Probar los sistemas a escala de producción",
+        "Mantener a las personas alejadas de los datos",
+        "Usar arquitecturas sin servidor",
+        "Aprender de todas las fallas operativas"
+      ],
+      "m": 1,
+      "w": [
+        "Mantener a las personas alejadas de los datos es un principio específico del pilar de seguridad.",
+        "Usar arquitecturas sin servidor es un principio específico del pilar de eficiencia del rendimiento.",
+        "Aprender de todas las fallas operativas es un principio específico del pilar de excelencia operativa."
+      ],
+      "e": "El Framework define principios generales: dejar de adivinar la capacidad, probar los sistemas a escala de producción, automatizar con la experimentación en mente, considerar arquitecturas evolutivas, guiar las decisiones con datos y mejorar mediante días de simulación (game days). Los demás son principios de pilares concretos."
+    }
+  ]
+}

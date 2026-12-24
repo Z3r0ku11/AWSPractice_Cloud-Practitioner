@@ -1,0 +1,505 @@
+{
+  "questions": [
+    {
+      "id": "ai01-001",
+      "d": "D1",
+      "df": "e",
+      "r": ["what-is-ml"],
+      "q": "¿Cuál enunciado describe correctamente la relación entre inteligencia artificial (IA), aprendizaje automático (ML) y aprendizaje profundo?",
+      "o": [
+        "El aprendizaje profundo es un subconjunto del ML, y el ML es un subconjunto de la IA.",
+        "La IA es un subconjunto del aprendizaje automático, y el aprendizaje profundo es un subconjunto de la IA.",
+        "El ML y el aprendizaje profundo son campos independientes que no forman parte de la IA.",
+        "El aprendizaje profundo es el campo más amplio y contiene tanto a la IA como al ML."
+      ],
+      "m": 1,
+      "w": [
+        "Está invertido: la IA es el campo más amplio y el ML es una de sus ramas, no al revés.",
+        "Ambos son enfoques dentro de la IA: el ML aprende de datos y el aprendizaje profundo es una de sus técnicas.",
+        "El aprendizaje profundo es la técnica más específica, pues usa redes neuronales dentro del ML y, por tanto, de la IA."
+      ],
+      "e": "La IA abarca cualquier técnica que permita a una máquina imitar capacidades humanas; el ML es el enfoque que aprende patrones a partir de datos, y el aprendizaje profundo es la parte del ML que emplea redes neuronales con muchas capas."
+    },
+    {
+      "id": "ai01-002",
+      "d": "D1",
+      "df": "e",
+      "r": ["what-is-ml"],
+      "q": "En el contexto de las redes neuronales, ¿qué característica hace que una red se considere «profunda»?",
+      "o": [
+        "Tiene varias capas ocultas entre la capa de entrada y la de salida",
+        "Se entrena exclusivamente con datos que ya tienen etiquetas asignadas",
+        "Está limitada a procesar imágenes y no admite texto ni audio como entrada",
+        "Conecta directamente la entrada con la salida sin ninguna capa intermedia"
+      ],
+      "m": 1,
+      "w": [
+        "La profundidad describe la arquitectura, no el tipo de datos; también existen redes profundas que aprenden sin etiquetas.",
+        "Las redes profundas procesan texto, audio, imágenes y series de tiempo; la profundidad no limita la modalidad.",
+        "Una red sin capas ocultas es un modelo simple, como un perceptrón, y no se considera profunda."
+      ],
+      "e": "El término «profundo» alude al número de capas ocultas apiladas, donde cada capa aprende representaciones cada vez más abstractas a partir de la salida de la capa anterior."
+    },
+    {
+      "id": "ai01-003",
+      "d": "D1",
+      "df": "e",
+      "r": ["sm-tuning"],
+      "q": "Al entrenar una red neuronal, ¿cuál de los siguientes elementos es un hiperparámetro y no un parámetro aprendido?",
+      "o": [
+        "La tasa de aprendizaje, fijada antes de comenzar el entrenamiento",
+        "Los pesos de las conexiones entre neuronas, ajustados con los datos",
+        "Los términos de sesgo de cada neurona, estimados durante el entrenamiento",
+        "Los coeficientes que la retropropagación actualiza en cada iteración"
+      ],
+      "m": 1,
+      "w": [
+        "Los pesos son parámetros que el algoritmo ajusta durante el entrenamiento; el equipo no los fija de antemano.",
+        "Los términos de sesgo de las neuronas también se aprenden a partir de los datos, igual que los pesos.",
+        "Los valores que la retropropagación actualiza son parámetros aprendidos, no configuraciones previas al entrenamiento."
+      ],
+      "e": "Los hiperparámetros, como la tasa de aprendizaje, el tamaño del lote o el número de épocas, los define el equipo antes del entrenamiento y controlan cómo aprende el algoritmo; los parámetros (pesos y sesgos) se estiman a partir de los datos."
+    },
+    {
+      "id": "ai01-004",
+      "d": "D1",
+      "df": "e",
+      "r": ["lex"],
+      "q": "Una aerolínea quiere un asistente virtual que, por chat y por voz, entienda frases como «quiero cambiar mi vuelo» y recopile fecha y destino mediante preguntas guiadas. ¿Qué servicio debe usar?",
+      "o": [
+        "Amazon Lex",
+        "Amazon Comprehend",
+        "Amazon Kendra",
+        "Amazon Polly"
+      ],
+      "m": 1,
+      "w": [
+        "Comprehend analiza texto (entidades, sentimiento), pero no administra el diálogo ni recopila datos a lo largo de varios turnos.",
+        "Kendra es un servicio de búsqueda inteligente sobre documentos; no conduce un diálogo para completar los datos de un trámite.",
+        "Polly solo convierte texto en voz; no interpreta la intención del usuario ni conduce la conversación."
+      ],
+      "e": "Amazon Lex permite crear interfaces conversacionales por voz y texto: reconoce la intención del usuario y recopila los valores necesarios (ranuras) mediante comprensión del lenguaje natural y reconocimiento automático de voz."
+    },
+    {
+      "id": "ai01-005",
+      "d": "D1",
+      "df": "e",
+      "r": ["sm-data-wrangler"],
+      "q": "Un científico de datos debe revisar la calidad de un conjunto tabular, detectar valores faltantes y fuga del objetivo, y aplicar transformaciones como la codificación categórica con poca programación. ¿Qué capacidad de Amazon SageMaker AI facilita esta tarea?",
+      "o": [
+        "Amazon SageMaker Data Wrangler",
+        "Amazon SageMaker Model Registry",
+        "Amazon SageMaker Pipelines",
+        "Amazon SageMaker JumpStart"
+      ],
+      "m": 1,
+      "w": [
+        "Model Registry cataloga y versiona modelos ya entrenados; no analiza ni transforma los datos de entrada.",
+        "Pipelines orquesta flujos de trabajo repetibles, pero por sí mismo no ofrece análisis visual de calidad de datos.",
+        "JumpStart ofrece modelos preentrenados y plantillas de solución; no está pensado para explorar ni limpiar datos propios."
+      ],
+      "e": "Data Wrangler permite importar, explorar, transformar y analizar datos con poca codificación, e incluye informes de calidad de datos, análisis de fuga del objetivo y transformaciones de ingeniería de características como la codificación categórica."
+    },
+    {
+      "id": "ai01-006",
+      "d": "D1",
+      "df": "h",
+      "r": ["overfitting"],
+      "q": "Un modelo de clasificación obtiene 99 % de exactitud con los datos de entrenamiento y 71 % con los de validación. ¿Cuál de las siguientes acciones NO ayudaría a reducir este problema?",
+      "o": [
+        "Agregar más capas y neuronas para aumentar la capacidad del modelo",
+        "Aplicar regularización L1 o L2 para penalizar los pesos demasiado grandes",
+        "Incorporar más ejemplos de entrenamiento variados y representativos",
+        "Detener el entrenamiento cuando el error de validación deje de mejorar"
+      ],
+      "m": 1,
+      "w": [
+        "La regularización penaliza pesos grandes y limita la complejidad del modelo, lo que sí reduce el sobreajuste.",
+        "Más datos variados dificultan que el modelo memorice ejemplos y mejoran su capacidad de generalizar.",
+        "La detención temprana corta el entrenamiento antes de que el modelo memorice el ruido; sí ayuda a generalizar."
+      ],
+      "e": "La brecha entre entrenamiento y validación indica sobreajuste: el modelo memoriza en lugar de generalizar. Aumentar su capacidad lo agrava, mientras que regularizar, ampliar los datos o usar detención temprana lo mitigan."
+    },
+    {
+      "id": "ai01-007",
+      "d": "D1",
+      "df": "h",
+      "r": ["foundation-models", "llm"],
+      "q": "Un modelo de lenguaje grande se preentrena con enormes cantidades de texto sin etiquetas manuales, aprendiendo a predecir la siguiente palabra (o fragmento) de cada secuencia. ¿Qué paradigma de aprendizaje describe este preentrenamiento?",
+      "o": [
+        "Aprendizaje autosupervisado, donde los datos mismos proporcionan el objetivo",
+        "Aprendizaje supervisado, con etiquetas escritas por anotadores humanos para cada texto",
+        "Aprendizaje por refuerzo, con recompensas calculadas por un entorno simulado",
+        "Agrupamiento no supervisado, que separa los textos en clústeres de temas afines"
+      ],
+      "m": 1,
+      "w": [
+        "No hay anotadores: el texto no tiene etiquetas manuales, y el objetivo se deriva del propio texto.",
+        "En el preentrenamiento no hay un entorno que otorgue recompensas; el objetivo es predecir el texto que sigue.",
+        "El agrupamiento forma clústeres sin un objetivo predictivo; aquí el modelo predice el siguiente fragmento de texto."
+      ],
+      "e": "En el aprendizaje autosupervisado las etiquetas se obtienen de los propios datos (por ejemplo, la palabra que sigue en una secuencia), lo que permite preentrenar modelos fundacionales con volúmenes enormes de texto sin anotación manual."
+    },
+    {
+      "id": "ai01-008",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml", "sm-deploy"],
+      "q": "Una aplicación móvil envía la foto de una planta a un modelo ya desplegado, y este responde con el nombre de la especie. ¿Cómo se llama la fase en la que el modelo produce esa respuesta?",
+      "o": [
+        "Inferencia",
+        "Entrenamiento",
+        "Ajuste de hiperparámetros",
+        "Etiquetado de datos"
+      ],
+      "m": 1,
+      "w": [
+        "El entrenamiento ocurre antes, cuando el algoritmo ajusta los pesos con datos históricos; aquí el modelo ya está listo.",
+        "El ajuste de hiperparámetros busca mejores configuraciones del entrenamiento; no atiende solicitudes de usuarios.",
+        "El etiquetado asigna respuestas conocidas a los datos de entrenamiento; la foto nueva no se etiqueta para que el modelo aprenda."
+      ],
+      "e": "En la inferencia, un modelo ya entrenado recibe datos nuevos y genera una predicción sin modificar sus parámetros; es la fase que atienden los endpoints en producción, a diferencia del entrenamiento, que aprende de datos históricos."
+    },
+    {
+      "id": "ai01-009",
+      "d": "D1",
+      "df": "m",
+      "r": ["overfitting"],
+      "q": "Para predecir el consumo eléctrico, un equipo usa una recta simple, aunque la relación con la temperatura es claramente curva. El error es alto tanto en entrenamiento como en validación. ¿Qué problema indica esto?",
+      "o": [
+        "Subajuste por sesgo alto: el modelo es demasiado simple para captar el patrón",
+        "Sobreajuste por varianza alta: el modelo memorizó el ruido del entrenamiento",
+        "Fuga de datos: el conjunto de validación contiene información del futuro",
+        "Deriva de concepto: la relación cambió después de desplegar el modelo"
+      ],
+      "m": 1,
+      "w": [
+        "El sobreajuste muestra error bajo en entrenamiento y alto en validación; aquí ambos errores son altos.",
+        "La fuga de datos suele producir resultados demasiado buenos en validación, no errores altos en ambos conjuntos.",
+        "La deriva de concepto aparece en producción con el paso del tiempo; este modelo aún no se ha desplegado."
+      ],
+      "e": "Un error alto en entrenamiento y en validación indica subajuste: el modelo, con sesgo alto, no tiene capacidad para representar la relación real. Se corrige con un modelo más complejo, nuevas características o más tiempo de entrenamiento."
+    },
+    {
+      "id": "ai01-010",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml"],
+      "q": "¿Cuál de los siguientes conjuntos está formado únicamente por datos no estructurados?",
+      "o": [
+        "Grabaciones de llamadas, fotografías de productos y contratos escaneados en PDF",
+        "Tablas de pedidos, catálogos de precios y hojas de cálculo con columnas fijas",
+        "Registros de transacciones con monto, fecha e identificador de cliente en una base relacional",
+        "Lecturas de un sensor con marca de tiempo guardadas en archivos CSV"
+      ],
+      "m": 1,
+      "w": [
+        "Las tablas y hojas con columnas fijas son datos estructurados, organizados en filas y campos definidos.",
+        "Una base relacional con campos definidos almacena datos estructurados, aunque contenga montos y fechas.",
+        "Un CSV con marca de tiempo y valores es un dato estructurado (serie de tiempo), no texto libre ni multimedia."
+      ],
+      "e": "Los datos no estructurados (audio, imágenes, documentos escaneados, texto libre) no siguen un esquema tabular predefinido, por lo que suelen requerir técnicas como el aprendizaje profundo; los estructurados se organizan en filas y columnas."
+    },
+    {
+      "id": "ai01-011",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml"],
+      "q": "Un operador de centros de datos quiere que un sistema ajuste de forma continua la refrigeración. Debe probar distintas configuraciones y recibir una recompensa cuando baja el consumo de energía sin superar la temperatura permitida. ¿Qué tipo de aprendizaje encaja mejor?",
+      "o": [
+        "Aprendizaje por refuerzo",
+        "Aprendizaje supervisado de regresión",
+        "Aprendizaje no supervisado de agrupamiento",
+        "Aprendizaje semisupervisado"
+      ],
+      "m": 1,
+      "w": [
+        "La regresión supervisada necesita ejemplos con el valor correcto conocido; aquí el sistema aprende mediante recompensas.",
+        "El agrupamiento descubre grupos en datos sin etiquetas, pero no toma acciones ni recibe recompensas.",
+        "El semisupervisado combina pocos datos etiquetados con muchos sin etiquetar; no usa prueba y error con recompensa."
+      ],
+      "e": "En el aprendizaje por refuerzo un agente interactúa con un entorno, ejecuta acciones y recibe recompensas o penalizaciones; con el tiempo aprende la política que maximiza la recompensa acumulada, sin necesitar ejemplos con la respuesta correcta."
+    },
+    {
+      "id": "ai01-012",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml", "rekognition"],
+      "q": "En un sistema de conducción asistida, cada píxel de la imagen debe etiquetarse como calzada, peatón, vehículo o edificio. ¿Qué tarea de visión por computadora es esta?",
+      "o": [
+        "Segmentación semántica",
+        "Clasificación de imágenes",
+        "Detección de objetos con cuadros delimitadores",
+        "Reconocimiento óptico de caracteres"
+      ],
+      "m": 1,
+      "w": [
+        "La clasificación asigna una sola etiqueta a toda la imagen; no distingue regiones píxel por píxel.",
+        "La detección de objetos entrega cuadros rectangulares alrededor de cada objeto, no una etiqueta por cada píxel.",
+        "El OCR extrae texto impreso o manuscrito de una imagen; no clasifica regiones como calzada o edificio."
+      ],
+      "e": "La segmentación semántica asigna una clase a cada píxel, lo que produce un mapa detallado de la escena; es distinta de clasificar la imagen completa o de ubicar objetos con cuadros delimitadores."
+    },
+    {
+      "id": "ai01-013",
+      "d": "D1",
+      "df": "m",
+      "r": ["overfitting"],
+      "q": "Al aumentar progresivamente la complejidad de un modelo (más capas o más características), ¿cómo suelen evolucionar el sesgo y la varianza?",
+      "o": [
+        "El sesgo tiende a disminuir y la varianza tiende a aumentar",
+        "El sesgo tiende a aumentar y la varianza tiende a disminuir de manera sostenida",
+        "Ambos disminuyen de forma constante, sin importar cuán complejo sea el modelo",
+        "Ambos aumentan hasta que el modelo se estabiliza en un valor fijo"
+      ],
+      "m": 1,
+      "w": [
+        "Es lo contrario: un modelo más complejo representa mejor los datos (menos sesgo) pero es más sensible al ruido.",
+        "Si ambos bajaran siempre, no habría compromiso entre sesgo y varianza y el sobreajuste no existiría.",
+        "Un modelo más flexible reduce el sesgo; solo la varianza crece, por lo que no suben las dos a la vez."
+      ],
+      "e": "Es el equilibrio entre sesgo y varianza: los modelos simples tienen sesgo alto y varianza baja (subajuste); los complejos tienen sesgo bajo y varianza alta (riesgo de sobreajuste). El objetivo es un punto intermedio que generalice bien."
+    },
+    {
+      "id": "ai01-014",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml"],
+      "q": "¿Para cuál de los siguientes problemas resulta MENOS recomendable usar aprendizaje automático?",
+      "o": [
+        "Calcular el impuesto de una factura aplicando tasas fijas definidas por ley",
+        "Detectar transacciones con patrones de fraude que cambian con el tiempo y son difíciles de describir",
+        "Priorizar tickets de soporte según el contenido del mensaje escrito por el cliente",
+        "Estimar la demanda semanal de productos a partir de tres años de ventas registradas"
+      ],
+      "m": 1,
+      "w": [
+        "El fraude evoluciona y es difícil describirlo con reglas fijas; el ML aprende los patrones de los datos históricos.",
+        "Interpretar texto libre de tickets es una tarea de lenguaje donde el ML supera a las reglas escritas a mano.",
+        "Hay datos históricos suficientes y un patrón estadístico, justo el escenario donde el ML aporta valor."
+      ],
+      "e": "Cuando las reglas son conocidas, estables y deterministas (como una tasa legal fija), basta con programarlas; el ML conviene cuando el patrón es complejo o cambiante y existen datos para aprenderlo."
+    },
+    {
+      "id": "ai01-015",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml"],
+      "q": "Una empresa evalúa si un proyecto debe resolverse con aprendizaje automático. Seleccione DOS condiciones que favorezcan el uso de ML.",
+      "o": [
+        "El patrón es demasiado complejo para describirlo con reglas escritas a mano",
+        "Existen datos históricos suficientes y representativos del problema",
+        "La decisión debe ser totalmente determinista y auditable regla por regla",
+        "No hay datos disponibles ni una forma práctica de recopilarlos",
+        "Un error en una predicción tiene un costo inaceptable y no admite ninguna revisión"
+      ],
+      "m": 2,
+      "w": [
+        "Una decisión determinista y auditable regla por regla se resuelve mejor con lógica programada; el ML es probabilístico.",
+        "Sin datos no hay de dónde aprender; el ML no es viable hasta que se puedan recopilar.",
+        "El ML produce predicciones con cierto margen de error; si no se tolera ninguno, conviene un enfoque determinista."
+      ],
+      "e": "El ML es adecuado cuando el patrón es demasiado complejo para codificarlo a mano y hay datos históricos suficientes para aprender de ellos. Si el problema exige reglas deterministas, no hay datos o no tolera errores, conviene otra solución."
+    },
+    {
+      "id": "ai01-016",
+      "d": "D1",
+      "df": "m",
+      "r": ["rekognition"],
+      "q": "Una aplicación de banca móvil debe confirmar que la selfie del cliente corresponde a la foto de su documento de identidad. ¿Qué servicio de AWS ofrece directamente la comparación de rostros?",
+      "o": [
+        "Amazon Rekognition",
+        "Amazon Textract",
+        "Amazon Comprehend",
+        "Amazon Transcribe"
+      ],
+      "m": 1,
+      "w": [
+        "Textract extrae texto y campos de documentos, pero no compara rostros entre dos imágenes.",
+        "Comprehend analiza texto (entidades, sentimiento); no procesa fotografías.",
+        "Transcribe convierte audio en texto; no analiza imágenes ni rostros."
+      ],
+      "e": "Amazon Rekognition incluye análisis facial: puede comparar el rostro de una imagen de origen con los de otra imagen y devolver un nivel de similitud, lo que sirve para la verificación de identidad."
+    },
+    {
+      "id": "ai01-017",
+      "d": "D1",
+      "df": "m",
+      "r": ["transcribe", "translate", "polly"],
+      "q": "Un quiosco turístico debe escuchar una pregunta hablada en español, mostrar su texto en inglés y reproducir esa frase en inglés con voz sintética. ¿Qué secuencia de servicios resuelve el flujo?",
+      "o": [
+        "Amazon Transcribe, Amazon Translate y Amazon Polly",
+        "Amazon Polly, Amazon Translate y luego Amazon Transcribe",
+        "Amazon Textract, Amazon Translate y luego Amazon Lex",
+        "Amazon Rekognition, Amazon Comprehend y luego Amazon Polly"
+      ],
+      "m": 1,
+      "w": [
+        "El orden está invertido: Polly produce voz a partir de texto, por lo que no puede recibir el audio original.",
+        "Textract lee documentos escaneados, no audio hablado, y Lex crea chatbots, no voz sintética.",
+        "Rekognition analiza imágenes y Comprehend interpreta texto; ninguno convierte voz en texto."
+      ],
+      "e": "Transcribe convierte el audio en texto, Translate traduce ese texto al inglés y Polly lo convierte en voz sintetizada. Cada servicio cubre una etapa distinta del flujo de voz a texto y de texto a voz."
+    },
+    {
+      "id": "ai01-018",
+      "d": "D1",
+      "df": "m",
+      "r": ["translate"],
+      "q": "Una tienda en línea traduce sus descripciones de productos del español al portugués con Amazon Translate, pero los nombres de marca deben quedar sin traducir. ¿Qué característica debe usar?",
+      "o": [
+        "Terminología personalizada",
+        "Un lexicón de pronunciación",
+        "Un vocabulario personalizado",
+        "Un clasificador personalizado"
+      ],
+      "m": 1,
+      "w": [
+        "Los lexicones de pronunciación pertenecen a Amazon Polly y controlan cómo se pronuncia una palabra, no cómo se traduce.",
+        "El vocabulario personalizado es de Amazon Transcribe y mejora el reconocimiento de voz, no la traducción de texto.",
+        "Un clasificador personalizado es una función de Amazon Comprehend para categorizar documentos; no traduce."
+      ],
+      "e": "La terminología personalizada de Amazon Translate permite definir cómo deben traducirse, o conservarse, términos específicos como nombres de marca o de productos, de modo que el servicio use la traducción indicada cuando encuentra una coincidencia."
+    },
+    {
+      "id": "ai01-019",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml"],
+      "q": "Un equipo pronostica la demanda diaria de un producto y considera mucho más grave equivocarse por muchas unidades que por pocas. ¿Qué métrica de regresión penaliza más los errores grandes?",
+      "o": [
+        "Raíz del error cuadrático medio (RMSE)",
+        "Error absoluto medio (MAE), que promedia las desviaciones",
+        "Exactitud global de las predicciones del modelo",
+        "Área bajo la curva ROC (AUC-ROC) del clasificador"
+      ],
+      "m": 1,
+      "w": [
+        "El MAE promedia los errores en valor absoluto, por lo que trata de forma lineal un error grande y varios pequeños equivalentes.",
+        "La exactitud mide el porcentaje de aciertos en clasificación; no aplica a valores numéricos continuos como la demanda.",
+        "El AUC-ROC evalúa clasificadores binarios según su capacidad de separar clases; no mide errores de regresión."
+      ],
+      "e": "El RMSE eleva los errores al cuadrado antes de promediarlos, de modo que los errores grandes pesan proporcionalmente más; el MAE los trata de forma lineal. Ambos son métricas de regresión, a diferencia de la exactitud o el AUC-ROC."
+    },
+    {
+      "id": "ai01-020",
+      "d": "D1",
+      "df": "m",
+      "r": ["ml-lens"],
+      "q": "Seis meses después de desplegar un modelo de predicción de abandono, su precisión cae porque el comportamiento de los clientes cambió respecto de los datos de entrenamiento. ¿Qué práctica permite detectar este problema a tiempo?",
+      "o": [
+        "Comparar de forma continua los datos y las métricas de producción con una línea base del entrenamiento",
+        "Aumentar el número de instancias que atienden el endpoint para reducir la latencia de inferencia",
+        "Reentrenar el modelo una sola vez al año, siempre con los mismos hiperparámetros",
+        "Registrar cada versión del modelo con un nombre y una descripción en un catálogo"
+      ],
+      "m": 1,
+      "w": [
+        "Más instancias mejoran la capacidad y la latencia, pero no revelan que la distribución de los datos cambió.",
+        "Un reentrenamiento anual a ciegas no detecta cuándo se degrada el modelo; puede llegar tarde o ser innecesario.",
+        "Versionar modelos ayuda a la trazabilidad, pero no mide si el rendimiento o los datos se desvían."
+      ],
+      "e": "Con el tiempo los datos de producción pueden desviarse de los de entrenamiento (deriva de datos) o cambiar la relación entre entradas y resultado (deriva de concepto). Se detecta comparando estadísticas y métricas de producción con una línea base y generando alertas."
+    },
+    {
+      "id": "ai01-021",
+      "d": "D1",
+      "df": "h",
+      "r": ["comprehend", "macie"],
+      "q": "Una aplicación de chat debe detectar nombres, direcciones y números de teléfono dentro de cada mensaje y enmascararlos antes de guardarlo en una base de datos. ¿Qué servicio debe llamar la aplicación para identificar esa información personal en el texto?",
+      "o": [
+        "Amazon Comprehend",
+        "Amazon Macie",
+        "Amazon Textract",
+        "Amazon Translate"
+      ],
+      "m": 1,
+      "w": [
+        "Macie descubre datos sensibles en objetos ya almacenados en Amazon S3; no analiza mensajes en el flujo de la aplicación.",
+        "Textract extrae texto de documentos escaneados e imágenes, pero no identifica información personal en texto ya digital.",
+        "Translate traduce el contenido entre idiomas; no identifica qué fragmentos son datos personales."
+      ],
+      "e": "Amazon Comprehend puede detectar entidades de información personal identificable (PII) en texto mediante una llamada de API y devolver su tipo y posición, de modo que la aplicación pueda enmascararlas. Macie, en cambio, inspecciona datos almacenados en Amazon S3."
+    },
+    {
+      "id": "ai01-022",
+      "d": "D1",
+      "df": "h",
+      "r": ["sagemaker", "what-is-ml"],
+      "q": "Una empresa de tecnología financiera quiere detectar transacciones inusuales, pero nunca ha marcado casos de fraude, por lo que no tiene etiquetas confiables. ¿Qué enfoque de ML es el más viable para empezar?",
+      "o": [
+        "Detección de anomalías no supervisada que aprenda el comportamiento normal y señale desviaciones",
+        "Clasificación supervisada entrenada con una columna que indique cuáles transacciones fueron fraude",
+        "Regresión lineal que prediga el monto de la siguiente transacción de cada cliente",
+        "Aprendizaje por refuerzo con recompensas manuales por cada transacción aprobada"
+      ],
+      "m": 1,
+      "w": [
+        "La clasificación supervisada requiere ejemplos etiquetados de fraude y no fraude; aquí esas etiquetas no existen.",
+        "Predecir el monto no identifica por sí mismo transacciones sospechosas; es una tarea distinta.",
+        "El refuerzo necesita un entorno y señales de recompensa bien definidas; aquí no hay etiquetas ni entorno interactivo."
+      ],
+      "e": "Sin etiquetas, la detección de anomalías no supervisada modela el comportamiento habitual y marca lo que se aparta de él. Algoritmos como Random Cut Forest de Amazon SageMaker AI siguen este enfoque; las alertas ya revisadas pueden servir luego como etiquetas para un modelo supervisado."
+    },
+    {
+      "id": "ai01-023",
+      "d": "D1",
+      "df": "h",
+      "r": ["sagemaker", "rekognition", "textract"],
+      "q": "Una empresa evalúa usar servicios de IA administrados y preentrenados, como Amazon Rekognition o Amazon Textract, en lugar de construir modelos propios en Amazon SageMaker AI. ¿Cuál es la ventaja principal de los servicios preentrenados?",
+      "o": [
+        "Se consumen mediante API sin recopilar datos de entrenamiento ni administrar la infraestructura del modelo",
+        "Permiten modificar la arquitectura interna del modelo para ajustarla al dominio de la empresa",
+        "Garantizan una exactitud mayor que la de un modelo propio en cualquier dominio especializado",
+        "Eliminan la necesidad de revisar sesgos y de supervisar los resultados en producción"
+      ],
+      "m": 1,
+      "w": [
+        "Los servicios preentrenados exponen el modelo como una API; el cliente no puede modificar su arquitectura interna.",
+        "Un modelo entrenado con datos propios puede superar a uno genérico en dominios muy especializados; no hay tal garantía.",
+        "La responsabilidad de evaluar sesgos y de supervisar los resultados sigue siendo de la organización."
+      ],
+      "e": "Los servicios administrados de IA ofrecen modelos ya entrenados accesibles por API, lo que reduce tiempo y esfuerzo: no se necesitan datos etiquetados propios ni infraestructura de entrenamiento. A cambio, hay menos control que al construir un modelo a medida en SageMaker AI."
+    },
+    {
+      "id": "ai01-024",
+      "d": "D1",
+      "df": "h",
+      "r": ["what-is-ml"],
+      "q": "En una línea de producción, el 0,5 % de las piezas sale defectuoso. Un modelo clasifica todas las piezas como «sin defecto» y logra 99,5 % de exactitud. ¿Qué métricas son más informativas para evaluarlo?",
+      "o": [
+        "La sensibilidad (recall) y la precisión de la clase defectuosa, resumidas en el F1",
+        "La exactitud global, porque un 99,5 % demuestra que el modelo acierta casi siempre",
+        "La raíz del error cuadrático medio (RMSE) de las predicciones de cada pieza",
+        "La cantidad de piezas procesadas por segundo durante la inferencia en producción"
+      ],
+      "m": 1,
+      "w": [
+        "En datos muy desbalanceados la exactitud engaña: se logra 99,5 % sin detectar una sola pieza defectuosa.",
+        "El RMSE es una métrica de regresión; aquí el problema es de clasificación binaria.",
+        "El rendimiento de procesamiento mide velocidad, no la calidad de las predicciones sobre la clase defectuosa."
+      ],
+      "e": "Con clases muy desbalanceadas, predecir siempre la clase mayoritaria da una exactitud alta pero un recall de cero para los casos de interés. Recall, precisión y F1 evalúan específicamente el desempeño sobre la clase minoritaria."
+    },
+    {
+      "id": "ai01-025",
+      "d": "D1",
+      "df": "h",
+      "r": ["sm-feature-store"],
+      "q": "Un modelo de recomendaciones rinde bien en las pruebas, pero en producción rinde peor porque las características se calculan con código distinto en el entrenamiento y en la aplicación en línea. ¿Qué servicio ayuda a reducir este desajuste?",
+      "o": [
+        "Amazon SageMaker Feature Store",
+        "Amazon SageMaker Canvas",
+        "Amazon SageMaker Clarify",
+        "Amazon SageMaker Model Registry"
+      ],
+      "m": 1,
+      "w": [
+        "Canvas es una interfaz sin código para crear modelos; no unifica el cálculo de características entre entrenamiento y servicio.",
+        "Clarify evalúa sesgo y explicabilidad de los modelos; no almacena ni sirve características de forma consistente.",
+        "Model Registry versiona y aprueba modelos; no resuelve las diferencias en cómo se calculan las características."
+      ],
+      "e": "Feature Store guarda las características en grupos con un almacén fuera de línea para entrenamiento y otro en línea para inferencia de baja latencia, con la misma definición. Esto reduce el desajuste entre entrenamiento y servicio."
+    }
+  ]
+}
