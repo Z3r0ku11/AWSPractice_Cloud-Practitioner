@@ -1,0 +1,131 @@
+/** Responses of the courses API used by this site (subset of the API contract). */
+export interface Lesson {
+  lessonId: string
+  title: string
+  estimatedMinutes: number
+  /** Markdown. Empty in public responses, except for the sample lesson. */
+  body: string
+  isSample?: boolean
+}
+
+export interface CourseModule {
+  moduleId: string
+  title: string
+  summary: string
+  lessons: Lesson[]
+  practiceAssessmentId?: string
+}
+
+export interface Product {
+  productId: string
+  priceClp: number
+  active: boolean
+}
+
+export interface Course {
+  courseId: string
+  title: string
+  level: string
+  summary: string
+  audience: string
+  generalObjective: string
+  durationHours: number
+  approvalCriteria: string
+  certificateType: string
+  accessDays: number | null
+  contentNotice?: string
+  modules: CourseModule[]
+}
+
+export interface CatalogResponse {
+  courses: (Course & { product: Product | null })[]
+}
+
+export type CheckoutResponse =
+  | { kind: 'redirect'; url: string; token: string; simulated: boolean }
+  | { kind: 'enrolled'; courseId: string }
+
+export interface DashboardResponse {
+  courses: {
+    courseId: string
+    title: string
+    enrollment: { expiresAt: string | null; daysLeft: number | null; expiringSoon: boolean }
+    progress: { total: number; completed: number; ratio: number }
+    continue: { lessonId: string; title: string; allDone: boolean } | null
+    certificateId: string | null
+  }[]
+}
+
+export interface AssessmentConfig {
+  assessmentId: string
+  kind: 'practice' | 'final'
+  title: string
+  questionCount: number
+  timeLimitSeconds: number | null
+  passingScore: number
+  maxAttempts: number | null
+}
+
+export interface CampusCourseResponse {
+  course: Course
+  enrollment: { expiresAt: string | null }
+  progress: { total: number; completed: number; ratio: number; completedIds: string[]; lastLessonId: string | null }
+  assessments: AssessmentConfig[]
+  resources: { resourceId: string; title: string; format: string }[]
+}
+
+export interface LessonResponse {
+  module: { moduleId: string; title: string }
+  lesson: Lesson
+}
+
+export interface ActivityResponse {
+  completed: boolean
+}
+
+export interface EligibilityResponse {
+  config: AssessmentConfig
+  attemptsUsed: number
+  openAttemptId: string | null
+  canStart: boolean
+  reasons: string[]
+}
+
+export interface AttemptQuestion {
+  questionId: string
+  type: 'single' | 'multiple' | 'truefalse'
+  stem: string
+  domain: string
+  /** `correct` and `rationale` only arrive after the attempt is submitted. */
+  choices: { id: string; text: string; correct?: boolean; rationale?: string }[]
+  answer: { choiceIds: string[]; flagged: boolean } | null
+  explanation?: string
+  reference?: string
+}
+
+export interface AttemptView {
+  attemptId: string
+  kind: 'practice' | 'final'
+  title: string
+  status: 'IN_PROGRESS' | 'SUBMITTED' | 'EXPIRED_GRADED'
+  remainingSeconds: number | null
+  score: number | null
+  passed: boolean | null
+  byDomain: Record<string, { correct: number; total: number }> | null
+  passingScore: number
+  questions: AttemptQuestion[]
+  certificateId?: string | null
+}
+
+export type VerifyResponse =
+  | {
+      found: true
+      certificateId: string
+      status: string
+      studentName: string
+      courseTitle: string
+      hours: number
+      approvedAt: string
+      scope: string
+    }
+  | { found: false }

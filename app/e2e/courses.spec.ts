@@ -1,0 +1,105 @@
+import AxeBuilder from '@axe-core/playwright'
+import { expect, test, type Page } from '@playwright/test'
+import { fakeCoursesApi } from './courses-api'
+
+const signIn = async (page: Page) => {
+  await page.getByLabel('Nombre').fill('Persona Ejemplo')
+  await page.getByLabel('Correo electrónico').fill('persona@example.com')
+  await page.getByRole('button', { name: 'Ingresar' }).click()
+}
+const openEnrolled = async (page: Page, route: string) => {
+  await page.goto('/')
+  await page.evaluate(() => sessionStorage.setItem('cph:v1:courses:token', 'test-token'))
+  await page.goto(route)
+  await page.reload()
+}
+
+test('buy a course: sign in, pay, enter the campus', async ({ page }) => {
+  const api = await fakeCoursesApi(page)
+  await page.goto('/')
+  await page.getByRole('link', { name: /Ver curso.*examen PMP/ }).click()
+  await expect(page.getByText('$79.990')).toBeVisible()
+  await page.getByRole('link', { name: 'Iniciar sesión para comprar' }).click()
+  await signIn(page)
+  await page.getByRole('button', { name: 'Comprar curso' }).click()
+  await expect(page.getByText('Tu compra quedó confirmada')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Simulacro con reloj' })).toHaveAttribute('href', '#/simulacro?cert=pmp-2026')
+  expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ productId: 'prod-pmp-201', clientAmount: 79990 })
+})
+
+test('a rejected payment gives no access', async ({ page }) => {
+  await fakeCoursesApi(page, { payment: 'rejected' })
+  await openEnrolled(page, '/#/cursos/pmp-201')
+  await page.getByRole('button', { name: 'Comprar curso' }).click()
+  await expect(page.getByRole('heading', { name: 'El pago fue rechazado' })).toBeVisible()
+  // A hand-written success address does not claim a purchase either.
+  await page.goto('/#/campus/pmp-201?compra=ok')
+  await expect(page.getByRole('heading', { name: 'No tienes acceso a este curso' })).toBeVisible()
+  await expect(page.getByText('Tu compra quedó confirmada')).toHaveCount(0)
+})
+
+test('paid pages ask to sign in, and an expired session asks again', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true })
+  await page.goto('/#/campus/pmp-201/leccion/l2')
+  await expect(page.getByRole('link', { name: 'Iniciar sesión' })).toHaveAttribute('href', /volver=%2Fcampus%2Fpmp-201%2Fleccion%2Fl2/)
+  await page.evaluate(() => sessionStorage.setItem('cph:v1:courses:token', 'expired'))
+  await page.reload()
+  await expect(page.getByRole('link', { name: 'Iniciar sesión' })).toBeVisible()
+  expect(await page.evaluate(() => sessionStorage.getItem('cph:v1:courses:token'))).toBeNull()
+})
+
+test('a lesson is completed by reading it', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true })
+  await openEnrolled(page, '/#/campus/pmp-201/leccion/l1')
+  await expect(page.getByRole('cell', { name: '2' })).toBeVisible()
+  await page.waitForTimeout(1200)
+  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
+  await expect(page.getByText('La lección se marca')).toBeVisible()
+  await page.getByRole('link', { name: 'Siguiente: 1.2 Segunda lección' }).click()
+  await page.getByRole('link', { name: 'Volver al curso' }).click()
+  await expect(page.getByText('1 de 2 lecciones completadas')).toBeVisible()
+})
+
+test('mock exam: saves answers, recovers a failed save, grades on the server', async ({ page }) => {
+  const api = await fakeCoursesApi(page, { enrolled: true, failNextAnswer: true })
+  await openEnrolled(page, '/#/campus/pmp-201/evaluacion/final')
+  await page.getByRole('button', { name: 'Comenzar' }).click()
+  await page.getByLabel('Cuatro').check()
+  await expect(page.getByRole('alert')).toContainText('No se pudo guardar')
+  await page.getByRole('button', { name: 'Siguiente' }).click()
+  await page.getByLabel('Dos').check()
+  await page.getByLabel('Seis').check()
+  await expect(page.getByRole('alert')).toHaveCount(0)
+  await page.getByRole('button', { name: 'Entregar' }).click()
+  await page.getByRole('button', { name: 'Sí, entregar' }).click()
+  await expect(page.getByText('100 %', { exact: true })).toBeVisible()
+  expect(api.calls.filter((c) => c.path.endsWith('/submit'))).toHaveLength(1)
+  await page.getByRole('link', { name: 'Ver certificado' }).click()
+  await expect(page.getByRole('heading', { name: 'Persona Ejemplo' })).toBeVisible()
+})
+
+test('mock exam: is handed in when the time is over', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true, timeLimit: 3 })
+  await openEnrolled(page, '/#/campus/pmp-201/evaluacion/final')
+  await page.getByRole('button', { name: 'Comenzar' }).click()
+  await page.getByLabel('Cuatro').check()
+  await expect(page.getByRole('heading', { name: /Resultado/ })).toBeVisible({ timeout: 8000 })
+  await expect(page.getByText('50 %', { exact: true })).toBeVisible()
+})
+
+test('accessibility (axe, both themes) and no horizontal scroll at 375px', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true })
+  await page.setViewportSize({ width: 375, height: 800 })
+  await openEnrolled(page, '/#/cursos')
+  for (const scheme of ['light', 'dark'] as const) {
+    await page.emulateMedia({ colorScheme: scheme })
+    for (const route of ['cursos', 'cursos/pmp-201', 'ingresar', 'campus', 'campus/pmp-201', 'campus/pmp-201/leccion/l1', 'campus/pmp-201/evaluacion/final', 'compra/resultado?estado=aborted', 'certificado/PLA-1']) {
+      await page.goto(`/#/${route}`)
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+      await expect(page.getByText(/^(Cargando|Buscando)/)).toHaveCount(0)
+      if (route.endsWith('final')) await page.getByRole('button', { name: 'Comenzar' }).click()
+      expect((await new AxeBuilder({ page }).analyze()).violations, `${scheme} ${route}`).toEqual([])
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), route).toBe(true)
+    }
+  }
+})

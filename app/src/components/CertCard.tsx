@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import type { CertificationConfig } from '../certifications'
 import { availabilityClass, availabilityLabel } from '../lib/catalog'
+import { outlines } from '../courses/outlines'
 import { NO_DATA } from '../lib/format'
 import styles from './CertCard.module.css'
 
@@ -21,6 +22,7 @@ export default function CertCard({ cert, total, answered, showDomains = false, e
   // A: active bank with questions, B: no active questions (Banco en preparación), C: unknown count, D: load error.
   const emptyBank = total === 0 && !error
   const answeredShown = total === null ? 0 : Math.min(answered, total)
+  const course = outlines.find((o) => o.certificationId === cert.id)
   return (
     <article className={`card ${styles.card} ${cert.accent === 'pmp' ? styles.pmp : styles.aws}`}>
       <p className={styles.code}>{cert.code}</p>
@@ -92,6 +94,12 @@ export default function CertCard({ cert, total, answered, showDomains = false, e
             Practicar
             <span className="visually-hidden"> {cert.code}</span>
           </button>
+        )}
+        {course && (
+          <Link className="btn" to={`/cursos/${course.courseId}`}>
+            Curso de preparación
+            <span className="visually-hidden"> para {cert.code}</span>
+          </Link>
         )}
       </div>
       {!hasBank && (

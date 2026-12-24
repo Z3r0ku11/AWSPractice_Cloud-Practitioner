@@ -1,0 +1,50 @@
+import { Link } from 'react-router-dom'
+import { coursesConfig } from './config'
+import styles from './courses.module.css'
+import { formatClp } from './format'
+import { lessonCount, outlines } from './outlines'
+import type { CatalogResponse } from './types'
+import { ErrorNotice } from './ui'
+import { useApi } from './useApi'
+
+/** The three certification courses. Titles are public; prices come from the API. */
+export default function CourseCards() {
+  const catalog = useApi<CatalogResponse>(coursesConfig.apiUrl ? '/api/catalog' : null)
+  return (
+    <>
+      {catalog.status === 'error' && <ErrorNotice error={catalog.error} onRetry={catalog.retry} />}
+      <div className="grid">
+        {outlines.map((o) => {
+          const product =
+            catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === o.courseId)?.product : null
+          return (
+            <article key={o.courseId} className={`card ${styles.cardTop}`}>
+              <p>
+                <span className="badge">{o.exam}</span>
+              </p>
+              <h3>{o.title}</h3>
+              <p>{o.summary}</p>
+              <p className="muted">
+                {o.modules.length} módulos, {lessonCount(o)} lecciones y un simulacro de {o.mockExam.questions} preguntas.
+              </p>
+              <div>
+                {catalog.status !== 'error' && (
+                  <p className={product?.active ? styles.price : 'muted'}>
+                    {catalog.status === 'loading'
+                      ? 'Cargando precio…'
+                      : product?.active
+                        ? formatClp(product.priceClp)
+                        : 'Inscripciones aún no abiertas'}
+                  </p>
+                )}
+                <Link className="btn btn-primary" to={`/cursos/${o.courseId}`}>
+                  Ver curso<span className="visually-hidden">: {o.title}</span>
+                </Link>
+              </div>
+            </article>
+          )
+        })}
+      </div>
+    </>
+  )
+}

@@ -1,4 +1,9 @@
 # Changelog
+## Unreleased - Cursos PMP, CAPM y Scrum Master
+- Sección Cursos: catálogo, ficha, ingreso, compra con Webpay, campus por módulos, lecciones, cuestionarios, simulacro y certificado. Usa la API de cursos (`docs/courses.md`).
+- Sin `VITE_COURSES_API_URL` solo se ven los temarios, con inscripciones cerradas. Los flujos de despliegue no cambian.
+- Las pruebas de práctica siguen abiertas y sin ingreso. PMP queda enlazado con su curso; CAPM y Scrum Master aún no tienen banco.
+
 ## Unreleased - Sprint 03 Spanish-first, bancos 1.0.0 con 1.565 preguntas autorizadas
 - Bancos activos (versión 1.0.0, actualizados en su lugar): CLF-C02 236, AIF-C01 180, SAA-C03 237, PMP 2026 912. Total 1.565 de la meta de 1.650.
 - Quedan sin publicar 85 preguntas nuevas: 67 pendientes (sin decisión o con supuesto no confirmado) y 18 rechazadas. Ninguna se publica por defecto.

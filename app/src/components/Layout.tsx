@@ -5,6 +5,7 @@ import styles from './Layout.module.css'
 
 const NAV: { to: string; label: string; end?: boolean }[] = [
   { to: '/', label: 'Inicio', end: true },
+  { to: '/cursos', label: 'Cursos' },
   { to: '/certificaciones', label: 'Certificaciones' },
   { to: '/practica', label: 'Práctica' },
   { to: '/simulacro', label: 'Simulacro' },
@@ -59,7 +60,7 @@ export default function Layout() {
       </main>
       <footer className={styles.footer}>
         <p>
-          Certification Practice Hub es una plataforma independiente y no es material oficial de AWS ni de PMI.
+          Certification Practice Hub es una plataforma independiente y no es material oficial de AWS ni de PMI ni de Scrum.org.
           Los porcentajes mostrados son porcentajes de aciertos, no puntuaciones oficiales.
         </p>
       </footer>
