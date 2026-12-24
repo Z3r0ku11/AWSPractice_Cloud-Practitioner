@@ -1,4 +1,5 @@
 import Catalog from '../components/Catalog'
+import CourseCards from '../courses/CourseCards'
 
 export default function Inicio() {
   return (
@@ -13,6 +14,10 @@ export default function Inicio() {
       <section aria-labelledby="catalogo">
         <h2 id="catalogo">Certificaciones</h2>
         <Catalog />
+      </section>
+      <section aria-labelledby="cursos">
+        <h2 id="cursos">Cursos de preparación</h2>
+        <CourseCards />
       </section>
     </div>
   )
