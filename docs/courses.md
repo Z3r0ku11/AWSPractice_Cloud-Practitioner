@@ -76,9 +76,12 @@ Todo va en `GET /api/campus/courses/:id`. Cada parte es opcional: sin ella, el s
 - `kind`: `lesson`, `workshop`, `quiz`, `exam`, `exercise`, `practice` o `review`. En los cuatro primeros, `lessonId` o `assessmentId` indican qué abre el bloque. Un taller o cuestionario largo puede ocupar varios bloques con el mismo id.
 - El avance de los cuatro primeros sale de la API: clase completada o intento aprobado. Los demás los marca la persona, quedan en `tickedBlockIds` y no cuentan para el certificado.
 - `blockId` no debe repetirse en el curso ni cambiar entre versiones: planes y marcas se guardan con él.
-- `practice` con `questionIds` abre una práctica solo con esas preguntas del banco del curso. Sin ellas, abre el banco y la persona elige.
+- `practice` con `questionIds` abre una práctica solo con esas preguntas. Sin ellas, abre el banco del sitio y la persona elige.
+- El sitio tiene banco para PMP (`certificationId` en `outlines.ts`), y ahí busca las `questionIds`. CAPM y Scrum Master no tienen: sus preguntas llegan en `GET …/blocks/:blockId`, en el orden de `questionIds`. Las respuestas se guardan en el navegador y no dan nota.
 - `exercise` tiene su propia pantalla: el archivo de `resourceId` y, con `content: true`, el caso en pasos. Si además trae el `lessonId` de su clase, el sitio no lo usa.
-- `GET /api/campus/courses/:id/blocks/:blockId` responde `{ body }`, el Markdown del bloque con `content: true`. `---` separa pasos, como en las clases, y la pauta va en el paso siguiente a cada tarea. Exige matrícula vigente, igual que una clase.
+- `GET /api/campus/courses/:id/blocks/:blockId` responde `{ body?, questions? }` y exige matrícula vigente, igual que una clase.
+  - `questions`: solo en `practice` de un curso sin banco en el sitio. Usa el formato de un intento ya entregado, con `answer: null`: `{ questionId, type, stem, domain, answer, explanation, choices: [{ id, text, correct }] }`. `type` es `single`, `multiple` o `truefalse`.
+  - `body`: el Markdown del bloque con `content: true`. `---` separa pasos, como en las clases, y la pauta va en el paso siguiente a cada tarea.
 - `minutes` es tiempo de estudio, sin pausas. `breakAfter` son los minutos de pausa sugeridos después del bloque: se muestran en la sesión, no se marcan y no ocupan el tiempo diario del plan personal.
 - Una sesión sin `blocks` es un solo bloque, con su `lessonId` o `assessmentId` como `blockId`. Un curso sin `studyPlan` usa las clases y el cuestionario de cada módulo y, al final, el simulacro (`courseBlocks` en `planBlocks.ts`).
 

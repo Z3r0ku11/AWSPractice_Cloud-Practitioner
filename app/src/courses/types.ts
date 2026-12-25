@@ -121,7 +121,10 @@ export interface PlanBlock {
   assessmentId?: string
   /** The file to work with. */
   resourceId?: string
-  /** `practice`: questions of the bank assigned to the block. Missing: the person chooses. */
+  /**
+   * `practice`: questions assigned to the block, from the bank of this site. Missing: the person chooses. A course
+   * without a bank serves them in `/blocks/:blockId`.
+   */
   questionIds?: string[]
   /** The block is read on screen, in steps: a case with its answers. The text comes from `/blocks/:blockId`. */
   content?: boolean
@@ -131,8 +134,10 @@ export interface PlanBlock {
 
 /** `GET /api/campus/courses/:id/blocks/:blockId` */
 export interface BlockContent {
-  /** Markdown, in steps like a lesson. */
-  body: string
+  /** `content: true`. Markdown, in steps like a lesson. */
+  body?: string
+  /** `practice` of a course without a bank: its questions in order, with `correct` and `explanation`. */
+  questions?: AttemptQuestion[]
 }
 
 export interface PlanSession {

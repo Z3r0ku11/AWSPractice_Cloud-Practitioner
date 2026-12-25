@@ -231,6 +231,31 @@ test('a case opens on screen in steps, and practice opens only its assigned ques
   await expect(page.getByText('Tu último resultado: 0 de 2 correctas.')).toBeVisible()
 })
 
+test('a course without a bank in this site practices with its own questions', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true, plans: true })
+  await openEnrolled(page, '/#/campus/capm-101/bloque/p1')
+  await expect(page.getByRole('heading', { name: 'Pregunta 1 de 2' })).toBeVisible()
+  await page.getByRole('radio', { name: 'Cinco' }).check()
+  await expect(page.getByText('Explicación inventada.')).toBeVisible()
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  // It goes on where it was left.
+  await page.reload()
+  await expect(page.getByRole('heading', { name: 'Pregunta 2 de 2' })).toBeVisible()
+  await page.getByRole('checkbox', { name: 'Dos' }).check()
+  await page.getByRole('checkbox', { name: 'Seis' }).check()
+  await page.getByRole('button', { name: 'Comprobar respuesta' }).click()
+  await expect(page.getByText('Correcto', { exact: true })).toBeVisible()
+  await page.getByRole('button', { name: 'Ver resultado' }).click()
+  await expect(page.getByRole('heading', { name: 'Acertaste 1 de 2' })).toBeFocused()
+  await expect(page.getByText('¿Cuánto es dos más dos?')).toBeVisible()
+  await expect(page.getByText('¿Qué números son pares?')).toBeHidden()
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  await page.getByRole('button', { name: 'Marcar como hecho' }).click()
+  await expect(page.getByText('Bloque hecho.')).toBeVisible()
+  await page.getByRole('button', { name: 'Repetir la práctica' }).click()
+  await expect(page.getByRole('heading', { name: 'Pregunta 1 de 2' })).toBeFocused()
+})
+
 test('on a phone the contents of the course unfold above the class', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 800 })
   await fakeCoursesApi(page, { enrolled: true })
@@ -294,7 +319,7 @@ test('PMP announces its practice bank apart from the simulator', async ({ page }
   for (const route of ['', 'cursos', 'cursos/pmp-201', 'certificaciones/pmp-2026']) {
     await page.goto(`/#/${route}`)
     await expect(page.getByText('Más de 900 preguntas para practicar', { exact: true }), route).toBeVisible()
-    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText('3 meses, 3 sesiones por semana de 2 horas').first(), route).toBeVisible()
+    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText('5 semanas, 3 sesiones por semana').first(), route).toBeVisible()
     await expect(page.getByText(/imulador de 180 preguntas/).first(), route).toBeVisible()
   }
 })

@@ -6,6 +6,7 @@ import { useResolvedCerts } from '../hooks/useResolvedCerts'
 import type { ResolvedCert } from '../lib/activeBank'
 import { loadProgress, loadSession, saveSession } from '../services/storage'
 import { lessonTitle } from './courseItems'
+import CoursePractice from './CoursePractice'
 import lesson from './LessonPage.module.css'
 import { savePlace } from './lessonPlace'
 import { outlineOf } from './outlines'
@@ -32,6 +33,7 @@ function BlockPage({ courseId, blockId }: { courseId: string; blockId: string })
   if (course.status !== 'ready') return <Pending state={course} courseId={courseId} label="Cargando la sesión…" />
   const block = courseBlocks(course.data).find((b) => b.blockId === blockId)
   const files = course.data.resources.filter((r) => r.resourceId === block?.resourceId)
+  const certId = outlineOf(courseId)?.certificationId
   const end = block && <BlockEnd courseId={courseId} block={block} data={course.data} />
 
   return (
@@ -42,7 +44,13 @@ function BlockPage({ courseId, blockId }: { courseId: string; blockId: string })
       </p>
       <h1 className={lesson.title}>{block ? lessonTitle(block.title) : 'Este bloque ya no está en tu plan'}</h1>
       {files.length > 0 && <ResourceList courseId={courseId} resources={files} />}
-      {block?.questionIds?.length ? <AssignedPractice courseId={courseId} blockId={blockId} questionIds={block.questionIds} /> : null}
+      {block?.questionIds?.length ? (
+        certId ? (
+          <AssignedPractice courseId={courseId} blockId={blockId} questionIds={block.questionIds} certId={certId} />
+        ) : (
+          <OwnQuestions courseId={courseId} blockId={blockId} />
+        )
+      ) : null}
       {block?.content ? (
         <BlockText courseId={courseId} blockId={blockId}>
           {end}
@@ -54,15 +62,25 @@ function BlockPage({ courseId, blockId }: { courseId: string; blockId: string })
   )
 }
 
+const useContent = (courseId: string, blockId: string) =>
+  useApi<BlockContent>(`/api/campus/courses/${encodeURIComponent(courseId)}/blocks/${encodeURIComponent(blockId)}`)
+
 /** The text of a block. Its end shows only on the last step. */
 function BlockText({ courseId, blockId, children }: { courseId: string; blockId: string; children: ReactNode }) {
-  const content = useApi<BlockContent>(`/api/campus/courses/${encodeURIComponent(courseId)}/blocks/${encodeURIComponent(blockId)}`)
+  const content = useContent(courseId, blockId)
   if (content.status !== 'ready') return <Pending state={content} courseId={courseId} label="Cargando el caso…" />
   return (
-    <StepReader courseId={courseId} id={blockId} body={content.data.body}>
+    <StepReader courseId={courseId} id={blockId} body={content.data.body ?? ''}>
       {(isLast) => isLast && children}
     </StepReader>
   )
+}
+
+/** The questions of a course without a bank in this site. */
+function OwnQuestions({ courseId, blockId }: { courseId: string; blockId: string }) {
+  const content = useContent(courseId, blockId)
+  if (content.status !== 'ready') return <Pending state={content} courseId={courseId} label="Cargando preguntas…" />
+  return <CoursePractice courseId={courseId} blockId={blockId} questions={content.data.questions ?? []} />
 }
 
 function BlockEnd({ courseId, block, data }: { courseId: string; block: PlanBlock; data: CampusCourseResponse }) {
@@ -111,13 +129,13 @@ interface PracticeProps {
   courseId: string
   blockId: string
   questionIds: readonly string[]
+  certId: string
 }
 
 function AssignedPractice(props: PracticeProps) {
-  const certId = outlineOf(props.courseId)?.certificationId
   const resolved = useResolvedCerts()
   if (resolved.status === 'loading') return <p role="status">Cargando preguntas…</p>
-  const cert = resolved.certs.find((c) => c.id === certId && c.bankId !== null)
+  const cert = resolved.certs.find((c) => c.id === props.certId && c.bankId !== null)
   if (!cert) {
     return (
       <p role="alert" className="notice notice-bad">
@@ -125,10 +143,10 @@ function AssignedPractice(props: PracticeProps) {
       </p>
     )
   }
-  return <PracticeStart {...props} cert={cert} />
+  return <PracticeStart courseId={props.courseId} blockId={props.blockId} questionIds={props.questionIds} cert={cert} />
 }
 
-function PracticeStart({ courseId, blockId, questionIds, cert }: PracticeProps & { cert: ResolvedCert }) {
+function PracticeStart({ courseId, blockId, questionIds, cert }: Omit<PracticeProps, 'certId'> & { cert: ResolvedCert }) {
   const navigate = useNavigate()
   const bank = useLocalizedBank(cert.bankId, cert.bankVersion, cert.id)
   const returnTo = `/campus/${courseId}/bloque/${blockId}`

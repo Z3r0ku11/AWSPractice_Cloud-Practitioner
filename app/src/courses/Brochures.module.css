@@ -126,7 +126,7 @@
   font-weight: 700;
 }
 
-/* Room for "14,5 h" at its full size. */
+/* Room for "+900" at its full size. */
 @media (min-width: 40rem) {
   .facts {
     grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));

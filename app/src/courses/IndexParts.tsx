@@ -13,7 +13,7 @@ const KINDS: Record<ItemKind, { label: string; path: string }> = {
   exam: { label: 'Simulacro', path: 'M10 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM10 7.5V11l2.5 1.5M8 2h4' },
   case: { label: 'Caso práctico', path: 'M3 6.5h14V16H3ZM7 6.5V4h6v2.5M3 11h14' },
   exercise: { label: 'Ejercicio', path: 'M4 3h12v14H4ZM7 7h6M7 10h6M7 13h3' },
-  practice: { label: 'Banco de preguntas', path: 'M10 17a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM8 8a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.4M10 13.6v.1' },
+  practice: { label: 'Práctica', path: 'M10 17a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM8 8a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.4M10 13.6v.1' },
   review: { label: 'Repaso', path: 'M4 10a6 6 0 1 1 1.8 4.3M4 5.5V10h4.5' },
 }
 

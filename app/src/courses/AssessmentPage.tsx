@@ -400,7 +400,7 @@ function Result({ attempt, onAgain }: { attempt: AttemptView; onAgain: () => voi
   )
 }
 
-function ReviewItem({ question }: { question: AttemptQuestion }) {
+export function ReviewItem({ question }: { question: AttemptQuestion }) {
   const mine = question.answer?.choiceIds ?? []
   return (
     <li className="card">

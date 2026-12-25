@@ -3,10 +3,10 @@
 - Portada centrada en hacer el curso: temario de cada curso, tamaño de su simulador y demo de 3 preguntas.
 - Ficha de cada curso y certificación: qué se aprende o evalúa, preguntas del simulador, demo y compra. El precio llega de la API solo con sesión.
 - Los cursos se anuncian a tu ritmo y en clases breves. Cada clase se lee por pasos cortos, muestra el avance, retoma el paso donde quedó y lleva a la siguiente o al cuestionario del módulo.
-- Duración estimada en portada, tarjetas y ficha, simulador incluido: CAPM unas 14,5 horas (85 clases) y Scrum Master 8,5 (50). PMP queda en 32 clases y unas 70 horas de estudio estimadas.
+- Los tres cursos se organizan en sesiones con el mismo orden (clases, caso o taller, preguntas, revisión de errores y repaso), 3 por semana. Son horas de estudio estimadas: PMP 15 sesiones, 5 semanas y unas 30 horas; CAPM 12, 4 y unas 20; Scrum Master 9, 3 y unas 12.
 - Contenido del curso en una sola lista: clases numeradas de corrido, módulos plegables con avance y minutos, casilla de completado, tipo de actividad y botón «Recursos». Acompaña a la clase en computador y se despliega en teléfono.
-- PMP propone 3 meses, con 3 sesiones por semana de 2 horas. Si la API envía el plan, la persona inscrita ve cada semana con sus sesiones, los bloques con minutos y el avance; también puede ver el curso por módulo.
-- En el plan, la práctica abre las preguntas asignadas a esa sesión, los casos se resuelven en pantalla por pasos y las pausas se muestran aparte del tiempo de estudio.
+- Si la API envía el plan, la persona inscrita ve cada semana con sus sesiones, los bloques con minutos y el avance; también puede ver el curso por módulo.
+- En el plan, la práctica abre las preguntas asignadas a esa sesión, los casos se resuelven en pantalla por pasos y las pausas se muestran aparte del tiempo de estudio. CAPM y Scrum Master practican con las preguntas de su propio curso.
 - El certificado ya no muestra las horas del curso, que son estimadas (`HOURS_ON_CERTIFICATE` en `CoursePages.tsx`).
 - Plan personal: cada persona elige inicio, días y tiempo, y el sitio reparte el curso en un calendario de 3 meses como máximo. Avisa si hay atraso y reacomoda lo pendiente. Se activa cuando la API guarda planes.
 - PMP anuncia aparte sus más de 900 preguntas para practicar.

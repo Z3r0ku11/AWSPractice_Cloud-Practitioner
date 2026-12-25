@@ -159,6 +159,14 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
       return json({ courses: api.enrolled ? [{ courseId: COURSE, title: course.title, enrollment: { expiresAt: null, daysLeft: null, expiringSoon: false }, progress, continue: null, certificateId: null }] : [] })
     }
     if (!api.enrolled) return fail(403, 'NO_ACCESS', 'No tienes una matrícula vigente en este curso')
+    // A course without a question bank in the site: its practice questions come with the block.
+    if (path === '/api/campus/courses/capm-101') {
+      const capmPlan: StudyPlan = { weeks: 1, sessionsPerWeek: 1, calendar: [{ week: 1, sessions: [{ kind: 'lesson', title: 'Sesión de ejemplo', minutes: 15, blocks: [block('p1', 'practice', 'Práctica de ejemplo', 15, { questionIds: ['q1', 'q2'] })] }] }] }
+      return json({ course: { ...course, courseId: 'capm-101', modules: [], studyPlan: capmPlan }, tickedBlockIds: [...ticked], enrollment: { expiresAt: null }, progress, resources: [], assessments: [] })
+    }
+    if (path === '/api/campus/courses/capm-101/blocks/p1') {
+      return json({ questions: questions.map((q) => ({ questionId: q.questionId, type: q.type, stem: q.stem, domain: 'General', answer: null, explanation: 'Explicación inventada.', choices: q.choices.map(([id, text]) => ({ id, text, correct: q.right.includes(id) })) })) })
+    }
     const base = `/api/campus/courses/${COURSE}`
     if (path === base) {
       return json({ course: api.plans ? { ...course, studyPlan } : course, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: '2027-12-24T12:00:00Z' }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
