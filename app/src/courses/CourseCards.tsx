@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom'
 import SegmentBand from '../components/SegmentBand'
 import { coursesConfig } from './config'
+import CourseEmblem from './CourseEmblem'
 import styles from './courses.module.css'
 import { formatClp } from './format'
-import { lessonCount, lessonSegments, outlines } from './outlines'
+import { INDEPENDENCE, lessonCount, lessonSegments, outlines, PMI_MARKS } from './outlines'
 import type { CatalogResponse } from './types'
 import { ErrorNotice } from './ui'
 import { useApi } from './useApi'
@@ -20,8 +21,9 @@ export default function CourseCards() {
             catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === o.courseId)?.product : null
           return (
             <article key={o.courseId} className={`card ${styles.cardTop}`}>
-              <p>
-                <span className="badge">{o.exam}</span>
+              <p className={styles.identity}>
+                <CourseEmblem courseId={o.courseId} />
+                {o.exam}
               </p>
               <h3>{o.title}</h3>
               <p>{o.summary}</p>
@@ -47,6 +49,9 @@ export default function CourseCards() {
           )
         })}
       </div>
+      <p className={`muted ${styles.small} ${styles.marks}`}>
+        {INDEPENDENCE} {PMI_MARKS}
+      </p>
     </>
   )
 }

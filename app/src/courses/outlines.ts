@@ -22,7 +22,8 @@ export interface CourseOutline {
   practice: readonly PracticeLink[]
 }
 
-const PMI_MARKS = 'PMP, CAPM, PMBOK y PMI son marcas registradas de Project Management Institute, Inc.'
+export const INDEPENDENCE = 'Cursos independientes, sin afiliación con PMI ni con Scrum.org.'
+export const PMI_MARKS = 'PMP, CAPM, PMBOK y PMI son marcas registradas de Project Management Institute, Inc.'
 
 export const outlines: readonly CourseOutline[] = [
   {

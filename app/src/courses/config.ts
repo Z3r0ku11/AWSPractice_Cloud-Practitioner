@@ -38,3 +38,6 @@ export function readConfig(env: Record<string, string | undefined>): CoursesConf
 }
 
 export const coursesConfig: CoursesConfig = readConfig(import.meta.env as Record<string, string | undefined>)
+
+/** Only a local copy can have the official logos (see localLogos.ts); the published site never asks for them. */
+export const isLocalCopy = (hostname: string) => hostname === 'localhost' || hostname === '127.0.0.1'

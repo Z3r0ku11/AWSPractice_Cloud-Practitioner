@@ -3,6 +3,7 @@
 - Portada nueva: pregunta real para responder al instante, certificaciones con el peso de cada dominio, cursos y pasos para prepararse.
 - Sistema visual nuevo en todas las pantallas, claro y oscuro (`.kiro/steering/design-system.md`). Fuentes servidas desde el sitio.
 - Menú de 12 enlaces reducido a 4 y dos grupos; menú propio para teléfono; pie con todas las secciones; título de pestaña por página.
+- Emblema propio para cada curso en portada, catálogo, ficha y campus. Los logos oficiales de PMI y Scrum.org solo se pueden ver en local (`docs/courses.md`); el sitio publicado no los incluye.
 - Correcciones: «Saltar al contenido» llevaba a «Página no encontrada»; las páginas nuevas se abrían a la altura de la anterior; las explicaciones perdían sus saltos de línea.
 - No cambian los bancos, el progreso guardado, la API de cursos ni las direcciones.
 

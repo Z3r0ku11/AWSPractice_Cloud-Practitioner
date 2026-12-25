@@ -29,3 +29,6 @@ El sitio oculta páginas para orientar al usuario, pero el control de acceso rea
 - Pasar las variables `VITE_*` al paso de compilación de `deploy-stage.yml`, que hoy no las define.
 - Confirmar precios y activar Webpay real. Ambos pasos requieren autorización del dueño.
 - Resolver DT-10, que hace fallar la verificación final de `deploy-stage.yml`.
+
+## Ver los logos oficiales en local
+El sitio publicado muestra un emblema propio por curso. Para ver los logos oficiales en tu equipo, déjalos en `app/logos-locales/` como `pmp-201.png`, `capm-101.png` y `sm-101.png`, y recarga `http://127.0.0.1:4173`. Solo los sirven `npm run dev` y `npm run preview`: Git ignora la carpeta y `npm run build` no la copia. Publicarlos requiere permiso de PMI y de Scrum.org.

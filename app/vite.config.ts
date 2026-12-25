@@ -1,9 +1,10 @@
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { localLogos } from './localLogos.ts'
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), localLogos()],
   base: './',
   // Local preview used by Playwright and manual review (npm run preview).
   preview: { host: '127.0.0.1', port: 4173, strictPort: true },
