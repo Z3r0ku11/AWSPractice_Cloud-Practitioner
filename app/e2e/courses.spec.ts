@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
 import { fakeCoursesApi } from './courses-api'
+import { openFromNav } from './helpers'
 
 const signIn = async (page: Page) => {
   await page.getByLabel('Nombre').fill('Persona Ejemplo')
@@ -18,13 +19,66 @@ test('buy a course: sign in, pay, enter the campus', async ({ page }) => {
   const api = await fakeCoursesApi(page)
   await page.goto('/')
   await page.getByRole('link', { name: /Ver curso.*examen PMP/ }).click()
-  await expect(page.getByText('$79.990')).toBeVisible()
-  await page.getByRole('link', { name: 'Iniciar sesión para comprar' }).click()
+  // The price needs a session.
+  await expect(page.getByRole('link', { name: 'Ingresar y ver el valor' })).toBeVisible()
+  await expect(page.getByText('$')).toHaveCount(0)
+  await page.getByRole('link', { name: 'Ingresar y ver el valor' }).click()
   await signIn(page)
+  await expect(page.getByText('$79.990')).toBeVisible()
   await page.getByRole('button', { name: 'Comprar curso' }).click()
   await expect(page.getByText('Tu compra quedó confirmada')).toBeVisible()
   await expect(page.getByRole('link', { name: 'Simulacro con reloj' })).toHaveAttribute('href', '#/simulacro?cert=pmp-2026')
   expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ productId: 'prod-pmp-201', clientAmount: 79990 })
+})
+
+test('the menu grows with the purchase, only with what was paid', async ({ page }) => {
+  const api = await fakeCoursesApi(page)
+  await openEnrolled(page, '/#/campus')
+  const nav = page.getByRole('navigation', { name: 'Principal' })
+  await expect(page.getByText(/Todavía no tienes compras/)).toBeVisible()
+  await expect(nav.getByRole('button')).toHaveCount(0)
+  api.enrolled = true
+  await page.reload()
+  await nav.getByRole('button', { name: 'Estudiar' }).click()
+  await expect(nav.getByRole('link', { name: 'Curso PMP' })).toBeVisible()
+  await expect(nav.getByRole('link', { name: /CAPM|Scrum/ })).toHaveCount(0)
+  await openFromNav(page, 'Mis calificaciones')
+  await expect(page.getByRole('row', { name: /Simulacro de ejemplo.*82 %.*70 %.*Aprobado/ })).toBeVisible()
+  await expect(page.getByRole('row', { name: /Cuestionario de ejemplo.*50 %.*Por mejorar/ })).toBeVisible()
+  await page.getByRole('button', { name: 'Cerrar sesión' }).click()
+  await expect(nav.getByRole('button')).toHaveCount(0)
+})
+
+test('buy only the practice tests, without a course', async ({ page }) => {
+  const api = await fakeCoursesApi(page)
+  await page.goto('/#/certificaciones/clf-c02')
+  await page.getByRole('link', { name: 'Ingresar y ver el valor' }).click()
+  await signIn(page)
+  await expect(page.getByText('$14.990')).toBeVisible()
+  await page.getByRole('button', { name: 'Comprar pruebas' }).click()
+  await expect(page.getByText('Tu compra quedó confirmada. Ya puedes practicar.')).toBeVisible()
+  await expect(page.getByRole('heading', { level: 1, name: 'CLF-C02: panel' })).toBeVisible()
+  expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ productId: 'prod-practica-clf-c02', clientAmount: 14990 })
+  await page.goto('/#/panel/pmp-2026')
+  await expect(page.getByText(/no tiene acceso vigente a las pruebas de PMP 2026/)).toBeVisible()
+  await page.getByRole('link', { name: 'Mis cursos' }).click()
+  await page.getByRole('link', { name: 'Practicar CLF-C02' }).click()
+  await expect(page.getByLabel('Certificación')).toHaveValue('clf-c02')
+})
+
+test('the contact form sends the message and shows no address', async ({ page }) => {
+  const api = await fakeCoursesApi(page)
+  await page.goto('/#/contacto')
+  await expect(page.getByText(/@/)).toHaveCount(0)
+  await page.getByLabel('Nombre').fill('Persona Ejemplo')
+  await page.getByLabel('Tu correo electrónico').fill('persona@example.com')
+  await page.getByLabel('Tema').selectOption('capm-101')
+  await page.getByLabel('Mensaje').fill('Hola, quiero saber más del curso.')
+  await page.getByRole('button', { name: 'Enviar mensaje' }).click()
+  await expect(page.getByRole('status')).toContainText('Recibimos tu mensaje')
+  expect(api.calls.find((c) => c.path === '/api/contact')?.body).toEqual({
+    name: 'Persona Ejemplo', email: 'persona@example.com', topic: 'capm-101', message: 'Hola, quiero saber más del curso.', website: '',
+  })
 })
 
 test('a rejected payment gives no access', async ({ page }) => {
@@ -97,7 +151,7 @@ test('accessibility (axe, both themes) and no horizontal scroll at 375px', async
   await openEnrolled(page, '/#/cursos')
   for (const scheme of ['light', 'dark'] as const) {
     await page.emulateMedia({ colorScheme: scheme })
-    for (const route of ['cursos', 'cursos/pmp-201', 'ingresar', 'campus', 'campus/pmp-201', 'campus/pmp-201/leccion/l1', 'campus/pmp-201/evaluacion/final', 'compra/resultado?estado=aborted', 'certificado/PLA-1']) {
+    for (const route of ['cursos', 'cursos/pmp-201', 'certificaciones/clf-c02', 'contacto', 'calificaciones', 'ingresar', 'campus', 'campus/pmp-201', 'campus/pmp-201/leccion/l1', 'campus/pmp-201/evaluacion/final', 'compra/resultado?estado=aborted', 'certificado/PLA-1']) {
       await page.goto(`/#/${route}`)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
       await expect(page.getByText(/^(Cargando|Buscando)/)).toHaveCount(0)

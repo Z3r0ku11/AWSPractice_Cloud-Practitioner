@@ -74,6 +74,7 @@ test.describe('simulador de examen', () => {
 
 test.describe('fórmulas PMP', () => {
   test('shows the solution and accepts the computed answer', async ({ page }) => {
+    await mockBanks(page)
     await page.goto('/#/formulas-pmp')
     await expect(page.getByRole('heading', { level: 1, name: 'Fórmulas PMP' })).toBeVisible()
     await page.getByRole('button', { name: 'Ver solución' }).click()
@@ -124,7 +125,7 @@ test.describe('centro de estudio', () => {
 test.describe('panel de PMP', () => {
   test('shows ECO coverage, approach performance and simulator availability', async ({ page }) => {
     await mockBanks(page, ['pmp-2026'])
-    await page.goto('/#/certificaciones/pmp-2026')
+    await page.goto('/#/panel/pmp-2026')
     await expect(page.getByRole('heading', { name: 'Cobertura de la matriz ECO' })).toBeVisible()
     await expect(page.getByText(/Tareas con preguntas en el banco: \d+ de 26/)).toBeVisible()
     await expect(page.getByText(/Facilitadores con preguntas en el banco: \d+ de 138/)).toBeVisible()
@@ -158,7 +159,7 @@ test.describe('datos de v0.2.0 en LocalStorage', () => {
       }
     }, legacy)
     // The new bank dashboard does not count the legacy answers, even for the same question id.
-    await page.goto('/#/certificaciones/clf-c02')
+    await page.goto('/#/panel/clf-c02')
     await expect(page.getByRole('heading', { name: 'Resumen' })).toBeVisible()
     await expect(page.getByText('Correctas', { exact: true }).locator('xpath=preceding-sibling::p')).toHaveText('Sin datos')
     await expect(page.getByText(/Último simulacro: Sin datos/)).toBeVisible()
@@ -177,7 +178,7 @@ test.describe('datos de v0.2.0 en LocalStorage', () => {
   })
 })
 test.describe('responsive y accesibilidad de las vistas nuevas', () => {
-  const routes = ['/#/simulacro', '/#/centro-estudio', '/#/flashcards', '/#/formulas-pmp', '/#/certificaciones/pmp-2026']
+  const routes = ['/#/simulacro', '/#/centro-estudio', '/#/flashcards', '/#/formulas-pmp', '/#/panel/pmp-2026']
 
   test('375px viewport has no horizontal scroll', async ({ page }) => {
     await mockBanks(page, ['clf-c02', 'pmp-2026'])
@@ -222,12 +223,12 @@ test.describe('sonda de red PMP (DT-06)', () => {
     page.on('request', (r) => {
       const { pathname } = new URL(r.url())
       if (pathname.includes('/data/')) requests.push(pathname.split('/data/')[1])
+      if (pathname.includes('/api/practice/')) requests.push(pathname)
     })
     page.on('response', (r) => r.status() >= 400 && failures.push(`http ${r.status()}: ${r.url()}`))
-    await page.goto('/#/certificaciones/pmp-2026')
+    await page.goto('/#/panel/pmp-2026')
     await expect(page.getByRole('heading', { name: 'Cobertura de la matriz ECO' })).toBeVisible()
-    expect(requests).toContain('pmp-2026-es.json')
-    expect(requests.filter((n) => n !== 'pmp-2026-es.json' && n !== 'catalog-counts.json')).toEqual([])
+    expect([...new Set(requests)].sort()).toEqual(['/api/practice/pmp-2026/bank', 'catalog-counts.json'])
     expect(failures).toEqual([])
   })
 })

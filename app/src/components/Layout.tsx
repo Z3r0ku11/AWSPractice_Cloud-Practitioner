@@ -1,12 +1,16 @@
 import { ChevronDown, Menu, Moon, Sun, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import { useAccess } from '../courses/access'
+import { signOut } from '../courses/auth'
 import { coursesConfig } from '../courses/config'
+import { outlines } from '../courses/outlines'
 import { useToken } from '../courses/session'
+import { certifications } from '../certifications'
 import { useTheme } from '../state/theme'
 import { BrandMark } from './Brand'
 import styles from './Layout.module.css'
-import { NAV_GROUPS, NAV_LINKS, pageTitle, type NavItem } from './navigation'
+import { memberGroups, NAV_LINKS, pageTitle, type NavGroup, type NavItem } from './navigation'
 
 const linkClass = ({ isActive }: { isActive: boolean }) => (isActive ? `${styles.link} ${styles.active}` : styles.link)
 
@@ -21,13 +25,14 @@ function Item({ item, onFollow }: { item: NavItem; onFollow: () => void }) {
 }
 
 /** Desktop: a button that opens a list. Small screens: a heading with its list always open (see the CSS). */
-function Group({ label, items, onFollow }: { label: string; items: readonly NavItem[]; onFollow: () => void }) {
+function Group({ group, onFollow }: { group: NavGroup; onFollow: () => void }) {
+  const { label, items } = group
   const [open, setOpen] = useState(false)
   const root = useRef<HTMLLIElement>(null)
   const button = useRef<HTMLButtonElement>(null)
   const { pathname } = useLocation()
   const current = items.some((i) => pathname === i.to)
-  const id = `menu-${items[0].to.slice(1)}`
+  const id = `menu-${group.id}`
 
   useEffect(() => {
     if (!open) return
@@ -83,6 +88,7 @@ function Group({ label, items, onFollow }: { label: string; items: readonly NavI
 function Header() {
   const { resolved, setSetting } = useTheme()
   const token = useToken()
+  const access = useAccess()
   const [menuOpen, setMenuOpen] = useState(false)
   const toDark = resolved === 'light'
   const close = () => setMenuOpen(false)
@@ -99,8 +105,8 @@ function Header() {
             {NAV_LINKS.map((item) => (
               <Item key={item.to} item={item} onFollow={close} />
             ))}
-            {NAV_GROUPS.map((g) => (
-              <Group key={g.label} {...g} onFollow={close} />
+            {memberGroups(access).map((g) => (
+              <Group key={g.id} group={g} onFollow={close} />
             ))}
           </ul>
         </nav>
@@ -135,13 +141,24 @@ function Header() {
 }
 
 function Footer() {
-  const groups = [{ label: 'Preparar el examen', items: NAV_LINKS }, ...NAV_GROUPS]
+  const access = useAccess()
+  const token = useToken()
+  const groups: NavGroup[] = [
+    { id: 'conocer', label: 'Conocer', items: NAV_LINKS },
+    { id: 'cursos', label: 'Cursos', items: outlines.map((o) => ({ to: `/cursos/${o.courseId}`, label: o.exam })) },
+    {
+      id: 'pruebas',
+      label: 'Pruebas de práctica',
+      items: certifications.map((c) => ({ to: `/certificaciones/${c.id}`, label: c.code })),
+    },
+    ...memberGroups(access),
+  ]
   return (
     <footer className={`ink ${styles.footer}`}>
       <div className={styles.footerInner}>
         <nav aria-label="Pie de página" className={styles.footerNav}>
           {groups.map((g) => (
-            <div key={g.label}>
+            <div key={g.id}>
               <h2>{g.label}</h2>
               <ul>
                 {g.items.map((i) => (
@@ -153,6 +170,13 @@ function Footer() {
             </div>
           ))}
         </nav>
+        {token && (
+          <p className={styles.signOut}>
+            <button type="button" className="btn" onClick={signOut}>
+              Cerrar sesión
+            </button>
+          </p>
+        )}
         <p>
           Certification Practice Hub es una plataforma independiente y no es material oficial de AWS ni de PMI ni de Scrum.org.
           Los porcentajes mostrados son porcentajes de aciertos, no puntuaciones oficiales.

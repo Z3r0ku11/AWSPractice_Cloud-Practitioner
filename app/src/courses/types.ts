@@ -18,8 +18,9 @@ export interface CourseModule {
 
 export interface Product {
   productId: string
-  priceClp: number
   active: boolean
+  /** Only sent to a signed-in visitor. */
+  priceClp?: number
 }
 
 export interface Course {
@@ -39,11 +40,36 @@ export interface Course {
 
 export interface CatalogResponse {
   courses: (Course & { product: Product | null })[]
+  /** Practice tests sold without a course. */
+  practice?: { certificationId: string; product: Product | null }[]
+}
+
+export interface AccessResponse {
+  courses: { courseId: string; title: string; expiresAt: string | null }[]
+  practice: { certificationId: string; expiresAt: string | null }[]
+}
+
+export interface Grade {
+  attemptId: string
+  courseId: string
+  courseTitle: string
+  assessmentId: string
+  title: string
+  kind: 'practice' | 'final'
+  /** From 0 to 1, like `passingScore`. */
+  score: number
+  passingScore: number
+  passed: boolean
+  submittedAt: string
+}
+
+export interface GradesResponse {
+  grades: Grade[]
 }
 
 export type CheckoutResponse =
   | { kind: 'redirect'; url: string; token: string; simulated: boolean }
-  | { kind: 'enrolled'; courseId: string }
+  | { kind: 'enrolled'; courseId?: string; certificationId?: string }
 
 export interface DashboardResponse {
   courses: {

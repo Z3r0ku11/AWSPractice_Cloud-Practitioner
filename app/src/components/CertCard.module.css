@@ -24,11 +24,6 @@
   font-weight: 700;
 }
 
-.heaviest {
-  font-size: 0.95rem;
-  color: var(--color-text-muted);
-}
-
 .facts {
   margin: auto 0 var(--space-4);
 }
@@ -55,13 +50,4 @@
 .actions :global(.btn) {
   flex: 1;
   padding-inline: var(--space-3);
-}
-
-.sub {
-  margin: 0 0 var(--space-2);
-}
-
-.domains {
-  margin: 0 0 var(--space-3);
-  padding-left: var(--space-5);
 }

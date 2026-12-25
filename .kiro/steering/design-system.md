@@ -10,5 +10,5 @@ inclusion: manual
 - Tipografía servida desde el sitio (`styles/fonts.css`, licencia OFL): Archivo para títulos y Atkinson Hyperlegible Next para texto. Sin servicios de fuentes externos.
 - Un solo botón primario por grupo: la acción que la persona hará casi siempre.
 - Skip link, foco visible, teclado, contraste AA en ambos temas (axe en e2e) y 375 px sin desplazamiento horizontal.
-- Navegación (`components/navigation.ts`): Certificaciones, Cursos, Práctica y Simulacro a la vista; el resto agrupado en Estudiar y Mi avance.
+- Navegación (`components/navigation.ts`): Cursos, Certificaciones y Contacto a la vista de todos. Estudiar y Mi avance aparecen solo con una compra vigente y muestran solo lo comprado.
 - `Emblem`: emblema propio por certificación y curso, sin sigla dentro del dibujo; la sigla va al lado como texto. No usar logos ni insignias de AWS, PMI o Scrum.org, ni parecidos ([PMI](https://www.pmi.org/-/media/pmi/documents/public/pdf/about/press-media/trademark-usage-guidelines-new.pdf), [Scrum.org](https://www.scrum.org/scrumorg-trademark-and-copyright-guidelines)).

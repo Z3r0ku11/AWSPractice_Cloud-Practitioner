@@ -29,10 +29,10 @@ Los cuatro bancos originales suman 2.867 preguntas. El catálogo es-419 contiene
 
 ## Qué llega al artefacto público
 
-- `scripts/build_public_bank.py` publica solo bancos `ACTIVE` como `app/public/data/<bankId>.json` y escribe `catalog-counts.json` con los conteos de los bancos activos y, por banco, `{bankId, language, version, lifecycle, total}`.
+- `scripts/build_public_bank.py` no publica bancos: escribe `catalog-counts.json` con los conteos de los bancos activos y, por banco, `{bankId, language, version, lifecycle, total}`.
 - Una certificación sin banco activo queda con `total: 0` y `byDomain: {}`.
-- El script borra las copias públicas de bancos no activos y la carpeta `i18n/es-419`.
-- `scripts/validators/check_dist.py` falla si `app/dist/data` contiene un banco INACTIVE, ARCHIVED o QUARANTINE, un nombre de archivo heredado, un catálogo traducido, una pregunta histórica dentro de un banco activo, o credenciales.
+- El script borra cualquier copia pública de un banco y la carpeta `i18n/es-419`.
+- `scripts/validators/check_dist.py` falla si `app/dist/data` contiene un banco, un catálogo traducido, más de 3 preguntas de una certificación o credenciales.
 
 ## Fuentes nuevas y autorización
 

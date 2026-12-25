@@ -8,7 +8,7 @@ export default function PracticeLinks({ outline }: { outline: CourseOutline }) {
       <h2 id="pruebas">Pruebas de práctica</h2>
       {outline.practice.length === 0 ? (
         <p>
-          Las pruebas de {outline.exam} están en preparación. El curso incluye sus propios cuestionarios y un simulacro.
+          Los cuestionarios y el simulador de {outline.exam} están dentro de este curso.
         </p>
       ) : (
         <>

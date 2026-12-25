@@ -1,11 +1,14 @@
 # Sección Cursos
 
-La sección Cursos muestra tres cursos (PMP, CAPM y Scrum Master) y consume una API externa. El sitio sigue siendo estático.
+La sección Cursos muestra tres cursos (PMP, CAPM y Scrum Master) y las pruebas de práctica de cuatro certificaciones, y consume una API externa. El sitio sigue siendo estático.
 
 ## Qué es público y qué no
-- **En este repositorio, que es público:** títulos de módulos, cantidades y avisos legales (`app/src/courses/outlines.ts`).
-- **Solo desde la API, con sesión y matrícula vigente:** lecciones, preguntas y material. La API califica; las respuestas correctas llegan después de entregar.
+- **En este repositorio, que es público:** títulos de módulos, cantidades y avisos legales (`app/src/courses/outlines.ts`), y 3 preguntas de demostración por curso o certificación (`app/src/content/demoQuestions.ts`).
+- **Solo desde la API, con sesión:** los precios.
+- **Solo desde la API, con sesión y compra vigente:** lecciones, preguntas, bancos de práctica y material. La API califica; las respuestas correctas llegan después de entregar.
 - **No subas** lecciones, preguntas ni respuestas de los cursos, tampoco en pruebas. `app/e2e/courses-api.ts` usa textos inventados.
+
+Los bancos de `question-bank/` siguen en este repositorio público. Venderlos exige moverlos a un lugar privado: el sitio ya no los publica, pero cualquiera puede leerlos en GitHub.
 
 El sitio oculta páginas para orientar al usuario, pero el control de acceso real está en la API.
 
@@ -20,14 +23,17 @@ El sitio oculta páginas para orientar al usuario, pero el control de acceso rea
 
 ## Probar en local con la API
 1. Inicia la API de cursos en el puerto 4000 con `PLA_WEB_URL=http://127.0.0.1:4173`, `PLA_RETURN_SUCCESS_URL='{WEB}/#/campus/{courseId}?compra=ok'` y `PLA_RETURN_FAILURE_URL='{WEB}/#/compra/resultado?estado={estado}&curso={courseId}'`.
-2. En `app/`, copia `.env.example` a `.env.local`.
-3. Ejecuta `npm run build` y `npm run preview`, y abre `http://127.0.0.1:4173`.
+2. Para las pruebas de práctica, agrega `PLA_RETURN_PRACTICE_SUCCESS_URL='{WEB}/#/panel/{certificationId}?compra=ok'`, `PLA_RETURN_PRACTICE_FAILURE_URL='{WEB}/#/compra/resultado?estado={estado}&certificacion={certificationId}'` y `PLA_PRACTICE_BANKS_DIR` con una carpeta que tenga cada `question-bank/**/es/1.0.0/bank.json` copiado como `<bankId>.json` (por ejemplo, `clf-c02-es-1.0.0.json`).
+3. En `app/`, copia `.env.example` a `.env.local`.
+4. Ejecuta `npm run build` y `npm run preview`, y abre `http://127.0.0.1:4173`.
 
 ## Antes de publicar con ventas
 - Desplegar la API y admitir el dominio del sitio en `PLA_CORS_ORIGINS`.
 - Crear el cliente de Cognito y registrar la dirección del sitio como retorno de ingreso y de salida.
 - Pasar las variables `VITE_*` al paso de compilación de `deploy-stage.yml`, que hoy no las define.
 - Confirmar precios y activar Webpay real. Ambos pasos requieren autorización del dueño.
+- Borrar los bancos `data/*-es-1.0.0.json` del bucket del sitio: el despliegue no elimina archivos antiguos y seguirían abiertos.
+- Definir en la API quién recibe el formulario de contacto (`PLA_CONTACT_TO`). No escribas la dirección en este repositorio.
 - Resolver DT-10, que hace fallar la verificación final de `deploy-stage.yml`.
 
 ## Ver los logos oficiales en local

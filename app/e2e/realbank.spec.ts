@@ -1,22 +1,25 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
-import { answerCurrent } from './helpers'
-// Functional checks against the real published banks: no route interception, data comes from public/data.
+import { answerCurrent, signInWithPractice } from './helpers'
+// Functional checks with the real active banks. The API that sells them is simulated with the files of question-bank/.
 interface RealCounts {
   certifications: Record<string, { total: number; banks: { bankId: string; version: string; lifecycle: string; language: string; total: number }[] }>
 }
 const counts = JSON.parse(readFileSync('public/data/catalog-counts.json', 'utf8')) as RealCounts
 const active = Object.entries(counts.certifications).filter(([, c]) => c.total > 0)
 const empty = Object.entries(counts.certifications).filter(([, c]) => c.total === 0)
+const lifecycle = JSON.parse(readFileSync('../question-bank/governance/lifecycle.json', 'utf8')) as {
+  banks: { bankId: string; path: string }[]
+}
+const bankFile = (bankId: string): unknown =>
+  JSON.parse(readFileSync(`../${lifecycle.banks.find((b) => b.bankId === bankId)!.path}`, 'utf8'))
 const LEGACY_PREFIXES = ['cloudcertprep', 'aws-ccp-trainer', 'awsPractice', 'original']
 for (const [certId, cert] of active) {
   const bank = cert.banks.find((b) => b.lifecycle === 'ACTIVE')!
   const scope = `${bank.bankId}@${bank.version}`
   test.describe(`banco real ${certId}`, () => {
-    test('the published bank is Spanish, active and has no historical question', async ({ request }) => {
-      const res = await request.get(`/data/${bank.bankId}.json`)
-      expect(res.ok()).toBe(true)
-      const data = (await res.json()) as { questions: { questionId: string; language: string; options: unknown[]; correctAnswers: string[]; explanation: string | null; sourceReferences: { source: string }[] }[] }
+    test('the active bank is Spanish, has no historical question and is not public', async ({ request }) => {
+      const data = bankFile(bank.bankId) as { questions: { questionId: string; language: string; options: unknown[]; correctAnswers: string[]; explanation: string | null; sourceReferences: { source: string }[] }[] }
       expect(data.questions).toHaveLength(bank.total)
       for (const q of data.questions) {
         expect(q.language).toBe('es')
@@ -25,10 +28,13 @@ for (const [certId, cert] of active) {
         expect(q.questionId).toContain('-es-')
         expect(LEGACY_PREFIXES).not.toContain(q.sourceReferences[0].source)
       }
-      expect((await request.get(`/data/${certId}.json`)).headers()['content-type'] ?? '').not.toContain('application/json')
+      for (const name of [certId, bank.bankId]) {
+        expect((await request.get(`/data/${name}.json`)).headers()['content-type'] ?? '').not.toContain('application/json')
+      }
     })
 
     test('practice quiz shows the correct-answer explanation of a real question', async ({ page }) => {
+      await signInWithPractice(page, [certId], () => bankFile(bank.bankId))
       await page.goto(`/#/practica?cert=${certId}`)
       await page.getByLabel(/Número de preguntas/).fill('3')
       await page.getByRole('button', { name: /Comenzar/ }).click()
@@ -39,6 +45,7 @@ for (const [certId, cert] of active) {
     })
 
     test('full mock exam: answer, finish, results and bank-scoped storage', async ({ page }) => {
+      await signInWithPractice(page, [certId], () => bankFile(bank.bankId))
       await page.goto(`/#/simulacro?cert=${certId}`)
       await page.getByLabel('Número de preguntas').fill('6')
       await page.getByRole('button', { name: /Comenzar simulacro/ }).click()
@@ -57,8 +64,9 @@ for (const [certId, cert] of active) {
     })
 
     test('domain exam, flashcards and the catalog use the real active count', async ({ page }) => {
-      await page.goto('/#/certificaciones')
-      await expect(page.getByRole('article').filter({ hasText: certId.toUpperCase().replace('PMP-2026', 'PMP 2026') }).getByRole('definition').first()).toHaveText(String(cert.total))
+      await signInWithPractice(page, [certId], () => bankFile(bank.bankId))
+      await page.goto(`/#/certificaciones/${certId}`)
+      await expect(page.getByRole('definition').first()).toHaveText(String(cert.total))
       await page.goto(`/#/flashcards?cert=${certId}`)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
       await expect(page.getByText('Banco en preparación')).toHaveCount(0)
@@ -71,7 +79,4 @@ test('certifications without an active bank still say Banco en preparación', as
   test.skip(empty.length === 0, 'every certification has an active bank')
   await page.goto('/#/certificaciones')
   await expect(page.getByText('Banco en preparación')).toHaveCount(empty.length)
-  const disabled = page.getByRole('button', { name: /^Practicar / })
-  await expect(disabled).toHaveCount(empty.length)
-  for (let i = 0; i < empty.length; i++) await expect(disabled.nth(i)).toBeDisabled()
 })

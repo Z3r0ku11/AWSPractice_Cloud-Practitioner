@@ -289,3 +289,7 @@
   margin: 0;
   color: var(--color-text-muted);
 }
+
+.signOut.signOut {
+  margin-bottom: var(--space-4);
+}

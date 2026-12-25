@@ -429,7 +429,7 @@ function Results({ cert, session, questions, locale, onNew }: ResultsProps) {
         <button type="button" className="btn btn-primary" onClick={onNew}>
           Nueva sesión
         </button>
-        <Link className="btn" to={`/certificaciones/${cert.id}`}>
+        <Link className="btn" to={`/panel/${cert.id}`}>
           Ver panel
         </Link>
       </div>

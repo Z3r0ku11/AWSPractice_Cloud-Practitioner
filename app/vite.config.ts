@@ -11,8 +11,8 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     globals: true,
-    // Unit tests run with the courses API disconnected, whatever the developer has in .env.local.
-    env: { VITE_COURSES_API_URL: '', VITE_COURSES_SIMULATED_LOGIN: '', VITE_COGNITO_DOMAIN: '', VITE_COGNITO_CLIENT_ID: '' },
+    // Unit tests never reach a real API, whatever the developer has in .env.local: src/test/data.ts answers for it.
+    env: { VITE_COURSES_API_URL: 'https://api.example.test', VITE_COURSES_SIMULATED_LOGIN: '', VITE_COGNITO_DOMAIN: '', VITE_COGNITO_CLIENT_ID: '' },
     setupFiles: ['./src/test/setup.ts'],
     include: ['src/**/*.test.{ts,tsx}'],
   },

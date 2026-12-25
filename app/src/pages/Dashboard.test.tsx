@@ -19,7 +19,7 @@ async function renderDashboard() {
   // worker can exceed findBy's 1 s default, so resolve the module before rendering.
   await import('./Dashboard')
   render(
-    <MemoryRouter initialEntries={['/certificaciones/clf-c02']}>
+    <MemoryRouter initialEntries={['/panel/clf-c02']}>
       <App />
     </MemoryRouter>,
   )
@@ -163,19 +163,19 @@ describe('Reintentar tras un fallo de carga (DT-05)', () => {
     const fetchMock = stubBanks({ 'clf-c02': questions }, { failBank })
     await import('./Dashboard')
     render(
-      <MemoryRouter initialEntries={['/certificaciones/clf-c02']}>
+      <MemoryRouter initialEntries={['/panel/clf-c02']}>
         <App />
       </MemoryRouter>,
     )
     const alert = await screen.findByRole('alert')
     expect(alert).toHaveTextContent('No se pudo cargar el banco')
     expect(alert).toHaveTextContent('HTTP 503')
-    expect(fetchMock).toHaveBeenCalledTimes(2) // counts + bank
+    expect(fetchMock).toHaveBeenCalledTimes(3) // access + counts + bank
     delete failBank['clf-c02']
     await userEvent.click(within(alert).getByRole('button', { name: 'Reintentar' }))
 
     await screen.findByRole('heading', { name: /panel/ })
     expect(screen.queryByRole('alert')).toBeNull()
-    expect(fetchMock).toHaveBeenCalledTimes(3)
+    expect(fetchMock).toHaveBeenCalledTimes(4)
   })
 })

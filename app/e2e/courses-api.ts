@@ -1,4 +1,5 @@
 import type { Page, Route } from '@playwright/test'
+import { mockQuestions, type CertId } from './helpers'
 
 /**
  * In-memory stand-in for the courses API, for tests only. Shapes follow the API contract; every text is invented,
@@ -29,6 +30,8 @@ const questions = [
 
 export interface FakeApi {
   enrolled: boolean
+  /** Certifications whose practice tests were bought on their own. */
+  practice: string[]
   payment: 'approved' | 'rejected'
   failNextAnswer: boolean
   timeLimit: number | null
@@ -36,10 +39,11 @@ export interface FakeApi {
 }
 
 export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): Promise<FakeApi> {
-  const api: FakeApi = { enrolled: false, payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
+  const api: FakeApi = { enrolled: false, practice: [], payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
   let submitted = false
+  let buying = ''
 
   const attempt = () => {
     const correct = questions.filter((q) => [...(answers.get(q.questionId)?.choiceIds ?? [])].sort().join() === q.right.join()).length
@@ -67,22 +71,60 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
 
     // Gateway stand-in: the browser posts token_ws here and comes back to the site.
     if (path === '/api/sim-webpay/pay') {
-      if (api.payment === 'approved') api.enrolled = true
-      const back = api.payment === 'approved' ? `campus/${COURSE}?compra=ok` : `compra/resultado?estado=rejected&curso=${COURSE}`
+      const cert = /^prod-practica-(.+)$/.exec(buying)?.[1]
+      const approved = api.payment === 'approved'
+      if (approved && cert) api.practice.push(cert)
+      else if (approved) api.enrolled = true
+      const back = approved
+        ? `${cert ? `panel/${cert}` : `campus/${COURSE}`}?compra=ok`
+        : `compra/resultado?estado=rejected&${cert ? `certificacion=${cert}` : `curso=${COURSE}`}`
       return route.fulfill({ contentType: 'text/html', body: `<script>location.replace('http://127.0.0.1:4173/#/${back}')</script>` })
     }
 
     const body = req.postData() ? req.postDataJSON() : null
     const auth = req.headers().authorization
     api.calls.push({ method, path, body, auth })
-    if (path === '/api/catalog') return json({ categories: [], courses: [{ ...course, product: { productId: 'prod-pmp-201', priceClp: 79990, active: true } }] })
+    const signedIn = auth === `Bearer ${TOKEN}`
+    if (path === '/api/catalog') {
+      const product = (productId: string, priceClp: number) => ({ productId, active: true, ...(signedIn ? { priceClp } : {}) })
+      return json({
+        categories: [],
+        courses: [{ ...course, product: product('prod-pmp-201', 79990) }],
+        practice: [{ certificationId: 'clf-c02', product: product('prod-practica-clf-c02', 14990) }],
+      })
+    }
+    if (path === '/api/contact') return json({ ok: true })
     if (path === '/api/dev/login') return json({ token: TOKEN, simulated: true })
     if (path === '/api/verify/PLA-1') {
       return json({ found: true, certificateId: 'PLA-1', status: 'VALID', studentName: 'Persona Ejemplo', courseTitle: course.title, hours: 36, approvedAt: '2026-12-24', scope: 'No es una certificación oficial.' })
     }
     if (path.startsWith('/api/verify/')) return json({ found: false })
-    if (auth !== `Bearer ${TOKEN}`) return fail(401, 'UNAUTHENTICATED', 'Debes iniciar sesión')
+    if (!signedIn) return fail(401, 'UNAUTHENTICATED', 'Debes iniciar sesión')
+    if (path === '/api/me/access') {
+      return json({
+        courses: api.enrolled ? [{ courseId: COURSE, title: course.title, expiresAt: null }] : [],
+        practice: [...api.practice, ...(api.enrolled ? ['pmp-2026'] : [])].map((certificationId) => ({ certificationId, expiresAt: null })),
+      })
+    }
+    if (path === '/api/me/grades') {
+      const grade = { courseId: COURSE, courseTitle: course.title, passingScore: 0.7, submittedAt: '2026-12-25T12:00:00.000Z' }
+      return json({
+        grades: api.enrolled
+          ? [
+              { ...grade, attemptId: 'g2', assessmentId: 'final', title: 'Simulacro de ejemplo', kind: 'final', score: 0.82, passed: true },
+              { ...grade, attemptId: 'g1', assessmentId: 'm1-practica', title: 'Cuestionario de ejemplo', kind: 'practice', score: 0.5, passed: false },
+            ]
+          : [],
+      })
+    }
+    if (path.startsWith('/api/practice/')) {
+      const certId = path.split('/')[3]
+      if (!api.practice.includes(certId)) return fail(403, 'NO_ACCESS', 'No tienes acceso vigente a estas pruebas de práctica')
+      const questions = mockQuestions(certId as CertId, 20)
+      return json({ certificationId: certId, contentVersion: '1.0.0', bankId: `${certId}-es-1.0.0`, bankVersion: '1.0.0', language: 'es', lifecycle: 'ACTIVE', count: questions.length, questions })
+    }
     if (path === '/api/checkout') {
+      buying = (body as { productId: string }).productId
       return api.enrolled
         ? fail(409, 'ALREADY_ENROLLED', 'Ya tienes este curso')
         : json({ kind: 'redirect', orderId: 'o1', url: `${API}/api/sim-webpay/pay`, token: 'SIM1', simulated: true })

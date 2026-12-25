@@ -1,16 +1,23 @@
 # Changelog
+## Unreleased - El sitio vende el curso
+- Portada centrada en hacer el curso: temario de cada curso, tamaño de su simulador y demo de 3 preguntas.
+- Ficha de cada curso y certificación: qué se aprende o evalúa, preguntas del simulador, demo y compra. El valor aparece solo después de ingresar.
+- Práctica, simulacro, flashcards, centro de estudio y avance pasan a ser para inscritos. El menú muestra solo lo que la cuenta compró, y suma «Mis calificaciones».
+- Se pueden comprar las pruebas de práctica de una certificación sin el curso.
+- Formulario de contacto. La API envía el mensaje; el sitio no contiene la dirección de destino.
+- **Cambio de datos:** los bancos ya no se publican con el sitio. Los entrega la API a quien compró. `check_dist.py` falla si el artefacto incluye un banco o más de 3 preguntas por certificación.
+- El progreso guardado en el navegador se conserva. `/certificaciones/:id` ahora es la ficha; el panel pasó a `/panel/:id`.
+
 ## Unreleased - Rediseño de la portada y del estilo
-- Portada nueva: pregunta real para responder al instante, certificaciones con el peso de cada dominio, cursos y pasos para prepararse.
 - Sistema visual nuevo en todas las pantallas, claro y oscuro (`.kiro/steering/design-system.md`). Fuentes servidas desde el sitio.
-- Menú de 12 enlaces reducido a 4 y dos grupos; menú propio para teléfono; pie con todas las secciones; título de pestaña por página.
+- Menú de 12 enlaces agrupado; menú propio para teléfono; pie con todas las secciones; título de pestaña por página.
 - Emblema propio para cada certificación y cada curso en portada, catálogos, paneles, fichas y campus. Los logos oficiales de AWS, PMI y Scrum.org solo se pueden ver en local (`docs/courses.md`); el sitio publicado no los incluye.
 - Correcciones: «Saltar al contenido» llevaba a «Página no encontrada»; las páginas nuevas se abrían a la altura de la anterior; las explicaciones perdían sus saltos de línea.
-- No cambian los bancos, el progreso guardado, la API de cursos ni las direcciones.
 
 ## Unreleased - Cursos PMP, CAPM y Scrum Master
 - Sección Cursos: catálogo, ficha, ingreso, compra con Webpay, campus por módulos, lecciones, cuestionarios, simulacro y certificado. Usa la API de cursos (`docs/courses.md`).
 - Sin `VITE_COURSES_API_URL` solo se ven los temarios, con inscripciones cerradas. Los flujos de despliegue no cambian.
-- Las pruebas de práctica siguen abiertas y sin ingreso. PMP queda enlazado con su curso; CAPM y Scrum Master aún no tienen banco.
+- PMP queda enlazado con su curso; CAPM y Scrum Master aún no tienen banco.
 
 ## Unreleased - Sprint 03 Spanish-first, bancos 1.0.0 con 1.565 preguntas autorizadas
 - Bancos activos (versión 1.0.0, actualizados en su lugar): CLF-C02 236, AIF-C01 180, SAA-C03 237, PMP 2026 912. Total 1.565 de la meta de 1.650.

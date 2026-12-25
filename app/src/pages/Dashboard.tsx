@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import DomainChart from '../components/DomainChart'
 import Emblem from '../components/Emblem'
 import PagePanel from '../components/PagePanel'
@@ -37,6 +37,7 @@ export default function Dashboard() {
 
 function CertDashboard({ cert }: { cert: ResolvedCert }) {
   const certId = cert.id
+  const [params] = useSearchParams()
   const bank = useBank(cert.bankId, cert.bankVersion, cert.id)
   // Statistics come only from the active bank scope; legacy results are shown in Historial.
   const [progress] = useState(() => loadProgress(certId, undefined, cert.scope))
@@ -101,9 +102,13 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
 
   return (
     <div className="stack">
+      {params.get('compra') === 'ok' && (
+        <p role="status" className="notice notice-ok">
+          Tu compra quedó confirmada. Ya puedes practicar.
+        </p>
+      )}
       <PagePanel
         title={`${cert.code}: panel`}
-        back={{ to: '/certificaciones', label: 'Todas las certificaciones' }}
         emblem={<Emblem id={cert.id} />}
       >
         <p className="muted">

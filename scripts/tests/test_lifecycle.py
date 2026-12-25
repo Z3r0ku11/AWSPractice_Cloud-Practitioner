@@ -79,12 +79,13 @@ def test_public_build_excludes_inactive_and_counts_only_active(tmp_path):
     (pub / "i18n" / "es-419").mkdir(parents=True)
     (pub / "i18n" / "es-419" / "pmp-2026.json").write_text("{}")
     (pub / "clf-c02.json").write_text("{}")  # stale legacy copy
+    (pub / "clf-es.json").write_text("{}")  # copy of the active bank, public before questions became paid content
     active = _active_bank(tmp_path, "clf-es", "clf-c02", [_q("n1"), _q("n2", "d2")])
     legacy = _entry("clf-c02", "INACTIVE", "banks/clf-c02/bank.json", "clf-c02", 1438)
     entries = [active, legacy]
-    assert build_public_bank.remove_stale_public(pub, entries) == 2
-    counts = build_public_bank.build_counts(entries, tmp_path, pub, tmp_path / "no-quarantine")
-    assert sorted(p.name for p in pub.iterdir()) == ["clf-es.json"]
+    assert build_public_bank.remove_stale_public(pub, entries) == 3
+    counts = build_public_bank.build_counts(entries, tmp_path, tmp_path / "no-quarantine")
+    assert sorted(p.name for p in pub.iterdir()) == []
     clf = counts["certifications"]["clf-c02"]
     assert clf["total"] == 2 and clf["byDomain"] == {"d1": 1, "d2": 1}
     assert clf["banks"] == [{"bankId": "clf-es", "language": "es", "version": "1", "lifecycle": "ACTIVE", "total": 2}]
@@ -96,16 +97,15 @@ def test_public_build_rejects_non_authorized_records_in_active_bank(tmp_path):
     bad = _q("n1")
     bad["publicationStatus"] = "pending"
     entries = [_active_bank(tmp_path, "clf-es", "clf-c02", [bad])]
-    (tmp_path / "public").mkdir()
     with pytest.raises(AssertionError):
-        build_public_bank.build_counts(entries, tmp_path, tmp_path / "public", tmp_path / "no-quarantine")
+        build_public_bank.build_counts(entries, tmp_path, tmp_path / "no-quarantine")
 
 
-def test_repository_public_data_has_no_legacy_or_es419_files():
+def test_repository_public_data_has_only_the_counts():
     public = build_public_bank.PUBLIC_DIR
     names = sorted(p.relative_to(public).as_posix() for p in public.rglob("*") if p.is_file())
     active = lifecycle.active_banks()
-    assert names == sorted(["catalog-counts.json"] + [f"{e['bankId']}.json" for e in active])
+    assert names == ["catalog-counts.json"]
     counts = json.loads((public / "catalog-counts.json").read_text(encoding="utf-8"))["certifications"]
     expected = {c: sum(e["questionCount"] for e in active if e["certificationId"] == c) for c in ("aif-c01", "clf-c02", "pmp-2026", "saa-c03")}
     assert {k: v["total"] for k, v in counts.items()} == expected

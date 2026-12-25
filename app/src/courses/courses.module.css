@@ -200,3 +200,8 @@
 .marks {
   margin: var(--space-5) 0 0;
 }
+
+/* Few purchases: wide cards instead of a thin first column. */
+.owned.owned {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+}

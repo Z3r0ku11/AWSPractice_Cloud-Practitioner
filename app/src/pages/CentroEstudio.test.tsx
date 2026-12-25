@@ -51,6 +51,7 @@ describe('study content integrity', () => {
 
 describe('Centro de estudio', () => {
   it('lists own units with origin, review date and references, in Spanish', async () => {
+    stubBanks({})
     render(
       <MemoryRouter initialEntries={['/centro-estudio?cert=clf-c02']}>
         <App />
@@ -74,7 +75,7 @@ describe('Centro de estudio', () => {
       </MemoryRouter>,
     )
     const unit = await screen.findByRole('article', { name: 'Seguridad y responsabilidad compartida' })
-    const quiz = within(unit).getByRole('link', { name: /Practicar este tema/ })
+    const quiz = await within(unit).findByRole('link', { name: /Practicar este tema/ })
     expect(quiz).toHaveAttribute('href', '/practica?cert=clf-c02&selection=domain&domain=D2')
     await user.click(quiz)
     expect(await screen.findByLabelText('Selección de preguntas')).toHaveValue('domain')
@@ -90,7 +91,7 @@ describe('Centro de estudio', () => {
       </MemoryRouter>,
     )
     const unit = await screen.findByRole('article', { name: 'Gestionar conflictos' })
-    expect(within(unit).getByRole('link', { name: /Practicar este tema/ })).toHaveAttribute(
+    expect(await within(unit).findByRole('link', { name: /Practicar este tema/ })).toHaveAttribute(
       'href',
       '/practica?cert=pmp-2026&selection=competency&task=people-t02',
     )
@@ -111,6 +112,7 @@ describe('Centro de estudio', () => {
   })
 
   it('filters units by domain', async () => {
+    stubBanks({})
     const user = userEvent.setup()
     render(
       <MemoryRouter initialEntries={['/centro-estudio?cert=pmp-2026']}>
@@ -124,6 +126,7 @@ describe('Centro de estudio', () => {
   })
 
   it('keeps the old /mi-estudio address working', async () => {
+    stubBanks({})
     render(
       <MemoryRouter initialEntries={['/mi-estudio']}>
         <App />

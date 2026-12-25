@@ -1,9 +1,10 @@
+import { request } from '../courses/http'
 import type { BankFile, BankLifecycle, CatalogBank, CatalogCounts, Question } from '../types/question'
 
 export interface LoadedBank {
   certificationId: string
   contentVersion: string
-  /** Bank id (file name under data/); null when the file does not declare it. */
+  /** Bank id; null when the bank does not declare it. */
   bankId: string | null
   /** Content language of the bank. Spanish-first: defaults to `es`. */
   language: string
@@ -108,13 +109,13 @@ async function getJson(name: string, fetchFn: FetchLike): Promise<unknown> {
   return res.json()
 }
 
-/** Loads data/<bankId>.json. `expectedCertId` rejects a bank that belongs to another certification. */
+/** Loads the active bank of a certification from the API, which only answers to people who bought it. */
 export async function loadBank(
   bankId: string,
-  fetchFn: FetchLike = (u) => fetch(u),
-  expectedCertId?: string,
+  certId: string,
+  getFn: (path: string) => Promise<unknown> = request,
 ): Promise<LoadedBank> {
-  const bank = parseBank(await getJson(bankId, fetchFn), expectedCertId)
+  const bank = parseBank(await getFn(`/api/practice/${encodeURIComponent(certId)}/bank`), certId)
   if (bank.bankId !== null && bank.bankId !== bankId) {
     throw new Error('El banco no corresponde al identificador solicitado')
   }

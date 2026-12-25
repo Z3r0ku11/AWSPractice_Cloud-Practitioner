@@ -13,6 +13,8 @@ export interface CourseOutline {
   exam: string
   accent: 'pmp' | 'scrum'
   summary: string
+  /** What the person will be able to do, in a few lines. */
+  learn: readonly string[]
   modules: readonly { title: string; lessons: number }[]
   mockExam: { questions: number; minutes: number }
   notices: readonly string[]
@@ -32,6 +34,13 @@ export const outlines: readonly CourseOutline[] = [
     exam: 'PMP',
     accent: 'pmp',
     summary: 'Para quienes ya dirigen proyectos y van a rendir el examen vigente desde julio de 2026.',
+    learn: [
+      'Resolver preguntas situacionales: qué hacer primero y por qué.',
+      'Dirigir equipos, conflictos e interesados según el dominio Personas.',
+      'Planificar y controlar alcance, tiempo, costo, calidad y riesgos.',
+      'Elegir entre un enfoque predictivo, ágil o híbrido.',
+      'Relacionar el proyecto con el valor, el cumplimiento y el cambio en la organización.',
+    ],
     modules: [
       { title: 'Fundamentos y examen', lessons: 4 },
       { title: 'Personas', lessons: 8 },
@@ -60,6 +69,12 @@ export const outlines: readonly CourseOutline[] = [
     exam: 'CAPM',
     accent: 'pmp',
     summary: 'Para quienes comienzan en gestión de proyectos y buscan su primera certificación de PMI.',
+    learn: [
+      'Usar con seguridad el vocabulario de la dirección de proyectos.',
+      'Armar un plan predictivo: alcance, cronograma, ruta crítica y costos.',
+      'Reconocer cuándo conviene un marco ágil y cómo se trabaja en él.',
+      'Levantar requisitos y seguirlos con técnicas de análisis del negocio.',
+    ],
     modules: [
       { title: 'Bienvenida', lessons: 1 },
       { title: 'Fundamentos y conceptos principales', lessons: 10 },
@@ -82,6 +97,13 @@ export const outlines: readonly CourseOutline[] = [
     exam: 'Scrum Master',
     accent: 'scrum',
     summary: 'Para quienes comienzan como Scrum Master o preparan la evaluación PSM I. No exige experiencia previa.',
+    learn: [
+      'Explicar Scrum con precisión: responsabilidades, eventos y artefactos.',
+      'Facilitar los eventos para que cumplan su propósito.',
+      'Ayudar al equipo a organizarse y a quitar impedimentos.',
+      'Trabajar con el Product Owner sobre el valor del producto.',
+      'Responder situaciones reales y prepararte para un examen en inglés.',
+    ],
     modules: [
       { title: 'Fundamentos de Scrum', lessons: 4 },
       { title: 'El Scrum Team', lessons: 4 },

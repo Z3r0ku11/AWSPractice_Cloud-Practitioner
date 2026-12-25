@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import PagePanel from '../components/PagePanel'
 import Emblem from '../components/Emblem'
+import { getCertification } from '../certifications'
+import { useAccess } from './access'
 import styles from './courses.module.css'
 import { formatDate } from './format'
 import { request, requestBlob } from './http'
@@ -21,6 +23,8 @@ export function Campus() {
 }
 
 function CampusHome() {
+  const access = useAccess()
+  const practice = access.status === 'ready' ? access.practice : []
   const state = useApi<DashboardResponse>('/api/campus/dashboard')
   return (
     <div className="stack">
@@ -28,16 +32,16 @@ function CampusHome() {
       <h1>Mis cursos</h1>
       {state.status === 'loading' && <p role="status">Cargando tus cursos…</p>}
       {state.status === 'error' && <ErrorNotice error={state.error} onRetry={state.retry} />}
-      {state.status === 'ready' && state.data.courses.length === 0 && (
+      {state.status === 'ready' && state.data.courses.length === 0 && practice.length === 0 && (
         <>
-          <p>Todavía no tienes cursos. Si acabas de pagar, espera unos minutos y actualiza esta página.</p>
+          <p>Todavía no tienes compras. Si acabas de pagar, espera unos minutos y actualiza esta página.</p>
           <Link className="btn btn-primary" to="/cursos">
             Ver cursos disponibles
           </Link>
         </>
       )}
       {state.status === 'ready' && state.data.courses.length > 0 && (
-        <div className="grid">
+        <div className={`grid ${styles.owned}`}>
           {state.data.courses.map((c) => (
             <article key={c.courseId} className={`card ${styles.cardTop}`}>
               <div className={styles.identity}>
@@ -59,6 +63,29 @@ function CampusHome() {
             </article>
           ))}
         </div>
+      )}
+      {practice.length > 0 && (
+        <section aria-labelledby="mis-pruebas">
+          <h2 id="mis-pruebas">Mis pruebas de práctica</h2>
+          <div className={`grid ${styles.owned}`}>
+            {practice.map((id) => (
+              <article key={id} className={`card ${styles.cardTop}`}>
+                <div className={styles.identity}>
+                  <Emblem id={id} />
+                  <h3>{getCertification(id)?.code ?? id}</h3>
+                </div>
+                <div className="row">
+                  <Link className="btn btn-primary" to={`/practica?cert=${id}`}>
+                    Practicar<span className="visually-hidden"> {getCertification(id)?.code}</span>
+                  </Link>
+                  <Link className="btn" to={`/panel/${id}`}>
+                    Ver panel<span className="visually-hidden"> de {getCertification(id)?.code}</span>
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
       )}
     </div>
   )

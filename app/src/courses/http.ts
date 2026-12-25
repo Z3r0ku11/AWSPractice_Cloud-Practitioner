@@ -31,7 +31,7 @@ async function send(path: string, { method = 'GET', body }: RequestOptions): Pro
       body: body === undefined ? undefined : JSON.stringify(body),
     })
   } catch {
-    throw new ApiError(0, 'NETWORK', 'No se pudo conectar con el servicio de cursos. Revisa tu conexión e inténtalo de nuevo.')
+    throw new ApiError(0, 'NETWORK', 'No se pudo conectar con el servicio. Revisa tu conexión e inténtalo de nuevo.')
   }
   if (response.ok) return response
   // An expired or rejected token is dropped, so the page asks to sign in again.
@@ -40,7 +40,7 @@ async function send(path: string, { method = 'GET', body }: RequestOptions): Pro
   throw new ApiError(
     response.status,
     payload?.error?.code ?? 'ERROR',
-    payload?.error?.message ?? `El servicio de cursos respondió con un error (${response.status}).`,
+    payload?.error?.message ?? `El servicio respondió con un error (HTTP ${response.status}).`,
   )
 }
 

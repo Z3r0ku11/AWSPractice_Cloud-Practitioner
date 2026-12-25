@@ -1,0 +1,294 @@
+import type { ReactNode } from 'react'
+import { Link, useParams } from 'react-router-dom'
+import { getCertification, type CertificationConfig } from '../certifications'
+import Demo from '../components/Demo'
+import Emblem from '../components/Emblem'
+import PagePanel from '../components/PagePanel'
+import SegmentBand from '../components/SegmentBand'
+import { certBrochures } from '../content/certBrochures'
+import { useCatalogCounts } from '../hooks/useData'
+import NotFound from '../pages/NotFound'
+import { useAccess } from './access'
+import styles from './Brochures.module.css'
+import { coursesConfig } from './config'
+import common from './courses.module.css'
+import EnrolBox from './EnrolBox'
+import Markdown from './Markdown'
+import { lessonCount, lessonSegments, outlineOf, outlines, PMI_MARKS, type CourseOutline } from './outlines'
+import type { CatalogResponse } from './types'
+import { useApi } from './useApi'
+
+interface Fact {
+  value: number
+  label: string
+}
+
+/** The big numbers of the brochure. */
+function Facts({ facts }: { facts: readonly Fact[] }) {
+  return (
+    <dl className={styles.facts}>
+      {facts.map((f) => (
+        <div key={f.label}>
+          <dt>{f.label}</dt>
+          <dd>{f.value.toLocaleString('es-CL')}</dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
+function Simulator({ questions, minutes, children }: { questions: number; minutes: number | null; children: ReactNode }) {
+  return (
+    <section aria-labelledby="simulador" className={`ink ${styles.simulator}`}>
+      <p className={styles.big} aria-hidden="true">
+        {questions}
+      </p>
+      <div>
+        <h2 id="simulador">
+          Incluye un simulador de {questions} preguntas{minutes === null ? '' : ` en ${minutes} minutos`}
+        </h2>
+        {children}
+      </div>
+    </section>
+  )
+}
+
+function useBankTotal(certId: string | undefined): number | null {
+  const counts = useCatalogCounts()
+  if (!certId || counts.status !== 'ready') return null
+  return counts.data.certifications[certId]?.total || null
+}
+
+const useCatalog = (wanted: boolean) =>
+  useApi<CatalogResponse>(wanted && coursesConfig.apiUrl ? '/api/catalog' : null)
+
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
+
+export function CursoFicha() {
+  const { courseId = '' } = useParams()
+  const outline = outlineOf(courseId)
+  return outline ? <CourseBrochure key={courseId} outline={outline} /> : <NotFound />
+}
+
+function CourseBrochure({ outline }: { outline: CourseOutline }) {
+  const catalog = useCatalog(true)
+  const access = useAccess()
+  const bank = useBankTotal(outline.certificationId)
+  const { courseId, mockExam } = outline
+  const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
+  const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
+  const facts: Fact[] = [
+    { value: outline.modules.length, label: 'módulos' },
+    { value: lessonCount(outline), label: 'lecciones' },
+    { value: mockExam.questions, label: 'preguntas en el simulador' },
+    ...(bank ? [{ value: bank, label: 'preguntas para practicar' }] : []),
+  ]
+
+  return (
+    <div className="stack">
+      <PagePanel title={outline.title} back={{ to: '/cursos', label: 'Todos los cursos' }} emblem={<Emblem id={courseId} />}>
+        <p className="lead">{outline.summary}</p>
+        <Facts facts={facts} />
+      </PagePanel>
+      <div className={common.layout}>
+        <div className={`stack ${styles.body}`}>
+          <section aria-labelledby="aprender">
+            <h2 id="aprender">Qué aprenderás</h2>
+            <ul className={styles.learn}>
+              {outline.learn.map((l) => (
+                <li key={l}>{l}</li>
+              ))}
+            </ul>
+          </section>
+          <section aria-labelledby="temario" className="stack">
+            <h2 id="temario">Temario</h2>
+            <SegmentBand label="Lecciones por módulo" unit="lecciones" accent={outline.accent} segments={lessonSegments(outline)} />
+            {course ? (
+              course.modules.map((m) => (
+                <details key={m.moduleId} className={`card ${common.module}`}>
+                  <summary>{m.title}</summary>
+                  <div className={common.moduleBody}>
+                    <ul className={common.lessons}>
+                      {m.lessons.map((l) => (
+                        <li key={l.lessonId}>
+                          <span>{l.title}</span>
+                          <span className="muted">{l.estimatedMinutes} min</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </details>
+              ))
+            ) : (
+              <ol className={`card ${common.syllabus}`}>
+                {outline.modules.map((m) => (
+                  <li key={m.title}>
+                    {m.title} <span className="muted">({plural(m.lessons, 'lección', 'lecciones')})</span>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </section>
+          <Simulator questions={mockExam.questions} minutes={mockExam.minutes}>
+            <p>
+              Ensayas con reloj, como el día del examen, y al terminar ves la explicación de cada pregunta.
+              {bank !== null &&
+                ` Además practicas por tema con un banco de ${bank.toLocaleString('es-CL')} preguntas, incluido en el curso.`}
+            </p>
+          </Simulator>
+          {sample && (
+            <section aria-labelledby="muestra">
+              <h2 id="muestra">Lee una lección de muestra</h2>
+              <details className={`card ${common.module}`}>
+                <summary>{sample.title}</summary>
+                <div className={common.moduleBody}>
+                  <Markdown text={sample.body} />
+                </div>
+              </details>
+            </section>
+          )}
+          <Demo title="Prueba 3 preguntas gratis" offers={[{ id: courseId, label: outline.exam }]} />
+          <Notices notices={outline.notices} />
+        </div>
+        <aside className={`card ${common.buy} ${styles.enrol}`} aria-label="Inscripción">
+          <h2>Inscríbete en el curso</h2>
+          <EnrolBox
+            catalog={catalog}
+            product={course?.product}
+            page={`/cursos/${courseId}`}
+            home={`/campus/${courseId}`}
+            owned={access.status === 'ready' && access.courses.some((c) => c.courseId === courseId)}
+            buyLabel="Comprar curso"
+            ownedText="Ya estás inscrito en este curso."
+          />
+          <ul className={common.small}>
+            <li>{plural(lessonCount(outline), 'lección', 'lecciones')} y cuestionarios por módulo</li>
+            <li>Simulador de {mockExam.questions} preguntas</li>
+            {bank !== null && <li>Banco de práctica, flashcards y panel de avance</li>}
+            {course && (
+              <>
+                <li>{course.accessDays ? `Acceso durante ${course.accessDays} días` : 'Acceso permanente'}</li>
+                <li>Duración estimada: {course.durationHours} horas</li>
+                <li>{course.certificateType}</li>
+              </>
+            )}
+          </ul>
+          {outline.certificationId && (
+            <p className={common.small}>
+              <Link to={`/certificaciones/${outline.certificationId}`}>Quiero solo las pruebas de práctica</Link>
+            </p>
+          )}
+          {course?.contentNotice && <p className={`muted ${common.small}`}>{course.contentNotice}</p>}
+        </aside>
+      </div>
+    </div>
+  )
+}
+
+export function CertificacionFicha() {
+  const { certId = '' } = useParams()
+  const cert = getCertification(certId)
+  return cert ? <PracticeBrochure key={certId} cert={cert} /> : <NotFound />
+}
+
+const PRACTICE_NOTICES = {
+  AWS: ['Pruebas independientes: no están afiliadas a Amazon Web Services ni cuentan con su aprobación.'],
+  PMI: ['Pruebas independientes: no están afiliadas a PMI ni cuentan con su aprobación.', PMI_MARKS],
+} as const
+
+function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
+  const bank = useBankTotal(cert.id)
+  const catalog = useCatalog(true)
+  const access = useAccess()
+  const text = certBrochures[cert.id]
+  const course = outlines.find((o) => o.certificationId === cert.id)
+  const product =
+    catalog.status === 'ready' ? catalog.data.practice?.find((p) => p.certificationId === cert.id)?.product : undefined
+  const questions = cert.exam?.questionCount ?? null
+  const facts: Fact[] = [
+    ...(bank ? [{ value: bank, label: 'preguntas con explicación' }] : []),
+    ...(questions ? [{ value: questions, label: 'preguntas en el simulador' }] : []),
+    { value: cert.domains.length, label: 'dominios del examen' },
+  ]
+  return (
+    <div className="stack">
+      <PagePanel
+        title={`Pruebas de práctica ${cert.code}`}
+        back={{ to: '/certificaciones', label: 'Todas las certificaciones' }}
+        emblem={<Emblem id={cert.id} />}
+      >
+        <p className="lead">
+          {cert.name}. {text.summary}
+        </p>
+        <Facts facts={facts} />
+      </PagePanel>
+      <div className={common.layout}>
+        <div className={`stack ${styles.body}`}>
+          <p className="lead">{text.forWhom}</p>
+          <section aria-labelledby="dominios" className="stack">
+            <h2 id="dominios">Qué se evalúa</h2>
+            <SegmentBand
+              label="Peso de cada dominio en el examen"
+              unit="%"
+              accent={cert.accent}
+              segments={cert.domains.map((d) => ({ name: d.name, value: d.weightPercent }))}
+            />
+            <ul className={`card ${common.lessons} ${styles.domains}`}>
+              {cert.domains.map((d) => (
+                <li key={d.id}>
+                  <span>{d.name}</span>
+                  <strong>{d.weightPercent} %</strong>
+                </li>
+              ))}
+            </ul>
+          </section>
+          {questions !== null && (
+            <Simulator questions={questions} minutes={cert.exam?.durationMinutes ?? null}>
+              <p>Reparte las preguntas según el peso real de cada dominio. Al terminar revisas cada error con su explicación.</p>
+            </Simulator>
+          )}
+          <Demo title="Prueba 3 preguntas gratis" offers={[{ id: cert.id, label: cert.code }]} />
+          <Notices
+            notices={[...PRACTICE_NOTICES[cert.vendor], 'Preguntas originales al estilo del examen. No provienen del examen real.']}
+          />
+        </div>
+        <aside className={`card ${common.buy} ${styles.enrol}`} aria-label="Inscripción">
+          <h2>Compra solo las pruebas</h2>
+          <EnrolBox
+            catalog={catalog}
+            product={product}
+            page={`/certificaciones/${cert.id}`}
+            home={`/panel/${cert.id}`}
+            owned={access.status === 'ready' && access.practice.includes(cert.id)}
+            buyLabel="Comprar pruebas"
+            ownedText="Ya tienes acceso a estas pruebas."
+          />
+          <ul className={common.small}>
+            <li>Práctica por dominio con explicación</li>
+            <li>Simulador{questions === null ? '' : ` de ${questions} preguntas`}</li>
+            <li>Resúmenes y flashcards</li>
+            <li>Panel con tu avance por dominio</li>
+          </ul>
+          {course && (
+            <p>
+              <Link to={`/cursos/${course.courseId}`}>El curso {course.exam} ya incluye estas pruebas</Link>
+            </p>
+          )}
+        </aside>
+      </div>
+    </div>
+  )
+}
+
+function Notices({ notices }: { notices: readonly string[] }) {
+  return (
+    <section aria-labelledby="avisos">
+      <h2 id="avisos">Avisos</h2>
+      <ul className={`muted ${common.small}`}>
+        {notices.map((n) => (
+          <li key={n}>{n}</li>
+        ))}
+      </ul>
+    </section>
+  )
+}
