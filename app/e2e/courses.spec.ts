@@ -20,9 +20,9 @@ test('buy a course: sign in, pay, enter the campus', async ({ page }) => {
   await page.goto('/')
   await page.getByRole('link', { name: /Ver curso.*examen PMP/ }).click()
   // The price needs a session.
-  await expect(page.getByRole('link', { name: 'Ingresar y ver el valor' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Inscribirme' })).toBeVisible()
   await expect(page.getByText('$')).toHaveCount(0)
-  await page.getByRole('link', { name: 'Ingresar y ver el valor' }).click()
+  await page.getByRole('link', { name: 'Inscribirme' }).click()
   await signIn(page)
   await expect(page.getByText('$79.990')).toBeVisible()
   await page.getByRole('button', { name: 'Comprar curso' }).click()
@@ -52,7 +52,7 @@ test('the menu grows with the purchase, only with what was paid', async ({ page 
 test('buy only the practice tests, without a course', async ({ page }) => {
   const api = await fakeCoursesApi(page)
   await page.goto('/#/certificaciones/clf-c02')
-  await page.getByRole('link', { name: 'Ingresar y ver el valor' }).click()
+  await page.getByRole('link', { name: 'Inscribirme' }).click()
   await signIn(page)
   await expect(page.getByText('$14.990')).toBeVisible()
   await page.getByRole('button', { name: 'Comprar pruebas' }).click()
@@ -159,5 +159,15 @@ test('accessibility (axe, both themes) and no horizontal scroll at 375px', async
       expect((await new AxeBuilder({ page }).analyze()).violations, `${scheme} ${route}`).toEqual([])
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), route).toBe(true)
     }
+  }
+})
+
+test('PMP announces its practice bank apart from the simulator', async ({ page }) => {
+  await fakeCoursesApi(page)
+  for (const route of ['', 'cursos', 'cursos/pmp-201', 'certificaciones/pmp-2026']) {
+    await page.goto(`/#/${route}`)
+    await expect(page.getByText('Más de 900 preguntas para practicar', { exact: true }), route).toBeVisible()
+    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText('Duración estimada: 36 horas').first(), route).toBeVisible()
+    await expect(page.getByText(/imulador de 180 preguntas/).first(), route).toBeVisible()
   }
 })

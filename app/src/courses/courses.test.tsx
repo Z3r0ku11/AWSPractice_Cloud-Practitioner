@@ -146,7 +146,7 @@ describe('prices', () => {
     stubBanks({}, { access: null })
     stubCatalog()
     renderAt('/certificaciones/clf-c02')
-    expect(await screen.findByRole('link', { name: 'Ingresar y ver el valor' })).toBeInTheDocument()
+    expect(await screen.findByRole('link', { name: 'Inscribirme' })).toBeInTheDocument()
     expect(screen.queryByText(/12\.345/)).toBeNull()
   })
   it('are shown after signing in', async () => {

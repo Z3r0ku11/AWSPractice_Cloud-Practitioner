@@ -66,7 +66,7 @@ for (const [certId, cert] of active) {
     test('domain exam, flashcards and the catalog use the real active count', async ({ page }) => {
       await signInWithPractice(page, [certId], () => bankFile(bank.bankId))
       await page.goto(`/#/certificaciones/${certId}`)
-      await expect(page.getByRole('definition').first()).toHaveText(String(cert.total))
+      await expect(page.getByRole('definition').first()).toHaveText(cert.total > 500 ? '+900' : String(cert.total))
       await page.goto(`/#/flashcards?cert=${certId}`)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
       await expect(page.getByText('Banco en preparación')).toHaveCount(0)

@@ -6,7 +6,8 @@ import Emblem from '../components/Emblem'
 import PagePanel from '../components/PagePanel'
 import SegmentBand from '../components/SegmentBand'
 import { certBrochures } from '../content/certBrochures'
-import { useCatalogCounts } from '../hooks/useData'
+import { useBankTotal } from '../hooks/useData'
+import { bankFigure, bankPhrase, capitalize } from '../lib/format'
 import NotFound from '../pages/NotFound'
 import { useAccess } from './access'
 import styles from './Brochures.module.css'
@@ -19,7 +20,7 @@ import type { CatalogResponse } from './types'
 import { useApi } from './useApi'
 
 interface Fact {
-  value: number
+  value: number | string
   label: string
 }
 
@@ -30,7 +31,7 @@ function Facts({ facts }: { facts: readonly Fact[] }) {
       {facts.map((f) => (
         <div key={f.label}>
           <dt>{f.label}</dt>
-          <dd>{f.value.toLocaleString('es-CL')}</dd>
+          <dd>{f.value}</dd>
         </div>
       ))}
     </dl>
@@ -53,12 +54,6 @@ function Simulator({ questions, minutes, children }: { questions: number; minute
   )
 }
 
-function useBankTotal(certId: string | undefined): number | null {
-  const counts = useCatalogCounts()
-  if (!certId || counts.status !== 'ready') return null
-  return counts.data.certifications[certId]?.total || null
-}
-
 const useCatalog = (wanted: boolean) =>
   useApi<CatalogResponse>(wanted && coursesConfig.apiUrl ? '/api/catalog' : null)
 
@@ -78,10 +73,11 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
   const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
   const facts: Fact[] = [
+    { value: `${outline.hours} h`, label: 'duración estimada' },
     { value: outline.modules.length, label: 'módulos' },
     { value: lessonCount(outline), label: 'lecciones' },
     { value: mockExam.questions, label: 'preguntas en el simulador' },
-    ...(bank ? [{ value: bank, label: 'preguntas para practicar' }] : []),
+    ...(bank ? [{ value: bankFigure(bank), label: 'preguntas para practicar' }] : []),
   ]
 
   return (
@@ -132,8 +128,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
           <Simulator questions={mockExam.questions} minutes={mockExam.minutes}>
             <p>
               Ensayas con reloj, como el día del examen, y al terminar ves la explicación de cada pregunta.
-              {bank !== null &&
-                ` Además practicas por tema con un banco de ${bank.toLocaleString('es-CL')} preguntas, incluido en el curso.`}
+              {bank !== null && ` Aparte del simulador, el curso incluye ${bankPhrase(bank)} por tema.`}
             </p>
           </Simulator>
           {sample && (
@@ -162,13 +157,18 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             ownedText="Ya estás inscrito en este curso."
           />
           <ul className={common.small}>
+            <li>Duración estimada: {outline.hours} horas</li>
             <li>{plural(lessonCount(outline), 'lección', 'lecciones')} y cuestionarios por módulo</li>
             <li>Simulador de {mockExam.questions} preguntas</li>
-            {bank !== null && <li>Banco de práctica, flashcards y panel de avance</li>}
+            {bank !== null && (
+              <>
+                <li>{capitalize(bankPhrase(bank))}</li>
+                <li>Flashcards y panel de avance</li>
+              </>
+            )}
             {course && (
               <>
                 <li>{course.accessDays ? `Acceso durante ${course.accessDays} días` : 'Acceso permanente'}</li>
-                <li>Duración estimada: {course.durationHours} horas</li>
                 <li>{course.certificateType}</li>
               </>
             )}
@@ -206,7 +206,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
     catalog.status === 'ready' ? catalog.data.practice?.find((p) => p.certificationId === cert.id)?.product : undefined
   const questions = cert.exam?.questionCount ?? null
   const facts: Fact[] = [
-    ...(bank ? [{ value: bank, label: 'preguntas con explicación' }] : []),
+    ...(bank ? [{ value: bankFigure(bank), label: 'preguntas para practicar' }] : []),
     ...(questions ? [{ value: questions, label: 'preguntas en el simulador' }] : []),
     { value: cert.domains.length, label: 'dominios del examen' },
   ]
@@ -264,6 +264,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
             ownedText="Ya tienes acceso a estas pruebas."
           />
           <ul className={common.small}>
+            {bank !== null && <li>{capitalize(bankPhrase(bank))}</li>}
             <li>Práctica por dominio con explicación</li>
             <li>Simulador{questions === null ? '' : ` de ${questions} preguntas`}</li>
             <li>Resúmenes y flashcards</li>

@@ -1,6 +1,7 @@
 .facts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(8rem, 10rem));
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  max-width: 52rem;
   gap: var(--space-4) var(--space-5);
   margin: var(--space-5) 0 0;
 }

@@ -4,6 +4,7 @@ import { render, screen, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
+import { bankFigure } from '../lib/format'
 import { getCertification } from '../certifications'
 import { clearDataCache } from '../hooks/useData'
 import { stubBanks } from '../test/data'
@@ -49,7 +50,7 @@ describe('catalog counts', () => {
     renderHome()
     for (const [id, c] of Object.entries(realCounts.certifications)) {
       const card = cardFor(getCertification(id)!.name)
-      expect(await within(card).findByText(`${c.total.toLocaleString('es-CL')} preguntas`)).toBeInTheDocument()
+      expect(await within(card).findByText(`${bankFigure(c.total)} preguntas`)).toBeInTheDocument()
     }
   })
 

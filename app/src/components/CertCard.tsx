@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import type { CertificationConfig } from '../certifications'
-import { NO_DATA } from '../lib/format'
+import { bankFigure, NO_DATA } from '../lib/format'
 import styles from './CertCard.module.css'
 import Emblem from './Emblem'
 import SegmentBand from './SegmentBand'
@@ -53,7 +53,7 @@ export default function CertCard({ cert, total, error = null, onRetry }: Props) 
       <dl className={styles.facts}>
         <div>
           <dt>Banco</dt>
-          <dd>{error || total === null ? NO_DATA : `${total.toLocaleString('es-CL')} preguntas`}</dd>
+          <dd>{error || total === null ? NO_DATA : `${bankFigure(total)} preguntas`}</dd>
         </div>
         <div>
           <dt>Simulador</dt>

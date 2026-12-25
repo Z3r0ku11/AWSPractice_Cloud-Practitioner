@@ -63,3 +63,10 @@ export function useCatalogCounts(): Retryable<CatalogCounts> {
   }, [])
   return { ...usePromise(promise), retry }
 }
+
+/** ACTIVE questions of a certification; null while unknown or when there are none. */
+export function useBankTotal(certId: string | undefined): number | null {
+  const counts = useCatalogCounts()
+  if (!certId || counts.status !== 'ready') return null
+  return counts.data.certifications[certId]?.total || null
+}

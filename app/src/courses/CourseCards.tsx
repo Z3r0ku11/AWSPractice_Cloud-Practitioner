@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import Emblem from '../components/Emblem'
 import SegmentBand from '../components/SegmentBand'
+import { useBankTotal } from '../hooks/useData'
+import { bankPhrase, capitalize } from '../lib/format'
 import { coursesConfig } from './config'
 import styles from './courses.module.css'
 import { formatClp } from './format'
@@ -8,6 +10,17 @@ import { INDEPENDENCE, lessonCount, lessonSegments, outlines, PMI_MARKS } from '
 import { useToken } from './session'
 import type { CatalogResponse } from './types'
 import { useApi } from './useApi'
+
+function BankLine({ certId }: { certId: string }) {
+  const bank = useBankTotal(certId)
+  return (
+    bank !== null && (
+      <p>
+        <strong>{capitalize(bankPhrase(bank))}</strong>
+      </p>
+    )
+  )
+}
 
 /** The three certification courses. Titles are public; the price is asked for, and shown, only with a session. */
 export default function CourseCards() {
@@ -32,8 +45,12 @@ export default function CourseCards() {
                 {o.modules.length} módulos y {lessonCount(o)} lecciones.
               </p>
               <p>
+                <strong>Duración estimada: {o.hours} horas</strong>
+              </p>
+              <p>
                 <strong>Simulador de {o.mockExam.questions} preguntas</strong>
               </p>
+              {o.certificationId && <BankLine certId={o.certificationId} />}
               <div className={styles.cardEnd}>
                 {product?.active && product.priceClp !== undefined && (
                   <p className={styles.price}>{formatClp(product.priceClp)}</p>

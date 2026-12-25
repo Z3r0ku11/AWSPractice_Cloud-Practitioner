@@ -44,8 +44,8 @@ export default function EnrolBox({ catalog, product, page, home, owned, buyLabel
   if (!token) {
     return (
       <>
-        <p>Ingresa con tu cuenta de Google o Microsoft para ver el valor e inscribirte.</p>
-        <SignInLink returnTo={page}>Ingresar y ver el valor</SignInLink>
+        <p>Ingresa con tu cuenta de Google o Microsoft para continuar.</p>
+        <SignInLink returnTo={page}>Inscribirme</SignInLink>
       </>
     )
   }

@@ -20,7 +20,10 @@ export default function CoursePicker() {
       </div>
       <div className={styles.heading}>
         <Emblem id={course.courseId} />
-        <h2 id="ruta-titulo">{course.title}</h2>
+        <div>
+          <h2 id="ruta-titulo">{course.title}</h2>
+          <p className="muted">Duración estimada: {course.hours} horas</p>
+        </div>
       </div>
       <ol className={styles.modules}>
         {course.modules.map((m, i) => (

@@ -1,7 +1,8 @@
 # Changelog
 ## Unreleased - El sitio vende el curso
 - Portada centrada en hacer el curso: temario de cada curso, tamaño de su simulador y demo de 3 preguntas.
-- Ficha de cada curso y certificación: qué se aprende o evalúa, preguntas del simulador, demo y compra. El valor aparece solo después de ingresar.
+- Ficha de cada curso y certificación: qué se aprende o evalúa, preguntas del simulador, demo y compra. El precio llega de la API solo con sesión.
+- Duración estimada de cada curso en portada, tarjetas y ficha: PMP 36 horas, CAPM 23 y Scrum Master 14. PMP anuncia aparte sus más de 900 preguntas para practicar.
 - Práctica, simulacro, flashcards, centro de estudio y avance pasan a ser para inscritos. El menú muestra solo lo que la cuenta compró, y suma «Mis calificaciones».
 - Se pueden comprar las pruebas de práctica de una certificación sin el curso.
 - Formulario de contacto. La API envía el mensaje; el sitio no contiene la dirección de destino.
