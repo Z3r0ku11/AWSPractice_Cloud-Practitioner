@@ -97,7 +97,10 @@ export interface AssessmentConfig {
 export interface CourseResource {
   resourceId: string
   title: string
+  /** Kind of file for people («Word»), not an extension. */
   format: string
+  /** File name with its extension. */
+  downloadName: string
   /** Classes that use it. Missing: material of the whole course. */
   lessonIds?: string[]
 }

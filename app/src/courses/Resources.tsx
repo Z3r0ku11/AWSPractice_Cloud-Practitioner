@@ -5,7 +5,7 @@ import type { CourseResource } from './types'
 
 function useDownload(courseId: string) {
   const [error, setError] = useState<string | null>(null)
-  const download = async ({ resourceId, title, format }: CourseResource) => {
+  const download = async ({ resourceId, downloadName }: CourseResource) => {
     setError(null)
     try {
       const blob = await requestBlob(
@@ -14,7 +14,7 @@ function useDownload(courseId: string) {
       const url = URL.createObjectURL(blob)
       const a = document.createElement('a')
       a.href = url
-      a.download = `${title}.${format.toLowerCase()}`
+      a.download = downloadName
       a.click()
       setTimeout(() => URL.revokeObjectURL(url), 10_000)
     } catch (e) {
