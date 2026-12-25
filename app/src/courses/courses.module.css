@@ -187,13 +187,6 @@
   font-size: clamp(1.75rem, 1.3rem + 2vw, 2.75rem);
 }
 
-.emblem {
-  flex-shrink: 0;
-  width: 5rem;
-  height: 5rem;
-  object-fit: contain;
-}
-
 .identity {
   display: flex;
   align-items: center;

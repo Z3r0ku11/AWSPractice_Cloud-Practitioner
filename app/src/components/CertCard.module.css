@@ -16,6 +16,10 @@
 }
 
 .code {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 1.25rem;
   font-family: var(--font-display);
   font-weight: 700;
 }

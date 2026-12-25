@@ -31,4 +31,4 @@ El sitio oculta páginas para orientar al usuario, pero el control de acceso rea
 - Resolver DT-10, que hace fallar la verificación final de `deploy-stage.yml`.
 
 ## Ver los logos oficiales en local
-El sitio publicado muestra un emblema propio por curso. Para ver los logos oficiales en tu equipo, déjalos en `app/logos-locales/` como `pmp-201.png`, `capm-101.png` y `sm-101.png`, y recarga `http://127.0.0.1:4173`. Solo los sirven `npm run dev` y `npm run preview`: Git ignora la carpeta y `npm run build` no la copia. Publicarlos requiere permiso de PMI y de Scrum.org.
+El sitio publicado muestra un emblema propio por certificación y por curso. Para ver los logos oficiales en tu equipo, déjalos en `app/logos-locales/` como `clf-c02.png`, `aif-c01.png`, `saa-c03.png`, `pmp-201.png` (certificación y curso PMP), `capm-101.png` y `sm-101.png`, y recarga `http://127.0.0.1:4173`. Solo los sirven `npm run dev` y `npm run preview`: Git ignora la carpeta y `npm run build` no la copia. Publicarlos requiere permiso de AWS, PMI y Scrum.org.

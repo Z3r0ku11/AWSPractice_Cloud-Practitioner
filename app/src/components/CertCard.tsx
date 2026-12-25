@@ -3,6 +3,7 @@ import type { CertificationConfig } from '../certifications'
 import { availabilityClass, availabilityLabel } from '../lib/catalog'
 import { outlines } from '../courses/outlines'
 import { NO_DATA } from '../lib/format'
+import Emblem from './Emblem'
 import SegmentBand from './SegmentBand'
 import styles from './CertCard.module.css'
 
@@ -28,7 +29,10 @@ export default function CertCard({ cert, total, answered, showDomains = false, e
   return (
     <article className={`card ${styles.card}`}>
       <p className={styles.top}>
-        <span className={styles.code}>{cert.code}</span>
+        <span className={styles.code}>
+          <Emblem id={cert.id} />
+          {cert.code}
+        </span>
         {hasBank ? (
           <span className={availabilityClass(cert)}>{availabilityLabel(cert, total)}</span>
         ) : (

@@ -11,7 +11,7 @@ dist
 !.env.example
 *.pdf
 private-docs/
-# Official course logos: local review only, never published.
+# Official certification logos: local review only, never published.
 app/logos-locales/
 question-bank/_quarantine/
 reports/raw/

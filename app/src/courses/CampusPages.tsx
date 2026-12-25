@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import PagePanel from '../components/PagePanel'
-import CourseEmblem from './CourseEmblem'
+import Emblem from '../components/Emblem'
 import styles from './courses.module.css'
 import { formatDate } from './format'
 import { request, requestBlob } from './http'
@@ -41,7 +41,7 @@ function CampusHome() {
           {state.data.courses.map((c) => (
             <article key={c.courseId} className={`card ${styles.cardTop}`}>
               <div className={styles.identity}>
-                <CourseEmblem courseId={c.courseId} />
+                <Emblem id={c.courseId} />
                 <h2>{c.title}</h2>
               </div>
               <Progress progress={c.progress} />

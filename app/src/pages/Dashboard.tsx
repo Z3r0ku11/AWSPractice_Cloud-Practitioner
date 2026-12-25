@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import DomainChart from '../components/DomainChart'
+import Emblem from '../components/Emblem'
 import PagePanel from '../components/PagePanel'
 import PmpInsights from '../components/PmpInsights'
 import SegmentBand from '../components/SegmentBand'
@@ -100,7 +101,11 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
 
   return (
     <div className="stack">
-      <PagePanel title={`${cert.code}: panel`} back={{ to: '/certificaciones', label: 'Todas las certificaciones' }}>
+      <PagePanel
+        title={`${cert.code}: panel`}
+        back={{ to: '/certificaciones', label: 'Todas las certificaciones' }}
+        emblem={<Emblem id={cert.id} />}
+      >
         <p className="muted">
           {cert.name}. {bank.data.questions.length} preguntas disponibles. Los porcentajes son un{' '}
           {PERCENT_DISCLAIMER}.

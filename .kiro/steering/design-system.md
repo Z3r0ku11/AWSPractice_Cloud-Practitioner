@@ -11,4 +11,4 @@ inclusion: manual
 - Un solo botón primario por grupo: la acción que la persona hará casi siempre.
 - Skip link, foco visible, teclado, contraste AA en ambos temas (axe en e2e) y 375 px sin desplazamiento horizontal.
 - Navegación (`components/navigation.ts`): Certificaciones, Cursos, Práctica y Simulacro a la vista; el resto agrupado en Estudiar y Mi avance.
-- `CourseEmblem`: emblema propio por curso, sin sigla dentro del dibujo; la sigla va al lado como texto. No usar logos ni insignias de PMI o Scrum.org, ni parecidos ([PMI](https://www.pmi.org/-/media/pmi/documents/public/pdf/about/press-media/trademark-usage-guidelines-new.pdf), [Scrum.org](https://www.scrum.org/scrumorg-trademark-and-copyright-guidelines)).
+- `Emblem`: emblema propio por certificación y curso, sin sigla dentro del dibujo; la sigla va al lado como texto. No usar logos ni insignias de AWS, PMI o Scrum.org, ni parecidos ([PMI](https://www.pmi.org/-/media/pmi/documents/public/pdf/about/press-media/trademark-usage-guidelines-new.pdf), [Scrum.org](https://www.scrum.org/scrumorg-trademark-and-copyright-guidelines)).

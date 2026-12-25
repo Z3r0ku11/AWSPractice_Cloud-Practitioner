@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import SegmentBand from '../components/SegmentBand'
 import { coursesConfig } from './config'
-import CourseEmblem from './CourseEmblem'
+import Emblem from '../components/Emblem'
 import styles from './courses.module.css'
 import { formatClp } from './format'
 import { INDEPENDENCE, lessonCount, lessonSegments, outlines, PMI_MARKS } from './outlines'
@@ -22,7 +22,7 @@ export default function CourseCards() {
           return (
             <article key={o.courseId} className={`card ${styles.cardTop}`}>
               <p className={styles.identity}>
-                <CourseEmblem courseId={o.courseId} />
+                <Emblem id={o.courseId} />
                 {o.exam}
               </p>
               <h3>{o.title}</h3>

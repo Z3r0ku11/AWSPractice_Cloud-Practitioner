@@ -7,7 +7,7 @@ import { buildSignInUrl, simulatedSignIn } from './auth'
 import { goToPayment } from './checkout'
 import { coursesConfig } from './config'
 import CourseCards from './CourseCards'
-import CourseEmblem from './CourseEmblem'
+import Emblem from '../components/Emblem'
 import styles from './courses.module.css'
 import { formatClp, formatDate } from './format'
 import { ApiError, request } from './http'
@@ -102,7 +102,7 @@ export function CursoFicha() {
       <PagePanel
         title={outline.title}
         back={{ to: '/cursos', label: 'Todos los cursos' }}
-        emblem={<CourseEmblem courseId={outline.courseId} />}
+        emblem={<Emblem id={outline.courseId} />}
       >
         <p className="lead">{outline.summary}</p>
         <SegmentBand label="Lecciones por módulo" unit="lecciones" accent={outline.accent} segments={lessonSegments(outline)} />
