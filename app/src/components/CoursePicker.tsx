@@ -22,7 +22,7 @@ export default function CoursePicker() {
         <Emblem id={course.courseId} />
         <div>
           <h2 id="ruta-titulo">{course.title}</h2>
-          <p className="muted">Duración estimada: {course.hours} horas</p>
+          <p className="muted">A tu ritmo, en clases breves</p>
         </div>
       </div>
       <ol className={styles.modules}>
@@ -33,7 +33,7 @@ export default function CoursePicker() {
             </span>
             <span className={styles.name}>{m.title}</span>
             <span className="muted">
-              {m.lessons} {m.lessons === 1 ? 'lección' : 'lecciones'}
+              {m.lessons} {m.lessons === 1 ? 'clase' : 'clases'}
             </span>
           </li>
         ))}

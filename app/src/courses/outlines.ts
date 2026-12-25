@@ -16,8 +16,6 @@ export interface CourseOutline {
   /** What the person will be able to do, in a few lines. */
   learn: readonly string[]
   modules: readonly { title: string; lessons: number }[]
-  /** Estimated from the teaching guides, not measured. Not a claim about the training hours that PMI asks for. */
-  hours: number
   mockExam: { questions: number; minutes: number }
   notices: readonly string[]
   /** Certification of this site with the matching question bank, if any. */
@@ -50,7 +48,6 @@ export const outlines: readonly CourseOutline[] = [
       { title: 'Entorno de negocio', lessons: 9 },
       { title: 'Tendencias y preparación final', lessons: 2 },
     ],
-    hours: 36,
     mockExam: { questions: 180, minutes: 240 },
     notices: [
       'Curso independiente: no está afiliado a PMI ni cuenta con su aprobación o patrocinio.',
@@ -86,7 +83,6 @@ export const outlines: readonly CourseOutline[] = [
       { title: 'Marcos del análisis del negocio', lessons: 7 },
       { title: 'Repaso y simulacro', lessons: 1 },
     ],
-    hours: 23,
     mockExam: { questions: 150, minutes: 180 },
     notices: [
       'Curso independiente: no está afiliado a PMI ni cuenta con su aprobación.',
@@ -118,7 +114,6 @@ export const outlines: readonly CourseOutline[] = [
       { title: 'Scrum en situaciones reales', lessons: 4 },
       { title: 'Preparar el examen', lessons: 3 },
     ],
-    hours: 14,
     mockExam: { questions: 80, minutes: 60 },
     notices: [
       'Curso independiente. This training is not affiliated with Advanced Development Methods d/b/a Scrum.org (ADM) and does not constitute an endorsement of any product, service or point of view by ADM.',

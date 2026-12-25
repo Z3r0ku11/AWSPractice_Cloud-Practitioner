@@ -109,3 +109,9 @@
     order: -1;
   }
 }
+
+.pace {
+  max-width: 65ch;
+  margin: 0;
+  font-weight: 700;
+}

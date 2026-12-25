@@ -40,12 +40,12 @@ export default function CourseCards() {
               </p>
               <h3>{o.title}</h3>
               <p>{o.summary}</p>
-              <SegmentBand label="Lecciones por módulo" unit="lecciones" accent={o.accent} segments={lessonSegments(o)} />
+              <SegmentBand label="Clases por módulo" unit="clases" accent={o.accent} segments={lessonSegments(o)} />
               <p className="muted">
-                {o.modules.length} módulos y {lessonCount(o)} lecciones.
+                {o.modules.length} módulos y {lessonCount(o)} clases.
               </p>
               <p>
-                <strong>Duración estimada: {o.hours} horas</strong>
+                <strong>A tu ritmo, en clases breves</strong>
               </p>
               <p>
                 <strong>Simulador de {o.mockExam.questions} preguntas</strong>

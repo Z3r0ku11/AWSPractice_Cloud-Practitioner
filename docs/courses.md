@@ -36,5 +36,10 @@ El sitio oculta páginas para orientar al usuario, pero el control de acceso rea
 - Definir en la API quién recibe el formulario de contacto (`PLA_CONTACT_TO`). No escribas la dirección en este repositorio.
 - Resolver DT-10, que hace fallar la verificación final de `deploy-stage.yml`.
 
+## Escribir una clase
+La pantalla muestra una clase por pasos cortos. En el Markdown, una línea con `---` separa los pasos. Si no hay ninguna, el sitio corta por títulos, por etiquetas como `**Caso.**` o `**Ideas clave**`, o entre párrafos cerca de las 160 palabras; `**Pauta.**` siempre abre un paso, para que la persona intente la actividad primero. Las tablas de más de tres columnas obligan a desplazarse en el teléfono.
+
+El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.
+
 ## Ver los logos oficiales en local
 El sitio publicado muestra un emblema propio por certificación y por curso. Para ver los logos oficiales en tu equipo, déjalos en `app/logos-locales/` como `clf-c02.png`, `aif-c01.png`, `saa-c03.png`, `pmp-201.png` (certificación y curso PMP), `capm-101.png` y `sm-101.png`, y recarga `http://127.0.0.1:4173`. Solo los sirven `npm run dev` y `npm run preview`: Git ignora la carpeta y `npm run build` no la copia. Publicarlos requiere permiso de AWS, PMI y Scrum.org.

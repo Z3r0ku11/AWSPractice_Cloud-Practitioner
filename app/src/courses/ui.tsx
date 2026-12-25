@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { signOut } from './auth'
 import type { ApiError } from './http'
 import { useToken } from './session'
+import type { ApiState } from './useApi'
 
 export function ErrorNotice({ error, onRetry }: { error: ApiError; onRetry?: () => void }) {
   return (
@@ -63,5 +64,19 @@ export function CourseGate({ courseId, error, onRetry }: { courseId: string; err
         Ver el curso
       </Link>
     </>
+  )
+}
+
+/** Loading or refused state of a campus page. */
+export function Pending({ state, courseId, label }: { state: ApiState<unknown> & { retry: () => void }; courseId: string; label: string }) {
+  return (
+    <div className="stack">
+      <AccountBar />
+      {state.status === 'error' ? (
+        <CourseGate courseId={courseId} error={state.error} onRetry={state.retry} />
+      ) : (
+        <p role="status">{label}</p>
+      )}
+    </div>
   )
 }

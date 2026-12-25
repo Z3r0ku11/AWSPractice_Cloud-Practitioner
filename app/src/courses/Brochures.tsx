@@ -73,9 +73,8 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
   const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
   const facts: Fact[] = [
-    { value: `${outline.hours} h`, label: 'duración estimada' },
     { value: outline.modules.length, label: 'módulos' },
-    { value: lessonCount(outline), label: 'lecciones' },
+    { value: lessonCount(outline), label: 'clases' },
     { value: mockExam.questions, label: 'preguntas en el simulador' },
     ...(bank ? [{ value: bankFigure(bank), label: 'preguntas para practicar' }] : []),
   ]
@@ -84,6 +83,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
     <div className="stack">
       <PagePanel title={outline.title} back={{ to: '/cursos', label: 'Todos los cursos' }} emblem={<Emblem id={courseId} />}>
         <p className="lead">{outline.summary}</p>
+        <p className={styles.pace}>A tu ritmo, en clases breves: entras cuando puedes y sigues donde quedaste.</p>
         <Facts facts={facts} />
       </PagePanel>
       <div className={common.layout}>
@@ -98,7 +98,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
           </section>
           <section aria-labelledby="temario" className="stack">
             <h2 id="temario">Temario</h2>
-            <SegmentBand label="Lecciones por módulo" unit="lecciones" accent={outline.accent} segments={lessonSegments(outline)} />
+            <SegmentBand label="Clases por módulo" unit="clases" accent={outline.accent} segments={lessonSegments(outline)} />
             {course ? (
               course.modules.map((m) => (
                 <details key={m.moduleId} className={`card ${common.module}`}>
@@ -119,7 +119,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               <ol className={`card ${common.syllabus}`}>
                 {outline.modules.map((m) => (
                   <li key={m.title}>
-                    {m.title} <span className="muted">({plural(m.lessons, 'lección', 'lecciones')})</span>
+                    {m.title} <span className="muted">({plural(m.lessons, 'clase', 'clases')})</span>
                   </li>
                 ))}
               </ol>
@@ -133,7 +133,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
           </Simulator>
           {sample && (
             <section aria-labelledby="muestra">
-              <h2 id="muestra">Lee una lección de muestra</h2>
+              <h2 id="muestra">Prueba una clase</h2>
               <details className={`card ${common.module}`}>
                 <summary>{sample.title}</summary>
                 <div className={common.moduleBody}>
@@ -157,8 +157,8 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             ownedText="Ya estás inscrito en este curso."
           />
           <ul className={common.small}>
-            <li>Duración estimada: {outline.hours} horas</li>
-            <li>{plural(lessonCount(outline), 'lección', 'lecciones')} y cuestionarios por módulo</li>
+            <li>A tu ritmo, en clases breves</li>
+            <li>{plural(lessonCount(outline), 'clase', 'clases')} y cuestionarios por módulo</li>
             <li>Simulador de {mockExam.questions} preguntas</li>
             {bank !== null && (
               <>

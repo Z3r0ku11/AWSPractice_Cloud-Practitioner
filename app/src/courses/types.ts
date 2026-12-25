@@ -107,6 +107,9 @@ export interface LessonResponse {
 
 export interface ActivityResponse {
   completed: boolean
+  /** Total time read, and the time that completes the lesson. */
+  secondsSpent?: number
+  requiredSeconds?: number
 }
 
 export interface EligibilityResponse {

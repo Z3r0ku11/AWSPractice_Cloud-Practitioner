@@ -8,7 +8,7 @@ const components: Components = {
   h2: ({ children }) => <h2>{children}</h2>,
   h3: ({ children }) => <h3>{children}</h3>,
   table: ({ children }) => (
-    <div className="table-wrap" tabIndex={0} role="region" aria-label="Tabla de la lección">
+    <div className="table-wrap" tabIndex={0} role="region" aria-label="Tabla de la clase">
       <table>{children}</table>
     </div>
   ),

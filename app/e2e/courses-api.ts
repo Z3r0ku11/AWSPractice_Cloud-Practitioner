@@ -43,6 +43,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
   let submitted = false
+  let visited: string | null = null
   let buying = ''
 
   const attempt = () => {
@@ -129,7 +130,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
         ? fail(409, 'ALREADY_ENROLLED', 'Ya tienes este curso')
         : json({ kind: 'redirect', orderId: 'o1', url: `${API}/api/sim-webpay/pay`, token: 'SIM1', simulated: true })
     }
-    const progress = { total: 2, completed: completed.size, ratio: completed.size / 2, completedIds: [...completed], lastLessonId: null }
+    const progress = { total: 2, completed: completed.size, ratio: completed.size / 2, completedIds: [...completed], lastLessonId: visited }
     if (path === '/api/campus/dashboard') {
       return json({ courses: api.enrolled ? [{ courseId: COURSE, title: course.title, enrollment: { expiresAt: null, daysLeft: null, expiringSoon: false }, progress, continue: null, certificateId: null }] : [] })
     }
@@ -140,12 +141,13 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     const lesson = /\/lessons\/([^/]+)(\/activity)?$/.exec(path)
     if (lesson?.[2]) {
+      visited = lesson[1]
       if ((body as { reachedEnd: boolean }).reachedEnd) completed.add(lesson[1])
       return json({ completed: completed.has(lesson[1]) })
     }
     if (lesson) {
       const l = lessons.find((x) => x.lessonId === lesson[1])!
-      return json({ courseId: COURSE, module: { moduleId: 'm1', title: 'Módulo de ejemplo' }, lesson: { ...l, body: l.body || 'Contenido inventado de la segunda lección.' } })
+      return json({ courseId: COURSE, module: { moduleId: 'm1', title: 'Módulo de ejemplo' }, lesson: { ...l, body: l.body || 'Contenido inventado de la segunda lección.\n\n---\n\n## Segundo paso\n\nMás texto inventado.\n\n---\n\n## Tercer paso\n\nFin inventado.' } })
     }
     if (path.endsWith('/eligibility')) return json({ config: config('final', 'final', { timeLimitSeconds: api.timeLimit }), attemptsUsed: 0, openAttemptId: null, canStart: true, reasons: [], availableAt: null, progress: 0 })
     if (path.endsWith('/attempts')) return json(attempt(), 201)

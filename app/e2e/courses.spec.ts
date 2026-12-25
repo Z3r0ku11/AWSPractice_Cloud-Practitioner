@@ -106,16 +106,34 @@ test('paid pages ask to sign in, and an expired session asks again', async ({ pa
   expect(await page.evaluate(() => sessionStorage.getItem('cph:v1:courses:token'))).toBeNull()
 })
 
-test('a lesson is completed by reading it', async ({ page }) => {
+test('a lesson advances step by step, resumes where it was left and leads to the next one', async ({ page }) => {
   await fakeCoursesApi(page, { enrolled: true })
   await openEnrolled(page, '/#/campus/pmp-201/leccion/l1')
   await expect(page.getByRole('cell', { name: '2' })).toBeVisible()
-  await page.waitForTimeout(1200)
-  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
-  await expect(page.getByText('La lección se marca')).toBeVisible()
-  await page.getByRole('link', { name: 'Siguiente: 1.2 Segunda lección' }).click()
+  await expect(page.getByText('Clase 1 de 2')).toBeVisible()
+  await expect(page.getByText(/^Paso/)).toHaveCount(0)
+  await expect(page.getByText('Clase completada.')).toBeVisible()
+  await page.getByRole('link', { name: 'Siguiente clase: 1.2 Segunda lección' }).click()
+
+  await expect(page.getByText('Paso 1 de 3')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Atrás' })).toHaveCount(0)
+  await page.getByRole('button', { name: 'Seguir' }).click()
+  await expect(page.getByRole('region', { name: 'Paso 2 de 3' })).toBeFocused()
+  await expect(page.getByText('Contenido inventado')).toHaveCount(0)
+  await page.waitForTimeout(1100)
+
   await page.getByRole('link', { name: 'Volver al curso' }).click()
-  await expect(page.getByText('1 de 2 lecciones completadas')).toBeVisible()
+  await expect(page.getByText('1 de 2 clases completadas')).toBeVisible()
+  await page.getByRole('link', { name: 'Continuar: 1.2 Segunda lección' }).click()
+  await expect(page.getByText('Paso 2 de 3. Seguimos donde quedaste.')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Segundo paso' })).toBeVisible()
+  await page.getByRole('button', { name: 'Seguir' }).click()
+  await expect(page.getByRole('button', { name: 'Seguir' })).toHaveCount(0)
+  await expect(page.getByText('Clase completada.')).toBeVisible()
+  await page.getByRole('link', { name: 'Comprueba lo aprendido: ' }).click()
+  await expect(page).toHaveURL(/evaluacion\/m1-practica/)
+  await page.goto('/#/campus/pmp-201')
+  await expect(page.getByText('2 de 2 clases completadas')).toBeVisible()
 })
 
 test('mock exam: saves answers, recovers a failed save, grades on the server', async ({ page }) => {
@@ -167,7 +185,7 @@ test('PMP announces its practice bank apart from the simulator', async ({ page }
   for (const route of ['', 'cursos', 'cursos/pmp-201', 'certificaciones/pmp-2026']) {
     await page.goto(`/#/${route}`)
     await expect(page.getByText('Más de 900 preguntas para practicar', { exact: true }), route).toBeVisible()
-    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText('Duración estimada: 36 horas').first(), route).toBeVisible()
+    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText(/a tu ritmo/i).first(), route).toBeVisible()
     await expect(page.getByText(/imulador de 180 preguntas/).first(), route).toBeVisible()
   }
 })

@@ -1,5 +1,6 @@
 export { CampusEvaluacion } from './AssessmentPage'
-export { Campus, CampusCurso, CampusLeccion } from './CampusPages'
+export { Campus, CampusCurso } from './CampusPages'
+export { CampusLeccion } from './LessonPage'
 export { Calificaciones } from './GradesPage'
 export { CertificacionFicha, CursoFicha } from './Brochures'
 export { default as Contacto } from './ContactPage'
