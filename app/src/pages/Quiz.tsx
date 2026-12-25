@@ -426,7 +426,12 @@ function Results({ cert, session, questions, locale, onNew }: ResultsProps) {
       </section>
 
       <div className="row">
-        <button type="button" className="btn btn-primary" onClick={onNew}>
+        {session.returnTo && (
+          <Link className="btn btn-primary" to={session.returnTo}>
+            Volver al curso
+          </Link>
+        )}
+        <button type="button" className={session.returnTo ? 'btn' : 'btn btn-primary'} onClick={onNew}>
           Nueva sesión
         </button>
         <Link className="btn" to={`/panel/${cert.id}`}>

@@ -103,7 +103,12 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
         {rhythm && (
           <>
             <p className={styles.rhythm}>{rhythm}</p>
-            <p>Cada sesión combina una clase breve, un ejercicio, preguntas de práctica y repaso.</p>
+            {outline.studyTime && (
+              <p>
+                <strong>{outline.studyTime}.</strong>
+              </p>
+            )}
+            <p>Cada sesión combina una clase breve, un caso o ejercicio, preguntas de práctica y repaso.</p>
           </>
         )}
         <p className={styles.pace}>A tu ritmo. {paceText(outline)}: entras cuando puedes y sigues donde quedaste.</p>
@@ -195,6 +200,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
                 <strong>{rhythm}</strong>
               </li>
             )}
+            {outline.studyTime && <li>{outline.studyTime}</li>}
             {outline.hours !== undefined && <li>Duración estimada: {durationText(outline)}, con el simulador</li>}
             <li>{paceText(outline)}, a tu ritmo</li>
             {course?.personalPlan && <li>Tu propio calendario: eliges los días y el tiempo, hasta 3 meses</li>}

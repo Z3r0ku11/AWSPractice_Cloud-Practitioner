@@ -6,7 +6,7 @@ import { formatDate, formatLongDay, formatShortDay, today } from './format'
 import { request } from './http'
 import { Group } from './IndexParts'
 import { minutesText } from './outlines'
-import { blockDone, courseBlocks, minutesOf, tally, type BlockContext } from './planBlocks'
+import { blockDone, courseBlocks, minutesOf, tally, timeText, type BlockContext } from './planBlocks'
 import form from './PersonalPlan.module.css'
 import {
   addDays,
@@ -192,7 +192,7 @@ function PlanForm({ plan, pending, context, onSaved, onCancel, children }: FormP
         ) : days ? (
           <p>
             <strong>Terminas el {formatLongDay(days.at(-1)?.date ?? from)}</strong>, con {days.length}{' '}
-            {days.length === 1 ? 'día' : 'días'} de estudio.
+            {days.length === 1 ? 'día' : 'días'} de estudio. Las pausas van aparte de ese tiempo.
           </p>
         ) : (
           <div className="notice notice-bad">
@@ -272,7 +272,7 @@ function Agenda({ plan, blocks, context, now }: { plan: Plan; blocks: readonly P
                     {d.date < now && !finished && ' (atrasado)'}
                   </h3>
                   <p className={styles.meta}>
-                    {completed} de {total} · {minutesText(minutesOf(d.blocks))}
+                    {completed} de {total} · {timeText(d.blocks)}
                   </p>
                   <ul className={styles.items}>
                     <BlockItems blocks={d.blocks} context={context} />

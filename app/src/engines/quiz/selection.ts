@@ -8,6 +8,8 @@ export interface SelectionOptions {
   domainId?: string
   /** Competency (task) id; required for mode 'competency'. */
   taskId?: string
+  /** Required for mode 'assigned'. */
+  questionIds?: readonly string[]
   /** Maximum number of questions; capped by availability. */
   count: number
   seed: number
@@ -36,6 +38,8 @@ function pool(bank: readonly Question[], o: SelectionOptions): Question[] {
       return bank.filter((q) => !stats[q.questionId])
     case 'incorrect':
       return bank.filter((q) => stats[q.questionId]?.lastCorrect === false)
+    case 'assigned':
+      return bank.filter((q) => o.questionIds?.includes(q.questionId))
     case 'favorites': {
       const fav = new Set(o.favorites ?? [])
       return bank.filter((q) => fav.has(q.questionId))

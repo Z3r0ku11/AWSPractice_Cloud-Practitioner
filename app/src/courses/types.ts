@@ -115,12 +115,24 @@ export interface PlanBlock {
   /** The API knows when a `lesson`, `workshop`, `quiz` or `exam` is done. The person ticks the rest. */
   kind: 'lesson' | 'workshop' | 'quiz' | 'exam' | 'exercise' | 'practice' | 'review'
   title: string
+  /** Study time, without the break. */
   minutes: number
   lessonId?: string
   assessmentId?: string
-  /** For `practice`: domain and task of the question bank. */
-  domainId?: string
-  taskId?: string
+  /** The file to work with. */
+  resourceId?: string
+  /** `practice`: questions of the bank assigned to the block. Missing: the person chooses. */
+  questionIds?: string[]
+  /** The block is read on screen, in steps: a case with its answers. The text comes from `/blocks/:blockId`. */
+  content?: boolean
+  /** Minutes of rest suggested after the block. It is not study time and nobody ticks it. */
+  breakAfter?: number
+}
+
+/** `GET /api/campus/courses/:id/blocks/:blockId` */
+export interface BlockContent {
+  /** Markdown, in steps like a lesson. */
+  body: string
 }
 
 export interface PlanSession {

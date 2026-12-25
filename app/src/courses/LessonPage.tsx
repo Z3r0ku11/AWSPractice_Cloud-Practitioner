@@ -2,12 +2,12 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type Re
 import { Link, useParams } from 'react-router-dom'
 import CourseIndex from './CourseIndex'
 import { lessonNumbers, lessonTitle } from './courseItems'
-import { readPlace, savePlace } from './lessonPlace'
-import { lessonSteps } from './lessonSteps'
+import { savePlace } from './lessonPlace'
 import styles from './LessonPage.module.css'
-import Markdown from './Markdown'
+import { nextBlock } from './planBlocks'
 import { LessonResources } from './Resources'
-import type { CampusCourseResponse, Lesson, LessonResponse } from './types'
+import StepReader from './StepReader'
+import type { CampusCourseResponse, LessonResponse } from './types'
 import { Pending, RequireSession } from './ui'
 import { useApi } from './useApi'
 import { useLessonActivity } from './useLessonActivity'
@@ -89,6 +89,11 @@ interface LessonProps {
 function LessonPage({ courseId, lessonId, data, alreadyDone, onFinished }: LessonProps) {
   const path = `/api/campus/courses/${encodeURIComponent(courseId)}/lessons/${encodeURIComponent(lessonId)}`
   const lesson = useApi<LessonResponse>(path)
+  // A finished lesson opens from the start next time.
+  const finish = useCallback(() => {
+    savePlace(courseId, lessonId, 0, 0)
+    onFinished(lessonId)
+  }, [courseId, lessonId, onFinished])
   if (lesson.status !== 'ready') return <Pending state={lesson} courseId={courseId} label="Cargando la clase…" />
 
   const numbers = lessonNumbers(data?.course.modules ?? [])
@@ -113,14 +118,17 @@ function LessonPage({ courseId, lessonId, data, alreadyDone, onFinished }: Lesso
         <h1 className={styles.title}>{title}</h1>
       </header>
       {resources.length > 0 && <LessonResources courseId={courseId} lessonTitle={title} resources={resources} />}
-      <Steps
-        courseId={courseId}
-        lesson={lesson.data.lesson}
-        activityPath={`${path}/activity`}
-        alreadyDone={alreadyDone}
-        next={nextOf(data, courseId, lessonId)}
-        onFinished={onFinished}
-      />
+      <StepReader courseId={courseId} id={lessonId} body={lesson.data.lesson.body}>
+        {(isLast) => (
+          <End
+            path={`${path}/activity`}
+            alreadyDone={alreadyDone}
+            shown={isLast}
+            next={nextOf(data, courseId, lessonId)}
+            onFinished={finish}
+          />
+        )}
+      </StepReader>
     </article>
   )
 }
@@ -131,10 +139,14 @@ interface Next {
   title: string
 }
 
-/** After the last lesson of a module comes its quiz; after the last one of the course, the course page. */
+/** With a study plan, its next block. Without one, the next lesson, or the quiz after the last one of a module. */
 function nextOf(data: CampusCourseResponse | null, courseId: string, lessonId: string): Next {
   const back: Next = { to: `/campus/${courseId}`, kind: 'Sigue en', title: 'tu curso' }
   if (!data) return back
+  if (data.course.studyPlan) {
+    const next = nextBlock(data, courseId, `/campus/${courseId}/leccion/${lessonId}`)
+    return next ? { ...next, kind: 'Sigue con' } : back
+  }
   const module = data.course.modules.find((m) => m.lessons.some((l) => l.lessonId === lessonId))
   const quiz = data.assessments.find((a) => a.assessmentId === module?.practiceAssessmentId)
   if (quiz && module?.lessons.at(-1)?.lessonId === lessonId) {
@@ -143,87 +155,6 @@ function nextOf(data: CampusCourseResponse | null, courseId: string, lessonId: s
   const ordered = data.course.modules.flatMap((m) => m.lessons)
   const next = ordered[ordered.findIndex((l) => l.lessonId === lessonId) + 1]
   return next ? { to: `/campus/${courseId}/leccion/${next.lessonId}`, kind: 'Siguiente clase', title: lessonTitle(next.title) } : back
-}
-
-interface StepsProps {
-  courseId: string
-  lesson: Lesson
-  activityPath: string
-  alreadyDone: boolean
-  next: Next
-  onFinished: (lessonId: string) => void
-}
-
-function Steps({ courseId, lesson, activityPath, alreadyDone, next, onFinished }: StepsProps) {
-  const steps = lessonSteps(lesson.body)
-  const total = steps.length
-  const [resumedAt] = useState(() => readPlace(courseId, lesson.lessonId, total))
-  const [step, setStep] = useState(resumedAt)
-  const [moved, setMoved] = useState(false)
-  const isLast = step === total - 1
-  const top = useRef<HTMLDivElement>(null)
-  const content = useRef<HTMLElement>(null)
-
-  // The new step is read from its start, by eye and by screen reader.
-  useEffect(() => {
-    if (!moved) return
-    top.current?.scrollIntoView({ block: 'start' })
-    content.current?.focus({ preventScroll: true })
-  }, [moved, step])
-
-  const go = (to: number) => {
-    setMoved(true)
-    setStep(to)
-    savePlace(courseId, lesson.lessonId, to, total)
-  }
-
-  // A finished lesson opens from the start next time.
-  const finish = useCallback(() => {
-    savePlace(courseId, lesson.lessonId, 0, total)
-    onFinished(lesson.lessonId)
-  }, [courseId, lesson.lessonId, total, onFinished])
-
-  return (
-    <>
-      {total > 1 && (
-        <div ref={top} className={styles.progress}>
-          <div className={styles.track} aria-hidden="true">
-            {steps.map((_, i) => (
-              <span key={i} className={i <= step ? styles.done : undefined} />
-            ))}
-          </div>
-          <p>
-            Paso {step + 1} de {total}
-            {!moved && resumedAt > 0 && <span className="muted">. Seguimos donde quedaste.</span>}
-          </p>
-        </div>
-      )}
-      <section ref={content} tabIndex={-1} aria-label={`Paso ${step + 1} de ${total}`} className={`card ${styles.step}`}>
-        <Markdown text={steps[step]} />
-      </section>
-      {total > 1 && (
-        <div className={styles.controls}>
-          {step > 0 && (
-            <button type="button" className="btn" onClick={() => go(step - 1)}>
-              Atrás
-            </button>
-          )}
-          {!isLast && (
-            <button type="button" className={`btn btn-primary ${styles.forward}`} onClick={() => go(step + 1)}>
-              Seguir
-            </button>
-          )}
-        </div>
-      )}
-      <End
-        path={activityPath}
-        alreadyDone={alreadyDone}
-        shown={isLast}
-        next={next}
-        onFinished={finish}
-      />
-    </>
-  )
 }
 
 interface EndProps {

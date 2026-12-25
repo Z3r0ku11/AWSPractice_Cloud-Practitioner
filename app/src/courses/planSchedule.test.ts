@@ -54,4 +54,15 @@ describe('personal study plan', () => {
       { date: '2026-01-08', blockIds: ['b', 'c'] },
     ])
   })
+
+  it('keeps a session together when it fits in a day, and splits it when it does not', () => {
+    const inSession = (session: number) => [30, 40, 30].map((m, i) => ({ ...block(`${session}${'abc'[i]}`, m), session }))
+    const blocks = [...inSession(1), ...inSession(2)]
+    const daily = (minutesPerDay: number) =>
+      schedule(blocks, { weekdays: [1, 2, 3, 4, 5, 6, 7], minutesPerDay }, START, limitOf(START))!.map((d) => d.blockIds.join(' '))
+    // 20 minutes are left, but the next session is not started for them.
+    expect(daily(130)).toEqual(['1a 1b 1c', '2a 2b 2c'])
+    expect(daily(200)).toEqual(['1a 1b 1c 2a 2b 2c'])
+    expect(daily(70)).toEqual(['1a 1b', '1c 2a', '2b 2c'])
+  })
 })

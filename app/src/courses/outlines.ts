@@ -18,6 +18,8 @@ export interface CourseOutline {
   modules: readonly { title: string; lessons: number; minutes: number }[]
   /** Whole course: classes, activities, practice and mock exam. Estimated from the texts, not measured with students. Missing: not known yet. */
   hours?: number
+  /** Planned study, breaks included, for courses with a weekly plan. It is not accredited training. */
+  studyTime?: string
   /** Shortest and longest class. */
   lessonMinutes: readonly [number, number]
   /** Suggested rhythm, for courses with a weekly plan. */
@@ -55,6 +57,7 @@ export const outlines: readonly CourseOutline[] = [
       { title: 'Tendencias y preparación final', lessons: 2, minutes: 20 },
     ],
     lessonMinutes: [7, 14],
+    studyTime: 'Unas 70 horas de estudio estimadas',
     rhythm: { months: 3, perWeek: 3, sessionHours: 2 },
     mockExam: { questions: 180, minutes: 240 },
     notices: [
@@ -62,7 +65,7 @@ export const outlines: readonly CourseOutline[] = [
       PMI_MARKS,
       'Textos, casos y preguntas originales. Las preguntas no provienen del examen real.',
       'Completar el curso no garantiza aprobar el examen ni que PMI acepte la postulación.',
-      'PMI pide 35 horas de formación para postular al PMP y decide qué formación acepta. Este curso no garantiza cumplir ese requisito.',
+      'Las 70 horas son una estimación de estudio, en gran parte práctica con preguntas. No son horas de formación acreditadas ante PMI y no reemplazan las 35 que pide para postular al PMP.',
     ],
     certificationId: 'pmp-2026',
     practice: [

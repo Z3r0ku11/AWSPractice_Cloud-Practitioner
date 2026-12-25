@@ -58,8 +58,8 @@ Todo va en `GET /api/campus/courses/:id`. Cada parte es opcional: sin ella, el s
       "kind": "lesson", "lessonId": "…", "title": "…", "minutes": 120,
       "blocks": [
         { "blockId": "s01-1", "kind": "lesson", "title": "…", "minutes": 11, "lessonId": "…" },
-        { "blockId": "s01-2", "kind": "exercise", "title": "…", "minutes": 25 },
-        { "blockId": "s01-3", "kind": "practice", "title": "…", "minutes": 40, "domainId": "people", "taskId": "people-t01" },
+        { "blockId": "s01-2", "kind": "exercise", "title": "…", "minutes": 25, "resourceId": "…", "content": true, "breakAfter": 10 },
+        { "blockId": "s01-3", "kind": "practice", "title": "…", "minutes": 40, "questionIds": ["…"] },
         { "blockId": "s01-4", "kind": "review", "title": "…", "minutes": 44 }
       ]
     }] }] }
@@ -73,17 +73,20 @@ Todo va en `GET /api/campus/courses/:id`. Cada parte es opcional: sin ella, el s
 ```
 
 **Bloques**
-- `kind`: `lesson`, `workshop`, `quiz`, `exam`, `exercise`, `practice` o `review`. `lessonId` o `assessmentId` indican qué abre el bloque.
+- `kind`: `lesson`, `workshop`, `quiz`, `exam`, `exercise`, `practice` o `review`. En los cuatro primeros, `lessonId` o `assessmentId` indican qué abre el bloque. Un taller o cuestionario largo puede ocupar varios bloques con el mismo id.
 - El avance de los cuatro primeros sale de la API: clase completada o intento aprobado. Los demás los marca la persona, quedan en `tickedBlockIds` y no cuentan para el certificado.
 - `blockId` no debe repetirse en el curso ni cambiar entre versiones: planes y marcas se guardan con él.
-- `practice` abre el banco de preguntas del curso. `domainId` y `taskId` son opcionales y usan los ids de `app/src/certifications/`.
+- `practice` con `questionIds` abre una práctica solo con esas preguntas del banco del curso. Sin ellas, abre el banco y la persona elige.
+- `exercise` tiene su propia pantalla: el archivo de `resourceId` y, con `content: true`, el caso en pasos. Si además trae el `lessonId` de su clase, el sitio no lo usa.
+- `GET /api/campus/courses/:id/blocks/:blockId` responde `{ body }`, el Markdown del bloque con `content: true`. `---` separa pasos, como en las clases, y la pauta va en el paso siguiente a cada tarea. Exige matrícula vigente, igual que una clase.
+- `minutes` es tiempo de estudio, sin pausas. `breakAfter` son los minutos de pausa sugeridos después del bloque: se muestran en la sesión, no se marcan y no ocupan el tiempo diario del plan personal.
 - Una sesión sin `blocks` es un solo bloque, con su `lessonId` o `assessmentId` como `blockId`. Un curso sin `studyPlan` usa las clases y el cuestionario de cada módulo y, al final, el simulacro (`courseBlocks` en `planBlocks.ts`).
 
 **Plan personal**
 - `personalPlan` es `null` si la persona aún no lo hizo. Si el campo no viene, el sitio no ofrece armarlo.
 - `PUT /api/campus/courses/:id/plan` con `{ startDate, from, weekdays, minutesPerDay }` responde el `personalPlan` guardado. `weekdays` va de 1 (lunes) a 7 (domingo) y `from` es el primer día que se puede ocupar.
 - `PUT /api/campus/courses/:id/plan/blocks/:blockId` con `{ done }` responde `{ tickedBlockIds }`.
-- La API calcula los días, no los recibe. Usa las reglas de `app/src/courses/planSchedule.ts`, un archivo sin dependencias que se copia con sus pruebas: `limitOf`, `isValid` y `replan`.
+- La API calcula los días, no los recibe. Usa las reglas de `app/src/courses/planSchedule.ts`, un archivo sin dependencias que se copia con sus pruebas: `limitOf`, `isValid` y `replan`. Cada bloque se le pasa con `session`, el número de su sesión en el calendario (`courseBlocks`): así una sesión que cabe en un día no se parte.
 - Rechazos: 400 `VALIDATION` si los días, el tiempo o las fechas no sirven; 422 `PLAN_TOO_LONG` si lo pendiente no cabe hasta `limitDate`.
 - `startDate` y `limitDate` quedan fijos desde el día de inicio. Antes de ese día se pueden cambiar. `startDate` y `from` no pueden ser anteriores a hoy, con un día de tolerancia por zona horaria.
 - El tope limita el plan, no el acceso al curso.

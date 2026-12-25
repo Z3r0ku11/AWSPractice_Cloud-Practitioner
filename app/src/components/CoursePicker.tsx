@@ -27,7 +27,7 @@ export default function CoursePicker() {
               <strong>{rhythmText(course)}</strong>
             </p>
           )}
-          <p className="muted">{course.hours === undefined ? 'A tu ritmo' : `Duración estimada: ${durationText(course)}, a tu ritmo`}</p>
+          <p className="muted">{course.hours === undefined ? (course.studyTime ?? 'A tu ritmo') : `Duración estimada: ${durationText(course)}, a tu ritmo`}</p>
         </div>
       </div>
       <ol className={styles.modules}>

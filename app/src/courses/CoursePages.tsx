@@ -165,6 +165,9 @@ export function CompraResultado() {
   )
 }
 
+/** Off: they are estimated study hours, and a certificate with them could pass for contact hours that PMI accepts. */
+const HOURS_ON_CERTIFICATE: boolean = false
+
 export function Verificar() {
   const { certificateId = '' } = useParams()
   const state = useApi<VerifyResponse>(`/api/verify/${encodeURIComponent(certificateId)}`)
@@ -188,7 +191,7 @@ export function Verificar() {
             <p>aprobó el curso</p>
             <p className={styles.price}>{state.data.courseTitle}</p>
             <p>
-              {state.data.hours} horas. Aprobado el {formatDate(state.data.approvedAt)}.
+              {HOURS_ON_CERTIFICATE && `${state.data.hours} horas. `}Aprobado el {formatDate(state.data.approvedAt)}.
             </p>
             <p>
               Código: <strong>{state.data.certificateId}</strong>

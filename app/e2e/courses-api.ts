@@ -28,8 +28,8 @@ const studyPlan: StudyPlan = {
   sessionsPerWeek: 1,
   calendar: [
     { week: 1, sessions: [{ kind: 'lesson', lessonId: 'l1', title: 'Sesión de ejemplo', minutes: 120, blocks: [
-      block('s1-a', 'lesson', 'Lección de ejemplo', 5, { lessonId: 'l1' }), block('s1-b', 'exercise', 'Ejercicio de ejemplo', 30),
-      block('s1-c', 'practice', 'Preguntas de ejemplo', 60, { domainId: 'people' }), block('s1-d', 'review', 'Repaso de ejemplo', 25),
+      block('s1-a', 'lesson', 'Lección de ejemplo', 5, { lessonId: 'l1' }), block('s1-b', 'exercise', 'Caso de ejemplo', 30, { lessonId: 'l1', resourceId: 'r2', content: true, breakAfter: 10 }),
+      block('s1-c', 'practice', 'Preguntas de ejemplo', 60, { questionIds: mockQuestions('pmp-2026', 20).slice(3, 5).map((q) => q.questionId) }), block('s1-d', 'review', 'Repaso de ejemplo', 25),
     ] }] },
     { week: 2, sessions: [
       { kind: 'lesson', lessonId: 'l2', title: 'Segunda sesión', minutes: 5 },
@@ -144,7 +144,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     if (path.startsWith('/api/practice/')) {
       const certId = path.split('/')[3]
-      if (!api.practice.includes(certId)) return fail(403, 'NO_ACCESS', 'No tienes acceso vigente a estas pruebas de práctica')
+      if (!api.practice.includes(certId) && !(api.enrolled && certId === 'pmp-2026')) return fail(403, 'NO_ACCESS', 'No tienes acceso vigente a estas pruebas de práctica')
       const questions = mockQuestions(certId as CertId, 20)
       return json({ certificationId: certId, contentVersion: '1.0.0', bankId: `${certId}-es-1.0.0`, bankVersion: '1.0.0', language: 'es', lifecycle: 'ACTIVE', count: questions.length, questions })
     }
@@ -166,12 +166,13 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     if (path === `${base}/plan`) {
       const { startDate, from, weekdays, minutesPerDay } = body as { startDate: string; from: string; weekdays: number[]; minutesPerDay: number }
       const limitDate = limitOf(startDate)
-      const done = new Set([...ticked, 'final', ...allBlocks.filter((b) => b.lessonId && completed.has(b.lessonId)).map((b) => b.blockId)])
+      const done = new Set([...ticked, 'final', ...allBlocks.filter((b) => b.kind === 'lesson' && b.lessonId && completed.has(b.lessonId)).map((b) => b.blockId)])
       const days = replan(api.plan?.days ?? [], allBlocks, done, { weekdays, minutesPerDay }, from, limitDate)
       if (!days) return fail(422, 'PLAN_TOO_LONG', 'El plan supera los 3 meses')
       api.plan = { startDate, limitDate, weekdays, minutesPerDay, days }
       return json(api.plan)
     }
+    if (path === `${base}/blocks/s1-b`) return json({ body: 'Situación inventada.\n\n---\n\n**Pauta.** Respuesta inventada.' })
     const tick = /\/plan\/blocks\/([^/]+)$/.exec(path)
     if (tick) {
       if ((body as { done: boolean }).done) ticked.add(tick[1])

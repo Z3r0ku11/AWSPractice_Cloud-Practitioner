@@ -149,12 +149,13 @@ test('the suggested plan shows the blocks of each session, and there is a list b
   await fakeCoursesApi(page, { enrolled: true, plans: true })
   await openEnrolled(page, '/#/campus/pmp-201')
   const session = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: 'Sesión 1. Sesión de ejemplo' }) })
-  await expect(session.getByText('0 de 4 · 2 h')).toBeVisible()
+  await expect(session.getByText('0 de 4 · 2 h, más 10 min de pausa')).toBeVisible()
+  await expect(session.getByText('Pausa sugerida: 10 min')).toBeVisible()
   await expect(session.getByRole('link', { name: '1. Lección de ejemplo' })).toHaveAttribute('href', '#/campus/pmp-201/leccion/l1')
-  await expect(session.getByRole('link', { name: 'Preguntas de ejemplo' })).toHaveAttribute('href', '#/practica?cert=pmp-2026&domain=people')
+  await expect(session.getByRole('link', { name: 'Preguntas de ejemplo' })).toHaveAttribute('href', '#/campus/pmp-201/bloque/s1-c')
   // Only what the API does not record can be ticked, and the tick is saved in the account.
   await expect(session.getByRole('checkbox')).toHaveCount(3)
-  await session.getByRole('checkbox', { name: 'Hecho: Ejercicio de ejemplo' }).check()
+  await session.getByRole('checkbox', { name: 'Hecho: Caso de ejemplo' }).check()
   await expect(session.getByText('1 de 4 · 2 h')).toBeVisible()
   await page.reload()
   await expect(session.getByText('1 de 4 · 2 h')).toBeVisible()
@@ -178,7 +179,7 @@ test('a personal plan: choose days and time, up to three months, and place the l
   await expect(page.getByRole('heading', { name: 'Terminas el martes 13 de enero' })).toBeVisible()
   await expect(page.getByText('Martes, 2 h por día. Tu plan puede llegar hasta el 5 de abril de 2026.')).toBeVisible()
   expect(api.plan).toMatchObject({ startDate: '2026-01-05', weekdays: [2], minutesPerDay: 120 })
-  await page.getByRole('checkbox', { name: 'Hecho: Ejercicio de ejemplo' }).check()
+  await page.getByRole('checkbox', { name: 'Hecho: Caso de ejemplo' }).check()
 
   // Two weeks later nothing else is done: only the pending blocks move, and the limit stays.
   await page.clock.setFixedTime(new Date('2026-01-21T15:00:00'))
@@ -201,6 +202,33 @@ test('a personal plan: choose days and time, up to three months, and place the l
   await expect(save).toBeDisabled()
   await page.getByRole('button', { name: /^Sumar/ }).click()
   await expect(save).toBeEnabled()
+})
+
+test('a case opens on screen in steps, and practice opens only its assigned questions', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true, plans: true })
+  await openEnrolled(page, '/#/campus/pmp-201')
+  await page.getByRole('link', { name: 'Caso de ejemplo' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Caso de ejemplo' })).toBeVisible()
+  await expect(page.getByText('Respuesta inventada.')).toBeHidden()
+  await page.getByRole('button', { name: 'Seguir' }).click()
+  await expect(page.getByText('Respuesta inventada.')).toBeVisible()
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  await page.getByRole('button', { name: 'Marcar como hecho' }).click()
+  await expect(page.getByText('Bloque hecho.')).toBeVisible()
+
+  await page.getByRole('link', { name: 'Sigue con: Preguntas de ejemplo' }).click()
+  await expect(page.getByText('2 preguntas elegidas para esta sesión.', { exact: false })).toBeVisible()
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  await page.getByRole('button', { name: 'Empezar la práctica' }).click()
+  await expect(page.getByText(/Pregunta 1 de 2/).first()).toBeVisible()
+  // The session is still there on the way back.
+  await page.goto('/#/campus/pmp-201/bloque/s1-c')
+  await page.getByRole('link', { name: 'Continuar la práctica' }).click()
+  await page.getByRole('button', { name: /Finalizar/ }).first().click()
+  const confirm = page.getByRole('button', { name: /Finalizar|Confirmar/ })
+  if (await confirm.count()) await confirm.last().click()
+  await page.getByRole('link', { name: 'Volver al curso' }).click()
+  await expect(page.getByText('Tu último resultado: 0 de 2 correctas.')).toBeVisible()
 })
 
 test('on a phone the contents of the course unfold above the class', async ({ page }) => {
@@ -232,6 +260,7 @@ test('mock exam: saves answers, recovers a failed save, grades on the server', a
   expect(api.calls.filter((c) => c.path.endsWith('/submit'))).toHaveLength(1)
   await page.getByRole('link', { name: 'Ver certificado' }).click()
   await expect(page.getByRole('heading', { name: 'Persona Ejemplo' })).toBeVisible()
+  await expect(page.getByText(/36 horas/)).toHaveCount(0)
 })
 
 test('mock exam: is handed in when the time is over', async ({ page }) => {

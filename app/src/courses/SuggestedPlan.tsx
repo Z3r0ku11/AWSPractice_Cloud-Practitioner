@@ -3,8 +3,7 @@ import { BlockItems } from './Blocks'
 import styles from './CourseIndex.module.css'
 import { lessonTitle } from './courseItems'
 import { Group } from './IndexParts'
-import { minutesText } from './outlines'
-import { minutesOf, sessionBlocks, tally, type BlockContext } from './planBlocks'
+import { minutesOf, sessionBlocks, tally, timeText, type BlockContext } from './planBlocks'
 import type { StudyPlan } from './types'
 
 /** The rhythm that the course suggests: weeks of study sessions, each one made of short blocks. */
@@ -37,7 +36,7 @@ export default function SuggestedPlan({ plan, context }: { plan: StudyPlan; cont
                   Sesión {w.first + i}. {lessonTitle(s.title)}
                 </h3>
                 <p className={styles.meta}>
-                  {completed} de {total} · {minutesText(minutesOf(s.blocks))}
+                  {completed} de {total} · {timeText(s.blocks)}
                 </p>
                 <ul className={styles.items}>
                   <BlockItems blocks={s.blocks} context={context} />

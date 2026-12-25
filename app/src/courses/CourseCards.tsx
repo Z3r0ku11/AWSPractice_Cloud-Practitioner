@@ -45,6 +45,11 @@ export default function CourseCards() {
               <p className="muted">
                 {o.modules.length} módulos y {lessonCount(o)} clases.
               </p>
+              {o.studyTime && (
+                <p>
+                  <strong>{o.studyTime}</strong>
+                </p>
+              )}
               {o.hours !== undefined && (
                 <p>
                   <strong>Duración estimada: {durationText(o)}</strong>

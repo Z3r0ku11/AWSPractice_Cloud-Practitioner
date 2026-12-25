@@ -1,6 +1,6 @@
 import type { AssessmentConfig, CourseModule, GradesResponse, Lesson } from './types'
 
-export type ItemKind = 'reading' | 'workshop' | 'quiz' | 'exam' | 'exercise' | 'practice' | 'review'
+export type ItemKind = 'reading' | 'workshop' | 'quiz' | 'exam' | 'case' | 'exercise' | 'practice' | 'review'
 
 /** The source numbers its lessons by exam task ("1.2b Conversar…"). The person sees one running number instead. */
 export const lessonTitle = (title: string) => title.replace(/^\d+\.\d+[a-z]?\.?\s+/i, '')

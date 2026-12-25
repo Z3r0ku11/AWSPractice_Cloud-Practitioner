@@ -60,6 +60,7 @@ const COURSE_ROUTES = [
   { path: 'campus', element: coursePage('Campus') },
   { path: 'campus/:courseId', element: coursePage('CampusCurso') },
   { path: 'campus/:courseId/leccion/:lessonId', element: coursePage('CampusLeccion') },
+  { path: 'campus/:courseId/bloque/:blockId', element: coursePage('CampusBloque') },
   { path: 'campus/:courseId/evaluacion/:assessmentId', element: coursePage('CampusEvaluacion') },
   { path: 'certificado/:certificateId', element: coursePage('Verificar') },
 ]

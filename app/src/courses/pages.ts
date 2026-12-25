@@ -1,4 +1,5 @@
 export { CampusEvaluacion } from './AssessmentPage'
+export { CampusBloque } from './BlockPage'
 export { Campus, CampusCurso } from './CampusPages'
 export { CampusLeccion } from './LessonPage'
 export { Calificaciones } from './GradesPage'

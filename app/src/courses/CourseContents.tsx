@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import CourseIndex from './CourseIndex'
-import { request } from './http'
 import { outlineOf, rhythmText } from './outlines'
 import PersonalPlan from './PersonalPlan'
+import { saveTick } from './planApi'
 import type { BlockContext } from './planBlocks'
 import SuggestedPlan from './SuggestedPlan'
 import type { CampusCourseResponse, GradesResponse } from './types'
@@ -39,10 +39,7 @@ export default function CourseContents({ courseId, data, openAt }: Props) {
     mark(id, done)
     setError(null)
     try {
-      await request(`/api/campus/courses/${encodeURIComponent(courseId)}/plan/blocks/${encodeURIComponent(id)}`, {
-        method: 'PUT',
-        body: { done },
-      })
+      await saveTick(courseId, id, done)
     } catch {
       mark(id, !done)
       setError('No se pudo guardar la marca. Inténtalo de nuevo.')
