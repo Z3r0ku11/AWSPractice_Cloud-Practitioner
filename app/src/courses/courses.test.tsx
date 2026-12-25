@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import App from '../App'
 import { clearDataCache } from '../hooks/useData'
 import { stubBanks } from '../test/data'
@@ -8,6 +8,12 @@ import { buildSignInUrl, completeSignIn } from './auth'
 import { isPaymentUrl } from './checkout'
 import { readConfig } from './config'
 import { getToken, safeReturnPath, setToken } from './session'
+
+// The course pages load on demand. Loading them here keeps their first import, slow when every test file runs at once,
+// out of the time that findBy waits.
+beforeAll(async () => {
+  await import('./pages')
+}, 30_000)
 
 afterEach(() => {
   clearDataCache()
