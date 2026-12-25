@@ -185,7 +185,7 @@ test('PMP announces its practice bank apart from the simulator', async ({ page }
   for (const route of ['', 'cursos', 'cursos/pmp-201', 'certificaciones/pmp-2026']) {
     await page.goto(`/#/${route}`)
     await expect(page.getByText('Más de 900 preguntas para practicar', { exact: true }), route).toBeVisible()
-    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText(/a tu ritmo/i).first(), route).toBeVisible()
+    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText(/Duración estimada: unas 14 horas/).first(), route).toBeVisible()
     await expect(page.getByText(/imulador de 180 preguntas/).first(), route).toBeVisible()
   }
 })

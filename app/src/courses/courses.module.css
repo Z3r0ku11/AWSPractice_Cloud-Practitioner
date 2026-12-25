@@ -10,7 +10,7 @@
   padding-top: var(--space-3);
 }
 
-.syllabus {
+.syllabus.syllabus {
   padding-left: calc(var(--space-5) + 1.25rem);
 }
 
@@ -209,4 +209,10 @@
 /* Few purchases: wide cards instead of a thin first column. */
 .owned.owned {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+}
+
+.meta {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 400;
 }

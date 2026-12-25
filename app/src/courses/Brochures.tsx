@@ -15,7 +15,17 @@ import { coursesConfig } from './config'
 import common from './courses.module.css'
 import EnrolBox from './EnrolBox'
 import Markdown from './Markdown'
-import { lessonCount, lessonSegments, outlineOf, outlines, PMI_MARKS, type CourseOutline } from './outlines'
+import {
+  durationText,
+  lessonCount,
+  lessonSegments,
+  minutesText,
+  outlineOf,
+  outlines,
+  paceText,
+  PMI_MARKS,
+  type CourseOutline,
+} from './outlines'
 import type { CatalogResponse } from './types'
 import { useApi } from './useApi'
 
@@ -57,6 +67,8 @@ function Simulator({ questions, minutes, children }: { questions: number; minute
 const useCatalog = (wanted: boolean) =>
   useApi<CatalogResponse>(wanted && coursesConfig.apiUrl ? '/api/catalog' : null)
 
+const moduleText = (lessons: number, minutes: number) => `${plural(lessons, 'clase', 'clases')}, ${minutesText(minutes)}`
+
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 
 export function CursoFicha() {
@@ -73,6 +85,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
   const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
   const facts: Fact[] = [
+    { value: `${outline.hours.toLocaleString('es-CL')} h`, label: 'duración estimada' },
     { value: outline.modules.length, label: 'módulos' },
     { value: lessonCount(outline), label: 'clases' },
     { value: mockExam.questions, label: 'preguntas en el simulador' },
@@ -83,7 +96,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
     <div className="stack">
       <PagePanel title={outline.title} back={{ to: '/cursos', label: 'Todos los cursos' }} emblem={<Emblem id={courseId} />}>
         <p className="lead">{outline.summary}</p>
-        <p className={styles.pace}>A tu ritmo, en clases breves: entras cuando puedes y sigues donde quedaste.</p>
+        <p className={styles.pace}>A tu ritmo. {paceText(outline)}: entras cuando puedes y sigues donde quedaste.</p>
         <Facts facts={facts} />
       </PagePanel>
       <div className={common.layout}>
@@ -102,7 +115,14 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             {course ? (
               course.modules.map((m) => (
                 <details key={m.moduleId} className={`card ${common.module}`}>
-                  <summary>{m.title}</summary>
+                  <summary>
+                    <span>
+                      {m.title}{' '}
+                      <span className={`muted ${common.meta}`}>
+                        {moduleText(m.lessons.length, m.lessons.reduce((n, l) => n + l.estimatedMinutes, 0))}
+                      </span>
+                    </span>
+                  </summary>
                   <div className={common.moduleBody}>
                     <ul className={common.lessons}>
                       {m.lessons.map((l) => (
@@ -119,7 +139,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               <ol className={`card ${common.syllabus}`}>
                 {outline.modules.map((m) => (
                   <li key={m.title}>
-                    {m.title} <span className="muted">({plural(m.lessons, 'clase', 'clases')})</span>
+                    {m.title} <span className="muted">({moduleText(m.lessons, m.minutes)})</span>
                   </li>
                 ))}
               </ol>
@@ -157,7 +177,8 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             ownedText="Ya estás inscrito en este curso."
           />
           <ul className={common.small}>
-            <li>A tu ritmo, en clases breves</li>
+            <li>Duración estimada: {durationText(outline)}, con el simulador</li>
+            <li>{paceText(outline)}, a tu ritmo</li>
             <li>{plural(lessonCount(outline), 'clase', 'clases')} y cuestionarios por módulo</li>
             <li>Simulador de {mockExam.questions} preguntas</li>
             {bank !== null && (

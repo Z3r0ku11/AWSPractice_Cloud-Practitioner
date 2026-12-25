@@ -6,7 +6,7 @@ import { bankPhrase, capitalize } from '../lib/format'
 import { coursesConfig } from './config'
 import styles from './courses.module.css'
 import { formatClp } from './format'
-import { INDEPENDENCE, lessonCount, lessonSegments, outlines, PMI_MARKS } from './outlines'
+import { durationText, INDEPENDENCE, lessonCount, lessonSegments, outlines, paceText, PMI_MARKS } from './outlines'
 import { useToken } from './session'
 import type { CatalogResponse } from './types'
 import { useApi } from './useApi'
@@ -45,8 +45,9 @@ export default function CourseCards() {
                 {o.modules.length} módulos y {lessonCount(o)} clases.
               </p>
               <p>
-                <strong>A tu ritmo, en clases breves</strong>
+                <strong>Duración estimada: {durationText(o)}</strong>
               </p>
+              <p>{paceText(o)}, a tu ritmo.</p>
               <p>
                 <strong>Simulador de {o.mockExam.questions} preguntas</strong>
               </p>

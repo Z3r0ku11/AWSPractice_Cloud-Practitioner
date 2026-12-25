@@ -1,7 +1,7 @@
 .facts {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
-  max-width: 52rem;
+  max-width: 56rem;
   gap: var(--space-4) var(--space-5);
   margin: var(--space-5) 0 0;
 }
@@ -22,7 +22,8 @@
   margin: 0;
   color: var(--color-mark);
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem);
+  font-size: clamp(2.25rem, 1.8rem + 1.5vw, 3rem);
+  white-space: nowrap;
   font-weight: 700;
   line-height: 1.05;
   font-variant-numeric: tabular-nums;
@@ -114,4 +115,12 @@
   max-width: 65ch;
   margin: 0;
   font-weight: 700;
+}
+
+/* Room for "14,5 h" at its full size. */
+@media (min-width: 40rem) {
+  .facts {
+    grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+    max-width: 60rem;
+  }
 }

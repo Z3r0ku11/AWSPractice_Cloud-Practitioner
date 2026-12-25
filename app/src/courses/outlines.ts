@@ -15,7 +15,11 @@ export interface CourseOutline {
   summary: string
   /** What the person will be able to do, in a few lines. */
   learn: readonly string[]
-  modules: readonly { title: string; lessons: number }[]
+  modules: readonly { title: string; lessons: number; minutes: number }[]
+  /** Whole course: classes, activities, practice and mock exam. Estimated from the texts, not measured with students. */
+  hours: number
+  /** Shortest and longest class. */
+  lessonMinutes: readonly [number, number]
   mockExam: { questions: number; minutes: number }
   notices: readonly string[]
   /** Certification of this site with the matching question bank, if any. */
@@ -42,18 +46,21 @@ export const outlines: readonly CourseOutline[] = [
       'Relacionar el proyecto con el valor, el cumplimiento y el cambio en la organización.',
     ],
     modules: [
-      { title: 'Fundamentos y examen', lessons: 4 },
-      { title: 'Personas', lessons: 8 },
-      { title: 'Proceso', lessons: 12 },
-      { title: 'Entorno de negocio', lessons: 9 },
-      { title: 'Tendencias y preparación final', lessons: 2 },
+      { title: 'Fundamentos y examen', lessons: 11, minutes: 62 },
+      { title: 'Personas', lessons: 17, minutes: 105 },
+      { title: 'Proceso', lessons: 28, minutes: 163 },
+      { title: 'Entorno de negocio', lessons: 18, minutes: 109 },
+      { title: 'Tendencias y preparación final', lessons: 5, minutes: 28 },
     ],
+    hours: 14,
+    lessonMinutes: [4, 8],
     mockExam: { questions: 180, minutes: 240 },
     notices: [
       'Curso independiente: no está afiliado a PMI ni cuenta con su aprobación o patrocinio.',
       PMI_MARKS,
       'Textos, casos y preguntas originales. Las preguntas no provienen del examen real.',
       'Completar el curso no garantiza aprobar el examen ni que PMI acepte la postulación.',
+      'La duración estimada es menor que las 35 horas de formación que PMI pide para postular al PMP.',
     ],
     certificationId: 'pmp-2026',
     practice: [
@@ -76,18 +83,21 @@ export const outlines: readonly CourseOutline[] = [
       'Levantar requisitos y seguirlos con técnicas de análisis del negocio.',
     ],
     modules: [
-      { title: 'Bienvenida', lessons: 1 },
-      { title: 'Fundamentos y conceptos principales', lessons: 10 },
-      { title: 'Metodologías predictivas basadas en planes', lessons: 6 },
-      { title: 'Marcos y metodologías ágiles', lessons: 6 },
-      { title: 'Marcos del análisis del negocio', lessons: 7 },
-      { title: 'Repaso y simulacro', lessons: 1 },
+      { title: 'Bienvenida', lessons: 2, minutes: 8 },
+      { title: 'Fundamentos y conceptos principales', lessons: 27, minutes: 178 },
+      { title: 'Metodologías predictivas basadas en planes', lessons: 17, minutes: 115 },
+      { title: 'Marcos y metodologías ágiles', lessons: 17, minutes: 109 },
+      { title: 'Marcos del análisis del negocio', lessons: 18, minutes: 122 },
+      { title: 'Repaso y simulacro', lessons: 4, minutes: 22 },
     ],
+    hours: 14.5,
+    lessonMinutes: [3, 9],
     mockExam: { questions: 150, minutes: 180 },
     notices: [
       'Curso independiente: no está afiliado a PMI ni cuenta con su aprobación.',
       PMI_MARKS,
       'Textos, caso y preguntas originales. Las preguntas no provienen del examen real.',
+      'La duración estimada es menor que las 23 horas de formación que PMI pide para postular al CAPM.',
     ],
     practice: [],
   },
@@ -105,15 +115,17 @@ export const outlines: readonly CourseOutline[] = [
       'Responder situaciones reales y prepararte para un examen en inglés.',
     ],
     modules: [
-      { title: 'Fundamentos de Scrum', lessons: 4 },
-      { title: 'El Scrum Team', lessons: 4 },
-      { title: 'Los eventos', lessons: 5 },
-      { title: 'Los artefactos y sus compromisos', lessons: 3 },
-      { title: 'Desarrollar personas y equipos', lessons: 4 },
-      { title: 'Gestionar el producto con agilidad', lessons: 4 },
-      { title: 'Scrum en situaciones reales', lessons: 4 },
-      { title: 'Preparar el examen', lessons: 3 },
+      { title: 'Fundamentos de Scrum', lessons: 5, minutes: 27 },
+      { title: 'El Scrum Team', lessons: 5, minutes: 26 },
+      { title: 'Los eventos', lessons: 6, minutes: 32 },
+      { title: 'Los artefactos y sus compromisos', lessons: 5, minutes: 28 },
+      { title: 'Desarrollar personas y equipos', lessons: 8, minutes: 44 },
+      { title: 'Gestionar el producto con agilidad', lessons: 7, minutes: 38 },
+      { title: 'Scrum en situaciones reales', lessons: 8, minutes: 43 },
+      { title: 'Preparar el examen', lessons: 6, minutes: 37 },
     ],
+    hours: 8.5,
+    lessonMinutes: [5, 7],
     mockExam: { questions: 80, minutes: 60 },
     notices: [
       'Curso independiente. This training is not affiliated with Advanced Development Methods d/b/a Scrum.org (ADM) and does not constitute an endorsement of any product, service or point of view by ADM.',
@@ -129,3 +141,16 @@ export const outlineOf = (courseId: string) => outlines.find((o) => o.courseId =
 export const lessonCount = (o: CourseOutline) => o.modules.reduce((n, m) => n + m.lessons, 0)
 
 export const lessonSegments = (o: CourseOutline) => o.modules.map((m) => ({ name: m.title, value: m.lessons }))
+
+/** "unas 14,5 horas" */
+export const durationText = (o: CourseOutline) => `unas ${o.hours.toLocaleString('es-CL')} horas`
+
+/** "Clases de 4 a 8 minutos" */
+export const paceText = (o: CourseOutline) => `Clases de ${o.lessonMinutes[0]} a ${o.lessonMinutes[1]} minutos`
+
+/** "45 min", "2 h 43 min" */
+export function minutesText(minutes: number): string {
+  const hours = Math.floor(minutes / 60)
+  const rest = minutes % 60
+  return [hours > 0 && `${hours} h`, (rest > 0 || hours === 0) && `${rest} min`].filter(Boolean).join(' ')
+}
