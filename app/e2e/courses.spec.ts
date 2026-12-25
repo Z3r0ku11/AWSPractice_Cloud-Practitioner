@@ -145,6 +145,64 @@ test('a lesson advances step by step, resumes where it was left and leads to the
   await expect(page.getByText('2 de 2 completadas')).toBeVisible()
 })
 
+test('the suggested plan shows the blocks of each session, and there is a list by module', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true, plans: true })
+  await openEnrolled(page, '/#/campus/pmp-201')
+  const session = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: 'Sesión 1. Sesión de ejemplo' }) })
+  await expect(session.getByText('0 de 4 · 2 h')).toBeVisible()
+  await expect(session.getByRole('link', { name: '1. Lección de ejemplo' })).toHaveAttribute('href', '#/campus/pmp-201/leccion/l1')
+  await expect(session.getByRole('link', { name: 'Preguntas de ejemplo' })).toHaveAttribute('href', '#/practica?cert=pmp-2026&domain=people')
+  // Only what the API does not record can be ticked, and the tick is saved in the account.
+  await expect(session.getByRole('checkbox')).toHaveCount(3)
+  await session.getByRole('checkbox', { name: 'Hecho: Ejercicio de ejemplo' }).check()
+  await expect(session.getByText('1 de 4 · 2 h')).toBeVisible()
+  await page.reload()
+  await expect(session.getByText('1 de 4 · 2 h')).toBeVisible()
+  await page.getByRole('button', { name: 'Por módulo' }).click()
+  await expect(session).toBeHidden()
+  await expect(page.getByText('Módulo de ejemplo')).toBeVisible()
+})
+
+test('a personal plan: choose days and time, up to three months, and place the late blocks again', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-01-05T15:00:00'))
+  const api = await fakeCoursesApi(page, { enrolled: true, plans: true })
+  await openEnrolled(page, '/#/campus/pmp-201')
+  const save = page.getByRole('button', { name: 'Guardar mi plan' })
+  await expect(page.getByText('Terminas el miércoles 7 de enero')).toBeVisible()
+  for (const day of ['Lunes', 'Miércoles', 'Viernes']) await page.getByRole('checkbox', { name: day }).uncheck()
+  await expect(page.getByText('Elige al menos un día de estudio.')).toBeVisible()
+  await expect(save).toBeDisabled()
+  await page.getByRole('checkbox', { name: 'Martes' }).check()
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  await save.click()
+  await expect(page.getByRole('heading', { name: 'Terminas el martes 13 de enero' })).toBeVisible()
+  await expect(page.getByText('Martes, 2 h por día. Tu plan puede llegar hasta el 5 de abril de 2026.')).toBeVisible()
+  expect(api.plan).toMatchObject({ startDate: '2026-01-05', weekdays: [2], minutesPerDay: 120 })
+  await page.getByRole('checkbox', { name: 'Hecho: Ejercicio de ejemplo' }).check()
+
+  // Two weeks later nothing else is done: only the pending blocks move, and the limit stays.
+  await page.clock.setFixedTime(new Date('2026-01-21T15:00:00'))
+  await page.reload()
+  await expect(page.getByText(/Tienes 4 bloques atrasados/)).toBeVisible()
+  await page.getByRole('button', { name: 'Reacomodar lo pendiente' }).click()
+  await expect(page.getByLabel('Empiezo el')).toBeHidden()
+  await save.click()
+  await expect(page.getByText(/bloques atrasados/)).toBeHidden()
+  expect(api.plan?.limitDate).toBe('2026-04-05')
+  expect(api.plan?.days[0]).toEqual({ date: '2026-01-06', blockIds: ['s1-b'] })
+  expect(api.plan?.days[1].date).toBe('2026-01-27')
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+
+  // When the pending blocks no longer fit, the plan is not saved and the site says what would fit.
+  await page.clock.setFixedTime(new Date('2026-04-01T15:00:00'))
+  await page.reload()
+  await page.getByRole('button', { name: 'Reacomodar lo pendiente' }).click()
+  await expect(page.getByText(/no alcanzas a terminar antes del 5 de abril de 2026/)).toBeVisible()
+  await expect(save).toBeDisabled()
+  await page.getByRole('button', { name: /^Sumar/ }).click()
+  await expect(save).toBeEnabled()
+})
+
 test('on a phone the contents of the course unfold above the class', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 800 })
   await fakeCoursesApi(page, { enrolled: true })
@@ -207,7 +265,7 @@ test('PMP announces its practice bank apart from the simulator', async ({ page }
   for (const route of ['', 'cursos', 'cursos/pmp-201', 'certificaciones/pmp-2026']) {
     await page.goto(`/#/${route}`)
     await expect(page.getByText('Más de 900 preguntas para practicar', { exact: true }), route).toBeVisible()
-    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText(/Duración estimada: unas 14 horas/).first(), route).toBeVisible()
+    if (route !== 'certificaciones/pmp-2026') await expect(page.getByText('3 meses, 3 sesiones por semana de 2 horas').first(), route).toBeVisible()
     await expect(page.getByText(/imulador de 180 preguntas/).first(), route).toBeVisible()
   }
 })

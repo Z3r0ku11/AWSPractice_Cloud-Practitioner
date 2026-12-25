@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { durationText, outlines } from '../courses/outlines'
+import { durationText, outlines, rhythmText } from '../courses/outlines'
 import styles from './CoursePicker.module.css'
 import demo from './Demo.module.css'
 import Emblem from './Emblem'
@@ -22,7 +22,12 @@ export default function CoursePicker() {
         <Emblem id={course.courseId} />
         <div>
           <h2 id="ruta-titulo">{course.title}</h2>
-          <p className="muted">Duración estimada: {durationText(course)}, a tu ritmo</p>
+          {rhythmText(course) && (
+            <p>
+              <strong>{rhythmText(course)}</strong>
+            </p>
+          )}
+          <p className="muted">{course.hours === undefined ? 'A tu ritmo' : `Duración estimada: ${durationText(course)}, a tu ritmo`}</p>
         </div>
       </div>
       <ol className={styles.modules}>

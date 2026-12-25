@@ -46,6 +46,48 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 - La casilla solo informa. Una clase se marca cuando la API la da por completada; un cuestionario o simulacro, cuando `/api/me/grades` trae un intento aprobado. No se marca a mano, porque el avance habilita el simulacro y el certificado.
 - Un taller se reconoce por `kind: "workshop"` en la clase o, si falta, por un título que empieza con «Taller» o «Actividad».
 - El botón «Recursos» aparece en las clases incluidas en `resources[].lessonIds`. Los recursos sin ese campo se listan en «Material de apoyo» del curso. El archivo se guarda con el nombre de `downloadName`; `format` es solo el texto que se muestra.
+- Las cifras públicas de cada curso (clases, minutos, horas y ritmo) están en `app/src/courses/outlines.ts`.
+
+## Plan sugerido y plan personal
+Todo va en `GET /api/campus/courses/:id`. Cada parte es opcional: sin ella, el sitio no la muestra.
+
+```json
+{
+  "course": {
+    "studyPlan": { "weeks": 12, "sessionsPerWeek": 3, "calendar": [{ "week": 1, "sessions": [{
+      "kind": "lesson", "lessonId": "…", "title": "…", "minutes": 120,
+      "blocks": [
+        { "blockId": "s01-1", "kind": "lesson", "title": "…", "minutes": 11, "lessonId": "…" },
+        { "blockId": "s01-2", "kind": "exercise", "title": "…", "minutes": 25 },
+        { "blockId": "s01-3", "kind": "practice", "title": "…", "minutes": 40, "domainId": "people", "taskId": "people-t01" },
+        { "blockId": "s01-4", "kind": "review", "title": "…", "minutes": 44 }
+      ]
+    }] }] }
+  },
+  "tickedBlockIds": ["s01-2"],
+  "personalPlan": {
+    "startDate": "2026-01-05", "limitDate": "2026-04-05", "weekdays": [1, 3, 5], "minutesPerDay": 120,
+    "days": [{ "date": "2026-01-05", "blockIds": ["s01-1", "s01-2", "s01-3", "s01-4"] }]
+  }
+}
+```
+
+**Bloques**
+- `kind`: `lesson`, `workshop`, `quiz`, `exam`, `exercise`, `practice` o `review`. `lessonId` o `assessmentId` indican qué abre el bloque.
+- El avance de los cuatro primeros sale de la API: clase completada o intento aprobado. Los demás los marca la persona, quedan en `tickedBlockIds` y no cuentan para el certificado.
+- `blockId` no debe repetirse en el curso ni cambiar entre versiones: planes y marcas se guardan con él.
+- `practice` abre el banco de preguntas del curso. `domainId` y `taskId` son opcionales y usan los ids de `app/src/certifications/`.
+- Una sesión sin `blocks` es un solo bloque, con su `lessonId` o `assessmentId` como `blockId`. Un curso sin `studyPlan` usa las clases y el cuestionario de cada módulo y, al final, el simulacro (`courseBlocks` en `planBlocks.ts`).
+
+**Plan personal**
+- `personalPlan` es `null` si la persona aún no lo hizo. Si el campo no viene, el sitio no ofrece armarlo.
+- `PUT /api/campus/courses/:id/plan` con `{ startDate, from, weekdays, minutesPerDay }` responde el `personalPlan` guardado. `weekdays` va de 1 (lunes) a 7 (domingo) y `from` es el primer día que se puede ocupar.
+- `PUT /api/campus/courses/:id/plan/blocks/:blockId` con `{ done }` responde `{ tickedBlockIds }`.
+- La API calcula los días, no los recibe. Usa las reglas de `app/src/courses/planSchedule.ts`, un archivo sin dependencias que se copia con sus pruebas: `limitOf`, `isValid` y `replan`.
+- Rechazos: 400 `VALIDATION` si los días, el tiempo o las fechas no sirven; 422 `PLAN_TOO_LONG` si lo pendiente no cabe hasta `limitDate`.
+- `startDate` y `limitDate` quedan fijos desde el día de inicio. Antes de ese día se pueden cambiar. `startDate` y `from` no pueden ser anteriores a hoy, con un día de tolerancia por zona horaria.
+- El tope limita el plan, no el acceso al curso.
+- `GET /api/catalog`: `personalPlan: true` en un curso muestra este beneficio en su ficha.
 
 ## Ver los logos oficiales en local
 El sitio publicado muestra un emblema propio por certificación y por curso. Para ver los logos oficiales en tu equipo, déjalos en `app/logos-locales/` como `clf-c02.png`, `aif-c01.png`, `saa-c03.png`, `pmp-201.png` (certificación y curso PMP), `capm-101.png` y `sm-101.png`, y recarga `http://127.0.0.1:4173`. Solo los sirven `npm run dev` y `npm run preview`: Git ignora la carpeta y `npm run build` no la copia. Publicarlos requiere permiso de AWS, PMI y Scrum.org.

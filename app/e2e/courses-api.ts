@@ -1,4 +1,7 @@
 import type { Page, Route } from '@playwright/test'
+import { sessionBlocks } from '../src/courses/planBlocks'
+import { limitOf, replan } from '../src/courses/planSchedule'
+import type { PersonalPlan, PlanBlock, StudyPlan } from '../src/courses/types'
 import { mockQuestions, type CertId } from './helpers'
 
 /**
@@ -19,6 +22,21 @@ const course = {
   accessDays: 365, contentNotice: 'Aviso de ejemplo.',
   modules: [{ moduleId: 'm1', title: 'Módulo de ejemplo', summary: '', lessons, practiceAssessmentId: 'm1-practica' }],
 }
+const block = (blockId: string, kind: PlanBlock['kind'], title: string, minutes: number, extra = {}): PlanBlock => ({ blockId, kind, title, minutes, ...extra })
+const studyPlan: StudyPlan = {
+  weeks: 2,
+  sessionsPerWeek: 1,
+  calendar: [
+    { week: 1, sessions: [{ kind: 'lesson', lessonId: 'l1', title: 'Sesión de ejemplo', minutes: 120, blocks: [
+      block('s1-a', 'lesson', 'Lección de ejemplo', 5, { lessonId: 'l1' }), block('s1-b', 'exercise', 'Ejercicio de ejemplo', 30),
+      block('s1-c', 'practice', 'Preguntas de ejemplo', 60, { domainId: 'people' }), block('s1-d', 'review', 'Repaso de ejemplo', 25),
+    ] }] },
+    { week: 2, sessions: [
+      { kind: 'lesson', lessonId: 'l2', title: 'Segunda sesión', minutes: 5 },
+      { kind: 'exam', assessmentId: 'final', title: 'Simulacro de ejemplo', minutes: 240 },
+    ] },
+  ],
+}
 const config = (assessmentId: string, kind: string, extra = {}) => ({
   assessmentId, kind, title: kind === 'final' ? 'Simulacro de ejemplo' : 'Cuestionario de ejemplo',
   questionCount: 2, timeLimitSeconds: null, passingScore: 0.7, maxAttempts: null, ...extra,
@@ -28,7 +46,12 @@ const questions = [
   { questionId: 'q2', type: 'multiple', stem: '¿Qué números son pares?', right: ['a', 'c'], choices: [['a', 'Dos'], ['b', 'Tres'], ['c', 'Seis']] },
 ]
 
+const allBlocks = studyPlan.calendar.flatMap((w) => w.sessions).flatMap(sessionBlocks)
+
 export interface FakeApi {
+  /** The API has study plans and saves the personal one. */
+  plans: boolean
+  plan: PersonalPlan | null
   enrolled: boolean
   /** Certifications whose practice tests were bought on their own. */
   practice: string[]
@@ -39,9 +62,10 @@ export interface FakeApi {
 }
 
 export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): Promise<FakeApi> {
-  const api: FakeApi = { enrolled: false, practice: [], payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
+  const api: FakeApi = { plans: false, plan: null, enrolled: false, practice: [], payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
+  const ticked = new Set<string>()
   let submitted = false
   let visited: string | null = null
   let buying = ''
@@ -137,7 +161,22 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     if (!api.enrolled) return fail(403, 'NO_ACCESS', 'No tienes una matrícula vigente en este curso')
     const base = `/api/campus/courses/${COURSE}`
     if (path === base) {
-      return json({ course, enrollment: { expiresAt: '2027-12-24T12:00:00Z' }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
+      return json({ course: api.plans ? { ...course, studyPlan } : course, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: '2027-12-24T12:00:00Z' }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
+    }
+    if (path === `${base}/plan`) {
+      const { startDate, from, weekdays, minutesPerDay } = body as { startDate: string; from: string; weekdays: number[]; minutesPerDay: number }
+      const limitDate = limitOf(startDate)
+      const done = new Set([...ticked, 'final', ...allBlocks.filter((b) => b.lessonId && completed.has(b.lessonId)).map((b) => b.blockId)])
+      const days = replan(api.plan?.days ?? [], allBlocks, done, { weekdays, minutesPerDay }, from, limitDate)
+      if (!days) return fail(422, 'PLAN_TOO_LONG', 'El plan supera los 3 meses')
+      api.plan = { startDate, limitDate, weekdays, minutesPerDay, days }
+      return json(api.plan)
+    }
+    const tick = /\/plan\/blocks\/([^/]+)$/.exec(path)
+    if (tick) {
+      if ((body as { done: boolean }).done) ticked.add(tick[1])
+      else ticked.delete(tick[1])
+      return json({ tickedBlockIds: [...ticked] })
     }
     if (path === `${base}/resources/r1`) return route.fulfill({ headers, contentType: 'application/octet-stream', body: 'x' })
     const lesson = /\/lessons\/([^/]+)(\/activity)?$/.exec(path)

@@ -25,6 +25,7 @@ import {
   outlines,
   paceText,
   PMI_MARKS,
+  rhythmText,
   type CourseOutline,
 } from './outlines'
 import type { CatalogResponse } from './types'
@@ -86,8 +87,9 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
   const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
   const numbers = lessonNumbers(course?.modules ?? [])
+  const rhythm = rhythmText(outline)
   const facts: Fact[] = [
-    { value: `${outline.hours.toLocaleString('es-CL')} h`, label: 'duración estimada' },
+    ...(outline.hours === undefined ? [] : [{ value: `${outline.hours.toLocaleString('es-CL')} h`, label: 'duración estimada' }]),
     { value: outline.modules.length, label: 'módulos' },
     { value: lessonCount(outline), label: 'clases' },
     { value: mockExam.questions, label: 'preguntas en el simulador' },
@@ -98,6 +100,12 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
     <div className="stack">
       <PagePanel title={outline.title} back={{ to: '/cursos', label: 'Todos los cursos' }} emblem={<Emblem id={courseId} />}>
         <p className="lead">{outline.summary}</p>
+        {rhythm && (
+          <>
+            <p className={styles.rhythm}>{rhythm}</p>
+            <p>Cada sesión combina una clase breve, un ejercicio, preguntas de práctica y repaso.</p>
+          </>
+        )}
         <p className={styles.pace}>A tu ritmo. {paceText(outline)}: entras cuando puedes y sigues donde quedaste.</p>
         <Facts facts={facts} />
       </PagePanel>
@@ -182,8 +190,14 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             ownedText="Ya estás inscrito en este curso."
           />
           <ul className={common.small}>
-            <li>Duración estimada: {durationText(outline)}, con el simulador</li>
+            {rhythm && (
+              <li>
+                <strong>{rhythm}</strong>
+              </li>
+            )}
+            {outline.hours !== undefined && <li>Duración estimada: {durationText(outline)}, con el simulador</li>}
             <li>{paceText(outline)}, a tu ritmo</li>
+            {course?.personalPlan && <li>Tu propio calendario: eliges los días y el tiempo, hasta 3 meses</li>}
             <li>{plural(lessonCount(outline), 'clase', 'clases')} y cuestionarios por módulo</li>
             <li>Simulador de {mockExam.questions} preguntas</li>
             {bank !== null && (

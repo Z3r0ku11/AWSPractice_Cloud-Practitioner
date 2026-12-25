@@ -1,6 +1,6 @@
-import type { AssessmentConfig, CourseModule, Lesson } from './types'
+import type { AssessmentConfig, CourseModule, GradesResponse, Lesson } from './types'
 
-export type ItemKind = 'reading' | 'workshop' | 'quiz' | 'exam'
+export type ItemKind = 'reading' | 'workshop' | 'quiz' | 'exam' | 'exercise' | 'practice' | 'review'
 
 /** The source numbers its lessons by exam task ("1.2b Conversar…"). The person sees one running number instead. */
 export const lessonTitle = (title: string) => title.replace(/^\d+\.\d+[a-z]?\.?\s+/i, '')
@@ -20,3 +20,7 @@ export function assessmentMeta(a: AssessmentConfig): string {
   const minutes = a.timeLimitSeconds === null ? '' : ` · ${Math.round(a.timeLimitSeconds / 60)} min`
   return `${a.questionCount} preguntas${minutes}`
 }
+
+/** Quizzes and mock exams of the course with an approved attempt. */
+export const passedIds = (grades: GradesResponse | null, courseId: string): ReadonlySet<string> =>
+  new Set(grades?.grades.filter((g) => g.passed && g.courseId === courseId).map((g) => g.assessmentId))

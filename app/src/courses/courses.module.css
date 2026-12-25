@@ -1,3 +1,10 @@
+.rhythm {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
 .cardTop {
   display: flex;
   flex-direction: column;

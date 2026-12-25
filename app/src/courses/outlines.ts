@@ -16,10 +16,12 @@ export interface CourseOutline {
   /** What the person will be able to do, in a few lines. */
   learn: readonly string[]
   modules: readonly { title: string; lessons: number; minutes: number }[]
-  /** Whole course: classes, activities, practice and mock exam. Estimated from the texts, not measured with students. */
-  hours: number
+  /** Whole course: classes, activities, practice and mock exam. Estimated from the texts, not measured with students. Missing: not known yet. */
+  hours?: number
   /** Shortest and longest class. */
   lessonMinutes: readonly [number, number]
+  /** Suggested rhythm, for courses with a weekly plan. */
+  rhythm?: { months: number; perWeek: number; sessionHours: number }
   mockExam: { questions: number; minutes: number }
   notices: readonly string[]
   /** Certification of this site with the matching question bank, if any. */
@@ -46,21 +48,21 @@ export const outlines: readonly CourseOutline[] = [
       'Relacionar el proyecto con el valor, el cumplimiento y el cambio en la organización.',
     ],
     modules: [
-      { title: 'Fundamentos y examen', lessons: 11, minutes: 62 },
-      { title: 'Personas', lessons: 17, minutes: 105 },
-      { title: 'Proceso', lessons: 28, minutes: 163 },
-      { title: 'Entorno de negocio', lessons: 18, minutes: 109 },
-      { title: 'Tendencias y preparación final', lessons: 5, minutes: 28 },
+      { title: 'Fundamentos y examen', lessons: 5, minutes: 47 },
+      { title: 'Personas', lessons: 7, minutes: 75 },
+      { title: 'Proceso', lessons: 11, minutes: 113 },
+      { title: 'Entorno de negocio', lessons: 7, minutes: 73 },
+      { title: 'Tendencias y preparación final', lessons: 2, minutes: 20 },
     ],
-    hours: 14,
-    lessonMinutes: [4, 8],
+    lessonMinutes: [7, 14],
+    rhythm: { months: 3, perWeek: 3, sessionHours: 2 },
     mockExam: { questions: 180, minutes: 240 },
     notices: [
       'Curso independiente: no está afiliado a PMI ni cuenta con su aprobación o patrocinio.',
       PMI_MARKS,
       'Textos, casos y preguntas originales. Las preguntas no provienen del examen real.',
       'Completar el curso no garantiza aprobar el examen ni que PMI acepte la postulación.',
-      'La duración estimada es menor que las 35 horas de formación que PMI pide para postular al PMP.',
+      'PMI pide 35 horas de formación para postular al PMP y decide qué formación acepta. Este curso no garantiza cumplir ese requisito.',
     ],
     certificationId: 'pmp-2026',
     practice: [
@@ -143,9 +145,14 @@ export const lessonCount = (o: CourseOutline) => o.modules.reduce((n, m) => n + 
 export const lessonSegments = (o: CourseOutline) => o.modules.map((m) => ({ name: m.title, value: m.lessons }))
 
 /** "unas 14,5 horas" */
-export const durationText = (o: CourseOutline) => `unas ${o.hours.toLocaleString('es-CL')} horas`
+export const durationText = (o: CourseOutline) =>
+  o.hours === undefined ? null : `unas ${o.hours.toLocaleString('es-CL')} horas`
 
-/** "Clases de 4 a 8 minutos" */
+/** "3 meses, 3 sesiones por semana de 2 horas" */
+export const rhythmText = ({ rhythm }: CourseOutline) =>
+  rhythm ? `${rhythm.months} meses, ${rhythm.perWeek} sesiones por semana de ${rhythm.sessionHours} horas` : null
+
+/** "Clases de 7 a 14 minutos" */
 export const paceText = (o: CourseOutline) => `Clases de ${o.lessonMinutes[0]} a ${o.lessonMinutes[1]} minutos`
 
 /** "45 min", "2 h 43 min" */

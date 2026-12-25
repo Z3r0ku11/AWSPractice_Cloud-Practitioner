@@ -6,7 +6,7 @@ import { bankPhrase, capitalize } from '../lib/format'
 import { coursesConfig } from './config'
 import styles from './courses.module.css'
 import { formatClp } from './format'
-import { durationText, INDEPENDENCE, lessonCount, lessonSegments, outlines, paceText, PMI_MARKS } from './outlines'
+import { durationText, INDEPENDENCE, lessonCount, lessonSegments, outlines, paceText, PMI_MARKS, rhythmText } from './outlines'
 import { useToken } from './session'
 import type { CatalogResponse } from './types'
 import { useApi } from './useApi'
@@ -41,12 +41,15 @@ export default function CourseCards() {
               <h3>{o.title}</h3>
               <p>{o.summary}</p>
               <SegmentBand label="Clases por módulo" unit="clases" accent={o.accent} segments={lessonSegments(o)} />
+              {rhythmText(o) && <p className={styles.rhythm}>{rhythmText(o)}</p>}
               <p className="muted">
                 {o.modules.length} módulos y {lessonCount(o)} clases.
               </p>
-              <p>
-                <strong>Duración estimada: {durationText(o)}</strong>
-              </p>
+              {o.hours !== undefined && (
+                <p>
+                  <strong>Duración estimada: {durationText(o)}</strong>
+                </p>
+              )}
               <p>{paceText(o)}, a tu ritmo.</p>
               <p>
                 <strong>Simulador de {o.mockExam.questions} preguntas</strong>

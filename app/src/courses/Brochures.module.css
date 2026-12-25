@@ -29,6 +29,15 @@
   font-variant-numeric: tabular-nums;
 }
 
+.rhythm {
+  margin: var(--space-5) 0 0;
+  color: var(--color-mark);
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
 .body.body > * + * {
   margin-top: var(--space-6);
 }

@@ -38,6 +38,9 @@ export interface Course {
   accessDays: number | null
   contentNotice?: string
   modules: CourseModule[]
+  studyPlan?: StudyPlan
+  /** The API can save a personal plan for this course. */
+  personalPlan?: boolean
 }
 
 export interface CatalogResponse {
@@ -105,12 +108,59 @@ export interface CourseResource {
   lessonIds?: string[]
 }
 
+/** One part of a study session. */
+export interface PlanBlock {
+  /** Never changes: plans and ticks are saved with it. */
+  blockId: string
+  /** The API knows when a `lesson`, `workshop`, `quiz` or `exam` is done. The person ticks the rest. */
+  kind: 'lesson' | 'workshop' | 'quiz' | 'exam' | 'exercise' | 'practice' | 'review'
+  title: string
+  minutes: number
+  lessonId?: string
+  assessmentId?: string
+  /** For `practice`: domain and task of the question bank. */
+  domainId?: string
+  taskId?: string
+}
+
+export interface PlanSession {
+  kind: 'lesson' | 'workshop' | 'exam'
+  title: string
+  minutes: number
+  lessonId?: string
+  assessmentId?: string
+  /** Missing: the session is only its class, workshop or exam. */
+  blocks?: PlanBlock[]
+}
+
+/** The rhythm that the course suggests. */
+export interface StudyPlan {
+  weeks: number
+  sessionsPerWeek: number
+  calendar: { week: number; sessions: PlanSession[] }[]
+}
+
+/** The calendar that the person made, saved in the account. */
+export interface PersonalPlan {
+  /** First start. A later change does not move it, nor the limit. */
+  startDate: string
+  /** Three months after the start. */
+  limitDate: string
+  weekdays: number[]
+  minutesPerDay: number
+  days: { date: string; blockIds: string[] }[]
+}
+
 export interface CampusCourseResponse {
   course: Course
   enrollment: { expiresAt: string | null }
   progress: { total: number; completed: number; ratio: number; completedIds: string[]; lastLessonId: string | null }
   assessments: AssessmentConfig[]
   resources: CourseResource[]
+  /** Null: not made yet. Missing: this API does not save plans, and the site does not offer them. */
+  personalPlan?: PersonalPlan | null
+  /** Blocks that the person ticked. Missing: this API does not save ticks. */
+  tickedBlockIds?: string[]
 }
 
 export interface LessonResponse {

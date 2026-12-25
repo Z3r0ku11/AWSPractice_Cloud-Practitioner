@@ -5,7 +5,7 @@ import { getCertification } from '../certifications'
 import { useAccess } from './access'
 import styles from './courses.module.css'
 import { ResourceList } from './Resources'
-import CourseIndex from './CourseIndex'
+import CourseContents from './CourseContents'
 import { lessonTitle } from './courseItems'
 import { formatDate } from './format'
 import { outlineOf } from './outlines'
@@ -145,13 +145,7 @@ function CourseHome({ courseId }: { courseId: string }) {
         )}
       </PagePanel>
 
-      <section aria-labelledby="contenido" className="stack">
-        <div>
-          <h2 id="contenido">Contenido del curso</h2>
-          <p className="muted">La casilla se marca sola cuando terminas una clase o apruebas un cuestionario.</p>
-        </div>
-        <CourseIndex courseId={courseId} data={state.data} openAt={next?.lessonId} />
-      </section>
+      <CourseContents courseId={courseId} data={state.data} openAt={next?.lessonId} />
 
       {general.length > 0 && (
         <section aria-labelledby="material">
