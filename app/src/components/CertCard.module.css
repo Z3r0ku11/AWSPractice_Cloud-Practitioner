@@ -1,32 +1,39 @@
 .card {
-  border-top: 6px solid var(--color-accent-aws);
+  display: flex;
+  flex-direction: column;
 }
 
-.pmp {
-  border-top-color: var(--color-accent-pmp);
+.card h3 {
+  margin-bottom: var(--space-1);
 }
 
-.aws {
-  border-top-color: var(--color-accent-aws);
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
 }
 
 .code {
-  margin: 0;
-  font-size: 0.85rem;
+  font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: 0.04em;
+}
+
+.heaviest {
+  font-size: 0.95rem;
   color: var(--color-text-muted);
 }
 
 .facts {
-  margin: 0 0 var(--space-4);
+  margin: auto 0 var(--space-4);
 }
 
 .facts div {
   display: flex;
   justify-content: space-between;
   gap: var(--space-3);
-  padding: var(--space-1) 0;
+  padding: var(--space-2) 0;
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -38,6 +45,12 @@
   margin: 0;
   font-weight: 600;
   text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions :global(.btn) {
+  flex: 1;
+  padding-inline: var(--space-3);
 }
 
 .sub {

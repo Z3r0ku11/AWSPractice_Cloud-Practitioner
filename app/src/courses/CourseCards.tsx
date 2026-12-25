@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom'
+import SegmentBand from '../components/SegmentBand'
 import { coursesConfig } from './config'
 import styles from './courses.module.css'
 import { formatClp } from './format'
-import { lessonCount, outlines } from './outlines'
+import { lessonCount, lessonSegments, outlines } from './outlines'
 import type { CatalogResponse } from './types'
 import { ErrorNotice } from './ui'
 import { useApi } from './useApi'
@@ -13,7 +14,7 @@ export default function CourseCards() {
   return (
     <>
       {catalog.status === 'error' && <ErrorNotice error={catalog.error} onRetry={catalog.retry} />}
-      <div className="grid">
+      <div className="grid grid-fit">
         {outlines.map((o) => {
           const product =
             catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === o.courseId)?.product : null
@@ -24,10 +25,11 @@ export default function CourseCards() {
               </p>
               <h3>{o.title}</h3>
               <p>{o.summary}</p>
+              <SegmentBand label="Lecciones por módulo" unit="lecciones" accent={o.accent} segments={lessonSegments(o)} />
               <p className="muted">
                 {o.modules.length} módulos, {lessonCount(o)} lecciones y un simulacro de {o.mockExam.questions} preguntas.
               </p>
-              <div>
+              <div className={styles.cardEnd}>
                 {catalog.status !== 'error' && (
                   <p className={product?.active ? styles.price : 'muted'}>
                     {catalog.status === 'loading'

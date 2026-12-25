@@ -53,7 +53,7 @@ export default function FormulasPMP() {
   }
 
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Fórmulas PMP</h1>
       <p className="muted">
         Practica los cálculos de valor ganado, estimación, ruta crítica y riesgo con escenarios reproducibles. Los

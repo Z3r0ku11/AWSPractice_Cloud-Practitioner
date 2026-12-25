@@ -11,6 +11,7 @@ export interface CourseOutline {
   courseId: string
   title: string
   exam: string
+  accent: 'pmp' | 'scrum'
   summary: string
   modules: readonly { title: string; lessons: number }[]
   mockExam: { questions: number; minutes: number }
@@ -28,6 +29,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'pmp-201',
     title: 'Preparación para el examen PMP',
     exam: 'PMP',
+    accent: 'pmp',
     summary: 'Para quienes ya dirigen proyectos y van a rendir el examen vigente desde julio de 2026.',
     modules: [
       { title: 'Fundamentos y examen', lessons: 4 },
@@ -55,6 +57,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'capm-101',
     title: 'Preparación para el examen CAPM',
     exam: 'CAPM',
+    accent: 'pmp',
     summary: 'Para quienes comienzan en gestión de proyectos y buscan su primera certificación de PMI.',
     modules: [
       { title: 'Bienvenida', lessons: 1 },
@@ -76,6 +79,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'sm-101',
     title: 'Scrum Master: fundamentos y práctica',
     exam: 'Scrum Master',
+    accent: 'scrum',
     summary: 'Para quienes comienzan como Scrum Master o preparan la evaluación PSM I. No exige experiencia previa.',
     modules: [
       { title: 'Fundamentos de Scrum', lessons: 4 },
@@ -100,3 +104,5 @@ export const outlines: readonly CourseOutline[] = [
 export const outlineOf = (courseId: string) => outlines.find((o) => o.courseId === courseId)
 
 export const lessonCount = (o: CourseOutline) => o.modules.reduce((n, m) => n + m.lessons, 0)
+
+export const lessonSegments = (o: CourseOutline) => o.modules.map((m) => ({ name: m.title, value: m.lessons }))

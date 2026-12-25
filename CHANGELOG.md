@@ -1,4 +1,11 @@
 # Changelog
+## Unreleased - Rediseño de la portada y del estilo
+- Portada nueva: pregunta real para responder al instante, certificaciones con el peso de cada dominio, cursos y pasos para prepararse.
+- Sistema visual nuevo en todas las pantallas, claro y oscuro (`.kiro/steering/design-system.md`). Fuentes servidas desde el sitio.
+- Menú de 12 enlaces reducido a 4 y dos grupos; menú propio para teléfono; pie con todas las secciones; título de pestaña por página.
+- Correcciones: «Saltar al contenido» llevaba a «Página no encontrada»; las páginas nuevas se abrían a la altura de la anterior; las explicaciones perdían sus saltos de línea.
+- No cambian los bancos, el progreso guardado, la API de cursos ni las direcciones.
+
 ## Unreleased - Cursos PMP, CAPM y Scrum Master
 - Sección Cursos: catálogo, ficha, ingreso, compra con Webpay, campus por módulos, lecciones, cuestionarios, simulacro y certificado. Usa la API de cursos (`docs/courses.md`).
 - Sin `VITE_COURSES_API_URL` solo se ven los temarios, con inscripciones cerradas. Los flujos de despliegue no cambian.

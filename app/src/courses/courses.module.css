@@ -1,28 +1,54 @@
 .cardTop {
-  border-top: 6px solid var(--color-accent-pmp);
   display: flex;
   flex-direction: column;
 }
 
+/* Price and button line up across cards. */
+.cardEnd,
 .cardTop > :last-child {
   margin-top: auto;
+  padding-top: var(--space-3);
+}
+
+.syllabus {
+  padding-left: calc(var(--space-5) + 1.25rem);
+}
+
+.syllabus li {
+  padding: var(--space-1) 0 var(--space-1) var(--space-1);
+}
+
+.buy .price {
+  font-size: 2.25rem;
+}
+
+.buy :global(.btn) {
+  width: 100%;
+  margin-bottom: var(--space-3);
+}
+
+.buy ul {
+  padding-left: var(--space-4);
 }
 
 .price {
-  font-size: 1.5rem;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
   font-weight: 700;
-  margin: 0 0 var(--space-2);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 var(--space-3);
 }
 
 .layout {
   display: grid;
-  gap: var(--space-5);
+  gap: var(--space-6);
   grid-template-columns: minmax(0, 1fr);
 }
 
 @media (min-width: 52rem) {
   .layout {
-    grid-template-columns: minmax(0, 1fr) 18rem;
+    grid-template-columns: minmax(0, 1fr) 20rem;
     align-items: start;
   }
 }
@@ -33,13 +59,42 @@
 }
 
 .module summary {
-  padding: var(--space-3) var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 3.5rem;
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-lg);
   cursor: pointer;
   font-weight: 600;
+  list-style: none;
+}
+
+.module summary::-webkit-details-marker {
+  display: none;
+}
+
+.module summary::after {
+  content: '';
+  flex-shrink: 0;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-left: auto;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-25%) rotate(45deg);
+}
+
+.module[open] summary::after {
+  transform: translateY(25%) rotate(225deg);
+}
+
+.module summary:hover {
+  background: var(--color-surface-alt);
 }
 
 .moduleBody {
-  padding: 0 var(--space-4) var(--space-4);
+  padding: 0 var(--space-5) var(--space-5);
 }
 
 .lessons {
@@ -58,14 +113,11 @@
 }
 
 .bar {
-  width: 100%;
-  height: 0.75rem;
-  accent-color: var(--color-bar);
+  margin-bottom: var(--space-2);
 }
 
 .prose {
-  max-width: 44rem;
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 .prose h2,
@@ -88,40 +140,49 @@
 .map {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-1);
+  gap: var(--space-2);
   list-style: none;
-  margin: var(--space-3) 0 0;
+  margin: 0;
   padding: 0;
 }
 
 .mapButton {
-  min-width: 2.75rem;
-  min-height: 2.25rem;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 2px solid var(--color-border-strong);
+  border-radius: 50%;
   background: var(--color-surface);
+  font-size: 0.95rem;
+  font-weight: 600;
   cursor: pointer;
 }
 
 .answered {
-  background: var(--color-info-bg);
-  color: var(--color-info-fg);
-  font-weight: 700;
+  background: var(--color-mark);
+  border-color: var(--color-mark);
+  color: var(--color-on-mark);
 }
 
 .flagged {
+  background: var(--color-warn-bg);
   border: 2px dashed var(--color-warn-fg);
+  color: var(--color-warn-fg);
 }
 
 .current {
-  outline: 3px solid var(--color-focus);
+  box-shadow:
+    0 0 0 2px var(--color-surface),
+    0 0 0 4px var(--color-focus);
 }
 
 .certificate {
   text-align: center;
-  padding: var(--space-6);
+  padding: clamp(2rem, 6vw, 4rem) var(--space-5);
+  outline: 1px solid var(--color-border-strong);
+  outline-offset: -0.75rem;
 }
 
 .certificate h2 {
-  font-size: 1.75rem;
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 2.75rem);
 }

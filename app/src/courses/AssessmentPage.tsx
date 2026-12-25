@@ -36,7 +36,7 @@ function Assessment({ courseId, assessmentId }: { courseId: string; assessmentId
   if (attempt?.status === 'IN_PROGRESS') return <Runner key={attempt.attemptId} attempt={attempt} onDone={setAttempt} />
   if (attempt) {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         {back}
         <Result
           attempt={attempt}
@@ -50,7 +50,7 @@ function Assessment({ courseId, assessmentId }: { courseId: string; assessmentId
   }
   if (eligibility.status !== 'ready') {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         <AccountBar />
         {back}
         {eligibility.status === 'error' ? (
@@ -75,7 +75,7 @@ function Assessment({ courseId, assessmentId }: { courseId: string; assessmentId
     }
   }
   return (
-    <div className="stack">
+    <div className="stack narrow">
       {back}
       <h1>{config.title}</h1>
       <ul>
@@ -216,7 +216,7 @@ function Runner({ attempt, onDone }: { attempt: AttemptView; onDone: (a: Attempt
   }
 
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>{attempt.title}</h1>
       <div className={quiz.meta}>
         <h2 ref={heading} tabIndex={-1}>
@@ -261,7 +261,12 @@ function Runner({ attempt, onDone }: { attempt: AttemptView; onDone: (a: Attempt
         <button type="button" className="btn" disabled={index === 0} onClick={() => goTo(index - 1)}>
           Anterior
         </button>
-        <button type="button" className="btn" disabled={index === total - 1} onClick={() => goTo(index + 1)}>
+        <button
+          type="button"
+          className={index === total - 1 ? 'btn' : 'btn btn-primary'}
+          disabled={index === total - 1}
+          onClick={() => goTo(index + 1)}
+        >
           Siguiente
         </button>
         <button
@@ -273,7 +278,12 @@ function Runner({ attempt, onDone }: { attempt: AttemptView; onDone: (a: Attempt
         >
           {answer.flagged ? 'Quitar marca' : 'Marcar para revisar'}
         </button>
-        <button type="button" className="btn btn-primary" disabled={submitting} onClick={() => setConfirming(true)}>
+        <button
+          type="button"
+          className={index === total - 1 ? 'btn btn-primary' : 'btn'}
+          disabled={submitting}
+          onClick={() => setConfirming(true)}
+        >
           {submitting ? 'Entregando…' : 'Entregar'}
         </button>
       </div>

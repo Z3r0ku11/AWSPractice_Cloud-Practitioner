@@ -26,7 +26,7 @@ const STATUS_OPTIONS: { value: StatusFilter; label: string }[] = [
 export default function Flashcards() {
   const { status, message, retry, cert, list, setCert } = useCertParam()
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Flashcards</h1>
       {status === 'loading' && <p role="status">Cargando catálogo…</p>}
       {status === 'error' && (
@@ -290,7 +290,7 @@ function CardView(p: CardProps) {
           <p>
             <strong>Respuesta correcta:</strong> {correct.join(' | ')}
           </p>
-          <p>{card.explanation ?? 'Sin explicación disponible.'}</p>
+          <p className="explanation">{card.explanation ?? 'Sin explicación disponible.'}</p>
         </div>
       ) : (
         <div>

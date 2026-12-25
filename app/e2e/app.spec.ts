@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
-import { answerCurrent, mockBanks, startSession } from './helpers'
+import { answerCurrent, mockBanks, openFromNav, startSession } from './helpers'
 
 test.describe('catalog and navigation', () => {
   test('with no active bank every certification shows Banco en preparación and cannot start', async ({ page }) => {
@@ -54,16 +54,63 @@ test.describe('catalog and navigation', () => {
       'Mi progreso',
       'Historial',
       'Configuración',
-      'Inicio',
     ]
     for (const name of items) {
-      await page.getByRole('navigation', { name: 'Principal' }).getByRole('link', { name, exact: true }).click()
+      await openFromNav(page, name)
       await expect(page.getByRole('heading', { level: 1, name, exact: true })).toBeVisible()
+      await expect(page).toHaveTitle(`${name} | Certification Practice Hub`)
     }
+    await page.getByRole('link', { name: /Practice Hub.*inicio/ }).click()
+    await expect(page.getByRole('heading', { level: 1, name: 'Practica el examen antes de rendirlo' })).toBeVisible()
     await page.goto('/#/guia-examen')
     await expect(page.getByText('Próximamente')).toBeVisible()
     await page.goto('/#/mi-estudio')
     await expect(page.getByRole('heading', { level: 1, name: 'Centro de estudio' })).toBeVisible()
+  })
+
+  test('menu groups close with Escape and outside clicks, and the phone menu shows every section', async ({ page }) => {
+    await page.goto('/')
+    const group = page.getByRole('button', { name: 'Estudiar' })
+    const inside = page.getByRole('navigation', { name: 'Principal' }).getByRole('link', { name: 'Flashcards' })
+    await group.click()
+    await expect(inside).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(inside).toBeHidden()
+    await expect(group).toBeFocused()
+    await group.click()
+    await page.getByRole('heading', { level: 1 }).click()
+    await expect(inside).toBeHidden()
+
+    await page.setViewportSize({ width: 375, height: 800 })
+    await page.getByRole('button', { name: 'Menú' }).click()
+    await inside.click()
+    await expect(page.getByRole('heading', { level: 1, name: 'Flashcards' })).toBeVisible()
+    await expect(inside).toBeHidden()
+  })
+
+  test('a new page opens at its top, and the skip link keeps the page', async ({ page }) => {
+    await page.goto('/')
+    await page.getByRole('link', { name: 'Configurar un simulacro' }).click()
+    await expect(page.getByRole('heading', { level: 1, name: 'Simulacro' })).toBeVisible()
+    expect(await page.evaluate(() => window.scrollY)).toBe(0)
+    await page.getByRole('link', { name: 'Saltar al contenido' }).focus()
+    await page.keyboard.press('Enter')
+    await expect(page.getByRole('main')).toBeFocused()
+    await expect(page.getByRole('heading', { level: 1, name: 'Simulacro' })).toBeVisible()
+  })
+
+  test('the home question explains the answer and leads to practice', async ({ page }) => {
+    await page.goto('/')
+    const sample = page.getByRole('region', { name: 'Responde una ahora' })
+    await sample.getByRole('button', { name: /Evitar/ }).click()
+    await expect(sample.getByRole('status')).toContainText('No era esa.')
+    await expect(sample.getByRole('button', { name: /Explotar/ })).toContainText('Correcta')
+    await sample.getByRole('button', { name: 'AWS', exact: true }).click()
+    await expect(sample.getByRole('status')).toBeEmpty()
+    await sample.getByRole('button', { name: /AWS Budgets/ }).click()
+    await expect(sample.getByRole('status')).toContainText('Acertaste.')
+    await sample.getByRole('link', { name: 'Seguir con más preguntas' }).click()
+    await expect(page.getByLabel('Certificación')).toHaveValue('clf-c02')
   })
 
   test('dashboard shows "Sin datos" before any answer', async ({ page }) => {
@@ -193,11 +240,18 @@ test.describe('layout and theme', () => {
 })
 
 test.describe('accessibility smoke (axe)', () => {
-  test('Inicio has no detectable violations', async ({ page }) => {
+  test('Inicio and the main pages have no detectable violations in either theme', async ({ page }) => {
     await page.goto('/')
-    await expect(page.getByRole('article').first()).toBeVisible()
-    const results = await new AxeBuilder({ page }).analyze()
-    expect(results.violations).toEqual([])
+    for (const colorScheme of ['light', 'dark'] as const) {
+      await page.emulateMedia({ colorScheme })
+      for (const route of ['/', '/#/certificaciones', '/#/certificaciones/pmp-2026', '/#/practica', '/#/simulacro', '/#/progreso', '/#/configuracion']) {
+        await page.goto(route)
+        await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+        await expect(page.getByText(/^Cargando/)).toHaveCount(0)
+        if (route === '/') await page.getByRole('button', { name: /Evitar/ }).click()
+        expect((await new AxeBuilder({ page }).analyze()).violations, `${colorScheme} ${route}`).toEqual([])
+      }
+    }
   })
 
   test('Quiz has no detectable violations', async ({ page }) => {

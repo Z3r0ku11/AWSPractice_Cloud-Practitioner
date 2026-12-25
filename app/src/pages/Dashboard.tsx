@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import DomainChart from '../components/DomainChart'
+import PagePanel from '../components/PagePanel'
 import PmpInsights from '../components/PmpInsights'
+import SegmentBand from '../components/SegmentBand'
 import { computeDomainMetrics, computeMetrics, weakestDomains } from '../engines/analytics'
 import { planExam } from '../engines/exam'
 import { useBank } from '../hooks/useData'
@@ -98,18 +100,23 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
 
   return (
     <div className="stack">
-      <section>
-        <h1>
-          {cert.code}: panel
-        </h1>
+      <PagePanel title={`${cert.code}: panel`} back={{ to: '/certificaciones', label: 'Todas las certificaciones' }}>
         <p className="muted">
           {cert.name}. {bank.data.questions.length} preguntas disponibles. Los porcentajes son un{' '}
           {PERCENT_DISCLAIMER}.
         </p>
-        <Link className="btn btn-primary" to={`/practica?cert=${cert.id}`}>
-          Practicar
-        </Link>
-      </section>
+        <p>
+          <Link className="btn btn-primary" to={`/practica?cert=${cert.id}`}>
+            Practicar
+          </Link>
+        </p>
+        <SegmentBand
+          label="Peso de cada dominio en el examen"
+          unit="%"
+          accent={cert.accent}
+          segments={cert.domains.map((d) => ({ name: d.name, value: d.weightPercent }))}
+        />
+      </PagePanel>
 
       <section aria-labelledby="simulacro-estado">
         <h2 id="simulacro-estado">Simulacro</h2>

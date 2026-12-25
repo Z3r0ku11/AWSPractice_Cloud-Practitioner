@@ -86,7 +86,7 @@ describe('per-domain bars and weakest-domain recommendations (requirement 3)', (
     saveProgress(progress, undefined, scopeOf('clf-c02'))
     await renderDashboard()
 
-    const chart = screen.getByRole('img')
+    const chart = screen.getByRole('img', { name: /aciertos por dominio/ })
     expect(chart.getAttribute('aria-label')).toBe(
       'Porcentaje de aciertos por dominio: D1 100 %, D2 0 %, D3 50 %',
     ) // D4 has no data and is not drawn
@@ -132,7 +132,7 @@ describe('"Sin datos" instead of 0 (requirement 2)', () => {
     expect(screen.getByText(/Sin datos: aún no hay respuestas para recomendar/)).toBeTruthy()
     expect(screen.getByText(/Sin datos: todavía no hay sesiones/)).toBeTruthy()
     expect(screen.queryByText('0 %')).toBeNull()
-    expect(screen.queryByRole('img')).toBeNull() // no chart without data
+    expect(screen.queryByRole('img', { name: /aciertos por dominio/ })).toBeNull() // no chart without data
   })
 
   it('shows a real 0 once data exists and every answer is wrong', async () => {

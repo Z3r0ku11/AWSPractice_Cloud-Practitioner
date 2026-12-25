@@ -141,3 +141,14 @@ export async function answerCurrent(page: Page, opts: { check?: boolean } = {}):
   await page.getByRole('radio').first().check()
   return 'single'
 }
+
+/** Follows a link of the main navigation, opening the group that holds it when it is not in view. */
+export async function openFromNav(page: Page, name: string) {
+  const nav = page.getByRole('navigation', { name: 'Principal' })
+  const link = nav.getByRole('link', { name, exact: true })
+  for (const group of ['Estudiar', 'Mi avance']) {
+    if (await link.isVisible()) break
+    await nav.getByRole('button', { name: group }).click()
+  }
+  await link.click()
+}

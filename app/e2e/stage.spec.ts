@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { answerCurrent, counts, startSession } from './helpers'
+import { answerCurrent, counts, openFromNav, startSession } from './helpers'
 
 // Runs only against a deployed STAGE URL (STAGE_URL set). Skipped in the normal local e2e run.
 test.skip(!process.env.STAGE_URL, 'STAGE_URL not set')
@@ -18,8 +18,8 @@ test.describe('STAGE smoke', () => {
     await expect(card('Project Management Professional').getByText(`Muestra limitada (${counts.certifications['pmp-2026'].total})`)).toBeVisible()
     await expect(page.getByText('Sin datos').first()).toBeVisible()
     await expect(page.getByText(/no es material oficial de AWS ni de PMI/)).toBeVisible()
-    for (const name of ['Certificaciones', 'Práctica', 'Guía del examen', 'Mi progreso', 'Historial', 'Inicio']) {
-      await page.getByRole('navigation', { name: 'Principal' }).getByRole('link', { name, exact: true }).click()
+    for (const name of ['Certificaciones', 'Práctica', 'Guía del examen', 'Mi progreso', 'Historial']) {
+      await openFromNav(page, name)
       await expect(page.getByRole('heading', { level: 1, name, exact: true })).toBeVisible()
     }
     expect(problems).toEqual([])

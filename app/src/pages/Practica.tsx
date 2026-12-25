@@ -31,7 +31,7 @@ export default function Practica() {
 
   if (resolved.status === 'loading') {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         <h1>Práctica</h1>
         <p role="status">Cargando catálogo…</p>
       </div>
@@ -39,7 +39,7 @@ export default function Practica() {
   }
   if (resolved.status === 'error') {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         <h1>Práctica</h1>
         <p role="alert" className="notice notice-bad">
           No se pudieron cargar los conteos del catálogo: {resolved.message}{' '}
@@ -52,7 +52,7 @@ export default function Practica() {
   }
   if (!cert) {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         <h1>Práctica</h1>
         <BankInPreparation action="Comenzar práctica" />
       </div>
@@ -60,7 +60,7 @@ export default function Practica() {
   }
 
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Práctica</h1>
       <div className="field">
         <label htmlFor="cert">Certificación</label>

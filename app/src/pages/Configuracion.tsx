@@ -9,7 +9,7 @@ const OPTIONS: { value: ThemeSetting; label: string }[] = [
 export default function Configuracion() {
   const { setting, setSetting } = useTheme()
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Configuración</h1>
       <fieldset className="card field">
         <legend>Tema</legend>

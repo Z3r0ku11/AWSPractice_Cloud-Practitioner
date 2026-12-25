@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import PagePanel from '../components/PagePanel'
+import SegmentBand from '../components/SegmentBand'
 import NotFound from '../pages/NotFound'
 import { buildSignInUrl, simulatedSignIn } from './auth'
 import { goToPayment } from './checkout'
@@ -9,7 +11,7 @@ import styles from './courses.module.css'
 import { formatClp, formatDate } from './format'
 import { ApiError, request } from './http'
 import Markdown from './Markdown'
-import { lessonCount, outlineOf, type CourseOutline } from './outlines'
+import { lessonCount, lessonSegments, outlineOf, type CourseOutline } from './outlines'
 import PracticeLinks from './PracticeLinks'
 import { safeReturnPath, useToken } from './session'
 import type { CatalogResponse, CheckoutResponse, Product, VerifyResponse } from './types'
@@ -21,7 +23,7 @@ export function Cursos() {
   return (
     <div className="stack">
       <h1>Cursos</h1>
-      <p>Prepárate con lecciones, cuestionarios por módulo y un simulacro final. Avanza a tu ritmo.</p>
+      <p className="lead">Prepárate con lecciones, cuestionarios por módulo y un simulacro final. Avanza a tu ritmo.</p>
       {token && (
         <p>
           <Link className="btn" to="/campus">
@@ -96,14 +98,13 @@ export function CursoFicha() {
 
   return (
     <div className="stack">
-      <p>
-        <Link to="/cursos">Volver a los cursos</Link>
-      </p>
-      <h1>{outline.title}</h1>
-      <p>{outline.summary}</p>
+      <PagePanel title={outline.title} back={{ to: '/cursos', label: 'Todos los cursos' }}>
+        <p className="lead">{outline.summary}</p>
+        <SegmentBand label="Lecciones por módulo" unit="lecciones" accent={outline.accent} segments={lessonSegments(outline)} />
+      </PagePanel>
       <div className={styles.layout}>
         <div className="stack">
-          <section aria-labelledby="temario">
+          <section aria-labelledby="temario" className="stack">
             <h2 id="temario">Temario</h2>
             <p className="muted">
               {outline.modules.length} módulos, {lessonCount(outline)} lecciones y un simulacro de{' '}
@@ -126,10 +127,13 @@ export function CursoFicha() {
                 </details>
               ))
             ) : (
-              <ol>
+              <ol className={`card ${styles.syllabus}`}>
                 {outline.modules.map((m) => (
                   <li key={m.title}>
-                    {m.title} ({m.lessons} {m.lessons === 1 ? 'lección' : 'lecciones'})
+                    {m.title}{' '}
+                    <span className="muted">
+                      ({m.lessons} {m.lessons === 1 ? 'lección' : 'lecciones'})
+                    </span>
                   </li>
                 ))}
               </ol>
@@ -156,7 +160,7 @@ export function CursoFicha() {
             </ul>
           </section>
         </div>
-        <aside className="card" aria-label="Inscripción">
+        <aside className={`card ${styles.buy}`} aria-label="Inscripción">
           {catalog.status === 'loading' && <p role="status">Cargando precio…</p>}
           {catalog.status === 'error' && <ErrorNotice error={catalog.error} onRetry={catalog.retry} />}
           {(catalog.status === 'idle' || catalog.status === 'ready') &&
@@ -201,7 +205,7 @@ export function Ingresar() {
 
   const { cognito, simulatedLogin } = coursesConfig
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Iniciar sesión</h1>
       {error && (
         <p role="alert" className="notice notice-bad">
@@ -286,7 +290,7 @@ export function CompraResultado() {
   const state = Object.hasOwn(PAYMENT_STATES, estado) ? PAYMENT_STATES[estado] : UNKNOWN_PAYMENT
   const outline = outlineOf(params.get('curso') ?? '')
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>{state.title}</h1>
       <p>{state.text}</p>
       <div className="row">
@@ -307,7 +311,7 @@ export function Verificar() {
   const { certificateId = '' } = useParams()
   const state = useApi<VerifyResponse>(`/api/verify/${encodeURIComponent(certificateId)}`)
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Certificado del curso</h1>
       {state.status === 'loading' && <p role="status">Buscando el certificado…</p>}
       {state.status === 'error' && <ErrorNotice error={state.error} onRetry={state.retry} />}

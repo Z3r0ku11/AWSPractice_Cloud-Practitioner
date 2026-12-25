@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
+import PagePanel from '../components/PagePanel'
 import styles from './courses.module.css'
 import { formatDate } from './format'
 import { request, requestBlob } from './http'
@@ -97,19 +98,20 @@ function CourseHome({ courseId }: { courseId: string }) {
   return (
     <div className="stack">
       <AccountBar />
-      <h1>{course.title}</h1>
       {params.get('compra') === 'ok' && (
         <p role="status" className="notice notice-ok">
           Tu compra quedó confirmada. Ya puedes empezar el curso.
         </p>
       )}
-      <Progress progress={progress} />
-      <Expiry enrollment={enrollment} />
-      {next && (
-        <Link className="btn btn-primary" to={`/campus/${courseId}/leccion/${next.lessonId}`}>
-          {progress.completed === 0 ? 'Empezar' : 'Continuar'}: {next.title}
-        </Link>
-      )}
+      <PagePanel title={course.title}>
+        <Progress progress={progress} />
+        <Expiry enrollment={enrollment} />
+        {next && (
+          <Link className="btn btn-primary" to={`/campus/${courseId}/leccion/${next.lessonId}`}>
+            {progress.completed === 0 ? 'Empezar' : 'Continuar'}: {next.title}
+          </Link>
+        )}
+      </PagePanel>
 
       <section aria-labelledby="modulos" className="stack">
         <h2 id="modulos">Módulos</h2>
@@ -243,7 +245,7 @@ function LessonPage({ courseId, lessonId }: { courseId: string; lessonId: string
   const alreadyDone = course.status === 'ready' && course.data.progress.completedIds.includes(lessonId)
 
   return (
-    <article className="stack">
+    <article className="stack narrow">
       <p>
         <Link to={`/campus/${courseId}`}>Volver al curso</Link>
       </p>

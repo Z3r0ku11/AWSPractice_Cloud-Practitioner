@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import { describe, expect, it } from 'vitest'
@@ -71,6 +71,7 @@ describe('Fórmulas PMP', () => {
 
   it('is listed in the navigation', () => {
     renderPage()
-    expect(screen.getByRole('link', { name: 'Fórmulas PMP' })).toHaveAttribute('href', '/formulas-pmp')
+    const nav = within(screen.getByRole('navigation', { name: 'Principal' }))
+    expect(nav.getByRole('link', { name: 'Fórmulas PMP' })).toHaveAttribute('href', '/formulas-pmp')
   })
 })

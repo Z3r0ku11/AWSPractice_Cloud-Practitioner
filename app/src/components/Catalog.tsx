@@ -19,7 +19,7 @@ export default function Catalog({ detailed = false }: Props) {
         </p>
       )}
       {counts.status === 'loading' && <p role="status">Cargando catálogo…</p>}
-      <div className="grid">
+      <div className={detailed ? 'grid grid-wide' : 'grid'}>
         {certifications.map((cert) => {
           const data = counts.status === 'ready' ? counts.data : null
           const resolved = resolveCert(cert, data)

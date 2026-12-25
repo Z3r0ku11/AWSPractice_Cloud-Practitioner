@@ -14,10 +14,11 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* The whole sheet at a glance: one bubble per question. */
 .nav {
   display: grid;
   gap: var(--space-2);
-  grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr));
+  grid-template-columns: repeat(auto-fill, 2.75rem);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -28,33 +29,39 @@
 }
 
 .navButton {
-  width: 100%;
-  min-height: 2.75rem;
-  border: 2px solid var(--color-border);
-  border-radius: var(--radius);
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 2px solid var(--color-border-strong);
+  border-radius: 50%;
   background: var(--color-surface);
   color: var(--color-text);
   cursor: pointer;
+  font-size: 0.95rem;
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }
 
 .navButton:hover {
-  background: var(--color-surface-alt);
+  border-color: var(--color-mark);
 }
 
 .answered {
-  border-color: var(--color-ok-fg);
+  background: var(--color-mark);
+  border-color: var(--color-mark);
+  color: var(--color-on-mark);
 }
 
 .marked {
-  border-style: dashed;
-  border-color: var(--color-warn-fg);
+  background: var(--color-warn-bg);
+  border: 2px dashed var(--color-warn-fg);
+  color: var(--color-warn-fg);
 }
 
 .current {
-  background: var(--color-action);
-  border-color: var(--color-action);
-  color: var(--color-on-action);
+  box-shadow:
+    0 0 0 2px var(--color-bg),
+    0 0 0 4px var(--color-focus);
 }
 
 .legend {
@@ -72,14 +79,17 @@
 }
 
 .question {
-  font-size: 1.1rem;
+  font-size: 1.25rem;
   font-weight: 600;
+  line-height: 1.45;
   white-space: pre-wrap;
-  margin: 0 0 var(--space-3);
+  margin: 0 0 var(--space-4);
   padding: 0;
 }
 
+/* The input is the bubble of the answer sheet and carries the letter of the option. */
 .options {
+  counter-reset: opcion;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -88,21 +98,42 @@
 }
 
 .option {
+  counter-increment: opcion;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: var(--space-3);
-  padding: var(--space-3);
-  border: 2px solid var(--color-border);
+  min-height: 3.5rem;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius);
   cursor: pointer;
   background: var(--color-surface);
 }
 
-.option input {
-  margin-top: 0.3rem;
-  flex-shrink: 0;
-  width: 1.1rem;
-  height: 1.1rem;
+.option:has(input:enabled):hover {
+  background: var(--color-surface-alt);
+}
+
+.option:has(input:disabled) {
+  cursor: default;
+}
+
+.options .option input {
+  width: 2rem;
+  height: 2rem;
+}
+
+.options .option input::before {
+  content: counter(opcion, upper-alpha);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-text);
+}
+
+.options .option input:checked::before {
+  color: var(--color-on-mark);
 }
 
 .option span {
@@ -111,25 +142,32 @@
 }
 
 .selected {
-  border-color: var(--color-link);
+  border-color: var(--color-mark);
+  box-shadow: inset 0 0 0 1px var(--color-mark);
 }
 
 .right {
   border-color: var(--color-ok-fg);
   background: var(--color-ok-bg);
   color: var(--color-ok-fg);
+  box-shadow: none;
 }
 
 .wrong {
   border-color: var(--color-bad-fg);
   background: var(--color-bad-bg);
   color: var(--color-bad-fg);
+  box-shadow: none;
 }
 
 .score {
-  font-size: 2.5rem;
-  font-weight: 700;
-  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 2rem + 5vw, 4.5rem);
+  font-stretch: 115%;
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin: 0 0 var(--space-3);
 }
 
 .review {
