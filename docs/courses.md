@@ -41,5 +41,11 @@ La pantalla muestra una clase por pasos cortos. En el Markdown, una línea con `
 
 El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.
 
+## Lista de contenido
+- El sitio numera las clases de corrido y quita el código inicial del título («1.2b »). Talleres, cuestionarios y simulacro no llevan número.
+- La casilla solo informa. Una clase se marca cuando la API la da por completada; un cuestionario o simulacro, cuando `/api/me/grades` trae un intento aprobado. No se marca a mano, porque el avance habilita el simulacro y el certificado.
+- Un taller se reconoce por `kind: "workshop"` en la clase o, si falta, por un título que empieza con «Taller» o «Actividad».
+- El botón «Recursos» aparece en las clases incluidas en `resources[].lessonIds`. Los recursos sin ese campo se listan en «Material de apoyo» del curso.
+
 ## Ver los logos oficiales en local
 El sitio publicado muestra un emblema propio por certificación y por curso. Para ver los logos oficiales en tu equipo, déjalos en `app/logos-locales/` como `clf-c02.png`, `aif-c01.png`, `saa-c03.png`, `pmp-201.png` (certificación y curso PMP), `capm-101.png` y `sm-101.png`, y recarga `http://127.0.0.1:4173`. Solo los sirven `npm run dev` y `npm run preview`: Git ignora la carpeta y `npm run build` no la copia. Publicarlos requiere permiso de AWS, PMI y Scrum.org.

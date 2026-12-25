@@ -1,41 +1,108 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import CourseIndex from './CourseIndex'
+import { lessonNumbers, lessonTitle } from './courseItems'
 import { readPlace, savePlace } from './lessonPlace'
 import { lessonSteps } from './lessonSteps'
 import styles from './LessonPage.module.css'
 import Markdown from './Markdown'
+import { LessonResources } from './Resources'
 import type { CampusCourseResponse, Lesson, LessonResponse } from './types'
 import { Pending, RequireSession } from './ui'
 import { useApi } from './useApi'
 import { useLessonActivity } from './useLessonActivity'
 
+const WIDE = '(min-width: 64rem)'
+const watchWide = (notify: () => void) => {
+  const query = window.matchMedia?.(WIDE)
+  query?.addEventListener('change', notify)
+  return () => query?.removeEventListener('change', notify)
+}
+const isWide = () => window.matchMedia?.(WIDE).matches ?? false
+
 export function CampusLeccion() {
-  const { courseId = '', lessonId = '' } = useParams()
+  const { courseId = '' } = useParams()
   return (
     <RequireSession title="Clase">
-      <LessonPage key={`${courseId}/${lessonId}`} courseId={courseId} lessonId={lessonId} />
+      <Classroom key={courseId} courseId={courseId} />
     </RequireSession>
   )
 }
 
-function LessonPage({ courseId, lessonId }: { courseId: string; lessonId: string }) {
-  const base = `/api/campus/courses/${encodeURIComponent(courseId)}`
-  const course = useApi<CampusCourseResponse>(base)
-  const lesson = useApi<LessonResponse>(`${base}/lessons/${encodeURIComponent(lessonId)}`)
+/** The class with the contents of the course: beside it on a wide screen, folded above it on a phone. */
+function Classroom({ courseId }: { courseId: string }) {
+  const { lessonId = '' } = useParams()
+  const course = useApi<CampusCourseResponse>(`/api/campus/courses/${encodeURIComponent(courseId)}`)
+  const data = course.status === 'ready' ? course.data : null
+  const wide = useSyncExternalStore(watchWide, isWide)
+  // The list ticks at once, without asking for the whole course again.
+  const [finished, setFinished] = useState<ReadonlySet<string>>(new Set())
+  const markFinished = useCallback((id: string) => setFinished((s) => (s.has(id) ? s : new Set(s).add(id))), [])
+
+  const index = data && <CourseIndex key={lessonId} courseId={courseId} data={data} alsoDone={finished} current={lessonId} />
+  return (
+    <div className={data && wide ? styles.classroom : 'narrow'}>
+      {data && !wide && (
+        <details key={`contents-${lessonId}`} className={styles.fold}>
+          <summary>Contenido del curso</summary>
+          {index}
+        </details>
+      )}
+      <LessonPage
+        key={lessonId}
+        courseId={courseId}
+        lessonId={lessonId}
+        data={data}
+        alreadyDone={finished.has(lessonId) || (data?.progress.completedIds.includes(lessonId) ?? false)}
+        onFinished={markFinished}
+      />
+      {data && wide && <SideIndex lessonId={lessonId}>{index}</SideIndex>}
+    </div>
+  )
+}
+
+function SideIndex({ lessonId, children }: { lessonId: string; children: ReactNode }) {
+  const side = useRef<HTMLElement>(null)
+  // Keeps the class on screen in sight, moving only the list.
+  useEffect(() => {
+    const item = side.current?.querySelector('[aria-current="page"]')
+    if (!side.current || !item) return
+    const offset = item.getBoundingClientRect().top - side.current.getBoundingClientRect().top
+    side.current.scrollTop += offset - side.current.clientHeight / 3
+  }, [lessonId])
+  return (
+    <aside ref={side} className={styles.side} aria-labelledby="contenido">
+      <h2 id="contenido">Contenido del curso</h2>
+      {children}
+    </aside>
+  )
+}
+
+interface LessonProps {
+  courseId: string
+  lessonId: string
+  data: CampusCourseResponse | null
+  alreadyDone: boolean
+  onFinished: (lessonId: string) => void
+}
+
+function LessonPage({ courseId, lessonId, data, alreadyDone, onFinished }: LessonProps) {
+  const path = `/api/campus/courses/${encodeURIComponent(courseId)}/lessons/${encodeURIComponent(lessonId)}`
+  const lesson = useApi<LessonResponse>(path)
   if (lesson.status !== 'ready') return <Pending state={lesson} courseId={courseId} label="Cargando la clase…" />
 
-  const data = course.status === 'ready' ? course.data : null
-  const ordered = data?.course.modules.flatMap((m) => m.lessons) ?? []
-  const index = ordered.findIndex((l) => l.lessonId === lessonId)
-  const alreadyDone = data?.progress.completedIds.includes(lessonId) ?? false
+  const numbers = lessonNumbers(data?.course.modules ?? [])
+  const number = numbers.get(lessonId)
+  const title = lessonTitle(lesson.data.lesson.title)
+  const resources = data?.resources.filter((r) => r.lessonIds?.includes(lessonId)) ?? []
 
   return (
-    <article className="stack narrow">
+    <article className="stack">
       <p className={styles.top}>
         <Link to={`/campus/${courseId}`}>Volver al curso</Link>
-        {index >= 0 && (
+        {number !== undefined && (
           <span className="muted">
-            Clase {index + 1} de {ordered.length}
+            Clase {number} de {numbers.size}
           </span>
         )}
       </p>
@@ -43,14 +110,16 @@ function LessonPage({ courseId, lessonId }: { courseId: string; lessonId: string
         <p className="muted">
           {lesson.data.module.title} · {lesson.data.lesson.estimatedMinutes} min
         </p>
-        <h1 className={styles.title}>{lesson.data.lesson.title}</h1>
+        <h1 className={styles.title}>{title}</h1>
       </header>
+      {resources.length > 0 && <LessonResources courseId={courseId} lessonTitle={title} resources={resources} />}
       <Steps
         courseId={courseId}
         lesson={lesson.data.lesson}
-        activityPath={`${base}/lessons/${encodeURIComponent(lessonId)}/activity`}
+        activityPath={`${path}/activity`}
         alreadyDone={alreadyDone}
         next={nextOf(data, courseId, lessonId)}
+        onFinished={onFinished}
       />
     </article>
   )
@@ -73,7 +142,7 @@ function nextOf(data: CampusCourseResponse | null, courseId: string, lessonId: s
   }
   const ordered = data.course.modules.flatMap((m) => m.lessons)
   const next = ordered[ordered.findIndex((l) => l.lessonId === lessonId) + 1]
-  return next ? { to: `/campus/${courseId}/leccion/${next.lessonId}`, kind: 'Siguiente clase', title: next.title } : back
+  return next ? { to: `/campus/${courseId}/leccion/${next.lessonId}`, kind: 'Siguiente clase', title: lessonTitle(next.title) } : back
 }
 
 interface StepsProps {
@@ -82,9 +151,10 @@ interface StepsProps {
   activityPath: string
   alreadyDone: boolean
   next: Next
+  onFinished: (lessonId: string) => void
 }
 
-function Steps({ courseId, lesson, activityPath, alreadyDone, next }: StepsProps) {
+function Steps({ courseId, lesson, activityPath, alreadyDone, next, onFinished }: StepsProps) {
   const steps = lessonSteps(lesson.body)
   const total = steps.length
   const [resumedAt] = useState(() => readPlace(courseId, lesson.lessonId, total))
@@ -108,7 +178,10 @@ function Steps({ courseId, lesson, activityPath, alreadyDone, next }: StepsProps
   }
 
   // A finished lesson opens from the start next time.
-  const clearPlace = useCallback(() => savePlace(courseId, lesson.lessonId, 0, total), [courseId, lesson.lessonId, total])
+  const finish = useCallback(() => {
+    savePlace(courseId, lesson.lessonId, 0, total)
+    onFinished(lesson.lessonId)
+  }, [courseId, lesson.lessonId, total, onFinished])
 
   return (
     <>
@@ -147,7 +220,7 @@ function Steps({ courseId, lesson, activityPath, alreadyDone, next }: StepsProps
         alreadyDone={alreadyDone}
         shown={isLast}
         next={next}
-        onFinished={clearPlace}
+        onFinished={finish}
       />
     </>
   )

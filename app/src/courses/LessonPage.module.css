@@ -83,3 +83,46 @@
 .completed {
   font-weight: 700;
 }
+
+.classroom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 23rem;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.side {
+  position: sticky;
+  top: var(--space-4);
+  max-height: calc(100vh - 2 * var(--space-4));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.side h2 {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0;
+  padding-bottom: var(--space-3);
+  background: var(--color-bg);
+  font-size: 1.15rem;
+}
+
+.fold {
+  margin-bottom: var(--space-5);
+}
+
+.fold > summary {
+  min-height: 3rem;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fold[open] > summary {
+  margin-bottom: var(--space-3);
+}

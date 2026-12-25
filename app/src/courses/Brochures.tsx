@@ -12,6 +12,7 @@ import NotFound from '../pages/NotFound'
 import { useAccess } from './access'
 import styles from './Brochures.module.css'
 import { coursesConfig } from './config'
+import { lessonNumbers, lessonTitle, moduleMinutes } from './courseItems'
 import common from './courses.module.css'
 import EnrolBox from './EnrolBox'
 import Markdown from './Markdown'
@@ -84,6 +85,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const { courseId, mockExam } = outline
   const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
   const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
+  const numbers = lessonNumbers(course?.modules ?? [])
   const facts: Fact[] = [
     { value: `${outline.hours.toLocaleString('es-CL')} h`, label: 'duración estimada' },
     { value: outline.modules.length, label: 'módulos' },
@@ -119,7 +121,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
                     <span>
                       {m.title}{' '}
                       <span className={`muted ${common.meta}`}>
-                        {moduleText(m.lessons.length, m.lessons.reduce((n, l) => n + l.estimatedMinutes, 0))}
+                        {moduleText(m.lessons.length, moduleMinutes(m))}
                       </span>
                     </span>
                   </summary>
@@ -127,7 +129,10 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
                     <ul className={common.lessons}>
                       {m.lessons.map((l) => (
                         <li key={l.lessonId}>
-                          <span>{l.title}</span>
+                          <span>
+                            {numbers.has(l.lessonId) && `${numbers.get(l.lessonId)}. `}
+                            {lessonTitle(l.title)}
+                          </span>
                           <span className="muted">{l.estimatedMinutes} min</span>
                         </li>
                       ))}
@@ -155,7 +160,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             <section aria-labelledby="muestra">
               <h2 id="muestra">Prueba una clase</h2>
               <details className={`card ${common.module}`}>
-                <summary>{sample.title}</summary>
+                <summary>{lessonTitle(sample.title)}</summary>
                 <div className={common.moduleBody}>
                   <Markdown text={sample.body} />
                 </div>

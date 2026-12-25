@@ -2,6 +2,8 @@
 export interface Lesson {
   lessonId: string
   title: string
+  /** `reading` when missing. `workshop` marks a guided activity. */
+  kind?: string
   estimatedMinutes: number
   /** Markdown. Empty in public responses, except for the sample lesson. */
   body: string
@@ -92,12 +94,20 @@ export interface AssessmentConfig {
   maxAttempts: number | null
 }
 
+export interface CourseResource {
+  resourceId: string
+  title: string
+  format: string
+  /** Classes that use it. Missing: material of the whole course. */
+  lessonIds?: string[]
+}
+
 export interface CampusCourseResponse {
   course: Course
   enrollment: { expiresAt: string | null }
   progress: { total: number; completed: number; ratio: number; completedIds: string[]; lastLessonId: string | null }
   assessments: AssessmentConfig[]
-  resources: { resourceId: string; title: string; format: string }[]
+  resources: CourseResource[]
 }
 
 export interface LessonResponse {

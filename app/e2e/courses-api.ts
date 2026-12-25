@@ -137,7 +137,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     if (!api.enrolled) return fail(403, 'NO_ACCESS', 'No tienes una matrícula vigente en este curso')
     const base = `/api/campus/courses/${COURSE}`
     if (path === base) {
-      return json({ course, enrollment: { expiresAt: '2027-12-24T12:00:00Z' }, progress, resources: [], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
+      return json({ course, enrollment: { expiresAt: '2027-12-24T12:00:00Z' }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'XLSX', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF' }], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
     }
     const lesson = /\/lessons\/([^/]+)(\/activity)?$/.exec(path)
     if (lesson?.[2]) {
