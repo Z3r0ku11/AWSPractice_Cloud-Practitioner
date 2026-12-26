@@ -22,6 +22,9 @@ export default function AccessProvider({ children }: { children: ReactNode }) {
       status: 'ready',
       courses: data.courses,
       practice: data.practice.map((p) => p.certificationId),
+      practiceUntil: Object.fromEntries(
+        [...(data.expiredPractice ?? []), ...data.practice].flatMap((p) => (p.expiresAt ? [[p.certificationId, p.expiresAt]] : [])),
+      ),
       refresh: retry,
     }
   }, [connected, token, status, data, error, retry])

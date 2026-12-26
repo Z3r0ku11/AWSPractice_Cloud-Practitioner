@@ -12,6 +12,8 @@ export type Access =
       courses: readonly { courseId: string; title: string }[]
       /** Certifications whose practice tests are open. */
       practice: readonly string[]
+      /** Last day of the tests of a certification, open or over. */
+      practiceUntil: Readonly<Record<string, string>>
       refresh: () => void
     }
 

@@ -35,7 +35,6 @@ export interface Course {
   durationHours: number
   approvalCriteria: string
   certificateType: string
-  accessDays: number | null
   contentNotice?: string
   modules: CourseModule[]
   studyPlan?: StudyPlan
@@ -50,8 +49,12 @@ export interface CatalogResponse {
 }
 
 export interface AccessResponse {
+  /** A course does not expire. */
   courses: { courseId: string; title: string; expiresAt: string | null }[]
+  /** Open practice tests, on their own or with a course, and their last day. */
   practice: { certificationId: string; expiresAt: string | null }[]
+  /** Tests that were bought and are over. */
+  expiredPractice?: { certificationId: string; expiresAt: string }[]
 }
 
 export interface Grade {
@@ -159,7 +162,7 @@ export interface StudyPlan {
 
 /** The calendar that the person made, saved in the account. */
 export interface PersonalPlan {
-  /** First start. A later change does not move it, nor the limit. */
+  /** Start of the plan. A change keeps it, and the limit; a new plan has new ones. */
   startDate: string
   /** Three months after the start. */
   limitDate: string

@@ -15,6 +15,7 @@ import { coursesConfig } from './config'
 import { lessonNumbers, lessonTitle, moduleMinutes } from './courseItems'
 import common from './courses.module.css'
 import EnrolBox from './EnrolBox'
+import { formatDate } from './format'
 import Markdown from './Markdown'
 import {
   lessonCount,
@@ -24,6 +25,7 @@ import {
   outlines,
   paceText,
   PMI_MARKS,
+  PRACTICE_DAYS,
   rhythmText,
   sessionsText,
   studyText,
@@ -186,6 +188,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             owned={access.status === 'ready' && access.courses.some((c) => c.courseId === courseId)}
             buyLabel="Comprar curso"
             ownedText="Ya estás inscrito en este curso."
+            term={`El curso queda disponible para siempre${outline.certificationId ? `. Sus pruebas de práctica, ${PRACTICE_DAYS} días desde el pago` : ''}.`}
           />
           <ul className={common.small}>
             <li>
@@ -194,7 +197,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             <li>{sessionsText(outline)}</li>
             <li>{studyText(outline)}</li>
             <li>{paceText(outline)}, a tu ritmo</li>
-            {course?.personalPlan && <li>Tu propio calendario: eliges los días y el tiempo, hasta 3 meses</li>}
+            {course?.personalPlan && <li>Tu propio calendario: eliges los días y el tiempo</li>}
             <li>{plural(lessonCount(outline), 'clase', 'clases')} y cuestionarios por módulo</li>
             <li>Simulador de {mockExam.questions} preguntas</li>
             {bank !== null && (
@@ -203,12 +206,9 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
                 <li>Flashcards y panel de avance</li>
               </>
             )}
-            {course && (
-              <>
-                <li>{course.accessDays ? `Acceso durante ${course.accessDays} días` : 'Acceso permanente'}</li>
-                <li>{course.certificateType}</li>
-              </>
-            )}
+            <li>Clases y material para siempre</li>
+            {outline.certificationId && <li>Pruebas de práctica por {PRACTICE_DAYS} días desde el pago</li>}
+            {course && <li>{course.certificateType}</li>}
           </ul>
           {outline.certificationId && (
             <p className={common.small}>
@@ -242,6 +242,8 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
   const product =
     catalog.status === 'ready' ? catalog.data.practice?.find((p) => p.certificationId === cert.id)?.product : undefined
   const questions = cert.exam?.questionCount ?? null
+  const owned = access.status === 'ready' && access.practice.includes(cert.id)
+  const until = access.status === 'ready' ? access.practiceUntil[cert.id] : undefined
   const facts: Fact[] = [
     ...(bank ? [{ value: bankFigure(bank), label: 'preguntas para practicar' }] : []),
     ...(questions ? [{ value: questions, label: 'preguntas en el simulador' }] : []),
@@ -291,14 +293,16 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
         </div>
         <aside className={`card ${common.buy} ${styles.enrol}`} aria-label="Inscripción">
           <h2>Compra solo las pruebas</h2>
+          {!owned && until && <p>Tu acceso a estas pruebas venció el {formatDate(until)}. Puedes comprarlas otra vez.</p>}
           <EnrolBox
             catalog={catalog}
             product={product}
             page={`/certificaciones/${cert.id}`}
             home={`/panel/${cert.id}`}
-            owned={access.status === 'ready' && access.practice.includes(cert.id)}
+            owned={owned}
             buyLabel="Comprar pruebas"
-            ownedText="Ya tienes acceso a estas pruebas."
+            ownedText={`Ya tienes acceso a estas pruebas${until ? ` hasta el ${formatDate(until)}` : ''}.`}
+            term={`Disponibles por ${PRACTICE_DAYS} días desde el pago.`}
           />
           <ul className={common.small}>
             {bank !== null && <li>{capitalize(bankPhrase(bank))}</li>}
@@ -306,6 +310,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
             <li>Simulador{questions === null ? '' : ` de ${questions} preguntas`}</li>
             <li>Resúmenes y flashcards</li>
             <li>Panel con tu avance por dominio</li>
+            <li>Disponibles por {PRACTICE_DAYS} días desde el pago</li>
           </ul>
           {course && (
             <p>

@@ -30,6 +30,9 @@ export interface CourseOutline {
   practice: readonly PracticeLink[]
 }
 
+/** Practice tests, bought alone or with a course, stay open this many days from the payment. The course itself never expires. */
+export const PRACTICE_DAYS = 365
+
 export const INDEPENDENCE = 'Cursos independientes, sin afiliación con PMI ni con Scrum.org.'
 export const PMI_MARKS = 'PMP, CAPM, PMBOK y PMI son marcas registradas de Project Management Institute, Inc.'
 

@@ -19,7 +19,7 @@ const lessons = [
 const course = {
   courseId: COURSE, title: 'Preparación para el examen PMP', level: 'Avanzado', summary: 's', audience: 'a',
   generalObjective: 'g', durationHours: 36, approvalCriteria: 'c', certificateType: 'Certificado del curso (no oficial)',
-  accessDays: 365, contentNotice: 'Aviso de ejemplo.',
+  contentNotice: 'Aviso de ejemplo.',
   modules: [{ moduleId: 'm1', title: 'Módulo de ejemplo', summary: '', lessons, practiceAssessmentId: 'm1-practica' }],
 }
 const block = (blockId: string, kind: PlanBlock['kind'], title: string, minutes: number, extra = {}): PlanBlock => ({ blockId, kind, title, minutes, ...extra })
@@ -55,6 +55,8 @@ export interface FakeApi {
   enrolled: boolean
   /** Certifications whose practice tests were bought on their own. */
   practice: string[]
+  /** The tests that came with the course are over. */
+  practiceOver: boolean
   payment: 'approved' | 'rejected'
   failNextAnswer: boolean
   timeLimit: number | null
@@ -62,7 +64,7 @@ export interface FakeApi {
 }
 
 export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): Promise<FakeApi> {
-  const api: FakeApi = { plans: false, plan: null, enrolled: false, practice: [], payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
+  const api: FakeApi = { plans: false, plan: null, enrolled: false, practice: [], practiceOver: false, payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
   const ticked = new Set<string>()
@@ -128,7 +130,8 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     if (path === '/api/me/access') {
       return json({
         courses: api.enrolled ? [{ courseId: COURSE, title: course.title, expiresAt: null }] : [],
-        practice: [...api.practice, ...(api.enrolled ? ['pmp-2026'] : [])].map((certificationId) => ({ certificationId, expiresAt: null })),
+        practice: [...api.practice, ...(api.enrolled && !api.practiceOver ? ['pmp-2026'] : [])].map((certificationId) => ({ certificationId, expiresAt: '2027-12-24T12:00:00Z' })),
+        expiredPractice: api.practiceOver ? [{ certificationId: 'pmp-2026', expiresAt: '2025-12-24T12:00:00Z' }] : [],
       })
     }
     if (path === '/api/me/grades') {
@@ -144,7 +147,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     if (path.startsWith('/api/practice/')) {
       const certId = path.split('/')[3]
-      if (!api.practice.includes(certId) && !(api.enrolled && certId === 'pmp-2026')) return fail(403, 'NO_ACCESS', 'No tienes acceso vigente a estas pruebas de práctica')
+      if (!api.practice.includes(certId) && !(api.enrolled && !api.practiceOver && certId === 'pmp-2026')) return fail(403, 'NO_ACCESS', 'No tienes acceso vigente a estas pruebas de práctica')
       const questions = mockQuestions(certId as CertId, 20)
       return json({ certificationId: certId, contentVersion: '1.0.0', bankId: `${certId}-es-1.0.0`, bankVersion: '1.0.0', language: 'es', lifecycle: 'ACTIVE', count: questions.length, questions })
     }
@@ -169,7 +172,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     const base = `/api/campus/courses/${COURSE}`
     if (path === base) {
-      return json({ course: api.plans ? { ...course, studyPlan } : course, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: '2027-12-24T12:00:00Z' }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
+      return json({ course: api.plans ? { ...course, studyPlan } : course, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: null }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
     }
     if (path === `${base}/plan`) {
       const { startDate, from, weekdays, minutesPerDay } = body as { startDate: string; from: string; weekdays: number[]; minutesPerDay: number }

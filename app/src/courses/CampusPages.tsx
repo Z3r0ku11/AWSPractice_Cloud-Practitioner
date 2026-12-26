@@ -25,6 +25,8 @@ export function Campus() {
 function CampusHome() {
   const access = useAccess()
   const practice = access.status === 'ready' ? access.practice : []
+  const until = access.status === 'ready' ? access.practiceUntil : {}
+  const ended = Object.keys(until).filter((id) => !practice.includes(id))
   const state = useApi<DashboardResponse>('/api/campus/dashboard')
   return (
     <div className="stack">
@@ -32,7 +34,7 @@ function CampusHome() {
       <h1>Mis cursos</h1>
       {state.status === 'loading' && <p role="status">Cargando tus cursos…</p>}
       {state.status === 'error' && <ErrorNotice error={state.error} onRetry={state.retry} />}
-      {state.status === 'ready' && state.data.courses.length === 0 && practice.length === 0 && (
+      {state.status === 'ready' && state.data.courses.length === 0 && practice.length === 0 && ended.length === 0 && (
         <>
           <p>Todavía no tienes compras. Si acabas de pagar, espera unos minutos y actualiza esta página.</p>
           <Link className="btn btn-primary" to="/cursos">
@@ -64,24 +66,37 @@ function CampusHome() {
           ))}
         </div>
       )}
-      {practice.length > 0 && (
+      {practice.length + ended.length > 0 && (
         <section aria-labelledby="mis-pruebas">
           <h2 id="mis-pruebas">Mis pruebas de práctica</h2>
           <div className={`grid ${styles.owned}`}>
-            {practice.map((id) => (
+            {[...practice, ...ended].map((id) => (
               <article key={id} className={`card ${styles.cardTop}`}>
                 <div className={styles.identity}>
                   <Emblem id={id} />
                   <h3>{getCertification(id)?.code ?? id}</h3>
                 </div>
-                <div className="row">
-                  <Link className="btn btn-primary" to={`/practica?cert=${id}`}>
-                    Practicar<span className="visually-hidden"> {getCertification(id)?.code}</span>
-                  </Link>
-                  <Link className="btn" to={`/panel/${id}`}>
-                    Ver panel<span className="visually-hidden"> de {getCertification(id)?.code}</span>
-                  </Link>
-                </div>
+                {until[id] && (
+                  <p className="muted">
+                    {ended.includes(id) ? 'Vencieron el' : 'Disponibles hasta el'} {formatDate(until[id])}
+                  </p>
+                )}
+                {ended.includes(id) ? (
+                  <div className="row">
+                    <Link className="btn" to={`/certificaciones/${id}`}>
+                      Volver a comprar<span className="visually-hidden"> {getCertification(id)?.code}</span>
+                    </Link>
+                  </div>
+                ) : (
+                  <div className="row">
+                    <Link className="btn btn-primary" to={`/practica?cert=${id}`}>
+                      Practicar<span className="visually-hidden"> {getCertification(id)?.code}</span>
+                    </Link>
+                    <Link className="btn" to={`/panel/${id}`}>
+                      Ver panel<span className="visually-hidden"> de {getCertification(id)?.code}</span>
+                    </Link>
+                  </div>
+                )}
               </article>
             ))}
           </div>
@@ -102,7 +117,7 @@ function Progress({ progress }: { progress: { total: number; completed: number }
 }
 
 function Expiry({ enrollment }: { enrollment: { expiresAt: string | null } }) {
-  return <p className="muted">{enrollment.expiresAt ? `Acceso hasta el ${formatDate(enrollment.expiresAt)}` : 'Acceso permanente'}</p>
+  return <p className="muted">{enrollment.expiresAt ? `Acceso hasta el ${formatDate(enrollment.expiresAt)}` : 'Disponible para siempre'}</p>
 }
 
 export function CampusCurso() {

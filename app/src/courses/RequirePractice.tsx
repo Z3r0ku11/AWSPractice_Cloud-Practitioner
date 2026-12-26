@@ -2,6 +2,8 @@ import type { ReactNode } from 'react'
 import { Link, useLocation, useParams } from 'react-router-dom'
 import { getCertification } from '../certifications'
 import { useAccess } from './access'
+import { formatDate } from './format'
+import { outlines } from './outlines'
 import { ErrorNotice, SignInLink } from './ui'
 
 function Closed({ children }: { children: ReactNode }) {
@@ -51,12 +53,26 @@ export default function RequirePractice({ only, children }: { only?: string; chi
   }
   const cert = certId ? getCertification(certId) : undefined
   if (cert && !access.practice.includes(cert.id)) {
+    const until = access.practiceUntil[cert.id]
+    const course = outlines.find((o) => o.certificationId === cert.id && access.courses.some((c) => c.courseId === o.courseId))
     return (
       <Closed>
-        <p>Tu cuenta no tiene acceso vigente a las pruebas de {cert.code}.</p>
-        <Link className="btn btn-primary" to={`/certificaciones/${cert.id}`}>
-          Ver las pruebas de {cert.code}
-        </Link>
+        <p>
+          {until
+            ? `Tus pruebas de ${cert.code} vencieron el ${formatDate(until)}. Tu avance queda guardado en este navegador.`
+            : `Tu cuenta no tiene acceso vigente a las pruebas de ${cert.code}.`}
+        </p>
+        {course && <p>El curso sigue disponible: clases, casos, cuestionarios y simulador.</p>}
+        <div className="row">
+          {course && (
+            <Link className="btn btn-primary" to={`/campus/${course.courseId}`}>
+              Ir al curso
+            </Link>
+          )}
+          <Link className={course ? 'btn' : 'btn btn-primary'} to={`/certificaciones/${cert.id}`}>
+            Ver las pruebas de {cert.code}
+          </Link>
+        </div>
       </Closed>
     )
   }

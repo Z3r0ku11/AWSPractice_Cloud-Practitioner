@@ -22,10 +22,12 @@ interface Props {
   owned: boolean
   buyLabel: string
   ownedText: string
+  /** How long the purchase lasts. */
+  term: string
 }
 
 /** Price and purchase. The price needs a session: without one the API does not send it, and if it did it is not shown. */
-export default function EnrolBox({ catalog, product, page, home, owned, buyLabel, ownedText }: Props) {
+export default function EnrolBox({ catalog, product, page, home, owned, buyLabel, ownedText, term }: Props) {
   const token = useToken()
   if (owned) {
     return (
@@ -52,10 +54,10 @@ export default function EnrolBox({ catalog, product, page, home, owned, buyLabel
   if (product.priceClp === undefined) {
     return <p className="notice">No pudimos obtener el valor. Vuelve a cargar la página en unos minutos.</p>
   }
-  return <Buy productId={product.productId} price={product.priceClp} home={home} label={buyLabel} />
+  return <Buy productId={product.productId} price={product.priceClp} home={home} label={buyLabel} term={term} />
 }
 
-function Buy({ productId, price, home, label }: { productId: string; price: number; home: string; label: string }) {
+function Buy({ productId, price, home, label, term }: { productId: string; price: number; home: string; label: string; term: string }) {
   const access = useAccess()
   const navigate = useNavigate()
   const [busy, setBusy] = useState(false)
@@ -87,6 +89,7 @@ function Buy({ productId, price, home, label }: { productId: string; price: numb
   return (
     <>
       <p className={styles.price}>{formatClp(price)}</p>
+      <p>{term}</p>
       <button type="button" className="btn btn-primary" onClick={buy} disabled={busy}>
         {busy ? 'Abriendo el pago…' : label}
       </button>

@@ -8,6 +8,7 @@
 - Si la API envía el plan, la persona inscrita ve cada semana con sus sesiones, los bloques con minutos y el avance; también puede ver el curso por módulo.
 - En el plan, la práctica abre las preguntas asignadas a esa sesión, los casos se resuelven en pantalla por pasos y las pausas se muestran aparte del tiempo de estudio. CAPM y Scrum Master practican con las preguntas de su propio curso.
 - El certificado ya no muestra las horas del curso, que son estimadas (`HOURS_ON_CERTIFICATE` en `CoursePages.tsx`).
+- El curso no vence. Las pruebas de práctica duran 365 días desde el pago, solas o incluidas en un curso; al vencer, el curso sigue abierto y se pueden comprar otra vez.
 - Plan personal: cada persona elige inicio, días y tiempo, y el sitio reparte el curso en un calendario de 3 meses como máximo. Avisa si hay atraso y reacomoda lo pendiente. Se activa cuando la API guarda planes.
 - PMP anuncia aparte sus más de 900 preguntas para practicar.
 - Práctica, simulacro, flashcards, centro de estudio y avance pasan a ser para inscritos. El menú muestra solo lo que la cuenta compró, y suma «Mis calificaciones».

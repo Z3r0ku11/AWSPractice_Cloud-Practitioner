@@ -6,6 +6,7 @@ const member = (courses: string[], practice: string[]): Access => ({
   status: 'ready',
   courses: courses.map((courseId) => ({ courseId, title: courseId })),
   practice,
+  practiceUntil: {},
   refresh: () => undefined,
 })
 const routes = (access: Access) => memberGroups(access).flatMap((g) => g.items.map((i) => i.to))

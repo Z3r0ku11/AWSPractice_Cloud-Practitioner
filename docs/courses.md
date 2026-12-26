@@ -41,6 +41,12 @@ La pantalla muestra una clase por pasos cortos. En el Markdown, una línea con `
 
 El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.
 
+## Cuánto dura cada compra
+- **Curso:** no vence. Incluye clases, casos, cuestionarios, simulador, material y las preguntas propias de CAPM y Scrum Master. `expiresAt` va en `null` en `/api/me/access`, `/api/campus/dashboard` y `/api/campus/courses/:id`.
+- **Pruebas de práctica (`practice`):** 365 días desde el pago, compradas solas o incluidas en un curso. El texto usa `PRACTICE_DAYS` de `outlines.ts`; la fecha llega en `/api/me/access`, en `practice[].expiresAt`.
+- Al vencer, la certificación sale de `practice` y pasa a `expiredPractice: [{ certificationId, expiresAt }]`. Con eso el sitio explica qué venció y ofrece comprar de nuevo. Quien tiene el curso puede comprar las pruebas aparte: `/api/checkout` responde `ALREADY_ENROLLED` solo si siguen vigentes.
+- `/api/practice/:id/bank` rechaza las pruebas vencidas. Las rutas del curso no dependen de esa fecha.
+
 ## Lista de contenido
 - El sitio numera las clases de corrido y quita el código inicial del título («1.2b »). Talleres, cuestionarios y simulacro no llevan número.
 - La casilla solo informa. Una clase se marca cuando la API la da por completada; un cuestionario o simulacro, cuando `/api/me/grades` trae un intento aprobado. No se marca a mano, porque el avance habilita el simulacro y el certificado.
@@ -91,8 +97,8 @@ Todo va en `GET /api/campus/courses/:id`. Cada parte es opcional: sin ella, el s
 - `PUT /api/campus/courses/:id/plan/blocks/:blockId` con `{ done }` responde `{ tickedBlockIds }`.
 - La API calcula los días, no los recibe. Usa las reglas de `app/src/courses/planSchedule.ts`, un archivo sin dependencias que se copia con sus pruebas: `limitOf`, `isValid` y `replan`. Cada bloque se le pasa con `session`, el número de su sesión en el calendario (`courseBlocks`): así una sesión que cabe en un día no se parte.
 - Rechazos: 400 `VALIDATION` si los días, el tiempo o las fechas no sirven; 422 `PLAN_TOO_LONG` si lo pendiente no cabe hasta `limitDate`.
-- `startDate` y `limitDate` quedan fijos desde el día de inicio. Antes de ese día se pueden cambiar. `startDate` y `from` no pueden ser anteriores a hoy, con un día de tolerancia por zona horaria.
-- El tope limita el plan, no el acceso al curso.
+- Un cambio con el mismo `startDate` conserva `limitDate`. Un `startDate` distinto empieza un plan nuevo, con otro tope de 3 meses, aunque el anterior ya haya comenzado o vencido; lo hecho queda en su día. Un `startDate` nuevo y `from` no pueden ser anteriores a hoy, con un día de tolerancia por zona horaria.
+- Los 3 meses son una referencia para organizarse. No cierran el curso ni las pruebas.
 - `GET /api/catalog`: `personalPlan: true` en un curso muestra este beneficio en su ficha.
 
 ## Ver los logos oficiales en local

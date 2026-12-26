@@ -42,13 +42,14 @@ export default function PersonalPlan({ plan, context, onSaved }: Props) {
     return (
       <PlanForm key="new" context={context} plan={null} pending={pending} onSaved={onSaved}>
         <h3>Arma tu plan</h3>
-        <p>Elige cuándo empiezas, qué días estudias y cuánto tiempo. Repartimos el curso en un calendario de {PLAN_MONTHS} meses como máximo.</p>
+        <p>Elige cuándo empiezas, qué días estudias y cuánto tiempo. Repartimos el curso en un calendario de {PLAN_MONTHS} meses como máximo. Es una referencia para avanzar: el curso no vence.</p>
       </PlanForm>
     )
   }
 
   const pendingIds = new Set(pending.map((b) => b.blockId))
   const late = plan.days.filter((d) => d.date < now).flatMap((d) => d.blockIds).filter((id) => pendingIds.has(id)).length
+  const over = now > plan.limitDate
   const end = plan.days.filter((d) => d.blockIds.some((id) => pendingIds.has(id))).at(-1)?.date
 
   return (
@@ -57,19 +58,19 @@ export default function PersonalPlan({ plan, context, onSaved }: Props) {
         <div>
           <h3>{end === undefined ? 'Completaste todos los bloques' : `Terminas el ${formatLongDay(end)}`}</h3>
           <p className="muted">
-            {capitalize(daysText(plan.weekdays))}, {minutesText(plan.minutesPerDay)} por día. Tu plan puede llegar hasta el{' '}
-            {formatDate(plan.limitDate)}.
+            {capitalize(daysText(plan.weekdays))}, {minutesText(plan.minutesPerDay)} por día. Este plan puede llegar hasta el{' '}
+            {formatDate(plan.limitDate)}; el curso no vence.
           </p>
         </div>
-        {end !== undefined && now <= plan.limitDate && !editing && (
+        {end !== undefined && !editing && (
           <button type="button" className="btn" onClick={() => setEditing(true)}>
-            Cambiar mi plan
+            {over ? 'Armar un plan nuevo' : 'Cambiar mi plan'}
           </button>
         )}
       </div>
-      {end !== undefined && now > plan.limitDate ? (
+      {end !== undefined && over ? (
         <p className="notice notice-info">
-          Los {PLAN_MONTHS} meses de tu plan terminaron. Tu acceso al curso no cambia: puedes seguir con lo pendiente.
+          Los {PLAN_MONTHS} meses de tu plan terminaron, pero el curso no vence. Sigue con lo pendiente o arma un plan nuevo.
         </p>
       ) : (
         late > 0 &&
@@ -95,7 +96,7 @@ export default function PersonalPlan({ plan, context, onSaved }: Props) {
           }}
           onCancel={() => setEditing(false)}
         >
-          <h3>Cambiar mi plan</h3>
+          <h3>{over ? 'Armar un plan nuevo' : 'Cambiar mi plan'}</h3>
           <p>Lo que ya hiciste queda en su día. Solo se reparte lo pendiente.</p>
         </PlanForm>
       )}
@@ -112,9 +113,10 @@ interface FormProps extends Props {
 
 function PlanForm({ plan, pending, context, onSaved, onCancel, children }: FormProps) {
   const now = today()
-  // The start, and with it the limit, can move only until the plan begins.
-  const started = plan !== null && plan.startDate <= now
-  const [start, setStart] = useState(plan?.startDate ?? now)
+  // A plan that began keeps its start, and with it the limit, unless the person asks for a new one or it is over.
+  const [renewed, setRenewed] = useState(plan !== null && now > plan.limitDate)
+  const started = plan !== null && plan.startDate <= now && !renewed
+  const [start, setStart] = useState(plan && plan.startDate > now ? plan.startDate : now)
   const [settings, setSettings] = useState<PlanSettings>(plan ?? { weekdays: [1, 3, 5], minutesPerDay: 120 })
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -197,10 +199,10 @@ function PlanForm({ plan, pending, context, onSaved, onCancel, children }: FormP
         ) : (
           <div className="notice notice-bad">
             <p>
-              Con ese tiempo no alcanzas a terminar antes del {formatDate(limit)}, el tope de {PLAN_MONTHS} meses.
+              Con ese tiempo no alcanzas a terminar antes del {formatDate(limit)}, el tope de {PLAN_MONTHS} meses de este plan.
               {options.length === 0 && ' Suma días y tiempo a la vez.'}
             </p>
-            {options.length > 0 && (
+            {(options.length > 0 || started) && (
               <div className="row">
                 {options.map((o) => (
                   <button key={o.minutesPerDay} type="button" className="btn" onClick={() => setSettings(o)}>
@@ -209,6 +211,11 @@ function PlanForm({ plan, pending, context, onSaved, onCancel, children }: FormP
                       : `Estudiar ${minutesText(o.minutesPerDay)} por día`}
                   </button>
                 ))}
+                {started && (
+                  <button type="button" className="btn" onClick={() => setRenewed(true)}>
+                    Empezar un plan nuevo desde hoy
+                  </button>
+                )}
               </div>
             )}
           </div>

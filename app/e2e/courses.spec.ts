@@ -177,7 +177,7 @@ test('a personal plan: choose days and time, up to three months, and place the l
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
   await save.click()
   await expect(page.getByRole('heading', { name: 'Terminas el martes 13 de enero' })).toBeVisible()
-  await expect(page.getByText('Martes, 2 h por día. Tu plan puede llegar hasta el 5 de abril de 2026.')).toBeVisible()
+  await expect(page.getByText('Martes, 2 h por día. Este plan puede llegar hasta el 5 de abril de 2026; el curso no vence.')).toBeVisible()
   expect(api.plan).toMatchObject({ startDate: '2026-01-05', weekdays: [2], minutesPerDay: 120 })
   await page.getByRole('checkbox', { name: 'Hecho: Caso de ejemplo' }).check()
 
@@ -202,6 +202,15 @@ test('a personal plan: choose days and time, up to three months, and place the l
   await expect(save).toBeDisabled()
   await page.getByRole('button', { name: /^Sumar/ }).click()
   await expect(save).toBeEnabled()
+
+  // Three months are a reference: once they are over the person can make another plan.
+  await page.clock.setFixedTime(new Date('2026-05-04T15:00:00'))
+  await page.reload()
+  await expect(page.getByText(/el curso no vence. Sigue con lo pendiente/)).toBeVisible()
+  await page.getByRole('button', { name: 'Armar un plan nuevo' }).click()
+  await expect(page.getByRole('textbox', { name: 'Empiezo el' })).toHaveValue('2026-05-04')
+  await save.click()
+  await expect(page.getByText(/Este plan puede llegar hasta el 4 de agosto de 2026/)).toBeVisible()
 })
 
 test('a case opens on screen in steps, and practice opens only its assigned questions', async ({ page }) => {
@@ -254,6 +263,35 @@ test('a course without a bank in this site practices with its own questions', as
   await expect(page.getByText('Bloque hecho.')).toBeVisible()
   await page.getByRole('button', { name: 'Repetir la práctica' }).click()
   await expect(page.getByRole('heading', { name: 'Pregunta 1 de 2' })).toBeFocused()
+})
+
+test('the panel of the practice tests says until when they are open', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true })
+  await openEnrolled(page, '/#/campus')
+  await expect(page.getByText('Disponibles hasta el 24 de diciembre de 2027')).toBeVisible()
+  await page.getByRole('link', { name: 'Ver panel de PMP 2026' }).click()
+  await expect(page.getByText('Disponibles hasta el 24 de diciembre de 2027.')).toBeVisible()
+})
+
+test('practice tests that are over do not close the course', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true, plans: true, practiceOver: true })
+  await openEnrolled(page, '/#/campus')
+  await expect(page.getByText('Disponible para siempre')).toBeVisible()
+  await expect(page.getByText('Vencieron el 24 de diciembre de 2025')).toBeVisible()
+  await page.goto('/#/campus/pmp-201')
+  await expect(page.getByText(/Tus pruebas de práctica PMP 2026 vencieron el 24 de diciembre de 2025/)).toBeVisible()
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  await page.getByRole('link', { name: '1. Lección de ejemplo' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Lección de ejemplo' })).toBeVisible()
+  // The assigned practice explains it, and can still be ticked.
+  await page.goto('/#/campus/pmp-201/bloque/s1-c')
+  await expect(page.getByText(/El curso sigue disponible/)).toBeVisible()
+  await page.getByRole('button', { name: 'Marcar como hecho' }).click()
+  await expect(page.getByText('Bloque hecho.')).toBeVisible()
+  await page.goto('/#/panel/pmp-2026')
+  await expect(page.getByRole('link', { name: 'Ir al curso' })).toHaveAttribute('href', '#/campus/pmp-201')
+  await page.getByRole('link', { name: 'Ver las pruebas de PMP 2026' }).click()
+  await expect(page.getByText(/venció el 24 de diciembre de 2025. Puedes comprarlas otra vez/)).toBeVisible()
 })
 
 test('on a phone the contents of the course unfold above the class', async ({ page }) => {

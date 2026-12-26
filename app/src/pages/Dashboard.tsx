@@ -5,6 +5,8 @@ import Emblem from '../components/Emblem'
 import PagePanel from '../components/PagePanel'
 import PmpInsights from '../components/PmpInsights'
 import SegmentBand from '../components/SegmentBand'
+import { useAccess } from '../courses/access'
+import { formatDate } from '../courses/format'
 import { computeDomainMetrics, computeMetrics, weakestDomains } from '../engines/analytics'
 import { planExam } from '../engines/exam'
 import { useBank } from '../hooks/useData'
@@ -39,6 +41,7 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
   const certId = cert.id
   const [params] = useSearchParams()
   const bank = useBank(cert.bankId, cert.bankVersion, cert.id)
+  const access = useAccess()
   // Statistics come only from the active bank scope; legacy results are shown in Historial.
   const [progress] = useState(() => loadProgress(certId, undefined, cert.scope))
   const [exams] = useState(() => loadExams(certId, undefined, cert.scope))
@@ -90,6 +93,7 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
   const plan = examSize === null ? null : planExam(questions, cert.domains, examSize)
   const lastExam = exams.history.at(-1)
   const query = `?cert=${cert.id}`
+  const until = access.status === 'ready' ? access.practiceUntil[cert.id] : undefined
 
   const tiles: { label: string; value: string }[] = [
     { label: 'Cobertura', value: formatPercent(metrics.coverage) },
@@ -115,6 +119,7 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
           {cert.name}. {bank.data.questions.length} preguntas disponibles. Los porcentajes son un{' '}
           {PERCENT_DISCLAIMER}.
         </p>
+        {until && <p>Disponibles hasta el {formatDate(until)}.</p>}
         <p>
           <Link className="btn btn-primary" to={`/practica?cert=${cert.id}`}>
             Practicar

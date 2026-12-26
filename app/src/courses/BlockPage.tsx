@@ -5,6 +5,7 @@ import { useLocalizedBank } from '../hooks/useLocalizedBank'
 import { useResolvedCerts } from '../hooks/useResolvedCerts'
 import type { ResolvedCert } from '../lib/activeBank'
 import { loadProgress, loadSession, saveSession } from '../services/storage'
+import { useAccess } from './access'
 import { lessonTitle } from './courseItems'
 import CoursePractice from './CoursePractice'
 import lesson from './LessonPage.module.css'
@@ -12,6 +13,7 @@ import { savePlace } from './lessonPlace'
 import { outlineOf } from './outlines'
 import { saveTick } from './planApi'
 import { courseBlocks, nextBlock } from './planBlocks'
+import PracticeEnded from './PracticeEnded'
 import { ResourceList } from './Resources'
 import StepReader from './StepReader'
 import type { BlockContent, CampusCourseResponse, PlanBlock } from './types'
@@ -133,8 +135,12 @@ interface PracticeProps {
 }
 
 function AssignedPractice(props: PracticeProps) {
+  const access = useAccess()
   const resolved = useResolvedCerts()
-  if (resolved.status === 'loading') return <p role="status">Cargando preguntas…</p>
+  if (access.status === 'ready' && !access.practice.includes(props.certId)) {
+    return <PracticeEnded certId={props.certId} until={access.practiceUntil[props.certId]} />
+  }
+  if (resolved.status === 'loading' || access.status === 'loading') return <p role="status">Cargando preguntas…</p>
   const cert = resolved.certs.find((c) => c.id === props.certId && c.bankId !== null)
   if (!cert) {
     return (
