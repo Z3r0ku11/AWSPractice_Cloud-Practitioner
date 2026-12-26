@@ -17,12 +17,12 @@ const DEMOS: readonly DemoOffer[] = [
 
 const STEPS = [
   {
-    title: 'Avanza en clases breves',
+    title: 'Avanza clase a clase',
     text: 'Entras cuando puedes, sin horarios. Tu avance queda guardado y sigues donde quedaste.',
   },
   {
     title: 'Comprueba lo aprendido',
-    text: 'Al cerrar cada módulo respondes un cuestionario. Cada respuesta trae su explicación.',
+    text: 'Trabajas casos y respondes cuestionarios. Cada respuesta trae su explicación.',
   },
   {
     title: 'Ensaya con el simulador',
@@ -44,7 +44,7 @@ export default function Inicio() {
           <div>
             <h1>El curso que te prepara para certificarte</h1>
             <p className={styles.heroText}>
-              PMP, CAPM y Scrum Master en español, en clases breves y a tu ritmo. Cada curso termina con un simulador para
+              PMP, CAPM y Scrum Master en español, clase a clase y a tu ritmo. Cada curso termina con un simulador para
               que llegues al examen con práctica.
             </p>
             <div className="row">
@@ -62,7 +62,7 @@ export default function Inicio() {
 
       <section aria-labelledby="cursos" className={`${styles.wrap} ${styles.section}`}>
         <h2 id="cursos">Cursos de preparación</h2>
-        <p className="lead">Clases breves, cuestionarios por módulo y simulador, todo en un mismo curso.</p>
+        <p className="lead">Clases, casos, cuestionarios y simulador, todo en un mismo curso.</p>
         <CourseCards />
       </section>
 

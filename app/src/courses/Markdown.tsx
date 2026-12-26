@@ -1,6 +1,7 @@
 import ReactMarkdown, { type Components } from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import styles from './courses.module.css'
+import Figure from './Figure'
 
 // The page already has its h1, so lesson headings move one level down. Raw HTML in the source is not rendered.
 const components: Components = {
@@ -12,6 +13,7 @@ const components: Components = {
       <table>{children}</table>
     </div>
   ),
+  img: ({ src, alt }) => <Figure src={typeof src === 'string' ? src : undefined} alt={alt} />,
   a: ({ href, children }) => (
     <a href={href} target="_blank" rel="noopener noreferrer">
       {children}

@@ -16,6 +16,11 @@ export interface CourseOutline {
   /** What the person will be able to do, in a few lines. */
   learn: readonly string[]
   modules: readonly { title: string; lessons: number; minutes: number }[]
+  /** Topics of each class, for the syllabus. */
+  topics?: Readonly<Record<string, readonly string[]>>
+  /** How it is studied, and where the quizzes are. */
+  method: string
+  quizzes: string
   /** Study time of the whole course, breaks apart. Estimated, not measured with students, and never accredited training. */
   hours: number
   /** Shortest and longest class. */
@@ -36,6 +41,115 @@ export const PRACTICE_DAYS = 365
 export const INDEPENDENCE = 'Cursos independientes, sin afiliación con PMI ni con Scrum.org.'
 export const PMI_MARKS = 'PMP, CAPM, PMBOK y PMI son marcas registradas de Project Management Institute, Inc.'
 
+const SHORT_METHOD = 'Cada sesión sigue el mismo orden: clases breves, un caso o taller, preguntas, revisión de errores y repaso.'
+
+/** What each class covers, by its id in the API. */
+const PMP_TOPICS: CourseOutline['topics'] = {
+  'pmp-201-c01': [
+    'Qué es un proyecto y para qué existe',
+    'Dirigir proyectos: el rol, las restricciones y el éxito',
+    'Portafolios, programas, productos y ciclo de vida',
+    'Procesos, dominios y principios: el mapa de la profesión',
+    'La organización, su entorno y las partes interesadas',
+  ],
+  'pmp-201-c02': [
+    'El enfoque tradicional o predictivo',
+    'La respuesta ágil',
+    'Scrum, Kanban y otras prácticas',
+    'El enfoque híbrido y cómo elegir',
+    'El sistema de entrega de valor',
+  ],
+  'pmp-201-c03': [
+    'La certificación y sus requisitos',
+    'Del formulario a la credencial',
+    'El examen por dentro',
+    'Cómo pensar una pregunta',
+    'Tu plan de estudio',
+  ],
+  'pmp-201-c04': [
+    'Alineación con la estrategia',
+    'Los requisitos de cumplimiento',
+    'El entorno del negocio',
+    'Preparar a la organización para el cambio',
+    'Mejora continua y liderazgo',
+  ],
+  'pmp-201-c05': [
+    'Valor y plan de beneficios',
+    'Evaluar una inversión',
+    'Decidir con incertidumbre',
+    'Priorizar por valor',
+    'Entregar valor por partes',
+  ],
+  'pmp-201-c06': [
+    'Autorizar el proyecto',
+    'Definir la metodología',
+    'Obtener los requisitos',
+    'El alcance en un proyecto predictivo',
+    'El alcance en un proyecto ágil',
+  ],
+  'pmp-201-c07': [
+    'Qué es gobernar un proyecto',
+    'Actores, umbrales y escalamiento',
+    'Gobernar en cada enfoque',
+    'El entorno influye en el proyecto',
+    'El proyecto influye en el entorno: ética y sostenibilidad',
+  ],
+  'pmp-201-c08': [
+    'Estimar con honestidad',
+    'Construir el cronograma',
+    'Ganar tiempo sin engañarse',
+    'Armar el presupuesto',
+    'Recursos y planificación ágil',
+  ],
+  'pmp-201-c09': [
+    'Planificar la calidad',
+    'Planificar las adquisiciones',
+    'Integrar los planes',
+    'Cerrar una fase o un proyecto',
+  ],
+  'pmp-201-c10': [
+    'Formar el equipo',
+    'Desarrollar el equipo',
+    'Liderar según la situación',
+    'Conflictos y negociación',
+    'Equipos virtuales y entendimiento compartido',
+  ],
+  'pmp-201-c11': [
+    'Conocer a las partes interesadas',
+    'De la resistencia al apoyo',
+    'Comunicar para que ocurra algo',
+    'Expectativas y entendimiento compartido',
+    'Entregar valor',
+  ],
+  'pmp-201-c12': [
+    'Medir con valor ganado',
+    'Medir en equipos ágiles',
+    'Gestionar los cambios',
+    'Resolver incidentes e impedimentos',
+    'Artefactos y conocimiento',
+  ],
+  'pmp-201-c13': [
+    'Una caja de herramientas ordenada',
+    'Modelos para comprender',
+    'Métodos para reunir datos, analizar y decidir',
+    'Reuniones que valen la pena',
+    'Inteligencia artificial en la dirección de proyectos',
+  ],
+  'pmp-201-c14': [
+    'Incertidumbre, riesgo y planificación',
+    'Identificar y describir',
+    'Analizar y priorizar',
+    'Responder a los riesgos',
+    'Vigilar y aprender',
+  ],
+  'pmp-201-c15': [
+    'El curso en una mirada',
+    'Un caso para integrar',
+    'Estrategia para el examen',
+    'Las pruebas de práctica',
+  ],
+}
+
 export const outlines: readonly CourseOutline[] = [
   {
     courseId: 'pmp-201',
@@ -51,14 +165,16 @@ export const outlines: readonly CourseOutline[] = [
       'Relacionar el proyecto con el valor, el cumplimiento y el cambio en la organización.',
     ],
     modules: [
-      { title: 'Fundamentos y examen', lessons: 5, minutes: 32 },
-      { title: 'Personas', lessons: 7, minutes: 48 },
-      { title: 'Proceso', lessons: 11, minutes: 71 },
-      { title: 'Entorno de negocio', lessons: 7, minutes: 42 },
-      { title: 'Tendencias y preparación final', lessons: 2, minutes: 12 },
+      { title: 'Principios de la gestión de proyectos', lessons: 3, minutes: 127 },
+      { title: 'Fundamentos de la dirección de proyectos', lessons: 9, minutes: 317 },
+      { title: 'Herramientas y riesgos', lessons: 2, minutes: 71 },
+      { title: 'Preparación práctica del examen', lessons: 1, minutes: 42 },
     ],
-    hours: 29.7,
-    lessonMinutes: [4, 8],
+    topics: PMP_TOPICS,
+    method: 'Cada clase explica sus temas con ejemplos, figuras y actividades, y sigue con un caso. Tres sesiones suman un taller. Al final están los cuestionarios y el simulador.',
+    quizzes: 'cuestionarios al final del curso',
+    hours: 24.2,
+    lessonMinutes: [31, 51],
     plan: { sessions: 15, weeks: 5, perWeek: 3 },
     mockExam: { questions: 180, minutes: 240 },
     notices: [
@@ -66,7 +182,7 @@ export const outlines: readonly CourseOutline[] = [
       PMI_MARKS,
       'Textos, casos y preguntas originales. Las preguntas no provienen del examen real.',
       'Completar el curso no garantiza aprobar el examen ni que PMI acepte la postulación.',
-      'La duración es una estimación de estudio, en buena parte práctica con preguntas. No son horas de formación acreditadas ante PMI y no cubren las 35 que pide para postular al PMP.',
+      'La duración es una estimación de estudio: clases, casos, talleres y simulador. No son horas de formación acreditadas ante PMI y no cubren las 35 que pide para postular al PMP.',
     ],
     certificationId: 'pmp-2026',
     practice: [
@@ -96,6 +212,8 @@ export const outlines: readonly CourseOutline[] = [
       { title: 'Marcos del análisis del negocio', lessons: 7, minutes: 49 },
       { title: 'Repaso y simulacro', lessons: 1, minutes: 7 },
     ],
+    method: SHORT_METHOD,
+    quizzes: 'cuestionarios por módulo',
     hours: 19.6,
     lessonMinutes: [4, 11],
     plan: { sessions: 12, weeks: 4, perWeek: 3 },
@@ -131,6 +249,8 @@ export const outlines: readonly CourseOutline[] = [
       { title: 'Scrum en situaciones reales', lessons: 4, minutes: 26 },
       { title: 'Preparar el examen', lessons: 3, minutes: 20 },
     ],
+    method: SHORT_METHOD,
+    quizzes: 'cuestionarios por módulo',
     hours: 11.7,
     lessonMinutes: [5, 8],
     plan: { sessions: 9, weeks: 3, perWeek: 3 },
@@ -156,9 +276,9 @@ export const studyText = ({ hours }: CourseOutline) => `Unas ${Math.round(hours)
 /** "5 semanas, 3 sesiones por semana" */
 export const rhythmText = ({ plan }: CourseOutline) => `${plan.weeks} semanas, ${plan.perWeek} sesiones por semana`
 
-/** "15 sesiones de hasta 2 horas; la del simulacro dura 4" */
+/** "15 sesiones de hasta 2 horas, más un simulador de 4 horas" */
 export const sessionsText = ({ plan, mockExam }: CourseOutline) =>
-  `${plan.sessions} sesiones de hasta 2 horas${mockExam.minutes > 120 ? `; la del simulacro dura ${mockExam.minutes / 60}` : ''}`
+  `${plan.sessions} sesiones de hasta 2 horas${mockExam.minutes > 120 ? `, más un simulador de ${mockExam.minutes / 60} horas` : ''}`
 
 /** "Clases de 4 a 8 minutos" */
 export const paceText = (o: CourseOutline) => `Clases de ${o.lessonMinutes[0]} a ${o.lessonMinutes[1]} minutos`

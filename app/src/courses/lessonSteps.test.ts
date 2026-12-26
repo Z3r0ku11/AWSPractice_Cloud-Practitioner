@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { lessonSteps } from './lessonSteps'
+import { lessonScreens, lessonSteps } from './lessonSteps'
 
 const text = (n: number, word = 'palabra') => Array.from({ length: n }, () => word).join(' ')
 
@@ -37,5 +37,30 @@ describe('lessonSteps', () => {
   it('loses no text', () => {
     const body = `${text(200, 'a')}\n\n## B\n${text(200, 'b')}\n\n| x | y |\n|---|---|\n| 1 | 2 |\n\nFin.`
     expect(lessonSteps(body).join('\n\n').replace(/\s+/g, ' ')).toBe(body.replace(/\s+/g, ' '))
+  })
+})
+
+describe('lessonScreens', () => {
+  it('shows a full class one topic per screen, with the answers apart', () => {
+    const body = '# Clase 5. X\n\n## Resultados\n\nA\n\n---\n\n### Introducción\nB\n\n---\n\n## 2. Valor\n\nC\n\n---\n\n**Pauta.** D\n\n---\n\nE\n\n---\n\n## 3. Riesgo\nF'
+    expect(lessonScreens(body)).toEqual({
+      byTopic: true,
+      screens: [
+        { title: 'Introducción', parts: [{ text: '## Resultados\n\nA\n\n### Introducción\n\nB', answer: false }] },
+        {
+          title: 'Valor',
+          parts: [
+            { text: '## 2. Valor\n\nC', answer: false },
+            { text: '**Pauta.** D', answer: true },
+            { text: 'E', answer: false },
+          ],
+        },
+        { title: 'Riesgo', parts: [{ text: '## 3. Riesgo\n\nF', answer: false }] },
+      ],
+    })
+  })
+
+  it('keeps the short steps when the topics have no number', () => {
+    expect(lessonScreens('## Uno\n\n---\n\n## Dos')).toEqual({ byTopic: false, screens: [{ parts: [{ text: '## Uno' }] }, { parts: [{ text: '## Dos' }] }] })
   })
 })

@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { courseFigures, FigureFolder } from './figures'
 import { readPlace, savePlace } from './lessonPlace'
-import { lessonSteps } from './lessonSteps'
+import { lessonScreens } from './lessonSteps'
 import styles from './LessonPage.module.css'
-import Markdown from './Markdown'
+import LessonText from './LessonText'
 
 interface Props {
   courseId: string
@@ -13,10 +14,10 @@ interface Props {
   children: (isLast: boolean) => ReactNode
 }
 
-/** A text of the course, one short step per screen. */
+/** A text of the course: a full class one topic per screen, a short one step by step. */
 export default function StepReader({ courseId, id, body, children }: Props) {
-  const steps = lessonSteps(body)
-  const total = steps.length
+  const { screens, byTopic } = lessonScreens(body)
+  const total = screens.length
   const [resumedAt] = useState(() => readPlace(courseId, id, total))
   const [step, setStep] = useState(resumedAt)
   const [moved, setMoved] = useState(false)
@@ -36,24 +37,41 @@ export default function StepReader({ courseId, id, body, children }: Props) {
     setStep(to)
     savePlace(courseId, id, to, total)
   }
+  const place = `${byTopic ? 'Tema' : 'Paso'} ${step + 1} de ${total}`
 
   return (
     <>
       {total > 1 && (
         <div ref={top} className={styles.progress}>
           <div className={styles.track} aria-hidden="true">
-            {steps.map((_, i) => (
+            {screens.map((_, i) => (
               <span key={i} className={i <= step ? styles.done : undefined} />
             ))}
           </div>
           <p>
-            Paso {step + 1} de {total}
+            {place}
             {!moved && resumedAt > 0 && <span className="muted">. Seguimos donde quedaste.</span>}
           </p>
+          {byTopic && (
+            <details key={step} className={styles.topics} open={step === 0}>
+              <summary>Temas de la clase</summary>
+              <ol>
+                {screens.map((s, i) => (
+                  <li key={i}>
+                    <button type="button" aria-current={i === step ? 'step' : undefined} onClick={() => go(i)}>
+                      {s.title}
+                    </button>
+                  </li>
+                ))}
+              </ol>
+            </details>
+          )}
         </div>
       )}
-      <section ref={content} tabIndex={-1} aria-label={`Paso ${step + 1} de ${total}`} className={`card ${styles.step}`}>
-        <Markdown text={steps[step]} />
+      <section ref={content} tabIndex={-1} aria-label={place} className={`card ${styles.step}`}>
+        <FigureFolder value={courseFigures(courseId)}>
+          <LessonText key={step} parts={screens[step].parts} />
+        </FigureFolder>
       </section>
       {total > 1 && (
         <div className={styles.controls}>
@@ -64,7 +82,7 @@ export default function StepReader({ courseId, id, body, children }: Props) {
           )}
           {!isLast && (
             <button type="button" className={`btn btn-primary ${styles.forward}`} onClick={() => go(step + 1)}>
-              Seguir
+              {byTopic ? 'Siguiente tema' : 'Seguir'}
             </button>
           )}
         </div>

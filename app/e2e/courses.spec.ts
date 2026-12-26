@@ -273,6 +273,27 @@ test('the panel of the practice tests says until when they are open', async ({ p
   await expect(page.getByText('Disponibles hasta el 24 de diciembre de 2027.')).toBeVisible()
 })
 
+test('a full class shows a topic per screen, its figures and the answer when asked', async ({ page }) => {
+  const api = await fakeCoursesApi(page, { enrolled: true, plans: true, fullClass: true })
+  await openEnrolled(page, '/#/campus/pmp-201')
+  await expect(page.getByRole('link', { name: 'Cuestionario de cierre' })).toBeVisible()
+  await page.goto('/#/campus/pmp-201/leccion/l2')
+  await expect(page.getByText('Tema 1 de 3')).toBeVisible()
+  await page.getByRole('button', { name: 'Primer tema' }).click()
+  await expect(page.getByText('Tema 2 de 3')).toBeVisible()
+  const figure = page.getByRole('img', { name: 'Figura 2.1. Dibujo' })
+  await expect(figure).toBeVisible()
+  expect(await figure.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0)
+  expect(api.calls.find((c) => c.path.endsWith('/figures/figura-1.svg'))?.auth).toBe('Bearer test-token')
+  await expect(page.getByText('Respuesta inventada.')).toBeHidden()
+  await page.getByText('Ver la pauta').click()
+  await expect(page.getByText('Respuesta inventada.')).toBeVisible()
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  await page.getByRole('button', { name: 'Siguiente tema' }).click()
+  // The plan goes on with the mock exam; the quiz that closes the course comes first.
+  await expect(page.getByRole('link', { name: 'Sigue con: Cuestionario de cierre' })).toBeVisible()
+})
+
 test('practice tests that are over do not close the course', async ({ page }) => {
   await fakeCoursesApi(page, { enrolled: true, plans: true, practiceOver: true })
   await openEnrolled(page, '/#/campus')

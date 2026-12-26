@@ -39,6 +39,14 @@ El sitio oculta páginas para orientar al usuario, pero el control de acceso rea
 ## Escribir una clase
 La pantalla muestra una clase por pasos cortos. En el Markdown, una línea con `---` separa los pasos. Si no hay ninguna, el sitio corta por títulos, por etiquetas como `**Caso.**` o `**Ideas clave**`, o entre párrafos cerca de las 160 palabras; `**Pauta.**` siempre abre un paso, para que la persona intente la actividad primero. Las tablas de más de tres columnas obligan a desplazarse en el teléfono.
 
+Una clase completa se muestra por temas, uno por pantalla, con un índice para saltar entre ellos. El sitio la reconoce porque sus títulos de nivel 2 van numerados (`## 2. Valor y plan de beneficios`), al menos dos. Lo anterior al primero es la introducción y cuenta como tema 1. Ahí `---` no separa pantallas: solo aísla cada `**Pauta.**`, que queda plegada en «Ver la pauta» hasta el siguiente `---`.
+
+**Figuras.** Se escriben `![Figura 5.1. Título](figuras/clase-05-figura-1.svg)`, en clases y en casos. Son contenido pagado: no van en este repositorio.
+- `GET /api/campus/courses/:id/figures/:archivo` entrega el archivo con matrícula vigente y el mismo encabezado `Authorization` de una clase. Tipo: `image/svg+xml`, `image/png`, `image/jpeg` o `image/webp`.
+- `GET /api/courses/:id/figures/:archivo`, sin sesión, entrega solo las figuras que aparecen en el texto de la clase de muestra; las demás, 404.
+- `:archivo` es un nombre simple (letras, números, `-`, `_` y extensión). La API debe rechazar cualquier ruta.
+- El sitio ignora las imágenes de otras direcciones. Si una figura falla, la clase se puede seguir leyendo.
+
 El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.
 
 ## Cuánto dura cada compra
@@ -48,7 +56,9 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 - `/api/practice/:id/bank` rechaza las pruebas vencidas. Las rutas del curso no dependen de esa fecha.
 
 ## Lista de contenido
-- El sitio numera las clases de corrido y quita el código inicial del título («1.2b »). Talleres, cuestionarios y simulacro no llevan número.
+- El sitio numera las clases de corrido y quita el código inicial del título («1.2b », «Clase 5: »). Talleres, cuestionarios y simulacro no llevan número.
+- Un cuestionario que ningún módulo nombra en `practiceAssessmentId` cierra el curso: se lista después de las clases y antes del simulacro, en el orden de `assessments`. Con `studyPlan`, no hace falta ponerlo en el plan.
+- Los temas de cada clase que muestra la ficha están en `outlines.ts` (`topics`), por `lessonId`.
 - La casilla solo informa. Una clase se marca cuando la API la da por completada; un cuestionario o simulacro, cuando `/api/me/grades` trae un intento aprobado. No se marca a mano, porque el avance habilita el simulacro y el certificado.
 - Un taller se reconoce por `kind: "workshop"` en la clase o, si falta, por un título que empieza con «Taller» o «Actividad».
 - El botón «Recursos» aparece en las clases incluidas en `resources[].lessonIds`. Los recursos sin ese campo se listan en «Material de apoyo» del curso. El archivo se guarda con el nombre de `downloadName`; `format` es solo el texto que se muestra.

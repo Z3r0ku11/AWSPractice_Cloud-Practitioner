@@ -46,11 +46,15 @@ const questions = [
   { questionId: 'q2', type: 'multiple', stem: '¿Qué números son pares?', right: ['a', 'c'], choices: [['a', 'Dos'], ['b', 'Tres'], ['c', 'Seis']] },
 ]
 
+const FULL_CLASS = '# Clase 2. Segunda lección\n\n## Resultados de aprendizaje\n\nTexto inventado.\n\n---\n\n## 2. Primer tema\n\n![Figura 2.1. Dibujo](figuras/figura-1.svg)\n\n*Figura 2.1. Dibujo*\n\n---\n\n### Actividad 1\n\nTarea inventada.\n\n---\n\n**Pauta.** Respuesta inventada.\n\n---\n\n## 3. Segundo tema\n\nFin inventado.'
+
 const allBlocks = studyPlan.calendar.flatMap((w) => w.sessions).flatMap(sessionBlocks)
 
 export interface FakeApi {
   /** The API has study plans and saves the personal one. */
   plans: boolean
+  /** The second lesson is a full class, by topics and with a figure, and a quiz closes the course. */
+  fullClass: boolean
   plan: PersonalPlan | null
   enrolled: boolean
   /** Certifications whose practice tests were bought on their own. */
@@ -64,7 +68,7 @@ export interface FakeApi {
 }
 
 export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): Promise<FakeApi> {
-  const api: FakeApi = { plans: false, plan: null, enrolled: false, practice: [], practiceOver: false, payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
+  const api: FakeApi = { plans: false, fullClass: false, plan: null, enrolled: false, practice: [], practiceOver: false, payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
   const ticked = new Set<string>()
@@ -172,7 +176,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     const base = `/api/campus/courses/${COURSE}`
     if (path === base) {
-      return json({ course: api.plans ? { ...course, studyPlan } : course, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: null }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
+      return json({ course: api.plans ? { ...course, studyPlan } : course, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: null }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), ...(api.fullClass ? [config('cierre', 'practice', { title: 'Cuestionario de cierre' })] : []), config('final', 'final')] })
     }
     if (path === `${base}/plan`) {
       const { startDate, from, weekdays, minutesPerDay } = body as { startDate: string; from: string; weekdays: number[]; minutesPerDay: number }
@@ -190,6 +194,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
       else ticked.delete(tick[1])
       return json({ tickedBlockIds: [...ticked] })
     }
+    if (path === `${base}/figures/figura-1.svg`) return route.fulfill({ headers, contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 100"><rect width="720" height="100" fill="#fff"/><text x="20" y="50">Figura inventada</text></svg>' })
     if (path === `${base}/resources/r1`) return route.fulfill({ headers, contentType: 'application/octet-stream', body: 'x' })
     const lesson = /\/lessons\/([^/]+)(\/activity)?$/.exec(path)
     if (lesson?.[2]) {
@@ -199,7 +204,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     if (lesson) {
       const l = lessons.find((x) => x.lessonId === lesson[1])!
-      return json({ courseId: COURSE, module: { moduleId: 'm1', title: 'Módulo de ejemplo' }, lesson: { ...l, body: l.body || 'Contenido inventado de la segunda lección.\n\n---\n\n## Segundo paso\n\nMás texto inventado.\n\n---\n\n## Tercer paso\n\nFin inventado.' } })
+      return json({ courseId: COURSE, module: { moduleId: 'm1', title: 'Módulo de ejemplo' }, lesson: { ...l, body: api.fullClass ? FULL_CLASS : l.body || 'Contenido inventado de la segunda lección.\n\n---\n\n## Segundo paso\n\nMás texto inventado.\n\n---\n\n## Tercer paso\n\nFin inventado.' } })
     }
     if (path.endsWith('/eligibility')) return json({ config: config('final', 'final', { timeLimitSeconds: api.timeLimit }), attemptsUsed: 0, openAttemptId: null, canStart: true, reasons: [], availableAt: null, progress: 0 })
     if (path.endsWith('/attempts')) return json(attempt(), 201)

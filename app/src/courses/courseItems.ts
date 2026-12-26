@@ -1,9 +1,9 @@
-import type { AssessmentConfig, CourseModule, GradesResponse, Lesson } from './types'
+import type { AssessmentConfig, CampusCourseResponse, CourseModule, GradesResponse, Lesson } from './types'
 
 export type ItemKind = 'reading' | 'workshop' | 'quiz' | 'exam' | 'case' | 'exercise' | 'practice' | 'review'
 
-/** The source numbers its lessons by exam task ("1.2b Conversar…"). The person sees one running number instead. */
-export const lessonTitle = (title: string) => title.replace(/^\d+\.\d+[a-z]?\.?\s+/i, '')
+/** The source numbers its lessons ("1.2b Conversar…", "Clase 5: Creación…"). The person sees one running number instead. */
+export const lessonTitle = (title: string) => title.replace(/^(\d+\.\d+[a-z]?\.?|clase \d+[.:])\s+/i, '')
 
 export const lessonKind = (lesson: Pick<Lesson, 'kind' | 'title'>): ItemKind =>
   lesson.kind === 'workshop' || /^(taller|actividad)\b/i.test(lessonTitle(lesson.title)) ? 'workshop' : 'reading'
@@ -13,6 +13,10 @@ export function lessonNumbers(modules: readonly CourseModule[]): Map<string, num
   const classes = modules.flatMap((m) => m.lessons).filter((l) => lessonKind(l) === 'reading')
   return new Map(classes.map((l, i) => [l.lessonId, i + 1]))
 }
+
+/** Quizzes that close the course instead of a module. */
+export const courseQuizzes = ({ course, assessments }: Pick<CampusCourseResponse, 'course' | 'assessments'>) =>
+  assessments.filter((a) => a.kind !== 'final' && !course.modules.some((m) => m.practiceAssessmentId === a.assessmentId))
 
 export const moduleMinutes = (m: CourseModule) => m.lessons.reduce((n, l) => n + l.estimatedMinutes, 0)
 

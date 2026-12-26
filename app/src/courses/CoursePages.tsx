@@ -17,7 +17,7 @@ export function Cursos() {
   return (
     <div className="stack">
       <h1>Cursos</h1>
-      <p className="lead">Clases breves para avanzar a tu ritmo, con cuestionarios por módulo y un simulador del examen.</p>
+      <p className="lead">Clases con ejemplos y casos para avanzar a tu ritmo, con cuestionarios y un simulador del examen.</p>
       {token && (
         <p>
           <Link className="btn" to="/campus">

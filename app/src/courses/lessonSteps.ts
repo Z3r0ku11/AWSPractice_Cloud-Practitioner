@@ -92,3 +92,53 @@ export function lessonSteps(body: string): string[] {
   const texts = steps.filter((s) => s.length > 0).map((s) => s.join('\n\n'))
   return texts.length > 0 ? texts : ['']
 }
+
+export interface TextPart {
+  text: string
+  /** The answer of an activity or question of the same screen. */
+  answer?: boolean
+}
+
+export interface Screen {
+  title?: string
+  parts: TextPart[]
+}
+
+/** "## 2. Valor y plan de beneficios" */
+const TOPIC = /^##\s+\d+\.\s+(.+)$/
+
+/** The topics of a full class. Null when its headings are not numbered. What comes before the first one is the introduction. */
+function topicsOf(body: string): Screen[] | null {
+  const blocks = blocksOf(body)
+  if (/^#\s/.test(blocks[0] ?? '')) blocks.shift()
+  if (blocks.filter((b) => TOPIC.test(b)).length < 2) return null
+  const topics: { title: string; parts: { blocks: string[]; answer: boolean }[] }[] = []
+  let closed = true
+  for (const block of blocks) {
+    const title = TOPIC.exec(block)?.[1]
+    if (title || topics.length === 0) {
+      topics.push({ title: title ?? 'Introducción', parts: [] })
+      closed = true
+    }
+    if (BREAK.test(block)) {
+      closed = true
+      continue
+    }
+    const { parts } = topics[topics.length - 1]
+    const answer = ANSWER.test(block)
+    const last = parts.at(-1)
+    // A break ends an answer; between two texts it only marks a pause.
+    if (!last || answer || (closed && last.answer)) parts.push({ blocks: [block], answer })
+    else last.blocks.push(block)
+    closed = false
+  }
+  return topics.map((t) => ({ title: t.title, parts: t.parts.map((p) => ({ text: p.blocks.join('\n\n'), answer: p.answer })) }))
+}
+
+/** What each screen of the class shows. */
+export function lessonScreens(body: string): { screens: Screen[]; byTopic: boolean } {
+  const topics = topicsOf(body)
+  return topics
+    ? { screens: topics, byTopic: true }
+    : { screens: lessonSteps(body).map((text) => ({ parts: [{ text }] })), byTopic: false }
+}

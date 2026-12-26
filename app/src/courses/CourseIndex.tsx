@@ -1,4 +1,4 @@
-import { assessmentMeta, lessonKind, lessonNumbers, lessonTitle, moduleMinutes, passedIds } from './courseItems'
+import { assessmentMeta, courseQuizzes, lessonKind, lessonNumbers, lessonTitle, moduleMinutes, passedIds } from './courseItems'
 import styles from './CourseIndex.module.css'
 import { Group, Item } from './IndexParts'
 import type { AssessmentConfig, CampusCourseResponse, GradesResponse, Lesson } from './types'
@@ -26,7 +26,7 @@ export default function CourseIndex({ courseId, data, alsoDone, current, openAt 
   const numbers = lessonNumbers(modules)
   const isDone = (id: string) => data.progress.completedIds.includes(id) || (alsoDone?.has(id) ?? false)
   const resourcesOf = (id: string) => data.resources.filter((r) => r.lessonIds?.includes(id))
-  const finals = data.assessments.filter((a) => a.kind === 'final')
+  const closing = [...courseQuizzes(data), ...data.assessments.filter((a) => a.kind === 'final')]
 
   const lesson = (l: Lesson) => (
     <Item
@@ -71,7 +71,7 @@ export default function CourseIndex({ courseId, data, alsoDone, current, openAt 
           </Group>
         )
       })}
-      {finals.length > 0 && <ul className={`${styles.items} ${styles.finals}`}>{finals.map(assessment)}</ul>}
+      {closing.length > 0 && <ul className={`${styles.items} ${styles.finals}`}>{closing.map(assessment)}</ul>}
     </div>
   )
 }

@@ -110,7 +110,7 @@
   padding: 0;
 }
 
-.lessons li {
+.lessons > li {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -130,6 +130,10 @@
 .prose h2,
 .prose h3 {
   margin-top: var(--space-5);
+}
+
+.prose :global(.table-wrap) {
+  margin-bottom: var(--space-4);
 }
 
 /* Whole words: the table scrolls instead. */
@@ -222,4 +226,52 @@
   display: block;
   font-size: 0.95rem;
   font-weight: 400;
+}
+
+/* Figures have a white background and small labels: on a phone they keep their size and scroll. */
+.figure {
+  display: block;
+  overflow-x: auto;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.figure img {
+  display: block;
+  width: 100%;
+  min-width: 36rem;
+  height: auto;
+}
+
+.figureWait {
+  display: block;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.answer {
+  margin: var(--space-4) 0 var(--space-5);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius);
+}
+
+.answer > summary {
+  min-height: 2.75rem;
+  padding: var(--space-3) var(--space-4);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.answer > div {
+  padding: 0 var(--space-4) var(--space-2);
+}
+
+.topics {
+  flex-basis: 100%;
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.95rem;
 }

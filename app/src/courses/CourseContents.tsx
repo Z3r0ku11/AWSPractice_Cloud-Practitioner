@@ -1,5 +1,8 @@
 import { useState } from 'react'
+import { assessmentMeta, courseQuizzes, passedIds } from './courseItems'
 import CourseIndex from './CourseIndex'
+import index from './CourseIndex.module.css'
+import { Item } from './IndexParts'
 import { outlineOf, rhythmText } from './outlines'
 import PersonalPlan from './PersonalPlan'
 import { saveTick } from './planApi'
@@ -45,6 +48,8 @@ export default function CourseContents({ courseId, data, openAt }: Props) {
       setError('No se pudo guardar la marca. Inténtalo de nuevo.')
     }
   }
+  const quizzes = courseQuizzes(data)
+  const passed = passedIds(grades.status === 'ready' ? grades.data : null, courseId)
   const context: BlockContext = {
     courseId,
     data,
@@ -92,6 +97,28 @@ export default function CourseContents({ courseId, data, openAt }: Props) {
               </p>
               <SuggestedPlan plan={studyPlan} context={context} />
             </>
+          )}
+          {quizzes.length > 0 && (
+            <section aria-labelledby="cuestionarios" className="stack">
+              <div>
+                <h3 id="cuestionarios">Cuestionarios del curso</h3>
+                <p className="muted">Al terminar las clases, comprueba lo aprendido antes del simulacro.</p>
+              </div>
+              <div className={index.index}>
+                <ul className={index.items}>
+                  {quizzes.map((a) => (
+                    <Item
+                      key={a.assessmentId}
+                      to={`/campus/${courseId}/evaluacion/${a.assessmentId}`}
+                      title={a.title}
+                      kind="quiz"
+                      meta={assessmentMeta(a)}
+                      done={passed.has(a.assessmentId)}
+                    />
+                  ))}
+                </ul>
+              </div>
+            </section>
           )}
         </>
       )}

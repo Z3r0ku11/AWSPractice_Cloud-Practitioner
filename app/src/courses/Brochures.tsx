@@ -16,7 +16,9 @@ import { lessonNumbers, lessonTitle, moduleMinutes } from './courseItems'
 import common from './courses.module.css'
 import EnrolBox from './EnrolBox'
 import { formatDate } from './format'
-import Markdown from './Markdown'
+import { FigureFolder, sampleFigures } from './figures'
+import { lessonScreens } from './lessonSteps'
+import LessonText from './LessonText'
 import {
   lessonCount,
   lessonSegments,
@@ -72,7 +74,9 @@ function Simulator({ questions, minutes, children }: { questions: number; minute
 const useCatalog = (wanted: boolean) =>
   useApi<CatalogResponse>(wanted && coursesConfig.apiUrl ? '/api/catalog' : null)
 
-const moduleText = (lessons: number, minutes: number) => `${plural(lessons, 'clase', 'clases')}, ${minutesText(minutes)}`
+/** `items`: classes and workshops. */
+const moduleText = (lessons: number, minutes: number, items = lessons) =>
+  `${plural(lessons, 'clase', 'clases')}${items > lessons ? ` y ${plural(items - lessons, 'taller', 'talleres')}` : ''}, ${minutesText(minutes)}`
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 
@@ -105,7 +109,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
         <p>
           <strong>{sessionsText(outline)}.</strong> {studyText(outline)}.
         </p>
-        <p>Cada sesión sigue el mismo orden: clases breves, un caso o taller, preguntas, revisión de errores y repaso.</p>
+        <p>{outline.method}</p>
         <p className={styles.pace}>A tu ritmo. {paceText(outline)}: entras cuando puedes y sigues donde quedaste.</p>
         <Facts facts={facts} />
       </PagePanel>
@@ -129,7 +133,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
                     <span>
                       {m.title}{' '}
                       <span className={`muted ${common.meta}`}>
-                        {moduleText(m.lessons.length, moduleMinutes(m))}
+                        {moduleText(m.lessons.filter((l) => numbers.has(l.lessonId)).length, moduleMinutes(m), m.lessons.length)}
                       </span>
                     </span>
                   </summary>
@@ -142,6 +146,13 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
                             {lessonTitle(l.title)}
                           </span>
                           <span className="muted">{l.estimatedMinutes} min</span>
+                          {outline.topics?.[l.lessonId] && (
+                            <ul className={`muted ${common.topics}`}>
+                              {outline.topics[l.lessonId].map((t) => (
+                                <li key={t}>{t}</li>
+                              ))}
+                            </ul>
+                          )}
                         </li>
                       ))}
                     </ul>
@@ -170,7 +181,11 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               <details className={`card ${common.module}`}>
                 <summary>{lessonTitle(sample.title)}</summary>
                 <div className={common.moduleBody}>
-                  <Markdown text={sample.body} />
+                  <FigureFolder value={sampleFigures(courseId)}>
+                    {lessonScreens(sample.body).screens.map((s, i) => (
+                      <LessonText key={i} parts={s.parts} />
+                    ))}
+                  </FigureFolder>
                 </div>
               </details>
             </section>
@@ -198,7 +213,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             <li>{studyText(outline)}</li>
             <li>{paceText(outline)}, a tu ritmo</li>
             {course?.personalPlan && <li>Tu propio calendario: eliges los días y el tiempo</li>}
-            <li>{plural(lessonCount(outline), 'clase', 'clases')} y cuestionarios por módulo</li>
+            <li>{plural(lessonCount(outline), 'clase', 'clases')} y {outline.quizzes}</li>
             <li>Simulador de {mockExam.questions} preguntas</li>
             {bank !== null && (
               <>
