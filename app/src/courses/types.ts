@@ -8,6 +8,18 @@ export interface Lesson {
   /** Markdown. Empty in public responses, except for the sample lesson. */
   body: string
   isSample?: boolean
+  /** Where the PMBOK 8 covers each topic. Public: only sections and pages. */
+  pmbok8?: GuideReference[]
+}
+
+export interface GuideReference {
+  /** Number of the topic in the class. */
+  topic: number
+  name: string
+  /** The book has two documents, each with its own page numbers. */
+  part: 'estandar' | 'guia'
+  section: string
+  page: number
 }
 
 export interface CourseModule {

@@ -33,7 +33,7 @@ import {
   studyText,
   type CourseOutline,
 } from './outlines'
-import type { CatalogResponse } from './types'
+import type { CatalogResponse, GuideReference, Lesson } from './types'
 import { useApi } from './useApi'
 
 interface Fact {
@@ -169,6 +169,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               </ol>
             )}
           </section>
+          {course && <GuideReferences lessons={course.modules.flatMap((m) => m.lessons)} />}
           <Simulator questions={mockExam.questions} minutes={mockExam.minutes}>
             <p>
               Ensayas con reloj, como el día del examen, y al terminar ves la explicación de cada pregunta.
@@ -234,6 +235,37 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
         </aside>
       </div>
     </div>
+  )
+}
+
+const GUIDE_PARTS: Record<GuideReference['part'], string> = { estandar: 'El Estándar', guia: 'La Guía' }
+
+/** The course says where the official guide covers each topic: the total, and those of one topic as an example. */
+function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
+  const lesson = lessons.find((l) => l.pmbok8?.length)
+  if (!lesson?.pmbok8) return null
+  const total = lessons.reduce((n, l) => n + (l.pmbok8?.length ?? 0), 0)
+  const example = lesson.pmbok8.filter((r) => r.topic === lesson.pmbok8?.[0].topic)
+  return (
+    <section aria-labelledby="referencias">
+      <h2 id="referencias">Sabes dónde profundizar en el PMBOK 8</h2>
+      <p>
+        Las clases traen {plural(total, 'referencia', 'referencias')} con la sección y la página exactas de la edición en inglés. El
+        libro no se incluye. Así se ve un tema de la clase «{lessonTitle(lesson.title)}»:
+      </p>
+      <aside className={common.reference} aria-label="En el PMBOK 8">
+        <p>
+          <strong>En el PMBOK 8</strong>
+        </p>
+        <ul>
+          {example.map((r) => (
+            <li key={`${r.part}-${r.section}-${r.name}`}>
+              {r.name}: {GUIDE_PARTS[r.part]}, {r.section && `sección ${r.section}, `}p. {r.page}
+            </li>
+          ))}
+        </ul>
+      </aside>
+    </section>
   )
 }
 

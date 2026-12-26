@@ -442,3 +442,12 @@ test('a part of the private page that fails does not hide the rest', async ({ pa
   await expect(page.getByRole('heading', { name: 'Mis compras y pagos' })).toHaveCount(0)
   await expect(page.getByRole('alert')).toHaveCount(1)
 })
+
+test('the brochure shows where the official guide covers the course', async ({ page }) => {
+  await fakeCoursesApi(page)
+  await page.goto('/#/cursos/pmp-201')
+  const guide = page.getByRole('region', { name: 'Sabes dónde profundizar en el PMBOK 8' })
+  await expect(guide).toContainText('2 referencias')
+  await expect(guide.getByRole('listitem')).toHaveText(['Tema inventado: El Estándar, sección 0.0, p. 0'])
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+})

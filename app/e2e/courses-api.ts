@@ -13,7 +13,8 @@ const COURSE = 'pmp-201'
 const TOKEN = 'test-token'
 
 const lessons = [
-  { lessonId: 'l1', title: '1.1 Lección de ejemplo', estimatedMinutes: 5, body: '# Muestra\n\nTexto **inventado**.\n\n| A | B |\n|---|---|\n| 1 | 2 |', isSample: true },
+  { lessonId: 'l1', title: '1.1 Lección de ejemplo', estimatedMinutes: 5, body: '# Muestra\n\nTexto **inventado**.\n\n| A | B |\n|---|---|\n| 1 | 2 |', isSample: true,
+    pmbok8: [{ topic: 2, name: 'Tema inventado', part: 'estandar', section: '0.0', page: 0 }, { topic: 3, name: 'Otro tema', part: 'guia', section: '0.1', page: 1 }] },
   { lessonId: 'l2', title: '1.2 Segunda lección', estimatedMinutes: 5, body: '' },
 ]
 const course = {
