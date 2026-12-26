@@ -113,7 +113,7 @@ function Header() {
         <div className={styles.actions}>
           {coursesConfig.apiUrl && (
             <Link className={`btn ${styles.account}`} to={token ? '/campus' : '/ingresar?volver=%2Fcampus'} onClick={close}>
-              {token ? 'Mis cursos' : 'Ingresar'}
+              {token ? 'Mi espacio' : 'Ingresar'}
             </Link>
           )}
           <button

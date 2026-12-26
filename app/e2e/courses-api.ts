@@ -1,7 +1,7 @@
 import type { Page, Route } from '@playwright/test'
 import { sessionBlocks } from '../src/courses/planBlocks'
 import { limitOf, replan } from '../src/courses/planSchedule'
-import type { PersonalPlan, PlanBlock, StudyPlan } from '../src/courses/types'
+import type { Order, PersonalPlan, PlanBlock, StudyPlan } from '../src/courses/types'
 import { mockQuestions, type CertId } from './helpers'
 
 /**
@@ -46,7 +46,7 @@ const questions = [
   { questionId: 'q2', type: 'multiple', stem: '¿Qué números son pares?', right: ['a', 'c'], choices: [['a', 'Dos'], ['b', 'Tres'], ['c', 'Seis']] },
 ]
 
-const FULL_CLASS = '# Clase 2. Segunda lección\n\n## Resultados de aprendizaje\n\nTexto inventado.\n\n---\n\n## 2. Primer tema\n\n![Figura 2.1. Dibujo](figuras/figura-1.svg)\n\n*Figura 2.1. Dibujo*\n\n---\n\n### Actividad 1\n\nTarea inventada.\n\n---\n\n**Pauta.** Respuesta inventada.\n\n---\n\n## 3. Segundo tema\n\nFin inventado.'
+const FULL_CLASS = '# Clase 2. Segunda lección\n\n## Resultados de aprendizaje\n\nTexto inventado.\n\n---\n\n## 2. Primer tema\n\n> **En el PMBOK 8**\n>\n> - Tema inventado: La Guía, sección 0.0, p. 0\n\n> **Definición. Ejemplo:** texto inventado.\n\n![Figura 2.1. Dibujo](figuras/figura-1.svg)\n\n*Figura 2.1. Dibujo*\n\n---\n\n### Actividad 1\n\nTarea inventada.\n\n---\n\n**Pauta.** Respuesta inventada.\n\n---\n\n## 3. Segundo tema\n\nFin inventado.'
 
 const allBlocks = studyPlan.calendar.flatMap((w) => w.sessions).flatMap(sessionBlocks)
 
@@ -62,13 +62,18 @@ export interface FakeApi {
   /** The tests that came with the course are over. */
   practiceOver: boolean
   payment: 'approved' | 'rejected'
+  orders: Order[]
+  /** The certificate of the course was issued. */
+  certified: boolean
+  /** Paths that answer with an error. */
+  broken: string[]
   failNextAnswer: boolean
   timeLimit: number | null
   calls: { method: string; path: string; body: unknown; auth: string | undefined }[]
 }
 
 export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): Promise<FakeApi> {
-  const api: FakeApi = { plans: false, fullClass: false, plan: null, enrolled: false, practice: [], practiceOver: false, payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
+  const api: FakeApi = { plans: false, fullClass: false, plan: null, enrolled: false, practice: [], practiceOver: false, payment: 'approved', orders: [], certified: false, broken: [], failNextAnswer: false, timeLimit: null, calls: [], ...init }
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
   const ticked = new Set<string>()
@@ -131,6 +136,15 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     if (path.startsWith('/api/verify/')) return json({ found: false })
     if (!signedIn) return fail(401, 'UNAUTHENTICATED', 'Debes iniciar sesión')
+    if (api.broken.includes(path)) return fail(500, 'INTERNAL', 'Error de ejemplo')
+    if (path === '/api/me') {
+      return json({
+        user: { userId: 'u1', name: 'Persona Ejemplo', email: 'persona@example.com', roles: ['STUDENT'], createdAt: '2026-12-24T12:00:00Z' },
+        enrollments: [],
+        orders: api.orders,
+        certificates: api.certified ? [{ certificateId: 'PLA-1', courseId: COURSE, courseTitle: course.title, approvedAt: '2026-12-24T12:00:00Z', status: 'VALID' }] : [],
+      })
+    }
     if (path === '/api/me/access') {
       return json({
         courses: api.enrolled ? [{ courseId: COURSE, title: course.title, expiresAt: null }] : [],
@@ -144,7 +158,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
         grades: api.enrolled
           ? [
               { ...grade, attemptId: 'g2', assessmentId: 'final', title: 'Simulacro de ejemplo', kind: 'final', score: 0.82, passed: true },
-              { ...grade, attemptId: 'g1', assessmentId: 'm1-practica', title: 'Cuestionario de ejemplo', kind: 'practice', score: 0.5, passed: false },
+              { ...grade, attemptId: 'g1', assessmentId: 'm1-practica', title: 'Cuestionario de ejemplo', kind: 'practice', score: 0.5, passed: false, byDomain: { 'Tema de ejemplo': { correct: 1, total: 2 } } },
             ]
           : [],
       })

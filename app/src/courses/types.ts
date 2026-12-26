@@ -71,6 +71,8 @@ export interface Grade {
   passingScore: number
   passed: boolean
   submittedAt: string
+  /** Right answers by topic. Missing: this API does not send them. */
+  byDomain?: Record<string, { correct: number; total: number }> | null
 }
 
 export interface GradesResponse {
@@ -80,6 +82,30 @@ export interface GradesResponse {
 export type CheckoutResponse =
   | { kind: 'redirect'; url: string; token: string; simulated: boolean }
   | { kind: 'enrolled'; courseId?: string; certificationId?: string }
+
+export interface Order {
+  orderId: string
+  /** Number that the payment gateway also shows. */
+  buyOrder: string
+  productId: string
+  /** Missing: the site names the product by its course or certification. */
+  productName?: string
+  /** Empty when only practice tests were bought. */
+  courseId: string
+  certificationId?: string
+  totalClp: number
+  status: 'PENDING' | 'PAID' | 'FAILED' | 'CANCELLED' | 'REFUNDED'
+  /** Paid with the test gateway: nobody was charged. */
+  simulated?: boolean
+  createdAt: string
+}
+
+/** `GET /api/me`: only for its owner. */
+export interface MeResponse {
+  user: { name: string; email: string; createdAt: string }
+  orders: Order[]
+  certificates: { certificateId: string; courseId: string; courseTitle: string; approvedAt: string; status: string }[]
+}
 
 export interface DashboardResponse {
   courses: {

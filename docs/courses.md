@@ -47,6 +47,8 @@ Una clase completa se muestra por temas, uno por pantalla, con un índice para s
 - `:archivo` es un nombre simple (letras, números, `-`, `_` y extensión). La API debe rechazar cualquier ruta.
 - El sitio ignora las imágenes de otras direcciones. Si una figura falla, la clase se puede seguir leyendo.
 
+**Referencia a la guía oficial.** Una cita cuya primera línea es solo `> **En el PMBOK 8**` (o `> **En la Guía de Scrum**`), seguida de una lista, se muestra como recuadro con un libro. Las demás citas no cambian.
+
 El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.
 
 ## Cuánto dura cada compra
@@ -54,6 +56,15 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 - **Pruebas de práctica (`practice`):** 365 días desde el pago, compradas solas o incluidas en un curso. El texto usa `PRACTICE_DAYS` de `outlines.ts`; la fecha llega en `/api/me/access`, en `practice[].expiresAt`.
 - Al vencer, la certificación sale de `practice` y pasa a `expiredPractice: [{ certificationId, expiresAt }]`. Con eso el sitio explica qué venció y ofrece comprar de nuevo. Quien tiene el curso puede comprar las pruebas aparte: `/api/checkout` responde `ALREADY_ENROLLED` solo si siguen vigentes.
 - `/api/practice/:id/bank` rechaza las pruebas vencidas. Las rutas del curso no dependen de esa fecha.
+
+## Mi espacio
+`/campus` es la página privada de cada persona: qué sigue en cada curso y para cuándo, pruebas de práctica con su vencimiento, resultados, certificados y compras. Cada parte carga y falla por separado. Avisa si unas pruebas vencen en 30 días o menos y si una compra de las últimas 24 horas sigue sin confirmar.
+
+Usa lo que la API ya entrega: `/api/me`, `/api/me/access`, `/api/me/grades`, `/api/campus/dashboard` y `/api/campus/courses/:id`. Con estos campos opcionales muestra más:
+- `GET /api/me`, en cada `orders[]`: `productName` (sin él, el sitio lo nombra por `courseId` o `certificationId`) y `simulated: true` si se pagó con la pasarela de prueba. No debe incluir datos de la tarjeta; el sitio no los muestra.
+- `GET /api/me/grades`, en cada nota: `byDomain: { "<tema>": { correct, total } }`, igual que en el intento. Con eso aparecen los «Temas para reforzar».
+
+El sitio cuenta como pago simulado toda compra cuando el ingreso es el simulado (`VITE_COURSES_SIMULATED_LOGIN`). Los resultados de las pruebas de práctica se guardan en el navegador, no en la cuenta, y la página lo dice.
 
 ## Lista de contenido
 - El sitio numera las clases de corrido y quita el código inicial del título («1.2b », «Clase 5: »). Talleres, cuestionarios y simulacro no llevan número.

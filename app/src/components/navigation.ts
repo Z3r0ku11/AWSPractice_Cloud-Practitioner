@@ -67,7 +67,7 @@ const SITE = 'Certification Practice Hub'
 const OTHER_PAGES: readonly NavItem[] = [
   { to: '/quiz', label: 'Práctica' },
   { to: '/panel', label: 'Mi panel' },
-  { to: '/campus', label: 'Mis cursos' },
+  { to: '/campus', label: 'Mi espacio' },
   { to: '/ingresar', label: 'Iniciar sesión' },
   { to: '/compra', label: 'Resultado de la compra' },
   { to: '/certificado', label: 'Certificado del curso' },

@@ -28,7 +28,7 @@ function Grades() {
         <>
           <p>Todavía no has entregado un cuestionario ni un simulador.</p>
           <Link className="btn btn-primary" to="/campus">
-            Ir a mis cursos
+            Ir a mi espacio
           </Link>
         </>
       )}

@@ -30,7 +30,7 @@ export function SignInLink({ returnTo, children }: { returnTo: string; children:
 export function AccountBar() {
   return (
     <div className="row">
-      <Link to="/campus">Mis cursos</Link>
+      <Link to="/campus">Mi espacio</Link>
       <Link to="/cursos">Todos los cursos</Link>
       <button type="button" className="btn" onClick={signOut}>
         Cerrar sesión
