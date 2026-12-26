@@ -25,8 +25,8 @@ export interface CourseOutline {
   hours: number
   /** Shortest and longest class. */
   lessonMinutes: readonly [number, number]
-  /** Suggested plan. A session takes up to two hours, but for a longer mock exam. */
-  plan: { sessions: number; weeks: number; perWeek: number }
+  /** Suggested plan. A session takes up to two hours, or `sessionLength`, but for a longer mock exam. */
+  plan: { sessions: number; weeks: number; perWeek: number; sessionLength?: string }
   mockExam: { questions: number; minutes: number }
   notices: readonly string[]
   /** Certification of this site with the matching question bank, if any. */
@@ -150,6 +150,71 @@ const PMP_TOPICS: CourseOutline['topics'] = {
   ],
 }
 
+const SM_TOPICS: CourseOutline['topics'] = {
+  'sm-101-c01': [
+    'Por qué existe la agilidad',
+    'Qué es Scrum',
+    'El empirismo: ver, revisar y ajustar',
+    'Los valores que lo hacen posible',
+  ],
+  'sm-101-c02': [
+    'El Scrum Team como unidad',
+    'Los Developers',
+    'El Product Owner',
+    'El Scrum Master',
+  ],
+  'sm-101-c03': [
+    'El Sprint',
+    'La Sprint Planning y sus tres temas',
+    'Escribir un buen Sprint Goal',
+    'Calcular la capacidad: un ejemplo completo',
+  ],
+  'sm-101-c04': [
+    'La Daily Scrum',
+    'La Sprint Review',
+    'La Sprint Retrospective',
+    'Los cinco eventos en una mirada',
+  ],
+  'sm-101-c05': [
+    'Product Backlog y Product Goal',
+    'Sprint Backlog y Sprint Goal',
+    'Increment y Definition of Done',
+    'Cuidar la transparencia',
+  ],
+  'sm-101-c06': [
+    'Autogestión',
+    'Las posturas del Scrum Master',
+    'Facilitar decisiones',
+    'Conflictos e impedimentos',
+    'Influir y cambiar hábitos',
+  ],
+  'sm-101-c07': [
+    'El valor',
+    'Los interesados',
+    'Ordenar y refinar',
+    'Dividir y dar tamaño',
+  ],
+  'sm-101-c08': [
+    'Pronosticar con un rango',
+    'Flujo y tiempo de ciclo',
+    'Fechas fijas y entregas',
+    'Medir sin dañar',
+  ],
+  'sm-101-c09': [
+    'Varios equipos, un producto',
+    'Calidad, deuda técnica y arquitectura',
+    'PMO, contratos y jefes de proyecto',
+    'Reglas, prácticas y mitos',
+  ],
+  'sm-101-c10': [
+    'El curso en una mirada',
+    'El examen PSM I',
+    'Cómo responder',
+    'El vocabulario en inglés',
+    'Pruebas de práctica',
+  ],
+}
+
 export const outlines: readonly CourseOutline[] = [
   {
     courseId: 'pmp-201',
@@ -240,25 +305,22 @@ export const outlines: readonly CourseOutline[] = [
       'Responder situaciones reales y prepararte para un examen en inglés.',
     ],
     modules: [
-      { title: 'Fundamentos de Scrum', lessons: 3, minutes: 19 },
-      { title: 'El Scrum Team', lessons: 3, minutes: 18 },
-      { title: 'Los eventos', lessons: 3, minutes: 20 },
-      { title: 'Los artefactos y sus compromisos', lessons: 3, minutes: 18 },
-      { title: 'Desarrollar personas y equipos', lessons: 4, minutes: 27 },
-      { title: 'Gestionar el producto con agilidad', lessons: 3, minutes: 22 },
-      { title: 'Scrum en situaciones reales', lessons: 4, minutes: 26 },
-      { title: 'Preparar el examen', lessons: 3, minutes: 20 },
+      { title: 'Principios', lessons: 2, minutes: 62 },
+      { title: 'Fundamentos', lessons: 3, minutes: 94 },
+      { title: 'Herramientas', lessons: 4, minutes: 125 },
+      { title: 'Preparación práctica', lessons: 1, minutes: 29 },
     ],
-    method: SHORT_METHOD,
-    quizzes: 'cuestionarios por módulo',
-    hours: 11.7,
-    lessonMinutes: [5, 8],
-    plan: { sessions: 9, weeks: 3, perWeek: 3 },
+    topics: SM_TOPICS,
+    method: 'Cada clase explica sus temas con ejemplos, figuras y actividades. Ocho sesiones suman un caso. Al final están los cuestionarios, uno de ellos en inglés, y el simulador.',
+    quizzes: 'cuestionarios al final del curso',
+    hours: 8.2,
+    lessonMinutes: [28, 33],
+    plan: { sessions: 10, weeks: 5, perWeek: 2, sessionLength: 'menos de 1 hora' },
     mockExam: { questions: 80, minutes: 60 },
     notices: [
       'Curso independiente. This training is not affiliated with Advanced Development Methods d/b/a Scrum.org (ADM) and does not constitute an endorsement of any product, service or point of view by ADM.',
       'Scrum.org™, Professional Scrum Master® and PSM I are trademarks and/or registered trademarks of Advanced Development Methods, Inc., d/b/a Scrum.org.',
-      'Scrum se describe según la Guía de Scrum (noviembre de 2020), de Ken Schwaber y Jeff Sutherland, disponible en scrumguides.org bajo licencia CC BY-SA 4.0. Los textos, casos y preguntas del curso son explicaciones propias.',
+      'Scrum se describe según la Guía de Scrum (noviembre de 2020), de Ken Schwaber y Jeff Sutherland, disponible en scrumguides.org bajo licencia CC BY-SA 4.0. Los textos, figuras, casos y preguntas del curso son explicaciones propias.',
     ],
     practice: [],
   },
@@ -276,9 +338,11 @@ export const studyText = ({ hours }: CourseOutline) => `Unas ${Math.round(hours)
 /** "5 semanas, 3 sesiones por semana" */
 export const rhythmText = ({ plan }: CourseOutline) => `${plan.weeks} semanas, ${plan.perWeek} sesiones por semana`
 
+const hoursText = (minutes: number) => `${minutes / 60} ${minutes === 60 ? 'hora' : 'horas'}`
+
 /** "15 sesiones de hasta 2 horas, más un simulador de 4 horas" */
 export const sessionsText = ({ plan, mockExam }: CourseOutline) =>
-  `${plan.sessions} sesiones de hasta 2 horas${mockExam.minutes > 120 ? `, más un simulador de ${mockExam.minutes / 60} horas` : ''}`
+  `${plan.sessions} sesiones de ${plan.sessionLength ?? 'hasta 2 horas'}${plan.sessionLength || mockExam.minutes > 120 ? `, más un simulador de ${hoursText(mockExam.minutes)}` : ''}`
 
 /** "Clases de 4 a 8 minutos" */
 export const paceText = (o: CourseOutline) => `Clases de ${o.lessonMinutes[0]} a ${o.lessonMinutes[1]} minutos`

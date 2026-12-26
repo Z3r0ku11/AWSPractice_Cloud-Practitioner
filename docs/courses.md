@@ -47,7 +47,7 @@ Una clase completa se muestra por temas, uno por pantalla, con un índice para s
 - `:archivo` es un nombre simple (letras, números, `-`, `_` y extensión). La API debe rechazar cualquier ruta.
 - El sitio ignora las imágenes de otras direcciones. Si una figura falla, la clase se puede seguir leyendo.
 
-**Referencia a la guía oficial.** Una cita cuya primera línea es solo `> **En el PMBOK 8**` (o `> **En la Guía de Scrum**`), seguida de una lista, se muestra como recuadro con un libro. Las demás citas no cambian. Cada clase puede traer además `pmbok8: [{ topic, name, part: "estandar" | "guia", section, page }]`, también en el catálogo público: con eso la ficha del curso anuncia cuántas referencias hay y muestra las de un tema.
+**Referencia a la guía oficial.** Una cita cuya primera línea es solo `> **En el PMBOK 8**` (o `> **En la Guía de Scrum**`), seguida de una lista, se muestra como recuadro con un libro. Las demás citas no cambian. Cada clase puede traer además `pmbok8: [{ topic, name, part: "estandar" | "guia", section, page }]`, o `scrumGuide: [{ topic, name, section, page }]`, también en el catálogo público: con eso la ficha del curso anuncia cuántas referencias hay y muestra las de un tema.
 
 El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.
 

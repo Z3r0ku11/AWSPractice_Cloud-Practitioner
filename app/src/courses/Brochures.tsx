@@ -238,31 +238,40 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   )
 }
 
-const GUIDE_PARTS: Record<GuideReference['part'], string> = { estandar: 'El Estándar', guia: 'La Guía' }
+const GUIDES = [
+  { field: 'pmbok8', name: 'el PMBOK 8', note: 'de la edición en inglés. El libro no se incluye' },
+  { field: 'scrumGuide', name: 'la Guía de Scrum', note: 'de la versión en español de 2020, que es gratuita' },
+] as const
+
+function referenceText({ name, part, section, page }: GuideReference): string {
+  if (part) return `${name}: ${part === 'guia' ? 'La Guía' : 'El Estándar'}, ${section && `sección ${section}, `}p. ${page}`
+  return section && section !== name ? `${name}: ${section}, p. ${page}` : `${name}: p. ${page}`
+}
 
 /** The course says where the official guide covers each topic: the total, and those of one topic as an example. */
 function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
-  const lesson = lessons.find((l) => l.pmbok8?.length)
-  if (!lesson?.pmbok8) return null
-  const total = lessons.reduce((n, l) => n + (l.pmbok8?.length ?? 0), 0)
-  const example = lesson.pmbok8.filter((r) => r.topic === lesson.pmbok8?.[0].topic)
+  const guide = GUIDES.find((g) => lessons.some((l) => l[g.field]?.length))
+  if (!guide) return null
+  const lesson = lessons.find((l) => l[guide.field]?.length)
+  const references = lesson?.[guide.field] ?? []
+  const total = lessons.reduce((n, l) => n + (l[guide.field]?.length ?? 0), 0)
   return (
     <section aria-labelledby="referencias">
-      <h2 id="referencias">Sabes dónde profundizar en el PMBOK 8</h2>
+      <h2 id="referencias">Sabes dónde profundizar en {guide.name}</h2>
       <p>
-        Las clases traen {plural(total, 'referencia', 'referencias')} con la sección y la página exactas de la edición en inglés. El
-        libro no se incluye. Así se ve un tema de la clase «{lessonTitle(lesson.title)}»:
+        Las clases traen {plural(total, 'referencia', 'referencias')} con la sección y la página exactas {guide.note}. Así se ve un
+        tema de la clase «{lessonTitle(lesson?.title ?? '')}»:
       </p>
-      <aside className={common.reference} aria-label="En el PMBOK 8">
+      <aside className={common.reference} aria-label={`En ${guide.name}`}>
         <p>
-          <strong>En el PMBOK 8</strong>
+          <strong>En {guide.name}</strong>
         </p>
         <ul>
-          {example.map((r) => (
-            <li key={`${r.part}-${r.section}-${r.name}`}>
-              {r.name}: {GUIDE_PARTS[r.part]}, {r.section && `sección ${r.section}, `}p. {r.page}
-            </li>
-          ))}
+          {references
+            .filter((r) => r.topic === references[0].topic)
+            .map((r) => (
+              <li key={`${r.part}-${r.section}-${r.name}`}>{referenceText(r)}</li>
+            ))}
         </ul>
       </aside>
     </section>

@@ -10,14 +10,16 @@ export interface Lesson {
   isSample?: boolean
   /** Where the PMBOK 8 covers each topic. Public: only sections and pages. */
   pmbok8?: GuideReference[]
+  /** The same for the Scrum Guide. */
+  scrumGuide?: GuideReference[]
 }
 
 export interface GuideReference {
   /** Number of the topic in the class. */
   topic: number
   name: string
-  /** The book has two documents, each with its own page numbers. */
-  part: 'estandar' | 'guia'
+  /** PMBOK 8 only: the book has two documents, each with its own page numbers. */
+  part?: 'estandar' | 'guia'
   section: string
   page: number
 }

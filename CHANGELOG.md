@@ -9,6 +9,7 @@
 - En el plan, la práctica abre las preguntas asignadas a esa sesión, los casos se resuelven en pantalla por pasos y las pausas se muestran aparte del tiempo de estudio. CAPM y Scrum Master practican con las preguntas de su propio curso.
 - El certificado ya no muestra las horas del curso, que son estimadas (`HOURS_ON_CERTIFICATE` en `CoursePages.tsx`).
 - PMP como curso de 15 clases en 4 módulos: cada clase se lee por temas, con figuras servidas por la API y pautas plegadas; la ficha muestra el programa y los cuestionarios van al final.
+- Scrum Master como curso de 10 clases en 4 módulos, con la misma lectura por temas: 10 sesiones de menos de 1 hora, 5 semanas y unas 8 horas.
 - El curso no vence. Las pruebas de práctica duran 365 días desde el pago, solas o incluidas en un curso; al vencer, el curso sigue abierto y se pueden comprar otra vez.
 - Plan personal: cada persona elige inicio, días y tiempo, y el sitio reparte el curso en un calendario de 3 meses como máximo. Avisa si hay atraso y reacomoda lo pendiente. Se activa cuando la API guarda planes.
 - «Mi espacio» reemplaza a «Mis cursos»: página privada con lo que sigue en cada curso, vencimientos, resultados y temas para reforzar, certificados, y compras y pagos con fecha, monto, estado y número de orden.
