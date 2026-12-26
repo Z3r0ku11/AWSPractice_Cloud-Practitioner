@@ -1,4 +1,8 @@
 import type { Page, Route } from '@playwright/test'
+import { sessionBlocks } from '../src/courses/planBlocks'
+import { limitOf, replan } from '../src/courses/planSchedule'
+import type { Order, PersonalPlan, PlanBlock, StudyPlan } from '../src/courses/types'
+import { mockQuestions, type CertId } from './helpers'
 
 /**
  * In-memory stand-in for the courses API, for tests only. Shapes follow the API contract; every text is invented,
@@ -9,14 +13,30 @@ const COURSE = 'pmp-201'
 const TOKEN = 'test-token'
 
 const lessons = [
-  { lessonId: 'l1', title: '1.1 Lección de ejemplo', estimatedMinutes: 5, body: '# Muestra\n\nTexto **inventado**.\n\n| A | B |\n|---|---|\n| 1 | 2 |', isSample: true },
+  { lessonId: 'l1', title: '1.1 Lección de ejemplo', estimatedMinutes: 5, body: '# Muestra\n\nTexto **inventado**.\n\n| A | B |\n|---|---|\n| 1 | 2 |', isSample: true,
+    pmbok8: [{ topic: 2, name: 'Tema inventado', part: 'estandar', section: '0.0', page: 0 }, { topic: 3, name: 'Otro tema', part: 'guia', section: '0.1', page: 1 }] },
   { lessonId: 'l2', title: '1.2 Segunda lección', estimatedMinutes: 5, body: '' },
 ]
 const course = {
   courseId: COURSE, title: 'Preparación para el examen PMP', level: 'Avanzado', summary: 's', audience: 'a',
   generalObjective: 'g', durationHours: 36, approvalCriteria: 'c', certificateType: 'Certificado del curso (no oficial)',
-  accessDays: 365, contentNotice: 'Aviso de ejemplo.',
+  contentNotice: 'Aviso de ejemplo.',
   modules: [{ moduleId: 'm1', title: 'Módulo de ejemplo', summary: '', lessons, practiceAssessmentId: 'm1-practica' }],
+}
+const block = (blockId: string, kind: PlanBlock['kind'], title: string, minutes: number, extra = {}): PlanBlock => ({ blockId, kind, title, minutes, ...extra })
+const studyPlan: StudyPlan = {
+  weeks: 2,
+  sessionsPerWeek: 1,
+  calendar: [
+    { week: 1, sessions: [{ kind: 'lesson', lessonId: 'l1', title: 'Sesión de ejemplo', minutes: 120, blocks: [
+      block('s1-a', 'lesson', 'Lección de ejemplo', 5, { lessonId: 'l1' }), block('s1-b', 'exercise', 'Caso de ejemplo', 30, { lessonId: 'l1', resourceId: 'r2', content: true, breakAfter: 10 }),
+      block('s1-c', 'practice', 'Preguntas de ejemplo', 60, { questionIds: mockQuestions('pmp-2026', 20).slice(3, 5).map((q) => q.questionId) }), block('s1-d', 'review', 'Repaso de ejemplo', 25),
+    ] }] },
+    { week: 2, sessions: [
+      { kind: 'lesson', lessonId: 'l2', title: 'Segunda sesión', minutes: 5 },
+      { kind: 'exam', assessmentId: 'final', title: 'Simulacro de ejemplo', minutes: 240 },
+    ] },
+  ],
 }
 const config = (assessmentId: string, kind: string, extra = {}) => ({
   assessmentId, kind, title: kind === 'final' ? 'Simulacro de ejemplo' : 'Cuestionario de ejemplo',
@@ -27,19 +47,40 @@ const questions = [
   { questionId: 'q2', type: 'multiple', stem: '¿Qué números son pares?', right: ['a', 'c'], choices: [['a', 'Dos'], ['b', 'Tres'], ['c', 'Seis']] },
 ]
 
+const FULL_CLASS = '# Clase 2. Segunda lección\n\n## Resultados de aprendizaje\n\nTexto inventado.\n\n---\n\n## 2. Primer tema\n\n> **En el PMBOK 8**\n>\n> - Tema inventado: La Guía, sección 0.0, p. 0\n\n> **Definición. Ejemplo:** texto inventado.\n\n![Figura 2.1. Dibujo](figuras/figura-1.svg)\n\n*Figura 2.1. Dibujo*\n\n---\n\n### Actividad 1\n\nTarea inventada.\n\n---\n\n**Pauta.** Respuesta inventada.\n\n---\n\n## 3. Segundo tema\n\nFin inventado.'
+
+const allBlocks = studyPlan.calendar.flatMap((w) => w.sessions).flatMap(sessionBlocks)
+
 export interface FakeApi {
+  /** The API has study plans and saves the personal one. */
+  plans: boolean
+  /** The second lesson is a full class, by topics and with a figure, and the module has two quizzes. */
+  fullClass: boolean
+  plan: PersonalPlan | null
   enrolled: boolean
+  /** Certifications whose practice tests were bought on their own. */
+  practice: string[]
+  /** The tests that came with the course are over. */
+  practiceOver: boolean
   payment: 'approved' | 'rejected'
+  orders: Order[]
+  /** The certificate of the course was issued. */
+  certified: boolean
+  /** Paths that answer with an error. */
+  broken: string[]
   failNextAnswer: boolean
   timeLimit: number | null
   calls: { method: string; path: string; body: unknown; auth: string | undefined }[]
 }
 
 export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): Promise<FakeApi> {
-  const api: FakeApi = { enrolled: false, payment: 'approved', failNextAnswer: false, timeLimit: null, calls: [], ...init }
+  const api: FakeApi = { plans: false, fullClass: false, plan: null, enrolled: false, practice: [], practiceOver: false, payment: 'approved', orders: [], certified: false, broken: [], failNextAnswer: false, timeLimit: null, calls: [], ...init }
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
+  const ticked = new Set<string>()
   let submitted = false
+  let visited: string | null = null
+  let buying = ''
 
   const attempt = () => {
     const correct = questions.filter((q) => [...(answers.get(q.questionId)?.choiceIds ?? [])].sort().join() === q.right.join()).length
@@ -67,43 +108,118 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
 
     // Gateway stand-in: the browser posts token_ws here and comes back to the site.
     if (path === '/api/sim-webpay/pay') {
-      if (api.payment === 'approved') api.enrolled = true
-      const back = api.payment === 'approved' ? `campus/${COURSE}?compra=ok` : `compra/resultado?estado=rejected&curso=${COURSE}`
+      const cert = /^prod-practica-(.+)$/.exec(buying)?.[1]
+      const approved = api.payment === 'approved'
+      if (approved && cert) api.practice.push(cert)
+      else if (approved) api.enrolled = true
+      const back = approved
+        ? `${cert ? `panel/${cert}` : `campus/${COURSE}`}?compra=ok`
+        : `compra/resultado?estado=rejected&${cert ? `certificacion=${cert}` : `curso=${COURSE}`}`
       return route.fulfill({ contentType: 'text/html', body: `<script>location.replace('http://127.0.0.1:4173/#/${back}')</script>` })
     }
 
     const body = req.postData() ? req.postDataJSON() : null
     const auth = req.headers().authorization
     api.calls.push({ method, path, body, auth })
-    if (path === '/api/catalog') return json({ categories: [], courses: [{ ...course, product: { productId: 'prod-pmp-201', priceClp: 79990, active: true } }] })
+    const signedIn = auth === `Bearer ${TOKEN}`
+    if (path === '/api/catalog') {
+      const product = (productId: string, priceClp: number) => ({ productId, active: true, ...(signedIn ? { priceClp } : {}) })
+      return json({
+        categories: [],
+        courses: [{ ...course, product: product('prod-pmp-201', 79990) }],
+        practice: [{ certificationId: 'clf-c02', product: product('prod-practica-clf-c02', 14990) }],
+      })
+    }
+    if (path === '/api/contact') return json({ ok: true })
     if (path === '/api/dev/login') return json({ token: TOKEN, simulated: true })
     if (path === '/api/verify/PLA-1') {
       return json({ found: true, certificateId: 'PLA-1', status: 'VALID', studentName: 'Persona Ejemplo', courseTitle: course.title, hours: 36, approvedAt: '2026-12-24', scope: 'No es una certificación oficial.' })
     }
     if (path.startsWith('/api/verify/')) return json({ found: false })
-    if (auth !== `Bearer ${TOKEN}`) return fail(401, 'UNAUTHENTICATED', 'Debes iniciar sesión')
+    if (!signedIn) return fail(401, 'UNAUTHENTICATED', 'Debes iniciar sesión')
+    if (api.broken.includes(path)) return fail(500, 'INTERNAL', 'Error de ejemplo')
+    if (path === '/api/me') {
+      return json({
+        user: { userId: 'u1', name: 'Persona Ejemplo', email: 'persona@example.com', roles: ['STUDENT'], createdAt: '2026-12-24T12:00:00Z' },
+        enrollments: [],
+        orders: api.orders,
+        certificates: api.certified ? [{ certificateId: 'PLA-1', courseId: COURSE, courseTitle: course.title, approvedAt: '2026-12-24T12:00:00Z', status: 'VALID' }] : [],
+      })
+    }
+    if (path === '/api/me/access') {
+      return json({
+        courses: api.enrolled ? [{ courseId: COURSE, title: course.title, expiresAt: null }] : [],
+        practice: [...api.practice, ...(api.enrolled && !api.practiceOver ? ['pmp-2026'] : [])].map((certificationId) => ({ certificationId, expiresAt: '2027-12-24T12:00:00Z' })),
+        expiredPractice: api.practiceOver ? [{ certificationId: 'pmp-2026', expiresAt: '2025-12-24T12:00:00Z' }] : [],
+      })
+    }
+    if (path === '/api/me/grades') {
+      const grade = { courseId: COURSE, courseTitle: course.title, passingScore: 0.7, submittedAt: '2026-12-25T12:00:00.000Z' }
+      return json({
+        grades: api.enrolled
+          ? [
+              { ...grade, attemptId: 'g2', assessmentId: 'final', title: 'Simulacro de ejemplo', kind: 'final', score: 0.82, passed: true },
+              { ...grade, attemptId: 'g1', assessmentId: 'm1-practica', title: 'Cuestionario de ejemplo', kind: 'practice', score: 0.5, passed: false, byDomain: { 'Tema de ejemplo': { correct: 1, total: 2 } } },
+            ]
+          : [],
+      })
+    }
+    if (path.startsWith('/api/practice/')) {
+      const certId = path.split('/')[3]
+      if (!api.practice.includes(certId) && !(api.enrolled && !api.practiceOver && certId === 'pmp-2026')) return fail(403, 'NO_ACCESS', 'No tienes acceso vigente a estas pruebas de práctica')
+      const questions = mockQuestions(certId as CertId, 20)
+      return json({ certificationId: certId, contentVersion: '1.0.0', bankId: `${certId}-es-1.0.0`, bankVersion: '1.0.0', language: 'es', lifecycle: 'ACTIVE', count: questions.length, questions })
+    }
     if (path === '/api/checkout') {
+      buying = (body as { productId: string }).productId
       return api.enrolled
         ? fail(409, 'ALREADY_ENROLLED', 'Ya tienes este curso')
         : json({ kind: 'redirect', orderId: 'o1', url: `${API}/api/sim-webpay/pay`, token: 'SIM1', simulated: true })
     }
-    const progress = { total: 2, completed: completed.size, ratio: completed.size / 2, completedIds: [...completed], lastLessonId: null }
+    const progress = { total: 2, completed: completed.size, ratio: completed.size / 2, completedIds: [...completed], lastLessonId: visited }
     if (path === '/api/campus/dashboard') {
       return json({ courses: api.enrolled ? [{ courseId: COURSE, title: course.title, enrollment: { expiresAt: null, daysLeft: null, expiringSoon: false }, progress, continue: null, certificateId: null }] : [] })
     }
     if (!api.enrolled) return fail(403, 'NO_ACCESS', 'No tienes una matrícula vigente en este curso')
+    // A course without a question bank in the site: its practice questions come with the block.
+    if (path === '/api/campus/courses/capm-101') {
+      const capmPlan: StudyPlan = { weeks: 1, sessionsPerWeek: 1, calendar: [{ week: 1, sessions: [{ kind: 'lesson', title: 'Sesión de ejemplo', minutes: 15, blocks: [block('p1', 'practice', 'Práctica de ejemplo', 15, { questionIds: ['q1', 'q2'] })] }] }] }
+      return json({ course: { ...course, courseId: 'capm-101', modules: [], studyPlan: capmPlan }, tickedBlockIds: [...ticked], enrollment: { expiresAt: null }, progress, resources: [], assessments: [] })
+    }
+    if (path === '/api/campus/courses/capm-101/blocks/p1') {
+      return json({ questions: questions.map((q) => ({ questionId: q.questionId, type: q.type, stem: q.stem, domain: 'General', answer: null, explanation: 'Explicación inventada.', choices: q.choices.map(([id, text]) => ({ id, text, correct: q.right.includes(id) })) })) })
+    }
     const base = `/api/campus/courses/${COURSE}`
     if (path === base) {
-      return json({ course, enrollment: { expiresAt: '2027-12-24T12:00:00Z' }, progress, resources: [], assessments: [config('m1-practica', 'practice'), config('final', 'final')] })
+      return json({ course: { ...course, ...(api.plans ? { studyPlan } : {}), modules: course.modules.map((m) => ({ ...m, ...(api.fullClass ? { practiceAssessmentIds: ['m1-practica', 'cierre'] } : {}) })) }, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: null }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), ...(api.fullClass ? [config('cierre', 'practice', { title: 'Cuestionario de cierre' })] : []), config('final', 'final')] })
     }
+    if (path === `${base}/plan`) {
+      const { startDate, from, weekdays, minutesPerDay } = body as { startDate: string; from: string; weekdays: number[]; minutesPerDay: number }
+      const limitDate = limitOf(startDate)
+      const done = new Set([...ticked, 'final', ...allBlocks.filter((b) => b.kind === 'lesson' && b.lessonId && completed.has(b.lessonId)).map((b) => b.blockId)])
+      const days = replan(api.plan?.days ?? [], allBlocks, done, { weekdays, minutesPerDay }, from, limitDate)
+      if (!days) return fail(422, 'PLAN_TOO_LONG', 'El plan supera los 3 meses')
+      api.plan = { startDate, limitDate, weekdays, minutesPerDay, days }
+      return json(api.plan)
+    }
+    if (path === `${base}/blocks/s1-b`) return json({ body: 'Situación inventada.\n\n---\n\n**Pauta.** Respuesta inventada.' })
+    const tick = /\/plan\/blocks\/([^/]+)$/.exec(path)
+    if (tick) {
+      if ((body as { done: boolean }).done) ticked.add(tick[1])
+      else ticked.delete(tick[1])
+      return json({ tickedBlockIds: [...ticked] })
+    }
+    if (path === `${base}/figures/figura-1.svg`) return route.fulfill({ headers, contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 100"><rect width="720" height="100" fill="#fff"/><text x="20" y="50">Figura inventada</text></svg>' })
+    if (path === `${base}/resources/r1`) return route.fulfill({ headers, contentType: 'application/octet-stream', body: 'x' })
     const lesson = /\/lessons\/([^/]+)(\/activity)?$/.exec(path)
     if (lesson?.[2]) {
+      visited = lesson[1]
       if ((body as { reachedEnd: boolean }).reachedEnd) completed.add(lesson[1])
       return json({ completed: completed.has(lesson[1]) })
     }
     if (lesson) {
       const l = lessons.find((x) => x.lessonId === lesson[1])!
-      return json({ courseId: COURSE, module: { moduleId: 'm1', title: 'Módulo de ejemplo' }, lesson: { ...l, body: l.body || 'Contenido inventado de la segunda lección.' } })
+      return json({ courseId: COURSE, module: { moduleId: 'm1', title: 'Módulo de ejemplo' }, lesson: { ...l, body: api.fullClass ? FULL_CLASS : l.body || 'Contenido inventado de la segunda lección.\n\n---\n\n## Segundo paso\n\nMás texto inventado.\n\n---\n\n## Tercer paso\n\nFin inventado.' } })
     }
     if (path.endsWith('/eligibility')) return json({ config: config('final', 'final', { timeLimitSeconds: api.timeLimit }), attemptsUsed: 0, openAttemptId: null, canStart: true, reasons: [], availableAt: null, progress: 0 })
     if (path.endsWith('/attempts')) return json(attempt(), 201)

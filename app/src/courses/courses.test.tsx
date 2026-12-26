@@ -1,13 +1,20 @@
-import { render, screen } from '@testing-library/react'
+import { cleanup, render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
 import { clearDataCache } from '../hooks/useData'
 import { stubBanks } from '../test/data'
+import { makeBank } from '../test/fixtures'
 import { buildSignInUrl, completeSignIn } from './auth'
 import { isPaymentUrl } from './checkout'
-import { readConfig } from './config'
+import { coursesConfig, readConfig } from './config'
 import { getToken, safeReturnPath, setToken } from './session'
+
+// The course pages load on demand. Loading them here keeps their first import, slow when every test file runs at once,
+// out of the time that findBy waits.
+beforeAll(async () => {
+  await import('./pages')
+}, 30_000)
 
 afterEach(() => {
   clearDataCache()
@@ -71,15 +78,82 @@ describe('Cognito sign-in', () => {
   })
 })
 
-it('without an API the section shows the outline with enrolment closed', async () => {
-  stubBanks({})
+function renderAt(path: string) {
   render(
-    <MemoryRouter initialEntries={['/cursos/sm-101']}>
+    <MemoryRouter initialEntries={[path]}>
       <App />
     </MemoryRouter>,
   )
-  expect(await screen.findByRole('heading', { level: 1, name: 'Scrum Master: fundamentos y práctica' })).toBeInTheDocument()
-  expect(screen.getByText('Inscripciones aún no abiertas.')).toBeInTheDocument()
-  expect(screen.queryByRole('button', { name: /Comprar/ })).toBeNull()
-  expect(screen.getByText(/not affiliated with Advanced Development Methods/)).toBeInTheDocument()
+}
+
+describe('without an API', () => {
+  const { apiUrl } = coursesConfig
+  beforeEach(() => {
+    coursesConfig.apiUrl = null
+    stubBanks({}, { access: null })
+  })
+  afterEach(() => {
+    coursesConfig.apiUrl = apiUrl
+  })
+
+  it('the course page shows its outline and demo with enrolment closed', async () => {
+    renderAt('/cursos/sm-101')
+    expect(await screen.findByRole('heading', { level: 1, name: 'Scrum Master: fundamentos y práctica' })).toBeInTheDocument()
+    expect(screen.getByText('Inscripciones aún no abiertas.')).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Comprar/ })).toBeNull()
+    expect(screen.getByRole('heading', { name: 'Incluye un simulador de 80 preguntas en 60 minutos' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Prueba 3 preguntas gratis' })).toBeInTheDocument()
+    expect(screen.getByText(/not affiliated with Advanced Development Methods/)).toBeInTheDocument()
+  })
+  it('practice stays closed and the contact form says it is not available', async () => {
+    renderAt('/practica')
+    expect(await screen.findByRole('heading', { name: 'Esta sección es para inscritos' })).toBeInTheDocument()
+    cleanup()
+    renderAt('/contacto')
+    expect(await screen.findByText('El formulario aún no está disponible.')).toBeInTheDocument()
+  })
+})
+
+describe('access', () => {
+  it('a visitor is asked to sign in, and comes back to the page', async () => {
+    const fetchMock = stubBanks({ 'clf-c02': makeBank(2) }, { access: null })
+    renderAt('/simulacro?cert=clf-c02')
+    expect(await screen.findByRole('link', { name: /ingresar/ })).toHaveAttribute('href', '/ingresar?volver=%2Fsimulacro%3Fcert%3Dclf-c02')
+    expect(fetchMock.mock.calls.some(([url]) => url.includes('/bank'))).toBe(false)
+  })
+  it('only the certifications that were bought can be opened', async () => {
+    const fetchMock = stubBanks({ 'clf-c02': makeBank(2), 'aif-c01': makeBank(2) }, { access: ['clf-c02'] })
+    renderAt('/panel/aif-c01')
+    expect(await screen.findByText('Tu cuenta no tiene acceso vigente a las pruebas de AIF-C01.')).toBeInTheDocument()
+    cleanup()
+    renderAt('/formulas-pmp')
+    expect(await screen.findByText(/no tiene acceso vigente a las pruebas de PMP 2026/)).toBeInTheDocument()
+    cleanup()
+    renderAt('/practica?cert=aif-c01')
+    expect(await screen.findByLabelText('Certificación')).toHaveValue('clf-c02')
+    expect(screen.queryByRole('option', { name: /AIF-C01/ })).toBeNull()
+    expect(fetchMock.mock.calls.some(([url]) => url.includes('aif-c01/bank'))).toBe(false)
+  })
+})
+
+describe('prices', () => {
+  const catalog = { courses: [], practice: [{ certificationId: 'clf-c02', product: { productId: 'p', active: true, priceClp: 12345 } }] }
+  const stubCatalog = () => {
+    const base = globalThis.fetch as unknown as (url: string) => Promise<Response>
+    vi.stubGlobal('fetch', vi.fn(async (url: string) => (url.endsWith('/api/catalog') ? { ok: true, status: 200, json: async () => catalog } : base(url))))
+  }
+  it('are not shown without a session, even if the API sent them', async () => {
+    stubBanks({}, { access: null })
+    stubCatalog()
+    renderAt('/certificaciones/clf-c02')
+    expect(await screen.findByRole('link', { name: 'Inscribirme' })).toBeInTheDocument()
+    expect(screen.queryByText(/12\.345/)).toBeNull()
+  })
+  it('are shown after signing in', async () => {
+    stubBanks({}, { access: [] })
+    stubCatalog()
+    renderAt('/certificaciones/clf-c02')
+    expect(await screen.findByText(/12\.345/)).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Comprar pruebas' })).toBeEnabled()
+  })
 })

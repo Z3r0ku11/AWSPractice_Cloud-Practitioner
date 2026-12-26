@@ -1,19 +1,15 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import NotFound from '../pages/NotFound'
+import { getCertification } from '../certifications'
 import { buildSignInUrl, simulatedSignIn } from './auth'
-import { goToPayment } from './checkout'
 import { coursesConfig } from './config'
 import CourseCards from './CourseCards'
 import styles from './courses.module.css'
-import { formatClp, formatDate } from './format'
-import { ApiError, request } from './http'
-import Markdown from './Markdown'
-import { lessonCount, outlineOf, type CourseOutline } from './outlines'
-import PracticeLinks from './PracticeLinks'
+import { formatDate } from './format'
+import { outlineOf } from './outlines'
 import { safeReturnPath, useToken } from './session'
-import type { CatalogResponse, CheckoutResponse, Product, VerifyResponse } from './types'
-import { ErrorNotice, SignInLink } from './ui'
+import type { VerifyResponse } from './types'
+import { ErrorNotice } from './ui'
 import { useApi } from './useApi'
 
 export function Cursos() {
@@ -21,7 +17,7 @@ export function Cursos() {
   return (
     <div className="stack">
       <h1>Cursos</h1>
-      <p>Prepárate con lecciones, cuestionarios por módulo y un simulacro final. Avanza a tu ritmo.</p>
+      <p className="lead">Clases con ejemplos y casos para avanzar a tu ritmo, con cuestionarios y un simulador del examen.</p>
       {token && (
         <p>
           <Link className="btn" to="/campus">
@@ -38,146 +34,6 @@ export function Cursos() {
 }
 
 const messageOf = (e: unknown) => (e instanceof Error ? e.message : 'Ocurrió un error inesperado.')
-
-function BuyBox({ outline, product }: { outline: CourseOutline; product: Product }) {
-  const token = useToken()
-  const navigate = useNavigate()
-  const [busy, setBusy] = useState(false)
-  const [error, setError] = useState<string | null>(null)
-  const page = `/cursos/${outline.courseId}`
-
-  const buy = async () => {
-    setBusy(true)
-    setError(null)
-    try {
-      const result = await request<CheckoutResponse>('/api/checkout', {
-        method: 'POST',
-        body: { productId: product.productId, clientAmount: product.priceClp },
-      })
-      if (result.kind === 'enrolled') navigate(`/campus/${result.courseId}`)
-      else goToPayment(result.url, result.token)
-    } catch (e) {
-      if (e instanceof ApiError && e.code === 'ALREADY_ENROLLED') {
-        navigate(`/campus/${outline.courseId}`)
-        return
-      }
-      setError(messageOf(e))
-      setBusy(false)
-    }
-  }
-
-  return (
-    <>
-      <p className={styles.price}>{formatClp(product.priceClp)}</p>
-      {token ? (
-        <button type="button" className="btn btn-primary" onClick={buy} disabled={busy}>
-          {busy ? 'Abriendo el pago…' : 'Comprar curso'}
-        </button>
-      ) : (
-        <SignInLink returnTo={page}>Iniciar sesión para comprar</SignInLink>
-      )}
-      <p className={`muted ${styles.small}`}>Pagas en Webpay. El acceso se abre cuando el pago queda aprobado.</p>
-      {error && (
-        <p role="alert" className="notice notice-bad">
-          {error}
-        </p>
-      )}
-    </>
-  )
-}
-
-export function CursoFicha() {
-  const { courseId = '' } = useParams()
-  const outline = outlineOf(courseId)
-  const catalog = useApi<CatalogResponse>(outline && coursesConfig.apiUrl ? '/api/catalog' : null)
-  if (!outline) return <NotFound />
-  const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === outline.courseId) : undefined
-  const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
-
-  return (
-    <div className="stack">
-      <p>
-        <Link to="/cursos">Volver a los cursos</Link>
-      </p>
-      <h1>{outline.title}</h1>
-      <p>{outline.summary}</p>
-      <div className={styles.layout}>
-        <div className="stack">
-          <section aria-labelledby="temario">
-            <h2 id="temario">Temario</h2>
-            <p className="muted">
-              {outline.modules.length} módulos, {lessonCount(outline)} lecciones y un simulacro de{' '}
-              {outline.mockExam.questions} preguntas en {outline.mockExam.minutes} minutos.
-            </p>
-            {course ? (
-              course.modules.map((m) => (
-                <details key={m.moduleId} className={`card ${styles.module}`}>
-                  <summary>{m.title}</summary>
-                  <div className={styles.moduleBody}>
-                    <ul className={styles.lessons}>
-                      {m.lessons.map((l) => (
-                        <li key={l.lessonId}>
-                          <span>{l.title}</span>
-                          <span className="muted">{l.estimatedMinutes} min</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </details>
-              ))
-            ) : (
-              <ol>
-                {outline.modules.map((m) => (
-                  <li key={m.title}>
-                    {m.title} ({m.lessons} {m.lessons === 1 ? 'lección' : 'lecciones'})
-                  </li>
-                ))}
-              </ol>
-            )}
-          </section>
-          {sample && (
-            <section aria-labelledby="muestra">
-              <h2 id="muestra">Lección de muestra</h2>
-              <details className={`card ${styles.module}`}>
-                <summary>{sample.title}</summary>
-                <div className={styles.moduleBody}>
-                  <Markdown text={sample.body} />
-                </div>
-              </details>
-            </section>
-          )}
-          <PracticeLinks outline={outline} />
-          <section aria-labelledby="avisos">
-            <h2 id="avisos">Avisos</h2>
-            <ul className={`muted ${styles.small}`}>
-              {outline.notices.map((n) => (
-                <li key={n}>{n}</li>
-              ))}
-            </ul>
-          </section>
-        </div>
-        <aside className="card" aria-label="Inscripción">
-          {catalog.status === 'loading' && <p role="status">Cargando precio…</p>}
-          {catalog.status === 'error' && <ErrorNotice error={catalog.error} onRetry={catalog.retry} />}
-          {(catalog.status === 'idle' || catalog.status === 'ready') &&
-            (course?.product?.active ? (
-              <BuyBox outline={outline} product={course.product} />
-            ) : (
-              <p>Inscripciones aún no abiertas.</p>
-            ))}
-          {course && (
-            <ul className={styles.small}>
-              <li>{course.accessDays ? `Acceso durante ${course.accessDays} días` : 'Acceso permanente'}</li>
-              <li>Duración estimada: {course.durationHours} horas</li>
-              <li>{course.certificateType}</li>
-            </ul>
-          )}
-          {course?.contentNotice && <p className={`muted ${styles.small}`}>{course.contentNotice}</p>}
-        </aside>
-      </div>
-    </div>
-  )
-}
 
 export function Ingresar() {
   const [params] = useSearchParams()
@@ -201,7 +57,7 @@ export function Ingresar() {
 
   const { cognito, simulatedLogin } = coursesConfig
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Iniciar sesión</h1>
       {error && (
         <p role="alert" className="notice notice-bad">
@@ -210,14 +66,14 @@ export function Ingresar() {
       )}
       {cognito && (
         <>
-          <p>Usa tu cuenta de Google o Microsoft.</p>
+          <p>Usa tu cuenta de Google (Gmail) o de Microsoft (Outlook, Hotmail). No necesitas crear otra clave.</p>
           <button
             type="button"
             className="btn btn-primary"
             disabled={busy}
             onClick={() => run(async () => window.location.assign(await buildSignInUrl(cognito, returnTo)))}
           >
-            Continuar
+            Continuar con Google o Microsoft
           </button>
         </>
       )}
@@ -249,7 +105,7 @@ export function Ingresar() {
         </form>
       )}
       {!cognito && !simulatedLogin && (
-        <p className="notice">El ingreso a los cursos aún no está disponible. Las pruebas de práctica no lo necesitan.</p>
+        <p className="notice">El ingreso aún no está disponible. Mientras tanto puedes revisar los cursos y probar la demo.</p>
       )}
     </div>
   )
@@ -259,24 +115,24 @@ export function Ingresar() {
 const PAYMENT_STATES: Record<string, { title: string; text: string; retry: boolean }> = {
   rejected: {
     title: 'El pago fue rechazado',
-    text: 'No se abrió el acceso al curso. Puedes intentarlo otra vez o usar otra tarjeta.',
+    text: 'No se abrió el acceso. Puedes intentarlo otra vez o usar otra tarjeta.',
     retry: true,
   },
-  aborted: { title: 'Pago cancelado', text: 'Saliste del pago antes de terminar. No se abrió el acceso al curso.', retry: true },
+  aborted: { title: 'Pago cancelado', text: 'Saliste del pago antes de terminar. No se abrió el acceso.', retry: true },
   timeout: {
     title: 'Se acabó el tiempo para pagar',
-    text: 'No se abrió el acceso al curso. Puedes iniciar el pago otra vez.',
+    text: 'No se abrió el acceso. Puedes iniciar el pago otra vez.',
     retry: true,
   },
   pending_confirmation: {
     title: 'Estamos confirmando tu pago',
-    text: 'No pagues de nuevo. Revisa Mis cursos en unos minutos: el curso aparecerá ahí cuando el pago quede aprobado.',
+    text: 'No pagues de nuevo. Revisa Mi espacio en unos minutos: tu compra aparecerá ahí cuando el pago quede aprobado.',
     retry: false,
   },
 }
 const UNKNOWN_PAYMENT = {
   title: 'No pudimos confirmar el resultado del pago',
-  text: 'Antes de pagar otra vez, revisa Mis cursos y el movimiento en tu banco.',
+  text: 'Antes de pagar otra vez, revisa Mi espacio y el movimiento en tu banco.',
   retry: false,
 }
 
@@ -285,14 +141,20 @@ export function CompraResultado() {
   const estado = params.get('estado') ?? ''
   const state = Object.hasOwn(PAYMENT_STATES, estado) ? PAYMENT_STATES[estado] : UNKNOWN_PAYMENT
   const outline = outlineOf(params.get('curso') ?? '')
+  const cert = getCertification(params.get('certificacion') ?? '')
+  const back = outline
+    ? { to: `/cursos/${outline.courseId}`, label: 'Volver al curso' }
+    : cert
+      ? { to: `/certificaciones/${cert.id}`, label: 'Volver a las pruebas' }
+      : { to: '/cursos', label: 'Ver los cursos' }
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>{state.title}</h1>
       <p>{state.text}</p>
       <div className="row">
         {state.retry && (
-          <Link className="btn btn-primary" to={outline ? `/cursos/${outline.courseId}` : '/cursos'}>
-            Volver al curso
+          <Link className="btn btn-primary" to={back.to}>
+            {back.label}
           </Link>
         )}
         <Link className={state.retry ? 'btn' : 'btn btn-primary'} to="/campus">
@@ -303,11 +165,14 @@ export function CompraResultado() {
   )
 }
 
+/** Off: they are estimated study hours, and a certificate with them could pass for contact hours that PMI accepts. */
+const HOURS_ON_CERTIFICATE: boolean = false
+
 export function Verificar() {
   const { certificateId = '' } = useParams()
   const state = useApi<VerifyResponse>(`/api/verify/${encodeURIComponent(certificateId)}`)
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Certificado del curso</h1>
       {state.status === 'loading' && <p role="status">Buscando el certificado…</p>}
       {state.status === 'error' && <ErrorNotice error={state.error} onRetry={state.retry} />}
@@ -326,7 +191,7 @@ export function Verificar() {
             <p>aprobó el curso</p>
             <p className={styles.price}>{state.data.courseTitle}</p>
             <p>
-              {state.data.hours} horas. Aprobado el {formatDate(state.data.approvedAt)}.
+              {HOURS_ON_CERTIFICATE && `${state.data.hours} horas. `}Aprobado el {formatDate(state.data.approvedAt)}.
             </p>
             <p>
               Código: <strong>{state.data.certificateId}</strong>

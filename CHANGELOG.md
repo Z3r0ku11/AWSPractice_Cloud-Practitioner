@@ -1,8 +1,36 @@
 # Changelog
+## Unreleased - El sitio vende el curso
+- Portada centrada en hacer el curso: temario de cada curso, tamaño de su simulador y demo de 3 preguntas.
+- Ficha de cada curso y certificación: qué se aprende o evalúa, preguntas del simulador, demo y compra. El precio llega de la API solo con sesión.
+- Los cursos se anuncian a tu ritmo y en clases breves. Cada clase se lee por pasos cortos, muestra el avance, retoma el paso donde quedó y lleva a la siguiente o al cuestionario del módulo.
+- Los tres cursos se organizan en sesiones con el mismo orden (clases, caso o taller, preguntas, revisión de errores y repaso), 3 por semana. Son horas de estudio estimadas: PMP 15 sesiones, 5 semanas y unas 30 horas; CAPM 12, 4 y unas 20; Scrum Master 9, 3 y unas 12.
+- Contenido del curso en una sola lista: clases numeradas de corrido, módulos plegables con avance y minutos, casilla de completado, tipo de actividad y botón «Recursos». Acompaña a la clase en computador y se despliega en teléfono.
+- Si la API envía el plan, la persona inscrita ve cada semana con sus sesiones, los bloques con minutos y el avance; también puede ver el curso por módulo.
+- En el plan, la práctica abre las preguntas asignadas a esa sesión, los casos se resuelven en pantalla por pasos y las pausas se muestran aparte del tiempo de estudio. CAPM y Scrum Master practican con las preguntas de su propio curso.
+- El certificado ya no muestra las horas del curso, que son estimadas (`HOURS_ON_CERTIFICATE` en `CoursePages.tsx`).
+- PMP como curso de 15 clases en 4 módulos: cada clase se lee por temas, con figuras servidas por la API y pautas plegadas; la ficha muestra el programa y los cuestionarios van al final.
+- Scrum Master como curso de 10 clases en 4 módulos, con la misma lectura por temas: 10 sesiones de menos de 1 hora, 5 semanas y unas 8 horas.
+- El curso no vence. Las pruebas de práctica duran 365 días desde el pago, solas o incluidas en un curso; al vencer, el curso sigue abierto y se pueden comprar otra vez.
+- Plan personal: cada persona elige inicio, días y tiempo, y el sitio reparte el curso en un calendario de 3 meses como máximo. Avisa si hay atraso y reacomoda lo pendiente. Se activa cuando la API guarda planes.
+- «Mi espacio» reemplaza a «Mis cursos»: página privada con lo que sigue en cada curso, vencimientos, resultados y temas para reforzar, certificados, y compras y pagos con fecha, monto, estado y número de orden.
+- Las referencias a la guía oficial (PMBOK 8, Guía de Scrum) se ven en un recuadro propio dentro de la clase. La ficha del curso dice cuántas hay y muestra un ejemplo.
+- PMP anuncia aparte sus más de 900 preguntas para practicar.
+- Práctica, simulacro, flashcards, centro de estudio y avance pasan a ser para inscritos. El menú muestra solo lo que la cuenta compró, y suma «Mis calificaciones».
+- Se pueden comprar las pruebas de práctica de una certificación sin el curso.
+- Formulario de contacto. La API envía el mensaje; el sitio no contiene la dirección de destino.
+- **Cambio de datos:** los bancos ya no se publican con el sitio. Los entrega la API a quien compró. `check_dist.py` falla si el artefacto incluye un banco o más de 3 preguntas por certificación.
+- El progreso guardado en el navegador se conserva. `/certificaciones/:id` ahora es la ficha; el panel pasó a `/panel/:id`.
+
+## Unreleased - Rediseño de la portada y del estilo
+- Sistema visual nuevo en todas las pantallas, claro y oscuro (`.kiro/steering/design-system.md`). Fuentes servidas desde el sitio.
+- Menú de 12 enlaces agrupado; menú propio para teléfono; pie con todas las secciones; título de pestaña por página.
+- Emblema propio para cada certificación y cada curso en portada, catálogos, paneles, fichas y campus. Los logos oficiales de AWS, PMI y Scrum.org solo se pueden ver en local (`docs/courses.md`); el sitio publicado no los incluye.
+- Correcciones: «Saltar al contenido» llevaba a «Página no encontrada»; las páginas nuevas se abrían a la altura de la anterior; las explicaciones perdían sus saltos de línea.
+
 ## Unreleased - Cursos PMP, CAPM y Scrum Master
 - Sección Cursos: catálogo, ficha, ingreso, compra con Webpay, campus por módulos, lecciones, cuestionarios, simulacro y certificado. Usa la API de cursos (`docs/courses.md`).
 - Sin `VITE_COURSES_API_URL` solo se ven los temarios, con inscripciones cerradas. Los flujos de despliegue no cambian.
-- Las pruebas de práctica siguen abiertas y sin ingreso. PMP queda enlazado con su curso; CAPM y Scrum Master aún no tienen banco.
+- PMP queda enlazado con su curso; CAPM y Scrum Master aún no tienen banco.
 
 ## Unreleased - Sprint 03 Spanish-first, bancos 1.0.0 con 1.565 preguntas autorizadas
 - Bancos activos (versión 1.0.0, actualizados en su lugar): CLF-C02 236, AIF-C01 180, SAA-C03 237, PMP 2026 912. Total 1.565 de la meta de 1.650.

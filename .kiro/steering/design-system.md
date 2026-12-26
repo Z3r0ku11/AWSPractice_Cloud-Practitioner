@@ -3,6 +3,12 @@ inclusion: manual
 ---
 
 # Design system
-- Tokens in `styles/tokens.css`: #232F3E, #FF9900, accessible action orange (>=4.5:1 on its text), PMP violet, light and dark themes.
-- Skip link, visible focus styles, keyboard navigation, 375px mobile layout without horizontal scroll.
-- Navigation in Spanish: Inicio, Certificaciones, Práctica, Mi estudio, Guía del examen, Mi progreso, Historial, Configuración.
+- Idea: la hoja de respuestas del examen. Toda opción, radio y casilla es una burbuja que se rellena; el simulacro muestra una burbuja por pregunta.
+- Tokens en `styles/tokens.css`: petróleo (#0A3A44) y amarillo destacador (#FFCF3F). Acento por área: AWS petróleo claro, PMI ciruela, Scrum ocre. Tema claro y oscuro.
+- `.ink`: panel petróleo (encabezado, portada, `PagePanel`); siempre usa los valores oscuros. `.sheet`: hoja clara dentro de un panel `.ink`.
+- `SegmentBand`: barra proporcional con datos reales (peso de cada dominio o lecciones por módulo). No usarla como adorno.
+- Tipografía servida desde el sitio (`styles/fonts.css`, licencia OFL): Archivo para títulos y Atkinson Hyperlegible Next para texto. Sin servicios de fuentes externos.
+- Un solo botón primario por grupo: la acción que la persona hará casi siempre.
+- Skip link, foco visible, teclado, contraste AA en ambos temas (axe en e2e) y 375 px sin desplazamiento horizontal.
+- Navegación (`components/navigation.ts`): Cursos, Certificaciones y Contacto a la vista de todos. Estudiar y Mi avance aparecen solo con una compra vigente y muestran solo lo comprado.
+- `Emblem`: emblema propio por certificación y curso, sin sigla dentro del dibujo; la sigla va al lado como texto. No usar logos ni insignias de AWS, PMI o Scrum.org, ni parecidos ([PMI](https://www.pmi.org/-/media/pmi/documents/public/pdf/about/press-media/trademark-usage-guidelines-new.pdf), [Scrum.org](https://www.scrum.org/scrumorg-trademark-and-copyright-guidelines)).

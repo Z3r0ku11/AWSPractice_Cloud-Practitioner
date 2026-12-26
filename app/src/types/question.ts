@@ -51,7 +51,7 @@ export interface Question {
 }
 
 export type BankLifecycle = 'ACTIVE' | 'INACTIVE' | 'ARCHIVED' | 'QUARANTINE'
-/** Envelope of app/public/data/<bankId>.json. Only ACTIVE banks are published. */
+/** Envelope of a question bank, as the API sends it. Only ACTIVE banks are served. */
 export interface BankFile {
   certificationId: string
   contentVersion: string

@@ -1,0 +1,157 @@
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.6rem, 1.3rem + 1.4vw, 2.25rem);
+}
+
+.progress {
+  /* Leaves air above when the page scrolls to a new step. */
+  scroll-margin-top: var(--space-4);
+}
+
+.progress p {
+  margin: var(--space-2) 0 0;
+  font-weight: 600;
+}
+
+.progress p span {
+  font-weight: 400;
+}
+
+/* One segment per step, filled as they are read. */
+.track {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.track span {
+  flex: 1;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-bar-track);
+}
+
+.track .done {
+  background: var(--color-mark);
+}
+
+.topics > summary {
+  min-height: 2.75rem;
+  padding: var(--space-2) 0;
+  cursor: pointer;
+}
+
+.topics ol {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.topics button {
+  min-height: 2.75rem;
+  padding: var(--space-2);
+  border: 0;
+  background: none;
+  color: var(--color-link);
+  font: inherit;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.topics [aria-current] {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.step.step {
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  font-size: 1.125rem;
+}
+
+.step:focus-visible {
+  outline-offset: 2px;
+}
+
+.step > div > :first-child {
+  margin-top: 0;
+}
+
+.step > div > :last-child {
+  margin-bottom: 0;
+}
+
+.controls {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.controls :global(.btn) {
+  min-width: 8rem;
+}
+
+.forward {
+  margin-left: auto;
+}
+
+.end {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.end p {
+  margin: 0 0 var(--space-4);
+}
+
+.completed {
+  font-weight: 700;
+}
+
+.classroom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 23rem;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.side {
+  position: sticky;
+  top: var(--space-4);
+  max-height: calc(100vh - 2 * var(--space-4));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.side h2 {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0;
+  padding-bottom: var(--space-3);
+  background: var(--color-bg);
+  font-size: 1.15rem;
+}
+
+.fold {
+  margin-bottom: var(--space-5);
+}
+
+.fold > summary {
+  min-height: 3rem;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fold[open] > summary {
+  margin-bottom: var(--space-3);
+}

@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { signOut } from './auth'
 import type { ApiError } from './http'
 import { useToken } from './session'
+import type { ApiState } from './useApi'
 
 export function ErrorNotice({ error, onRetry }: { error: ApiError; onRetry?: () => void }) {
   return (
@@ -29,7 +30,7 @@ export function SignInLink({ returnTo, children }: { returnTo: string; children:
 export function AccountBar() {
   return (
     <div className="row">
-      <Link to="/campus">Mis cursos</Link>
+      <Link to="/campus">Mi espacio</Link>
       <Link to="/cursos">Todos los cursos</Link>
       <button type="button" className="btn" onClick={signOut}>
         Cerrar sesión
@@ -58,10 +59,24 @@ export function CourseGate({ courseId, error, onRetry }: { courseId: string; err
   return (
     <>
       <h1>No tienes acceso a este curso</h1>
-      <p>El acceso se abre cuando el pago queda aprobado y dura hasta la fecha de tu matrícula.</p>
+      <p>El acceso se abre cuando el pago queda aprobado y no vence.</p>
       <Link className="btn btn-primary" to={`/cursos/${courseId}`}>
         Ver el curso
       </Link>
     </>
+  )
+}
+
+/** Loading or refused state of a campus page. */
+export function Pending({ state, courseId, label }: { state: ApiState<unknown> & { retry: () => void }; courseId: string; label: string }) {
+  return (
+    <div className="stack">
+      <AccountBar />
+      {state.status === 'error' ? (
+        <CourseGate courseId={courseId} error={state.error} onRetry={state.retry} />
+      ) : (
+        <p role="status">{label}</p>
+      )}
+    </div>
   )
 }

@@ -1,0 +1,134 @@
+.sheet {
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.top h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.sheet:focus {
+  outline: none;
+}
+
+.switch {
+  display: flex;
+  align-self: flex-start;
+  max-width: 100%;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.switch button {
+  min-height: 2.5rem;
+  padding: 0 clamp(0.5rem, 2.5vw, 1rem);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.switch button:focus-visible {
+  outline-offset: -3px;
+}
+
+.switch button[aria-pressed='true'] {
+  background: var(--color-mark);
+  color: var(--color-on-mark);
+  font-weight: 600;
+}
+
+.switch button[aria-pressed='true']:focus-visible {
+  outline-color: var(--color-on-mark);
+}
+
+.question {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.options {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 3.25rem;
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-bottom: 1px solid var(--color-border);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: var(--color-surface-alt);
+}
+
+.option:focus-visible {
+  outline-offset: -3px;
+}
+
+.bubble {
+  display: grid;
+  place-content: center;
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border: 2px solid var(--color-border-strong);
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+
+.option:hover .bubble {
+  border-color: var(--color-mark);
+}
+
+.option[aria-pressed='true'] .bubble {
+  background: var(--color-mark);
+  border-color: var(--color-mark);
+  color: var(--color-on-mark);
+}
+
+.text {
+  flex: 1;
+}
+
+.right,
+.right:hover {
+  background: var(--color-ok-bg);
+  color: var(--color-ok-fg);
+}
+
+.wrong,
+.wrong:hover {
+  background: var(--color-bad-bg);
+  color: var(--color-bad-fg);
+}
+
+.feedback {
+  padding-top: var(--space-4);
+}

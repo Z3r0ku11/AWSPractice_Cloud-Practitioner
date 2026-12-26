@@ -16,7 +16,12 @@ def _entry(bank_id, lifecycle, path=None):
 
 
 def _q(qid, source="cloudcertprep"):
-    return {"questionId": qid, "publicationStatus": "authorized", "sourceReferences": [{"source": source}]}
+    return {"questionId": qid, "question": f"wording of {qid}", "publicationStatus": "authorized", "sourceReferences": [{"source": source}]}
+
+
+def _bundle(dist, *ids):
+    """The site's script, with these question ids in the quotes the minifier uses."""
+    (dist / "assets" / "index-abc.js").write_text(";".join(f"`{i}`" for i in ids))
 
 
 def _setup(tmp_path):
@@ -24,15 +29,14 @@ def _setup(tmp_path):
     (dist / "data").mkdir(parents=True)
     (dist / "assets").mkdir()
     (dist / "index.html").write_text("<html></html>")
-    (dist / "assets" / "index-abc.js").write_text("console.log(1)")
+    _bundle(dist, "clf-es-1", "clf-es-2", "clf-es-3")
     entries = []
     for bank in CERTS:
         entry = _entry(bank, "ACTIVE")
         entries.append(entry)
-        qs = [_q(f"{bank}-1")]
+        qs = [_q(f"{bank}-{i}") for i in range(1, 6)]
         (repo / "banks" / bank).mkdir(parents=True)
         (repo / "banks" / bank / "bank.json").write_text(json.dumps({"questions": qs}))
-        (dist / "data" / f"{bank}.json").write_text(json.dumps({"questions": qs}))
         (quar / entry["certificationId"]).mkdir(parents=True)
         (quar / entry["certificationId"] / "quarantine.json").write_text(json.dumps([{"record": {"questionId": f"{bank}-q1"}}]))
     (dist / "data" / "catalog-counts.json").write_text("{}")
@@ -55,8 +59,9 @@ def test_flags_quarantined_id_pdf_and_unauthorized_source(tmp_path):
     (dist / "doc.pdf").write_bytes(b"%PDF")
     (dist / "pmi").mkdir()
     (dist / "pmi" / "eco.txt").write_text("x")
-    path = dist / "data" / "clf-es.json"
-    path.write_text(json.dumps({"questions": [_q("clf-es-1"), _q("clf-es-q1", "awsPractice")]}))
+    path = repo / "banks" / "clf-es" / "bank.json"
+    path.write_text(json.dumps({"questions": [_q("clf-es-1", "awsPractice")]}))
+    _bundle(dist, "clf-es-1", "clf-es-q1")
     problems = "\n".join(_check(dist, repo, quar, entries)[0])
     assert "doc.pdf" in problems
     assert "pmi/eco.txt" in problems
@@ -99,36 +104,45 @@ def test_fails_on_archived_catalog_and_i18n_folder(tmp_path):
     assert "translated catalog in dist: data/i18n/es-419/pmp-2026.json" in problems
 
 
-def test_fails_on_legacy_question_inside_an_active_bank(tmp_path):
+def test_fails_when_an_active_bank_is_placed_in_dist(tmp_path):
+    dist, repo, quar, entries = _setup(tmp_path)
+    (dist / "data" / "aif-es.json").write_text(json.dumps({"questions": [_q(f"aif-es-{i}") for i in range(1, 6)]}))
+    problems = "\n".join(_check(dist, repo, quar, entries)[0])
+    assert "ACTIVE bank in dist: data/aif-es.json" in problems
+    assert "aif-es: 5 questions in dist; the free demo allows 3" in problems
+
+
+def test_fails_when_the_site_carries_more_than_the_demo(tmp_path):
+    dist, repo, quar, entries = _setup(tmp_path)
+    _bundle(dist, "clf-es-1", "clf-es-2", "clf-es-3", "clf-es-4")
+    assert _check(dist, repo, quar, entries)[0] == ["clf-es: 4 questions in dist; the free demo allows 3"]
+    # The wording alone is enough: dropping the id does not hide a question.
+    (dist / "assets" / "index-abc.js").write_text(";".join(f"`wording of clf-es-{i}`" for i in range(1, 6)))
+    assert _check(dist, repo, quar, entries)[0] == ["clf-es: 5 questions in dist; the free demo allows 3"]
+
+
+def test_fails_on_a_legacy_question_anywhere(tmp_path):
     dist, repo, quar, entries = _setup(tmp_path)
     entries.append(_entry("old-bank", "INACTIVE", "legacy/bank.json"))
     (repo / "legacy").mkdir()
-    (repo / "legacy" / "bank.json").write_text(json.dumps({"questions": [_q("clf-es-1")]}))
-    problems = "\n".join(_check(dist, repo, quar, entries)[0])
-    assert "legacy questionId clf-es-1 in dist" in problems
+    (repo / "legacy" / "bank.json").write_text(json.dumps({"questions": [_q("old-1")]}))
+    (quar / "old-c0x").mkdir()
+    (quar / "old-c0x" / "quarantine.json").write_text("[]")
+    _bundle(dist, "old-1")
+    assert _check(dist, repo, quar, entries)[0] == ["legacy questionId old-1 in dist"]
 
 
-def test_missing_active_bank_file_and_counts_are_flagged(tmp_path):
+def test_missing_counts_are_flagged(tmp_path):
     dist, repo, quar, entries = _setup(tmp_path)
-    (dist / "data" / "aif-es.json").unlink()
     (dist / "data" / "catalog-counts.json").unlink()
-    problems = "\n".join(_check(dist, repo, quar, entries)[0])
-    assert "missing data file: aif-es.json" in problems and "missing data file: catalog-counts.json" in problems
-
-
-def test_dist_with_only_counts_is_clean_when_no_bank_is_active(tmp_path):
-    dist, repo, quar, entries = _setup(tmp_path)
-    entries = [_entry("clf-c02", "INACTIVE", "legacy/none.json")]
-    for f in (dist / "data").glob("*-es.json"):
-        f.unlink()
-    assert check_dist.check(dist, repo, quar, require_quarantine=False, entries=entries, sources=[])[0] == []
+    assert _check(dist, repo, quar, entries)[0] == ["missing data file: catalog-counts.json"]
 
 
 def test_manifest_detects_changed_missing_and_extra_files(tmp_path):
     dist, _, _, _ = _setup(tmp_path)
     (dist / "version.json").write_text('{"commit":"a"}')
     assert check_dist.verify_manifest(dist) == ["manifest.json is missing from dist"]
-    assert check_dist.write_manifest(dist) == 6
+    assert check_dist.write_manifest(dist) == 3
     assert check_dist.verify_manifest(dist) == []
     (dist / "version.json").write_text('{"commit":"b"}')  # excluded from the manifest
     assert check_dist.verify_manifest(dist) == []

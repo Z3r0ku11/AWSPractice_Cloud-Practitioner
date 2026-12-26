@@ -13,14 +13,14 @@ export default function CentroEstudio() {
   const { cert, list, setCert } = useCertParam(hasUnits)
   if (!cert) {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         <h1>Centro de estudio</h1>
         <p className="notice">No hay unidades de estudio disponibles.</p>
       </div>
     )
   }
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Centro de estudio</h1>
       <p className="muted">
         Resúmenes propios de Certification Practice Hub, escritos con nuestras palabras. No reproducen texto oficial de
@@ -50,7 +50,7 @@ function Units({ cert }: { cert: ResolvedCert }) {
         </select>
       </div>
       <p className="muted">{units.length} unidades.</p>
-      <div className="stack">
+      <div className="stack narrow">
         {units.map((u) => (
           <Unit key={u.id} unit={u} cert={cert} />
         ))}

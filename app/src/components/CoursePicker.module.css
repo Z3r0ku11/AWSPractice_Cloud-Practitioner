@@ -1,0 +1,83 @@
+.sheet {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 1.5rem 3rem rgb(3 20 24 / 35%);
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-4) 0 var(--space-3);
+}
+
+.heading h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.heading p {
+  margin: var(--space-1) 0 0;
+}
+
+.modules {
+  list-style: none;
+  margin: 0 0 var(--space-4);
+  padding: 0;
+}
+
+.modules li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 2.5rem;
+  padding: var(--space-1) 0;
+  border-bottom: 1px solid var(--color-border);
+  line-height: 1.25;
+}
+
+.modules li > :last-child {
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.name {
+  flex: 1;
+}
+
+.bubble {
+  display: grid;
+  place-content: center;
+  flex-shrink: 0;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 2px solid var(--color-border-strong);
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.modules .exam {
+  border-bottom: 0;
+}
+
+.exam .bubble {
+  background: var(--color-mark);
+  border-color: var(--color-mark);
+}
+
+/* Room for the longest course, so that changing course does not move the page. */
+@media (min-width: 60rem) {
+  .sheet {
+    min-height: 37rem;
+  }
+
+  .modules {
+    margin-bottom: auto;
+    padding-bottom: var(--space-4);
+  }
+}

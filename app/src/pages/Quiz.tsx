@@ -45,7 +45,7 @@ function QuizLoader({ cert }: { cert: ResolvedCert }) {
 
   if (!session) {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         <h1>Quiz</h1>
         <p className="notice">No hay una sesión activa para {cert.code}.</p>
         <Link className="btn btn-primary" to={`/practica?cert=${cert.id}`}>
@@ -133,7 +133,7 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
 
   if (questions.length === 0) {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         <h1>Quiz</h1>
         <p role="alert" className="notice notice-bad">
           Las preguntas de esta sesión ya no están en el banco.
@@ -203,7 +203,7 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
   const correct = isAnswerCorrect(question, selected)
 
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>{`${cert.code}: ${isPractice ? 'práctica' : 'simulacro'}`}</h1>
 
       <div className={styles.meta}>
@@ -276,7 +276,7 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
             <p>
               <strong>{correct ? 'Correcto' : 'Incorrecto'}</strong>
             </p>
-            <p>{shown.explanation ?? 'Sin explicación disponible.'}</p>
+            <p className="explanation">{shown.explanation ?? 'Sin explicación disponible.'}</p>
           </div>
         )}
       </section>
@@ -287,7 +287,7 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
         </button>
         <button
           type="button"
-          className="btn"
+          className={index === questions.length - 1 ? 'btn' : 'btn btn-primary'}
           disabled={index === questions.length - 1}
           onClick={() => update(goTo(session, index + 1))}
         >
@@ -304,7 +304,11 @@ function QuizRunner({ cert, bank, session, setSession, locale }: RunnerProps) {
         <button type="button" className="btn" aria-pressed={isFavorite} onClick={toggleFavorite}>
           {isFavorite ? 'Quitar de favoritas' : 'Añadir a favoritas'}
         </button>
-        <button type="button" className="btn btn-primary" onClick={() => setConfirming(true)}>
+        <button
+          type="button"
+          className={index === questions.length - 1 ? 'btn btn-primary' : 'btn'}
+          onClick={() => setConfirming(true)}
+        >
           Finalizar
         </button>
       </div>
@@ -357,7 +361,7 @@ function Results({ cert, session, questions, locale, onNew }: ResultsProps) {
   const byDomain = scoreByDomain(questions, session.answers)
 
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Resultados: {cert.code}</h1>
       <section className="card" aria-label="Resultado">
         <p className={styles.score}>{formatPercent(percent)}</p>
@@ -414,7 +418,7 @@ function Results({ cert, session, questions, locale, onNew }: ResultsProps) {
                 <p>
                   <strong>Respuesta correcta:</strong> {text(q.correctAnswers).join(' | ')}
                 </p>
-                <p className="muted">{q.explanation ?? 'Sin explicación disponible.'}</p>
+                <p className="muted explanation">{q.explanation ?? 'Sin explicación disponible.'}</p>
               </li>
             )
           })}
@@ -422,10 +426,15 @@ function Results({ cert, session, questions, locale, onNew }: ResultsProps) {
       </section>
 
       <div className="row">
-        <button type="button" className="btn btn-primary" onClick={onNew}>
+        {session.returnTo && (
+          <Link className="btn btn-primary" to={session.returnTo}>
+            Volver al curso
+          </Link>
+        )}
+        <button type="button" className={session.returnTo ? 'btn' : 'btn btn-primary'} onClick={onNew}>
           Nueva sesión
         </button>
-        <Link className="btn" to={`/certificaciones/${cert.id}`}>
+        <Link className="btn" to={`/panel/${cert.id}`}>
           Ver panel
         </Link>
       </div>

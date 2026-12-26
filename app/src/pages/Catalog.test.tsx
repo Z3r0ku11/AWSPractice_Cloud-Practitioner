@@ -4,8 +4,11 @@ import { render, screen, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
+import { bankFigure } from '../lib/format'
+import { getCertification } from '../certifications'
 import { clearDataCache } from '../hooks/useData'
 import { stubBanks } from '../test/data'
+import { setToken } from '../courses/session'
 import { makeBank } from '../test/fixtures'
 
 // Catalog shows active counts only; every certification without an active bank is "Banco en preparación".
@@ -27,6 +30,7 @@ afterEach(() => {
   clearDataCache()
   vi.unstubAllGlobals()
   localStorage.clear()
+  setToken(null)
 })
 
 describe('catalog counts', () => {
@@ -38,19 +42,15 @@ describe('catalog counts', () => {
     }
   })
 
-  it('with the repo data only certifications without active questions show Banco en preparación and a disabled start', async () => {
+  it('shows the published count of every certification', async () => {
     vi.stubGlobal(
       'fetch',
       vi.fn(async () => ({ ok: true, status: 200, json: async () => realCounts })),
     )
     renderHome()
-    const empty = Object.values(realCounts.certifications).filter((c) => c.total === 0).length
-    if (empty > 0) expect(await screen.findAllByText('Banco en preparación')).toHaveLength(empty)
-    expect((await screen.findAllByText(/preguntas activas/)).length).toBeGreaterThanOrEqual(4)
-    const pmp = cardFor('Project Management Professional')
-    if (realCounts.certifications['pmp-2026'].total === 0) {
-      expect(within(pmp).getByRole('button', { name: /Practicar/ })).toBeDisabled()
-      expect(within(pmp).queryByRole('link', { name: /Practicar/ })).toBeNull()
+    for (const [id, c] of Object.entries(realCounts.certifications)) {
+      const card = cardFor(getCertification(id)!.name)
+      expect(await within(card).findByText(`${bankFigure(c.total)} preguntas`)).toBeInTheDocument()
     }
   })
 
@@ -61,9 +61,9 @@ describe('catalog counts', () => {
     )
     renderHome()
     const clf = cardFor('AWS Certified Cloud Practitioner')
-    expect(await within(clf).findByText('3')).toBeInTheDocument()
-    expect(screen.queryByText('1438')).toBeNull()
-    expect(screen.queryByText('1441')).toBeNull()
+    expect(await within(clf).findByText('3 preguntas')).toBeInTheDocument()
+    expect(screen.queryByText(/1\.?438/)).toBeNull()
+    expect(screen.queryByText(/1\.?441/)).toBeNull()
   })
 
   it('shows Sin datos instead of invented counts when counts fail to load', async () => {

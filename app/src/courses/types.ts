@@ -2,10 +2,26 @@
 export interface Lesson {
   lessonId: string
   title: string
+  /** `reading` when missing. `workshop` marks a guided activity. */
+  kind?: string
   estimatedMinutes: number
   /** Markdown. Empty in public responses, except for the sample lesson. */
   body: string
   isSample?: boolean
+  /** Where the PMBOK 8 covers each topic. Public: only sections and pages. */
+  pmbok8?: GuideReference[]
+  /** The same for the Scrum Guide. */
+  scrumGuide?: GuideReference[]
+}
+
+export interface GuideReference {
+  /** Number of the topic in the class. */
+  topic: number
+  name: string
+  /** PMBOK 8 only: the book has two documents, each with its own page numbers. */
+  part?: 'estandar' | 'guia'
+  section: string
+  page: number
 }
 
 export interface CourseModule {
@@ -14,12 +30,15 @@ export interface CourseModule {
   summary: string
   lessons: Lesson[]
   practiceAssessmentId?: string
+  /** All its quizzes, in order, when there are several. */
+  practiceAssessmentIds?: string[]
 }
 
 export interface Product {
   productId: string
-  priceClp: number
   active: boolean
+  /** Only sent to a signed-in visitor. */
+  priceClp?: number
 }
 
 export interface Course {
@@ -32,18 +51,75 @@ export interface Course {
   durationHours: number
   approvalCriteria: string
   certificateType: string
-  accessDays: number | null
   contentNotice?: string
   modules: CourseModule[]
+  studyPlan?: StudyPlan
+  /** The API can save a personal plan for this course. */
+  personalPlan?: boolean
 }
 
 export interface CatalogResponse {
   courses: (Course & { product: Product | null })[]
+  /** Practice tests sold without a course. */
+  practice?: { certificationId: string; product: Product | null }[]
+}
+
+export interface AccessResponse {
+  /** A course does not expire. */
+  courses: { courseId: string; title: string; expiresAt: string | null }[]
+  /** Open practice tests, on their own or with a course, and their last day. */
+  practice: { certificationId: string; expiresAt: string | null }[]
+  /** Tests that were bought and are over. */
+  expiredPractice?: { certificationId: string; expiresAt: string }[]
+}
+
+export interface Grade {
+  attemptId: string
+  courseId: string
+  courseTitle: string
+  assessmentId: string
+  title: string
+  kind: 'practice' | 'final'
+  /** From 0 to 1, like `passingScore`. */
+  score: number
+  passingScore: number
+  passed: boolean
+  submittedAt: string
+  /** Right answers by topic. Missing: this API does not send them. */
+  byDomain?: Record<string, { correct: number; total: number }> | null
+}
+
+export interface GradesResponse {
+  grades: Grade[]
 }
 
 export type CheckoutResponse =
   | { kind: 'redirect'; url: string; token: string; simulated: boolean }
-  | { kind: 'enrolled'; courseId: string }
+  | { kind: 'enrolled'; courseId?: string; certificationId?: string }
+
+export interface Order {
+  orderId: string
+  /** Number that the payment gateway also shows. */
+  buyOrder: string
+  productId: string
+  /** Missing: the site names the product by its course or certification. */
+  productName?: string
+  /** Empty when only practice tests were bought. */
+  courseId: string
+  certificationId?: string
+  totalClp: number
+  status: 'PENDING' | 'PAID' | 'FAILED' | 'CANCELLED' | 'REFUNDED'
+  /** Paid with the test gateway: nobody was charged. */
+  simulated?: boolean
+  createdAt: string
+}
+
+/** `GET /api/me`: only for its owner. */
+export interface MeResponse {
+  user: { name: string; email: string; createdAt: string }
+  orders: Order[]
+  certificates: { certificateId: string; courseId: string; courseTitle: string; approvedAt: string; status: string }[]
+}
 
 export interface DashboardResponse {
   courses: {
@@ -66,12 +142,87 @@ export interface AssessmentConfig {
   maxAttempts: number | null
 }
 
+export interface CourseResource {
+  resourceId: string
+  title: string
+  /** Kind of file for people («Word»), not an extension. */
+  format: string
+  /** File name with its extension. */
+  downloadName: string
+  /** Classes that use it. Missing: material of the whole course. */
+  lessonIds?: string[]
+}
+
+/** One part of a study session. */
+export interface PlanBlock {
+  /** Never changes: plans and ticks are saved with it. */
+  blockId: string
+  /** The API knows when a `lesson`, `workshop`, `quiz` or `exam` is done. The person ticks the rest. */
+  kind: 'lesson' | 'workshop' | 'quiz' | 'exam' | 'exercise' | 'practice' | 'review'
+  title: string
+  /** Study time, without the break. */
+  minutes: number
+  lessonId?: string
+  assessmentId?: string
+  /** The file to work with. */
+  resourceId?: string
+  /**
+   * `practice`: questions assigned to the block, from the bank of this site. Missing: the person chooses. A course
+   * without a bank serves them in `/blocks/:blockId`.
+   */
+  questionIds?: string[]
+  /** The block is read on screen, in steps: a case with its answers. The text comes from `/blocks/:blockId`. */
+  content?: boolean
+  /** Minutes of rest suggested after the block. It is not study time and nobody ticks it. */
+  breakAfter?: number
+}
+
+/** `GET /api/campus/courses/:id/blocks/:blockId` */
+export interface BlockContent {
+  /** `content: true`. Markdown, in steps like a lesson. */
+  body?: string
+  /** `practice` of a course without a bank: its questions in order, with `correct` and `explanation`. */
+  questions?: AttemptQuestion[]
+}
+
+export interface PlanSession {
+  kind: 'lesson' | 'workshop' | 'exam'
+  title: string
+  minutes: number
+  lessonId?: string
+  assessmentId?: string
+  /** Missing: the session is only its class, workshop or exam. */
+  blocks?: PlanBlock[]
+}
+
+/** The rhythm that the course suggests. */
+export interface StudyPlan {
+  weeks: number
+  sessionsPerWeek: number
+  calendar: { week: number; sessions: PlanSession[] }[]
+}
+
+/** The calendar that the person made, saved in the account. */
+export interface PersonalPlan {
+  /** Start of the plan. A change keeps it, and the limit; a new plan has new ones. */
+  startDate: string
+  /** Three months after the start. */
+  limitDate: string
+  weekdays: number[]
+  minutesPerDay: number
+  days: { date: string; blockIds: string[] }[]
+}
+
 export interface CampusCourseResponse {
   course: Course
   enrollment: { expiresAt: string | null }
   progress: { total: number; completed: number; ratio: number; completedIds: string[]; lastLessonId: string | null }
   assessments: AssessmentConfig[]
-  resources: { resourceId: string; title: string; format: string }[]
+  resources: CourseResource[]
+  /** Null: not made yet. Missing: this API does not save plans, and the site does not offer them. */
+  personalPlan?: PersonalPlan | null
+  /** Blocks that the person ticked. Missing: this API does not save ticks. */
+  tickedBlockIds?: string[]
 }
 
 export interface LessonResponse {
@@ -81,6 +232,9 @@ export interface LessonResponse {
 
 export interface ActivityResponse {
   completed: boolean
+  /** Total time read, and the time that completes the lesson. */
+  secondsSpent?: number
+  requiredSeconds?: number
 }
 
 export interface EligibilityResponse {

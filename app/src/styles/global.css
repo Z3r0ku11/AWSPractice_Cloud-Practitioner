@@ -11,38 +11,62 @@ html {
 body {
   margin: 0;
   font-family: var(--font-body);
-  font-size: 1rem;
-  line-height: 1.5;
+  font-size: 1.0625rem;
+  line-height: 1.55;
   background: var(--color-bg);
   color: var(--color-text);
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 h1,
 h2,
-h3 {
-  line-height: 1.25;
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-stretch: 108%;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
   margin: 0 0 var(--space-3);
+  text-wrap: balance;
 }
 
 h1 {
-  font-size: 1.75rem;
+  font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
 }
 
 h2 {
-  font-size: 1.3rem;
+  font-size: 1.4rem;
 }
 
 h3 {
-  font-size: 1.1rem;
+  font-size: 1.125rem;
+}
+
+h4 {
+  font-size: 1rem;
 }
 
 p {
   margin: 0 0 var(--space-3);
 }
 
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+
 a {
   color: var(--color-link);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
 }
 
 :focus-visible {
@@ -57,23 +81,97 @@ select {
   color: inherit;
 }
 
+/* ---------- surfaces ---------- */
+
+.ink {
+  background: var(--color-ink);
+  color: var(--color-text);
+}
+
+.sheet {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+
+.card > :last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- layout ---------- */
+
+.grid {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+}
+
+.grid-fit {
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+}
+
+.grid-wide {
+  grid-template-columns: repeat(auto-fill, minmax(min(26rem, 100%), 1fr));
+}
+
+/* Doubled so that a component resetting its own margin keeps the rhythm of the stack. */
+.stack.stack > * + * {
+  margin-top: var(--space-5);
+}
+
+/* Reading and answering: one column of comfortable width. */
+.narrow {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+/* ---------- controls ---------- */
+
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--space-2);
-  min-height: 2.5rem;
+  min-height: 2.75rem;
   padding: var(--space-2) var(--space-4);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius);
   background: var(--color-surface);
   color: var(--color-text);
+  font-weight: 600;
+  line-height: 1.25;
   cursor: pointer;
   text-decoration: none;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s;
 }
 
 .btn:hover:not(:disabled) {
   background: var(--color-surface-alt);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn[aria-pressed='true'] {
+  background: var(--color-info-bg);
+  border-color: var(--color-info-fg);
+  color: var(--color-info-fg);
 }
 
 .btn:disabled {
@@ -85,47 +183,194 @@ select {
   background: var(--color-action);
   border-color: var(--color-action);
   color: var(--color-on-action);
-  font-weight: 600;
 }
 
 .btn-primary:hover:not(:disabled) {
   background: var(--color-action-hover);
+  border-color: var(--color-action-hover);
+}
+
+.ink > .btn:not(.btn-primary),
+.ink .row > .btn:not(.btn-primary) {
+  background: transparent;
+}
+
+/* Answer-sheet bubbles: every radio button and checkbox of the site. */
+input[type='radio'],
+input[type='checkbox'] {
+  appearance: none;
+  display: inline-grid;
+  place-content: center;
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  vertical-align: -0.25em;
+  border: 2px solid var(--color-border-strong);
+  border-radius: 50%;
+  background: var(--color-surface);
+  cursor: inherit;
+  transition: background-color 0.12s;
+}
+
+input[type='checkbox'] {
+  border-radius: 0.3rem;
+}
+
+input[type='radio']:checked,
+input[type='checkbox']:checked {
+  background: var(--color-mark);
+  border-color: var(--color-mark);
+}
+
+@media (forced-colors: active) {
+  input[type='radio'],
+  input[type='checkbox'] {
+    appearance: auto;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-4);
+  min-width: 0;
+}
+
+.field > label:has(+ select),
+.field > label:has(+ input),
+.field > label:has(+ textarea),
+.field > legend {
+  font-weight: 600;
+}
+
+.field select,
+.field input[type='number'],
+.field input[type='text'],
+.field input[type='email'],
+.field textarea {
+  min-height: 2.75rem;
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  max-width: 100%;
+}
+
+.field textarea {
+  padding-block: var(--space-2);
+  resize: vertical;
+}
+
+.field input[type='number'] {
+  width: 9rem;
+}
+
+fieldset.field {
+  border: 0;
+  padding: 0;
+}
+
+fieldset.field.card {
+  border: 1px solid var(--color-border);
+  padding: var(--space-5);
+}
+
+fieldset.field > legend {
+  float: left;
+  padding: 0;
+}
+
+/* Choices of a group: the whole row can be pressed. */
+fieldset.field > label {
+  display: block;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+fieldset.field > label:hover {
+  background: var(--color-surface-alt);
+}
+
+fieldset.field > label:has(input:checked) {
+  border-color: var(--color-mark);
+  box-shadow: inset 0 0 0 1px var(--color-mark);
+}
+
+fieldset.field > label > input[type='radio'],
+fieldset.field > label > input[type='checkbox'] {
+  margin-right: var(--space-2);
+}
+
+progress {
+  appearance: none;
+  width: 100%;
+  max-width: 100%;
+  height: 0.6rem;
+  border: 0;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--color-bar-track);
+  vertical-align: middle;
+}
+
+progress::-webkit-progress-bar {
+  background: var(--color-bar-track);
+}
+
+progress::-webkit-progress-value {
+  background: var(--color-mark);
+}
+
+progress::-moz-progress-bar {
+  background: var(--color-mark);
+}
+
+/* ---------- text elements ---------- */
+
+.card dl:not([class]) {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-1) var(--space-5);
+  margin: 0 0 var(--space-4);
+}
+
+.card dl:not([class]) dt {
+  color: var(--color-text-muted);
+}
+
+.card dl:not([class]) dd {
+  margin: 0;
+  font-weight: 600;
 }
 
 .muted {
   color: var(--color-text-muted);
 }
 
-.card {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  padding: var(--space-4);
-  box-shadow: var(--shadow);
+.lead {
+  font-size: 1.2rem;
+  max-width: 46rem;
+  color: var(--color-text-muted);
 }
 
-.grid {
-  display: grid;
-  gap: var(--space-4);
-  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+/* Bank explanations bring their own line breaks. */
+.explanation {
+  white-space: pre-line;
 }
 
-.stack > * + * {
-  margin-top: var(--space-4);
-}
-
-.row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
-  align-items: center;
+.notice .explanation {
+  color: var(--color-text);
 }
 
 .badge {
   display: inline-block;
-  padding: 0.1rem var(--space-3);
-  border-radius: 999px;
-  font-size: 0.85rem;
+  padding: 0.1rem var(--space-2);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
   font-weight: 600;
   background: var(--color-info-bg);
   color: var(--color-info-fg);
@@ -141,46 +386,49 @@ select {
   color: var(--color-warn-fg);
 }
 
-.field {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-  margin-bottom: var(--space-4);
-}
-
-.field select,
-.field input[type='number'],
-.field input[type='text'],
-.field input[type='email'] {
-  min-height: 2.5rem;
-  padding: var(--space-1) var(--space-3);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  background: var(--color-surface);
-  max-width: 100%;
-}
-
 .table-wrap {
   overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
 }
 
 table {
   border-collapse: collapse;
   width: 100%;
+  font-variant-numeric: tabular-nums;
 }
 
 th,
 td {
   text-align: left;
-  padding: var(--space-2) var(--space-3);
+  padding: var(--space-3) var(--space-4);
   border-bottom: 1px solid var(--color-border);
 }
 
+tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+thead th {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  background: var(--color-surface-alt);
+}
+
 .notice {
-  padding: var(--space-3) var(--space-4);
+  padding: var(--space-4);
   border-radius: var(--radius);
   background: var(--color-info-bg);
   color: var(--color-info-fg);
+}
+
+.notice > :last-child {
+  margin-bottom: 0;
+}
+
+.notice a:not(.btn) {
+  color: inherit;
 }
 
 .notice-bad {
@@ -209,5 +457,17 @@ td {
   * {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+@media print {
+  body {
+    background: none;
+  }
+
+  body header,
+  body footer,
+  .btn {
+    display: none !important;
   }
 }

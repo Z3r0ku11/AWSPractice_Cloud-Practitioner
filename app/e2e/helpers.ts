@@ -83,9 +83,29 @@ export function mockQuestions(certId: CertId, perDomain: number): MockQuestion[]
   )
 }
 
-/** Answers catalog-counts.json and the bank files of `certs` from memory (ACTIVE banks); the others stay empty. */
+const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' }
+
+/** Signs in an account that owns the practice tests of `certs`, with the banks that `bankOf` returns for them. */
+export async function signInWithPractice(page: Page, certs: readonly string[], bankOf: (certId: string) => unknown) {
+  await page.addInitScript(() => sessionStorage.setItem('cph:v1:courses:token', 'test-token'))
+  await page.route('**/api/me/access', (route) =>
+    route.fulfill({
+      headers: CORS,
+      json: { courses: [], practice: certs.map((certificationId) => ({ certificationId, expiresAt: null })) },
+    }),
+  )
+  await page.route('**/api/practice/*/bank', (route) => {
+    const certId = new URL(route.request().url()).pathname.split('/').at(-2)!
+    const json = certs.includes(certId) ? bankOf(certId) : null
+    return json
+      ? route.fulfill({ headers: CORS, json })
+      : route.fulfill({ status: 404, headers: CORS, json: { error: { code: 'BANK_NOT_FOUND', message: 'No existe' } } })
+  })
+}
+
+/** Signs in an account that owns every certification; those in `certs` have an ACTIVE bank in memory, the others none. */
 export async function mockBanks(page: Page, certs: readonly CertId[] = ['clf-c02'], perDomain = 25) {
-  const banks = new Map(certs.map((c) => [c, mockQuestions(c, c === 'pmp-2026' ? 90 : perDomain)]))
+  const banks = new Map<string, MockQuestion[]>(certs.map((c) => [c, mockQuestions(c, c === 'pmp-2026' ? 90 : perDomain)]))
   const certifications: Record<string, unknown> = {}
   for (const id of CERTS) {
     const qs = banks.get(id) ?? []
@@ -99,22 +119,21 @@ export async function mockBanks(page: Page, certs: readonly CertId[] = ['clf-c02
     }
   }
   await page.route('**/data/catalog-counts.json', (route) => route.fulfill({ json: { certifications } }))
-  for (const [id, questions] of banks) {
-    await page.route(`**/data/${bankIdOf(id)}.json`, (route) =>
-      route.fulfill({
-        json: {
-          certificationId: id,
-          contentVersion: BANK_VERSION,
-          bankId: bankIdOf(id),
-          bankVersion: BANK_VERSION,
-          language: 'es',
-          lifecycle: 'ACTIVE',
-          count: questions.length,
-          questions,
-        },
-      }),
+  await signInWithPractice(page, CERTS, (id) => {
+    const questions = banks.get(id)
+    return (
+      questions && {
+        certificationId: id,
+        contentVersion: BANK_VERSION,
+        bankId: bankIdOf(id),
+        bankVersion: BANK_VERSION,
+        language: 'es',
+        lifecycle: 'ACTIVE',
+        count: questions.length,
+        questions,
+      }
     )
-  }
+  })
   return banks
 }
 
@@ -122,7 +141,7 @@ export async function startSession(page: Page, opts: { mock?: boolean; count?: n
   const { mock = false, count = 5, cert = 'clf-c02' } = opts
   await mockBanks(page, [cert])
   await page.goto(`/#/practica?cert=${cert}`)
-  await expect(page.getByRole('heading', { name: 'Práctica' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Práctica', exact: true })).toBeVisible()
   if (mock) await page.getByRole('radio', { name: /Simulacro/ }).check()
   await page.getByLabel(/Número de preguntas/).fill(String(count))
   await page.getByRole('button', { name: /Comenzar/ }).click()
@@ -140,4 +159,15 @@ export async function answerCurrent(page: Page, opts: { check?: boolean } = {}):
   }
   await page.getByRole('radio').first().check()
   return 'single'
+}
+
+/** Follows a link of the main navigation, opening the group that holds it when it is not in view. */
+export async function openFromNav(page: Page, name: string) {
+  const nav = page.getByRole('navigation', { name: 'Principal' })
+  const link = nav.getByRole('link', { name, exact: true })
+  for (const group of ['Estudiar', 'Mi avance']) {
+    if (await link.isVisible()) break
+    await nav.getByRole('button', { name: group }).click()
+  }
+  await link.click()
 }

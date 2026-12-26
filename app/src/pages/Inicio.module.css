@@ -1,0 +1,123 @@
+.wrap {
+  width: 100%;
+  max-width: calc(var(--page) + 2 * var(--space-5));
+  margin-inline: auto;
+  padding-inline: var(--space-5);
+}
+
+.section {
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.section > h2 {
+  font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem);
+  margin-bottom: var(--space-2);
+}
+
+.section > :global(.lead) {
+  margin-bottom: var(--space-6);
+}
+
+/* Rows of empty bubbles, like the sheet the exam is marked on. */
+.hero {
+  background-image:
+    linear-gradient(100deg, var(--color-ink) 45%, transparent),
+    radial-gradient(circle at center, transparent 0.62rem, rgb(237 244 245 / 11%) 0.68rem 0.78rem, transparent 0.84rem);
+  background-size:
+    auto,
+    2.5rem 2.5rem;
+}
+
+.heroGrid {
+  display: grid;
+  align-items: center;
+  gap: var(--space-7);
+  padding-block: clamp(2.5rem, 6vw, 5.5rem);
+}
+
+.hero h1 {
+  font-size: clamp(2.35rem, 1.3rem + 4.2vw, 4.25rem);
+  font-stretch: 115%;
+  font-weight: 750;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-5);
+}
+
+.heroText {
+  max-width: 34rem;
+  font-size: 1.2rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-5);
+}
+
+@media (min-width: 60rem) {
+  .heroGrid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 40rem) {
+  .wrap {
+    padding-inline: var(--space-4);
+  }
+}
+
+.band {
+  background: var(--color-surface-alt);
+}
+
+.steps {
+  counter-reset: paso;
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+}
+
+.steps li {
+  counter-increment: paso;
+}
+
+.steps li::before {
+  content: counter(paso);
+  display: grid;
+  place-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: var(--space-4);
+  border-radius: 50%;
+  background: var(--color-mark);
+  color: var(--color-on-mark);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.steps h3 {
+  font-size: 1.25rem;
+}
+
+.demo {
+  max-width: calc(52rem + 2 * var(--space-5));
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-6);
+}
+
+.contact h2 {
+  font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem);
+  margin-bottom: var(--space-2);
+}
+
+.contact p {
+  margin: 0;
+}

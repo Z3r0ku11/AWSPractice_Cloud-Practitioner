@@ -19,6 +19,8 @@ export type SelectionMode =
   | 'incorrect'
   | 'favorites'
   | 'smart-review'
+  /** The questions that a study session of a course assigns. */
+  | 'assigned'
 
 export interface SessionSummary {
   id: string
@@ -61,6 +63,8 @@ export interface QuizSession {
   marked: string[]
   currentIndex: number
   finishedAt: string | null
+  /** The page of the course that opened the session, to go back to it. */
+  returnTo?: string
 }
 
 export interface Settings {
