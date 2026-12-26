@@ -57,7 +57,7 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 
 ## Lista de contenido
 - El sitio numera las clases de corrido y quita el código inicial del título («1.2b », «Clase 5: »). Talleres, cuestionarios y simulacro no llevan número.
-- Un cuestionario que ningún módulo nombra en `practiceAssessmentId` cierra el curso: se lista después de las clases y antes del simulacro, en el orden de `assessments`. Con `studyPlan`, no hace falta ponerlo en el plan.
+- Un módulo con varios cuestionarios los nombra en orden en `practiceAssessmentIds`; con uno basta `practiceAssessmentId`. Los que no están en ningún bloque de `studyPlan` se listan después del plan, y la última clase lleva a ellos antes del simulacro.
 - Los temas de cada clase que muestra la ficha están en `outlines.ts` (`topics`), por `lessonId`.
 - La casilla solo informa. Una clase se marca cuando la API la da por completada; un cuestionario o simulacro, cuando `/api/me/grades` trae un intento aprobado. No se marca a mano, porque el avance habilita el simulacro y el certificado.
 - Un taller se reconoce por `kind: "workshop"` en la clase o, si falta, por un título que empieza con «Taller» o «Actividad».

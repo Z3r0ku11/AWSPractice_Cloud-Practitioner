@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { assessmentMeta, courseQuizzes, passedIds } from './courseItems'
+import { assessmentMeta, passedIds, quizzesAfterPlan } from './courseItems'
 import CourseIndex from './CourseIndex'
 import index from './CourseIndex.module.css'
 import { Item } from './IndexParts'
@@ -48,7 +48,7 @@ export default function CourseContents({ courseId, data, openAt }: Props) {
       setError('No se pudo guardar la marca. Inténtalo de nuevo.')
     }
   }
-  const quizzes = courseQuizzes(data)
+  const quizzes = quizzesAfterPlan(data)
   const passed = passedIds(grades.status === 'ready' ? grades.data : null, courseId)
   const context: BlockContext = {
     courseId,

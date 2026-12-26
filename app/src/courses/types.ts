@@ -16,6 +16,8 @@ export interface CourseModule {
   summary: string
   lessons: Lesson[]
   practiceAssessmentId?: string
+  /** All its quizzes, in order, when there are several. */
+  practiceAssessmentIds?: string[]
 }
 
 export interface Product {

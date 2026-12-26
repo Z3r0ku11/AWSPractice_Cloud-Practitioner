@@ -290,8 +290,8 @@ test('a full class shows a topic per screen, its figures and the answer when ask
   await expect(page.getByText('Respuesta inventada.')).toBeVisible()
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
   await page.getByRole('button', { name: 'Siguiente tema' }).click()
-  // The plan goes on with the mock exam; the quiz that closes the course comes first.
-  await expect(page.getByRole('link', { name: 'Sigue con: Cuestionario de cierre' })).toBeVisible()
+  // The plan goes on with the mock exam; the quizzes that it leaves out come first.
+  await expect(page.getByRole('link', { name: 'Sigue con: Cuestionario de ejemplo' })).toBeVisible()
 })
 
 test('practice tests that are over do not close the course', async ({ page }) => {

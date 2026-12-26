@@ -1,4 +1,4 @@
-import { assessmentMeta, courseQuizzes, lessonKind, lessonNumbers, lessonTitle, moduleMinutes, passedIds } from './courseItems'
+import { assessmentMeta, lessonKind, lessonNumbers, lessonTitle, moduleMinutes, moduleQuizzes, passedIds } from './courseItems'
 import styles from './CourseIndex.module.css'
 import { Group, Item } from './IndexParts'
 import type { AssessmentConfig, CampusCourseResponse, GradesResponse, Lesson } from './types'
@@ -26,7 +26,7 @@ export default function CourseIndex({ courseId, data, alsoDone, current, openAt 
   const numbers = lessonNumbers(modules)
   const isDone = (id: string) => data.progress.completedIds.includes(id) || (alsoDone?.has(id) ?? false)
   const resourcesOf = (id: string) => data.resources.filter((r) => r.lessonIds?.includes(id))
-  const closing = [...courseQuizzes(data), ...data.assessments.filter((a) => a.kind === 'final')]
+  const finals = data.assessments.filter((a) => a.kind === 'final')
 
   const lesson = (l: Lesson) => (
     <Item
@@ -55,23 +55,20 @@ export default function CourseIndex({ courseId, data, alsoDone, current, openAt 
 
   return (
     <div className={styles.index}>
-      {modules.map((m) => {
-        const quiz = data.assessments.find((a) => a.assessmentId === m.practiceAssessmentId)
-        return (
-          <Group
-            key={m.moduleId}
-            title={m.title}
-            completed={m.lessons.filter((l) => isDone(l.lessonId)).length}
-            total={m.lessons.length}
-            minutes={moduleMinutes(m)}
-            open={m.lessons.some((l) => l.lessonId === openAt)}
-          >
-            {m.lessons.map(lesson)}
-            {quiz && assessment(quiz)}
-          </Group>
-        )
-      })}
-      {closing.length > 0 && <ul className={`${styles.items} ${styles.finals}`}>{closing.map(assessment)}</ul>}
+      {modules.map((m) => (
+        <Group
+          key={m.moduleId}
+          title={m.title}
+          completed={m.lessons.filter((l) => isDone(l.lessonId)).length}
+          total={m.lessons.length}
+          minutes={moduleMinutes(m)}
+          open={m.lessons.some((l) => l.lessonId === openAt)}
+        >
+          {m.lessons.map(lesson)}
+          {moduleQuizzes(m, data.assessments).map(assessment)}
+        </Group>
+      ))}
+      {finals.length > 0 && <ul className={`${styles.items} ${styles.finals}`}>{finals.map(assessment)}</ul>}
     </div>
   )
 }

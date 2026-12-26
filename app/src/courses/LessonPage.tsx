@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import CourseIndex from './CourseIndex'
-import { lessonNumbers, lessonTitle } from './courseItems'
+import { lessonNumbers, lessonTitle, moduleQuizzes } from './courseItems'
 import { savePlace } from './lessonPlace'
 import styles from './LessonPage.module.css'
 import { nextBlock } from './planBlocks'
@@ -148,7 +148,7 @@ function nextOf(data: CampusCourseResponse | null, courseId: string, lessonId: s
     return next ? { ...next, kind: 'Sigue con' } : back
   }
   const module = data.course.modules.find((m) => m.lessons.some((l) => l.lessonId === lessonId))
-  const quiz = data.assessments.find((a) => a.assessmentId === module?.practiceAssessmentId)
+  const quiz = module && moduleQuizzes(module, data.assessments)[0]
   if (quiz && module?.lessons.at(-1)?.lessonId === lessonId) {
     return { to: `/campus/${courseId}/evaluacion/${quiz.assessmentId}`, kind: 'Comprueba lo aprendido', title: quiz.title }
   }

@@ -14,9 +14,17 @@ export function lessonNumbers(modules: readonly CourseModule[]): Map<string, num
   return new Map(classes.map((l, i) => [l.lessonId, i + 1]))
 }
 
-/** Quizzes that close the course instead of a module. */
-export const courseQuizzes = ({ course, assessments }: Pick<CampusCourseResponse, 'course' | 'assessments'>) =>
-  assessments.filter((a) => a.kind !== 'final' && !course.modules.some((m) => m.practiceAssessmentId === a.assessmentId))
+type Content = Pick<CampusCourseResponse, 'course' | 'assessments'>
+
+export const moduleQuizzes = (m: CourseModule, assessments: readonly AssessmentConfig[]) =>
+  (m.practiceAssessmentIds ?? [m.practiceAssessmentId]).flatMap((id) => assessments.filter((a) => a.assessmentId === id))
+
+/** Quizzes that the study plan leaves for the end of the course. Without a plan, every quiz follows its module. */
+export function quizzesAfterPlan({ course, assessments }: Content): AssessmentConfig[] {
+  if (!course.studyPlan) return []
+  const blocks = course.studyPlan.calendar.flatMap((w) => w.sessions).flatMap((s) => [s, ...(s.blocks ?? [])])
+  return assessments.filter((a) => a.kind !== 'final' && !blocks.some((b) => b.assessmentId === a.assessmentId))
+}
 
 export const moduleMinutes = (m: CourseModule) => m.lessons.reduce((n, l) => n + l.estimatedMinutes, 0)
 

@@ -53,7 +53,7 @@ const allBlocks = studyPlan.calendar.flatMap((w) => w.sessions).flatMap(sessionB
 export interface FakeApi {
   /** The API has study plans and saves the personal one. */
   plans: boolean
-  /** The second lesson is a full class, by topics and with a figure, and a quiz closes the course. */
+  /** The second lesson is a full class, by topics and with a figure, and the module has two quizzes. */
   fullClass: boolean
   plan: PersonalPlan | null
   enrolled: boolean
@@ -176,7 +176,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     const base = `/api/campus/courses/${COURSE}`
     if (path === base) {
-      return json({ course: api.plans ? { ...course, studyPlan } : course, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: null }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), ...(api.fullClass ? [config('cierre', 'practice', { title: 'Cuestionario de cierre' })] : []), config('final', 'final')] })
+      return json({ course: { ...course, ...(api.plans ? { studyPlan } : {}), modules: course.modules.map((m) => ({ ...m, ...(api.fullClass ? { practiceAssessmentIds: ['m1-practica', 'cierre'] } : {}) })) }, ...(api.plans ? { personalPlan: api.plan, tickedBlockIds: [...ticked] } : {}), enrollment: { expiresAt: null }, progress, resources: [{ resourceId: 'r1', title: 'Planilla de ejemplo', format: 'Excel', downloadName: 'planilla-ejemplo.xlsx', lessonIds: ['l2'] }, { resourceId: 'r2', title: 'Glosario de ejemplo', format: 'PDF', downloadName: 'glosario.pdf' }], assessments: [config('m1-practica', 'practice'), ...(api.fullClass ? [config('cierre', 'practice', { title: 'Cuestionario de cierre' })] : []), config('final', 'final')] })
     }
     if (path === `${base}/plan`) {
       const { startDate, from, weekdays, minutesPerDay } = body as { startDate: string; from: string; weekdays: number[]; minutesPerDay: number }

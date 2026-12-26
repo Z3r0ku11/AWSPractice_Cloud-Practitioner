@@ -1,4 +1,4 @@
-import { courseQuizzes, lessonTitle, passedIds } from './courseItems'
+import { lessonTitle, moduleQuizzes, passedIds, quizzesAfterPlan } from './courseItems'
 import { minutesText } from './outlines'
 import type { AssessmentConfig, CampusCourseResponse, GradesResponse, PlanBlock, PlanSession } from './types'
 
@@ -24,7 +24,7 @@ export function timeText(blocks: readonly PlanBlock[]): string {
   return `${minutesText(minutesOf(blocks))}${rest > 0 ? `, más ${rest} min de pausa` : ''}`
 }
 
-/** Every block of the course, in order, with the number of its session. Without a study plan: the classes and quiz of each module, then the quizzes of the course and the mock exam. */
+/** Every block of the course, in order, with the number of its session. Without a study plan: the classes and quizzes of each module, then the mock exam. */
 export function courseBlocks({ course, assessments }: Pick<CampusCourseResponse, 'course' | 'assessments'>): (PlanBlock & { session?: number })[] {
   if (course.studyPlan) {
     const sessions = course.studyPlan.calendar.flatMap((w) => w.sessions)
@@ -41,9 +41,8 @@ export function courseBlocks({ course, assessments }: Pick<CampusCourseResponse,
           minutes: l.estimatedMinutes,
         }),
       ),
-      ...assessments.filter((a) => a.assessmentId === m.practiceAssessmentId).map(assessmentBlock),
+      ...moduleQuizzes(m, assessments).map(assessmentBlock),
     ]),
-    ...courseQuizzes({ course, assessments }).map(assessmentBlock),
     ...assessments.filter((a) => a.kind === 'final').map(assessmentBlock),
   ]
 }
@@ -76,8 +75,8 @@ export function nextBlock(data: CampusCourseResponse, courseId: string, path: st
   const blocks = courseBlocks(data)
   const i = blocks.findIndex((b) => linkOf(b, courseId) === path)
   const next = i < 0 ? undefined : blocks.slice(i).find((b) => linkOf(b, courseId) !== path)
-  // The plan does not place the quizzes that close the course: they come before the mock exam.
-  const [quiz] = data.course.studyPlan && next?.kind === 'exam' ? courseQuizzes(data) : []
+  // The quizzes that the plan does not place come before the mock exam.
+  const [quiz] = next?.kind === 'exam' ? quizzesAfterPlan(data) : []
   if (quiz) return { to: `/campus/${courseId}/evaluacion/${quiz.assessmentId}`, title: quiz.title }
   const to = next && linkOf(next, courseId)
   return next && to ? { to, title: lessonTitle(next.title) } : null
