@@ -43,6 +43,9 @@ export function toReview(grades: readonly Grade[], limit = 3): Grade[] {
   return [...latest.values()].sort((a, b) => a.score - b.score).slice(0, limit)
 }
 
+/** Topic of a quiz that covers several. It says nothing by itself, and the quiz is already listed by its name. */
+const NO_TOPIC = 'General'
+
 /** Topics with the fewest right answers in the latest attempt of each quiz, only those below the pass mark. */
 export function weakTopics(grades: readonly Grade[], limit = 3) {
   const latest = new Map<string, Grade>()
@@ -50,6 +53,7 @@ export function weakTopics(grades: readonly Grade[], limit = 3) {
   const topics = new Map<string, { courseId: string; topic: string; correct: number; total: number; mark: number }>()
   for (const g of latest.values()) {
     for (const [topic, { correct, total }] of Object.entries(g.byDomain ?? {})) {
+      if (topic === NO_TOPIC) continue
       const key = `${g.courseId}|${topic}`
       const sum = topics.get(key) ?? { courseId: g.courseId, topic, correct: 0, total: 0, mark: 0 }
       topics.set(key, { ...sum, correct: sum.correct + correct, total: sum.total + total, mark: Math.max(sum.mark, g.passingScore) })

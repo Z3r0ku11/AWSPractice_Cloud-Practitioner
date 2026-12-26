@@ -62,7 +62,7 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 
 Usa lo que la API ya entrega: `/api/me`, `/api/me/access`, `/api/me/grades`, `/api/campus/dashboard` y `/api/campus/courses/:id`. Con estos campos opcionales muestra más:
 - `GET /api/me`, en cada `orders[]`: `productName` (sin él, el sitio lo nombra por `courseId` o `certificationId`) y `simulated: true` si se pagó con la pasarela de prueba. No debe incluir datos de la tarjeta; el sitio no los muestra.
-- `GET /api/me/grades`, en cada nota: `byDomain: { "<tema>": { correct, total } }`, igual que en el intento. Con eso aparecen los «Temas para reforzar».
+- `GET /api/me/grades`, en cada nota: `byDomain: { "<tema>": { correct, total } }`, igual que en el intento. Con eso aparecen los «Temas para reforzar». El tema «General» no se muestra: ese cuestionario ya sale por su nombre en «Evaluaciones por repetir».
 
 El sitio cuenta como pago simulado toda compra cuando el ingreso es el simulado (`VITE_COURSES_SIMULATED_LOGIN`). Los resultados de las pruebas de práctica se guardan en el navegador, no en la cuenta, y la página lo dice.
 

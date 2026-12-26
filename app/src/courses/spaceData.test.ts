@@ -21,7 +21,8 @@ describe('results to go over', () => {
       grade('a', 0.1, 10, { byDomain: { Costos: { correct: 0, total: 10 } } }),
       grade('a', 0.5, 12, { byDomain: { Costos: { correct: 5, total: 10 }, Riesgos: { correct: 9, total: 10 } } }),
       grade('b', 0.3, 11, { byDomain: { Costos: { correct: 1, total: 10 }, Equipo: { correct: 1, total: 2 } } }),
-      grade('c', 0.3, 11),
+      grade('c', 0.3, 11, { byDomain: { General: { correct: 3, total: 10 } } }),
+      grade('d', 0.3, 11),
     ]
     expect(weakTopics(grades).map((t) => [t.topic, t.correct, t.total])).toEqual([['Costos', 6, 20], ['Equipo', 1, 2]])
   })
