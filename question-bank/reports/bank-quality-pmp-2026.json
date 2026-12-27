@@ -1,0 +1,64 @@
+{
+  "certificationId": "pmp-2026",
+  "domainCoverage": {
+    "total": 500,
+    "byDomain": {
+      "business-environment": 130,
+      "people": 165,
+      "process": 205
+    },
+    "unassignedDomain": 0,
+    "missingDomains": null
+  },
+  "competencyCoverage": {
+    "total": 500,
+    "byTask": {
+      "business-environment-t01": 17,
+      "business-environment-t02": 17,
+      "business-environment-t03": 17,
+      "business-environment-t04": 17,
+      "business-environment-t05": 17,
+      "business-environment-t06": 15,
+      "business-environment-t07": 15,
+      "business-environment-t08": 15,
+      "people-t01": 21,
+      "people-t02": 22,
+      "people-t03": 22,
+      "people-t04": 21,
+      "people-t05": 20,
+      "people-t06": 20,
+      "people-t07": 20,
+      "people-t08": 19,
+      "process-t01": 22,
+      "process-t02": 20,
+      "process-t03": 20,
+      "process-t04": 20,
+      "process-t05": 21,
+      "process-t06": 20,
+      "process-t07": 21,
+      "process-t08": 20,
+      "process-t09": 21,
+      "process-t10": 20
+    },
+    "unassignedTask": 0,
+    "missingTasks": null
+  },
+  "contradictions": {
+    "exactContradictionKeys": 0,
+    "semanticContradictionPairs": 0
+  },
+  "semanticDuplicates": {
+    "records": 500,
+    "exactDuplicateExtras": 0,
+    "semanticCandidatePairs": 0
+  },
+  "sourceQuality": {
+    "ai-original": {
+      "aiGenerated": 500,
+      "publication:authorized": 500,
+      "structural:valid": 500,
+      "technical:ai-reviewed": 500,
+      "total": 500
+    }
+  }
+}

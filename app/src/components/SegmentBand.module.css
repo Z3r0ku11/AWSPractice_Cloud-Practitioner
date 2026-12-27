@@ -1,0 +1,36 @@
+.band {
+  display: flex;
+  gap: 3px;
+  height: 0.75rem;
+  margin-block: var(--space-3);
+}
+
+.band span {
+  flex-basis: 0;
+  min-width: 0.4rem;
+  background: var(--accent);
+}
+
+.band span:first-child {
+  border-radius: 999px 0 0 999px;
+}
+
+.band span:last-child {
+  border-radius: 0 999px 999px 0;
+}
+
+.band span:nth-child(even) {
+  background: color-mix(in srgb, var(--accent) 55%, var(--color-surface));
+}
+
+.aws {
+  --accent: var(--color-accent-aws);
+}
+
+.pmp {
+  --accent: var(--color-accent-pmp);
+}
+
+.scrum {
+  --accent: var(--color-accent-scrum);
+}

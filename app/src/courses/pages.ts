@@ -1,0 +1,8 @@
+export { CampusEvaluacion } from './AssessmentPage'
+export { CampusBloque } from './BlockPage'
+export { CampusCurso } from './CampusPages'
+export { CampusLeccion } from './LessonPage'
+export { MiEspacio } from './MySpace'
+export { CertificacionFicha, CursoFicha } from './Brochures'
+export { default as Contacto } from './ContactPage'
+export { CompraResultado, Cursos, Ingresar, Verificar } from './CoursePages'

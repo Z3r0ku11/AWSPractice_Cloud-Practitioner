@@ -1,0 +1,42 @@
+{
+  "lifecycle": {
+    "ACTIVE": {
+      "banks": 4,
+      "questions": 1565
+    },
+    "INACTIVE": {
+      "banks": 4,
+      "questions": 2867
+    },
+    "ARCHIVED": {
+      "banks": 1,
+      "questions": 125
+    },
+    "QUARANTINE": {
+      "banks": 0,
+      "questions": 0
+    }
+  },
+  "legacyOriginalQuestionsDeactivated": 2867,
+  "legacyOriginalBanks": {
+    "clf-c02": 1438,
+    "aif-c01": 409,
+    "saa-c03": 520,
+    "pmp-2026": 500
+  },
+  "archivedTranslatedCatalogEntries": 125,
+  "activeQuestions": 1565,
+  "sources": {
+    "registered": 12,
+    "authorized": 0,
+    "quarantined": 0
+  },
+  "sourcesByCertification": {
+    "clf-c02": 4,
+    "pmp-2026": 4,
+    "saa-c03": 4
+  },
+  "certificationsWithoutSources": [
+    "aif-c01"
+  ]
+}

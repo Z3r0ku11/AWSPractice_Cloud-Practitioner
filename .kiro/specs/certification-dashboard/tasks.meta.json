@@ -1,0 +1,83 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "T1: satisfy requirement 1": [
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432269643
+      },
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432274088
+      },
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432346266
+      },
+      {
+        "executionId": "04068456-95df-490d-bdec-93201508a028",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432956540
+      },
+      {
+        "executionId": "04068456-95df-490d-bdec-93201508a028",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796434302825
+      }
+    ],
+    "T2: satisfy requirement 2": [
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432269778
+      },
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432348616
+      },
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432416151
+      }
+    ],
+    "T3: satisfy requirement 3": [
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432269926
+      },
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432418938
+      },
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432483236
+      }
+    ],
+    "T4: satisfy requirement 4": [
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432270023
+      },
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432485705
+      },
+      {
+        "executionId": "c72debc8-f7e3-4abb-a88e-512ecd7151c1",
+        "chatSessionId": "sess_2ddeccce-4367-45f8-b7a1-fb4848a244b5",
+        "timestamp": 1796432715690
+      }
+    ]
+  }
+}

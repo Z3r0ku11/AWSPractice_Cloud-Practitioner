@@ -1,0 +1,53 @@
+{
+  "certificationId": "aif-c01",
+  "domainCoverage": {
+    "total": 409,
+    "byDomain": {
+      "D1": 131,
+      "D2": 78,
+      "D3": 102,
+      "D4": 52,
+      "D5": 46
+    },
+    "unassignedDomain": 0,
+    "missingDomains": null
+  },
+  "competencyCoverage": {
+    "total": 409,
+    "byTask": {
+      "1.1": 32,
+      "1.2": 47,
+      "1.3": 52,
+      "2.1": 41,
+      "2.2": 14,
+      "2.3": 23,
+      "3.1": 42,
+      "3.2": 26,
+      "3.3": 14,
+      "3.4": 20,
+      "4.1": 34,
+      "4.2": 18,
+      "5.1": 31,
+      "5.2": 15
+    },
+    "unassignedTask": 0,
+    "missingTasks": null
+  },
+  "contradictions": {
+    "exactContradictionKeys": 0,
+    "semanticContradictionPairs": 0
+  },
+  "semanticDuplicates": {
+    "records": 409,
+    "exactDuplicateExtras": 0,
+    "semanticCandidatePairs": 0
+  },
+  "sourceQuality": {
+    "cloudcertprep": {
+      "publication:authorized": 409,
+      "structural:valid": 409,
+      "technical:unverified": 409,
+      "total": 409
+    }
+  }
+}

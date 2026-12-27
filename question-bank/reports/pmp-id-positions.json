@@ -1,0 +1,912 @@
+{
+ "certificationId": "pmp-2026",
+ "count": 292,
+ "note": "ids and correct letters only, frozen from HEAD d53b537 before the distractor rewrite",
+ "positions": {
+  "pmp-2026-ai-original-business-environment-t01-01": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-02": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-03": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-05": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-06": [
+   "A",
+   "E"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-07": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-08": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-09": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t01-10": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-01": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-02": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-03": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-04": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-05": [
+   "B",
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-06": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-07": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-08": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-09": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t02-10": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-01": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-02": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-03": [
+   "C",
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-05": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-06": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-07": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-08": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-09": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t03-10": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-01": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-02": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-03": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-04": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-05": [
+   "C",
+   "E"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-06": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-07": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-08": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-09": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t04-10": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-01": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-02": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-03": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-04": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-06": [
+   "D",
+   "E"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-07": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-08": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-09": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t05-10": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t06-01": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t06-02": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t06-03": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t06-04": [
+   "D",
+   "E"
+  ],
+  "pmp-2026-ai-original-business-environment-t06-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t06-06": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t06-07": [
+   "A"
+  ],
+  "pmp-2026-ai-original-business-environment-t06-08": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t07-01": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t07-02": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t07-03": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t07-04": [
+   "B",
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t07-05": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t07-06": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t07-07": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t07-08": [
+   "B"
+  ],
+  "pmp-2026-ai-original-business-environment-t08-01": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t08-02": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t08-03": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t08-04": [
+   "B",
+   "E"
+  ],
+  "pmp-2026-ai-original-business-environment-t08-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t08-06": [
+   "D"
+  ],
+  "pmp-2026-ai-original-business-environment-t08-07": [
+   "C"
+  ],
+  "pmp-2026-ai-original-business-environment-t08-08": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t01-01": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t01-02": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t01-03": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t01-04": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t01-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t01-06": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t01-07": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t01-08": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t01-09": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t01-10": [
+   "A",
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t01-11": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t01-12": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t01-13": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t01-14": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t01-15": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t01-16": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t01-17": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t01-18": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t01-19": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t01-20": [
+   "A",
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t01-21": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t02-01": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t02-02": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t02-03": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t02-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t02-05": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t02-06": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t02-07": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t02-08": [
+   "C",
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t02-09": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t02-10": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t02-11": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t02-12": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t03-01": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t03-02": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t03-03": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t03-04": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t03-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t03-06": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t03-07": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t03-08": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t03-09": [
+   "B",
+   "E"
+  ],
+  "pmp-2026-ai-original-people-t03-10": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t03-11": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t03-12": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t03-13": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t03-14": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t03-15": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t03-16": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t03-17": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t03-18": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t03-19": [
+   "B",
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t03-20": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t03-21": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t03-22": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t04-01": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t04-02": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t04-03": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t04-04": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t04-05": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t04-06": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t04-07": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t04-08": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t04-09": [
+   "B",
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t04-10": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t04-11": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t05-01": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t05-02": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t05-03": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t05-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t05-05": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t05-06": [
+   "B",
+   "E"
+  ],
+  "pmp-2026-ai-original-people-t05-07": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t05-08": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t05-09": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t05-10": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t06-01": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t06-02": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t06-03": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t06-04": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t06-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t06-06": [
+   "B",
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t06-07": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t06-08": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t06-09": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t06-10": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t07-01": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t07-02": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t07-03": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t07-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t07-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t07-06": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t07-07": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t07-08": [
+   "C",
+   "E"
+  ],
+  "pmp-2026-ai-original-people-t07-09": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t07-10": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t08-01": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t08-02": [
+   "A"
+  ],
+  "pmp-2026-ai-original-people-t08-03": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t08-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t08-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-people-t08-06": [
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t08-07": [
+   "A",
+   "B"
+  ],
+  "pmp-2026-ai-original-people-t08-08": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t08-09": [
+   "C"
+  ],
+  "pmp-2026-ai-original-people-t08-10": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t01-01": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t01-02": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t01-03": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t01-04": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t01-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t01-06": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t01-07": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t01-08": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t01-09": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t01-10": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t01-11": [
+   "A",
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t01-12": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t01-13": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t01-14": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t01-15": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t01-16": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t01-17": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t01-18": [
+   "A",
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t01-19": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t01-20": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t01-21": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t01-22": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t02-01": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t02-02": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t02-03": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t02-04": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t02-05": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t02-06": [
+   "A",
+   "E"
+  ],
+  "pmp-2026-ai-original-process-t02-07": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t02-08": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t02-09": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t02-10": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t03-01": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t03-02": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t03-03": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t03-04": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t03-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t03-06": [
+   "A",
+   "E"
+  ],
+  "pmp-2026-ai-original-process-t03-07": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t03-08": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t03-09": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t03-10": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t04-01": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t04-02": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t04-03": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t04-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t04-05": [
+   "B",
+   "E"
+  ],
+  "pmp-2026-ai-original-process-t04-06": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t04-07": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t04-08": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t04-09": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t04-10": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t05-01": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t05-02": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t05-03": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t05-04": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t05-05": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t05-06": [
+   "A",
+   "E"
+  ],
+  "pmp-2026-ai-original-process-t05-07": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t05-08": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t05-09": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t05-10": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t06-01": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t06-02": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t06-03": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t06-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t06-05": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t06-06": [
+   "B",
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t06-07": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t06-08": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t06-09": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t06-10": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t07-01": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t07-02": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t07-03": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t07-04": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t07-05": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t07-06": [
+   "C",
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t07-07": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t07-08": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t07-09": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t07-10": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t08-01": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t08-02": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t08-03": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t08-04": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t08-05": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t08-06": [
+   "B",
+   "E"
+  ],
+  "pmp-2026-ai-original-process-t08-07": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t08-08": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t08-09": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t08-10": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t09-01": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t09-02": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t09-03": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t09-04": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t09-05": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t09-06": [
+   "B",
+   "E"
+  ],
+  "pmp-2026-ai-original-process-t09-07": [
+   "D"
+  ],
+  "pmp-2026-ai-original-process-t09-08": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t09-09": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t09-10": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t10-01": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t10-02": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t10-03": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t10-04": [
+   "D",
+   "E"
+  ],
+  "pmp-2026-ai-original-process-t10-05": [
+   "B"
+  ],
+  "pmp-2026-ai-original-process-t10-06": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t10-07": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t10-08": [
+   "C"
+  ],
+  "pmp-2026-ai-original-process-t10-09": [
+   "A"
+  ],
+  "pmp-2026-ai-original-process-t10-10": [
+   "B"
+  ]
+ }
+}

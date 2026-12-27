@@ -1,0 +1,256 @@
+{
+ "questions": {
+  "pmp-2026-ai-original-business-environment-t02-09": {
+   "question": "Un proyecto usa un subcontratista que maneja datos confidenciales de clientes. El contrato no tiene requisitos de seguridad. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Confiar en que el subcontratista protegerá los datos",
+    "B": "Confirmar los requisitos de seguridad con el equipo de cumplimiento y actualizar el acuerdo y el monitoreo con el subcontratista",
+    "C": "Dejar de compartir cualquier información con el subcontratista y continuar sin él",
+    "D": "Dejar que el subcontratista defina sus propios controles sin revisión"
+   },
+   "explanation": "Respuesta correcta: Confirmar los requisitos de seguridad con el equipo de cumplimiento y actualizar el acuerdo y el monitoreo con el subcontratista\nLos requisitos de cumplimiento se extienden a los subcontratistas, por lo que se incluyen en los acuerdos y se verifican.\nPor qué las otras opciones son incorrectas:\n- Confiar en que el subcontratista protegerá los datos: La confianza por sí sola no cumple las obligaciones de cumplimiento.\n- Dejar que el subcontratista defina sus propios controles sin revisión: Los controles sin revisar pueden no satisfacer los requisitos.\n- Dejar de compartir cualquier información con el subcontratista y continuar sin él: Dejar de compartir información puede hacer inviable el trabajo y no resuelve la brecha."
+  },
+  "pmp-2026-ai-original-business-environment-t02-10": {
+   "question": "Un equipo que trabaja en un proyecto de empaque farmacéutico pregunta al director del proyecto qué métodos pueden apoyar el cumplimiento de las regulaciones aplicables. ¿Cuál es la recomendación más adecuada?",
+   "options": {
+    "A": "Confiar en los recordatorios informales del director del proyecto durante las reuniones semanales con el equipo",
+    "B": "Incluir verificaciones de cumplimiento en las revisiones, usar listas de verificación y auditorías, y conservar evidencia de conformidad",
+    "C": "Asignar el cumplimiento a una sola persona sin apoyo",
+    "D": "Verificar el cumplimiento solo al final"
+   },
+   "explanation": "Respuesta correcta: Incluir verificaciones de cumplimiento en las revisiones, usar listas de verificación y auditorías, y conservar evidencia de conformidad\nLos métodos como las verificaciones integradas, las listas de verificación y las auditorías con evidencia respaldan un cumplimiento continuo.\nPor qué las otras opciones son incorrectas:\n- Confiar en los recordatorios informales del director del proyecto durante las reuniones semanales con el equipo: Los recordatorios no aportan evidencia ni consistencia.\n- Verificar el cumplimiento solo al final: Las verificaciones solo al final detectan los problemas cuando los cambios son costosos.\n- Asignar el cumplimiento a una sola persona sin apoyo: Una persona sin apoyo no puede cubrir todo el proyecto."
+  },
+  "pmp-2026-ai-original-business-environment-t02-11": {
+   "question": "Un proyecto predictivo construirá un dispositivo médico sujeto a normas de seguridad, reglas ambientales y términos contractuales del cliente. El director del proyecto está preparando el plan. ¿Qué debe hacer primero el director del proyecto?",
+   "options": {
+    "A": "Comenzar el trabajo de diseño y agregar los requisitos de cumplimiento a medida que el regulador los pida durante las revisiones",
+    "B": "Confirmar los requisitos aplicables con las áreas de cumplimiento y legal, y clasificarlos por categoría",
+    "C": "Pedir a cada ingeniero que busque las reglas que aplican a su propia parte y las conserve en notas personales",
+    "D": "Enumerar solo las normas de seguridad, porque son los requisitos que los reguladores revisan más de cerca, y revisar el resto más adelante"
+   },
+   "explanation": "Respuesta correcta: Confirmar los requisitos aplicables con las áreas de cumplimiento y legal, y clasificarlos por categoría\nEl cumplimiento comienza confirmando todos los requisitos y clasificándolos, para que el proyecto pueda planificar cómo cumplir cada categoría.\nPor qué las otras opciones son incorrectas:\n- Enumerar solo las normas de seguridad, porque son los requisitos que los reguladores revisan más de cerca, y revisar el resto más adelante: También se aplican requisitos ambientales y contractuales, y omitirlos genera brechas de cumplimiento.\n- Comenzar el trabajo de diseño y agregar los requisitos de cumplimiento a medida que el regulador los pida durante las revisiones: Conocer los requisitos mediante las revisiones del regulador es tardío y puede obligar a rediseñar el dispositivo con un costo elevado.\n- Pedir a cada ingeniero que busque las reglas que aplican a su propia parte y las conserve en notas personales: Las notas personales no dan una visión compartida, y los requisitos pueden pasarse por alto o interpretarse de distintas maneras."
+  },
+  "pmp-2026-ai-original-business-environment-t02-12": {
+   "question": "Un equipo ágil quiere usar varias bibliotecas de código abierto en un producto que maneja datos de clientes. Nadie ha revisado sus licencias ni cómo tratan los datos personales. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir al propietario del producto que acepte personalmente el riesgo legal para que el equipo mantenga su velocidad",
+    "B": "Involucrar a especialistas legales y de seguridad para evaluar las amenazas de licenciamiento y de privacidad de datos antes de adoptar las bibliotecas",
+    "C": "Permitir solo las bibliotecas que la mayoría de los desarrolladores conoce bien, ya que las herramientas familiares rara vez crean exposición legal, y omitir la revisión de licencias",
+    "D": "Dejar que el equipo use las bibliotecas ahora y revisar las licencias al final del proyecto si queda tiempo"
+   },
+   "explanation": "Respuesta correcta: Involucrar a especialistas legales y de seguridad para evaluar las amenazas de licenciamiento y de privacidad de datos antes de adoptar las bibliotecas\nLas posibles amenazas al cumplimiento se identifican con anticipación para que el equipo adopte herramientas que no generen problemas legales ni de privacidad.\nPor qué las otras opciones son incorrectas:\n- Dejar que el equipo use las bibliotecas ahora y revisar las licencias al final del proyecto si queda tiempo: Revisar al final puede obligar a eliminar código que ya está integrado en el producto.\n- Permitir solo las bibliotecas que la mayoría de los desarrolladores conoce bien, ya que las herramientas familiares rara vez crean exposición legal, y omitir la revisión de licencias: Conocer una herramienta no dice nada sobre los términos de su licencia ni sobre cómo trata los datos personales.\n- Pedir al propietario del producto que acepte personalmente el riesgo legal para que el equipo mantenga su velocidad: Un propietario del producto no puede asumir el riesgo legal de la organización y puede carecer de la experiencia necesaria."
+  },
+  "pmp-2026-ai-original-business-environment-t02-13": {
+   "question": "Un proyecto híbrido debe cumplir un estándar interno de seguridad, pero los desarrolladores observan que las verificaciones al final de cada fase encuentran demasiados problemas tarde. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir a los desarrolladores que lean con atención el estándar de seguridad y se apoyen en su memoria al construir las funciones",
+    "B": "Incorporar verificaciones de cumplimiento en la forma de trabajo, como criterios de aceptación, pruebas automatizadas y revisiones periódicas",
+    "C": "Agregar un paso de aprobación más al final de cada fase para que los revisores de seguridad vuelvan a revisar el trabajo, con una firma más prolongada",
+    "D": "Trasladar todas las verificaciones de cumplimiento a la fase final de pruebas, donde un solo equipo puede examinar todo en conjunto"
+   },
+   "explanation": "Respuesta correcta: Incorporar verificaciones de cumplimiento en la forma de trabajo, como criterios de aceptación, pruebas automatizadas y revisiones periódicas\nLos métodos que apoyan el cumplimiento, como los criterios incorporados y las verificaciones automatizadas, detectan los problemas temprano y aportan evidencia durante el trabajo.\nPor qué las otras opciones son incorrectas:\n- Agregar un paso de aprobación más al final de cada fase para que los revisores de seguridad vuelvan a revisar el trabajo, con una firma más prolongada: Una aprobación final adicional sigue detectando los problemas tarde y no evita que se introduzcan.\n- Pedir a los desarrolladores que lean con atención el estándar de seguridad y se apoyen en su memoria al construir las funciones: Confiar en la memoria no es fiable y no da evidencia de que los requisitos se cumplieron durante el trabajo.\n- Trasladar todas las verificaciones de cumplimiento a la fase final de pruebas, donde un solo equipo puede examinar todo en conjunto: Concentrar las verificaciones al final repite la causa del problema y aumenta el costo de corregirlo."
+  },
+  "pmp-2026-ai-original-business-environment-t02-14": {
+   "question": "Un contratista de un proyecto predictivo propone omitir un paso del permiso ambiental para ahorrar tres semanas, y dice que las inspecciones son poco frecuentes. El patrocinador se siente tentado a aceptar. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Aceptar omitir el paso si el contratista acepta por escrito la responsabilidad por cualquier multa que imponga la autoridad",
+    "B": "Aceptar la propuesta y trasladar el trabajo del permiso al final del proyecto para ver si realmente se necesita",
+    "C": "Omitir el paso pero mantener la decisión confidencial para que la autoridad y el público no se enteren",
+    "D": "Analizar las consecuencias del incumplimiento, como multas, paralización del trabajo y daño a la reputación, y presentarlas al patrocinador"
+   },
+   "explanation": "Respuesta correcta: Analizar las consecuencias del incumplimiento, como multas, paralización del trabajo y daño a la reputación, y presentarlas al patrocinador\nAnalizar las consecuencias del incumplimiento da a quienes toman las decisiones los hechos para ver que el tiempo ahorrado no compensa la exposición.\nPor qué las otras opciones son incorrectas:\n- Aceptar omitir el paso si el contratista acepta por escrito la responsabilidad por cualquier multa que imponga la autoridad: La responsabilidad escrita de un contratista no elimina la exposición legal del proyecto ni de la organización.\n- Omitir el paso pero mantener la decisión confidencial para que la autoridad y el público no se enteren: Mantener una infracción en secreto es antiético y agrava las consecuencias si se descubre.\n- Aceptar la propuesta y trasladar el trabajo del permiso al final del proyecto para ver si realmente se necesita: Posponer un paso obligatorio no elimina el requisito y puede detener el trabajo cuando se descubra."
+  },
+  "pmp-2026-ai-original-business-environment-t02-15": {
+   "question": "Una nueva regulación de privacidad se aplica a un producto ágil que está a mitad del desarrollo. El equipo tiene unos 60 elementos en el backlog y varios de ellos procesan datos personales. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir al equipo que aplique la regulación según la entienda cada miembro y que informe las dudas a medida que surjan",
+    "B": "Definir el enfoque con el área legal y el propietario del producto, agregar el trabajo de cumplimiento al backlog, asignar responsables y planificar las verificaciones",
+    "C": "Esperar hasta la fecha de lanzamiento y evaluar todo el producto frente a la regulación en una sola revisión",
+    "D": "Detener todo el desarrollo hasta que el área legal produzca un documento completo que interprete cada artículo de la regulación, y verificar en el lanzamiento"
+   },
+   "explanation": "Respuesta correcta: Definir el enfoque con el área legal y el propietario del producto, agregar el trabajo de cumplimiento al backlog, asignar responsables y planificar las verificaciones\nEl enfoque y las acciones para las nuevas necesidades de cumplimiento se definen con los especialistas adecuados y se incorporan al plan con responsables y verificaciones.\nPor qué las otras opciones son incorrectas:\n- Esperar hasta la fecha de lanzamiento y evaluar todo el producto frente a la regulación en una sola revisión: Una sola revisión en el lanzamiento encuentra los problemas cuando son más costosos de corregir.\n- Pedir al equipo que aplique la regulación según la entienda cada miembro y que informe las dudas a medida que surjan: La interpretación individual produce resultados inconsistentes y ninguna evidencia clara de cumplimiento.\n- Detener todo el desarrollo hasta que el área legal produzca un documento completo que interprete cada artículo de la regulación, y verificar en el lanzamiento: Detener todo el trabajo es desproporcionado, ya que el trabajo de cumplimiento puede comenzar en paralelo con el resto."
+  },
+  "pmp-2026-ai-original-business-environment-t02-16": {
+   "question": "El comité de gobernanza pide a un proyecto híbrido que informe en qué medida el proyecto cumple sus requisitos de seguridad y calidad. El director del proyecto no tiene cifras, solo la afirmación del equipo de que todo está bien. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Posponer el informe hasta que un auditor externo haya examinado el proyecto y emitido una opinión formal",
+    "B": "Informar que el cumplimiento es satisfactorio porque el equipo no ha registrado ninguna queja grave ni ningún accidente, y actualizarlo el próximo trimestre",
+    "C": "Entregar al comité la afirmación del equipo junto con la promesa de que las cifras llegarán cuando el tiempo lo permita",
+    "D": "Definir medidas de cumplimiento, como verificaciones aprobadas y hallazgos de auditoría cerrados, y medirlas e informarlas con regularidad"
+   },
+   "explanation": "Respuesta correcta: Definir medidas de cumplimiento, como verificaciones aprobadas y hallazgos de auditoría cerrados, y medirlas e informarlas con regularidad\nMedir el grado de cumplimiento con indicadores definidos da a la gobernanza evidencia fiable de la situación del proyecto.\nPor qué las otras opciones son incorrectas:\n- Informar que el cumplimiento es satisfactorio porque el equipo no ha registrado ninguna queja grave ni ningún accidente, y actualizarlo el próximo trimestre: La ausencia de quejas no es una medida de cumplimiento y no da al comité evidencia para su supervisión.\n- Posponer el informe hasta que un auditor externo haya examinado el proyecto y emitido una opinión formal: Esperar a un auditor retrasa la información que el comité necesita ahora y elimina la responsabilidad del proyecto.\n- Entregar al comité la afirmación del equipo junto con la promesa de que las cifras llegarán cuando el tiempo lo permita: Una afirmación sin cifras no se puede verificar, y una promesa vaga deja la solicitud sin atender."
+  },
+  "pmp-2026-ai-original-business-environment-t02-17": {
+   "question": "Un equipo ágil comienza a construir una función que almacena información de salud de los clientes, y la ley de protección de datos aplicable es nueva para el equipo. ¿Qué dos acciones debe tomar primero el director del proyecto? Elija DOS.",
+   "options": {
+    "A": "Evaluar qué actividades y flujos de datos de la función podrían incumplir los requisitos",
+    "B": "Pedir a los clientes que asuman la responsabilidad por la forma en que el producto maneja sus datos",
+    "C": "Decir al equipo que trate todos los datos como públicos para simplificar las decisiones sobre qué proteger",
+    "D": "Empezar a programar y pedir a los asesores que revisen la función terminada en el último sprint",
+    "E": "Confirmar los requisitos aplicables con asesores legales y de cumplimiento"
+   },
+   "explanation": "Respuestas correctas: Confirmar los requisitos aplicables con asesores legales y de cumplimiento; Evaluar qué actividades y flujos de datos de la función podrían incumplir los requisitos\nLos requisitos se confirman con los asesores adecuados y las actividades que podrían amenazar el cumplimiento se identifican con anticipación.\nPor qué las otras opciones son incorrectas:\n- Empezar a programar y pedir a los asesores que revisen la función terminada en el último sprint: Revisar solo al final arriesga rehacer una función que ya pudo construirse de forma incumplidora.\n- Decir al equipo que trate todos los datos como públicos para simplificar las decisiones sobre qué proteger: Tratar los datos como públicos ignora las obligaciones legales y expone a las personas cuya información de salud se almacena.\n- Pedir a los clientes que asuman la responsabilidad por la forma en que el producto maneja sus datos: Los clientes no pueden asumir las obligaciones legales de la organización respecto del producto que construye."
+  },
+  "pmp-2026-ai-original-business-environment-t03-01": {
+   "question": "Un interesado pide a un miembro del equipo que agregue una función pequeña a un proyecto predictivo, y el miembro del equipo acepta sin avisar al director del proyecto. La función ya está parcialmente construida. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Eliminar la función y sancionar al miembro del equipo",
+    "B": "Agregar la función a la línea base sin aprobación",
+    "C": "Permitir que la función se quede en el producto porque es pequeña y probablemente le guste al cliente",
+    "D": "Detener el trabajo adicional en ella, evaluar el impacto y presentarla mediante el proceso de control de cambios"
+   },
+   "explanation": "Respuesta correcta: Detener el trabajo adicional en ella, evaluar el impacto y presentarla mediante el proceso de control de cambios\nLos cambios se evalúan por su impacto y se aprueban mediante el control de cambios antes de implementarse, sin importar su tamaño.\nPor qué las otras opciones son incorrectas:\n- Permitir que la función se quede en el producto porque es pequeña y probablemente le guste al cliente: Los cambios pequeños sin aprobar pueden acumularse y eludir el control.\n- Eliminar la función y sancionar al miembro del equipo: Eliminar y sancionar ignora que el cambio puede tener valor y daña la confianza.\n- Agregar la función a la línea base sin aprobación: Incluir en la línea base sin aprobación rompe el proceso de cambios."
+  },
+  "pmp-2026-ai-original-business-environment-t03-02": {
+   "question": "Un propietario del producto cambia las prioridades del backlog cada semana, y el equipo lo encuentra perjudicial. El director del proyecto quiere mantener la adaptabilidad y el control. ¿Qué debe recomendarse?",
+   "options": {
+    "A": "Congelar el backlog durante todo el lanzamiento",
+    "B": "Exigir la aprobación formal de un comité para cada reordenamiento",
+    "C": "Permitir cambios de prioridad entre sprints a través del propietario del producto y mantener estable el alcance del sprint una vez iniciado",
+    "D": "Dejar que el equipo cambie las prioridades por sí mismo"
+   },
+   "explanation": "Respuesta correcta: Permitir cambios de prioridad entre sprints a través del propietario del producto y mantener estable el alcance del sprint una vez iniciado\nEl control de cambios adaptativo permite que el propietario del producto repriorice entre iteraciones mientras protege el alcance comprometido del sprint.\nPor qué las otras opciones son incorrectas:\n- Congelar el backlog durante todo el lanzamiento: Congelar el backlog elimina la adaptabilidad del enfoque.\n- Dejar que el equipo cambie las prioridades por sí mismo: El equipo no es dueño de las decisiones de prioridad del producto.\n- Exigir la aprobación formal de un comité para cada reordenamiento: La aprobación de un comité para cada reordenamiento es excesiva para el trabajo adaptativo."
+  },
+  "pmp-2026-ai-original-business-environment-t03-03": {
+   "question": "El comité de control de cambios aprueba una solicitud de cambio en un proyecto híbrido. El director del proyecto quiere asegurar que el cambio se complete correctamente. ¿Qué dos acciones deben seguir? Elija DOS.",
+   "options": {
+    "A": "Decir al equipo que implemente el cambio de manera informal y que actualice los documentos en una fase posterior",
+    "B": "Archivar la solicitud y esperar las preguntas de los interesados antes de comunicar la decisión a alguien",
+    "C": "Comunicar el cambio aprobado y sus efectos a los interesados y al equipo",
+    "D": "Actualizar el plan, las líneas base y los documentos afectados para reflejar el cambio",
+    "E": "Implementarlo solo para la parte del equipo que lo solicitó y dejar el resto del trabajo como estaba planificado"
+   },
+   "explanation": "Respuestas correctas: Actualizar el plan, las líneas base y los documentos afectados para reflejar el cambio; Comunicar el cambio aprobado y sus efectos a los interesados y al equipo\nTras la aprobación, el cambio se implementa de forma controlada: se actualizan los documentos y las líneas base y se informa a las personas afectadas.\nPor qué las otras opciones son incorrectas:\n- Archivar la solicitud y esperar las preguntas de los interesados antes de comunicar la decisión a alguien: Archivar y esperar deja al equipo y a los interesados sin saber qué hacer.\n- Decir al equipo que implemente el cambio de manera informal y que actualice los documentos en una fase posterior: La implementación informal pierde trazabilidad y puede ser inconsistente.\n- Implementarlo solo para la parte del equipo que lo solicitó y dejar el resto del trabajo como estaba planificado: La implementación parcial crea resultados inconsistentes en todo el proyecto."
+  },
+  "pmp-2026-ai-original-business-environment-t03-04": {
+   "question": "Un cliente envía una solicitud de cambio para un proyecto de construcción. El director del proyecto evalúa que añadiría tres semanas y un 5 por ciento al costo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Implementarlo e informar los efectos más tarde",
+    "B": "Aprobar la solicitud de inmediato para satisfacer al cliente y mantener sólida la relación de trabajo",
+    "C": "Presentar el impacto al comité de control de cambios y al cliente para que decidan",
+    "D": "Rechazarla porque aumenta el costo"
+   },
+   "explanation": "Respuesta correcta: Presentar el impacto al comité de control de cambios y al cliente para que decidan\nEl análisis de impacto se presenta a quienes toman las decisiones para que puedan aprobar o rechazar con pleno conocimiento.\nPor qué las otras opciones son incorrectas:\n- Aprobar la solicitud de inmediato para satisfacer al cliente y mantener sólida la relación de trabajo: Aprobar sin gobernanza excede la autoridad del director.\n- Rechazarla porque aumenta el costo: Rechazar sin presentar el análisis priva al cliente de una decisión.\n- Implementarlo e informar los efectos más tarde: Implementar primero e informar después elimina el control."
+  },
+  "pmp-2026-ai-original-business-environment-t03-05": {
+   "question": "Los interesados preguntan por el estado de sus solicitudes de cambio, que llevan dos semanas esperando. El comité de control de cambios se reúne una vez al mes. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Comunicar el estado y la fecha esperada de decisión, y preguntar a la gobernanza si los cambios urgentes pueden decidirse antes",
+    "B": "Retirar las solicitudes",
+    "C": "Decir a los interesados que esperen",
+    "D": "Aprobar las solicitudes sin el comité"
+   },
+   "explanation": "Respuesta correcta: Comunicar el estado y la fecha esperada de decisión, y preguntar a la gobernanza si los cambios urgentes pueden decidirse antes\nComunicar el estado de los cambios propuestos forma parte de la gestión de cambios, y los retrasos del proceso se plantean a la gobernanza.\nPor qué las otras opciones son incorrectas:\n- Decir a los interesados que esperen: Decirles que esperen deja a los interesados sin información y frustrados.\n- Aprobar las solicitudes sin el comité: Aprobar sin el comité pasa por alto la gobernanza.\n- Retirar las solicitudes: Retirar solicitudes sin consentimiento ignora las necesidades de los interesados."
+  },
+  "pmp-2026-ai-original-business-environment-t03-06": {
+   "question": "Después de implementar un cambio en un proyecto, el plan de pruebas, el enunciado del alcance y el cronograma ya no son coherentes con el producto. ¿Qué debió haber hecho el director del proyecto?",
+   "options": {
+    "A": "Esperar los resultados de la auditoría antes de actualizar los documentos afectados por el cambio",
+    "B": "Actualizar la documentación del proyecto para reflejar el cambio aprobado en el momento de la implementación",
+    "C": "Actualizar solo el cronograma",
+    "D": "Dejar los documentos sin cambios para mostrar el plan original"
+   },
+   "explanation": "Respuesta correcta: Actualizar la documentación del proyecto para reflejar el cambio aprobado en el momento de la implementación\nLos cambios aprobados requieren actualizaciones coherentes de toda la documentación afectada.\nPor qué las otras opciones son incorrectas:\n- Esperar los resultados de la auditoría antes de actualizar los documentos afectados por el cambio: Esperar a las auditorías permite que circule información inconsistente.\n- Dejar los documentos sin cambios para mostrar el plan original: Dejar los documentos sin cambios los vuelve engañosos.\n- Actualizar solo el cronograma: Actualizar un solo documento deja inconsistente el resto."
+  },
+  "pmp-2026-ai-original-business-environment-t03-07": {
+   "question": "Un equipo híbrido recibe una solicitud para cambiar el diseño de un componente de hardware que ya está en producción, mientras que las solicitudes de software se manejan en un backlog. ¿Cómo deben manejarse los cambios?",
+   "options": {
+    "A": "Omitir el control de cambios para el hardware porque el equipo es ágil",
+    "B": "Usar el backlog para todos los cambios",
+    "C": "Usar el control formal de cambios para todos los cambios",
+    "D": "Aplicar el control formal de cambios al cambio de hardware y el proceso del backlog a los cambios de software, y coordinar las dependencias"
+   },
+   "explanation": "Respuesta correcta: Aplicar el control formal de cambios al cambio de hardware y el proceso del backlog a los cambios de software, y coordinar las dependencias\nEl control de cambios se adapta a la naturaleza del trabajo, y las dependencias entre ambas partes se gestionan.\nPor qué las otras opciones son incorrectas:\n- Usar el control formal de cambios para todos los cambios: El control formal para cada cambio de software frenaría el trabajo adaptativo.\n- Usar el backlog para todos los cambios: El backlog no ofrece el control necesario para los componentes en producción.\n- Omitir el control de cambios para el hardware porque el equipo es ágil: Omitir el control arriesga costos y retrabajo en producción."
+  },
+  "pmp-2026-ai-original-business-environment-t03-08": {
+   "question": "Un patrocinador pide al director del proyecto que implemente un cambio de inmediato, antes de que el comité de cambios lo haya revisado. El patrocinador dice que es urgente. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Rechazarlo porque el comité no lo ha revisado",
+    "B": "Implementarlo y ocultar el registro",
+    "C": "Usar el procedimiento de cambio de emergencia si existe, o pedir a la gobernanza una decisión rápida, y registrar el resultado",
+    "D": "Implementarlo porque el patrocinador insiste"
+   },
+   "explanation": "Respuesta correcta: Usar el procedimiento de cambio de emergencia si existe, o pedir a la gobernanza una decisión rápida, y registrar el resultado\nLos cambios urgentes siguen una vía acelerada dentro de la gobernanza, y la decisión se registra.\nPor qué las otras opciones son incorrectas:\n- Implementarlo porque el patrocinador insiste: Actuar sin ningún control sienta un precedente y puede causar efectos secundarios.\n- Rechazarlo porque el comité no lo ha revisado: Un rechazo rotundo ignora una urgencia real que la gobernanza podría atender.\n- Implementarlo y ocultar el registro: Ocultar el registro elimina la trazabilidad."
+  },
+  "pmp-2026-ai-original-business-environment-t03-09": {
+   "question": "Un cambio en una regulación exige que un proyecto modifique el modelo de datos, lo que afecta el alcance, el costo y el cronograma. El director del proyecto quiere manejarlo correctamente. ¿Cuál es el primer paso?",
+   "options": {
+    "A": "Evaluar el impacto en el alcance, el cronograma, el costo y el riesgo, y presentar una solicitud formal de cambio",
+    "B": "Esperar a que el patrocinador pregunte",
+    "C": "Pedir al equipo que absorba el efecto",
+    "D": "Modificar primero el modelo de datos y ver qué ocurre en las pruebas antes de avisar a alguien sobre el cambio"
+   },
+   "explanation": "Respuesta correcta: Evaluar el impacto en el alcance, el cronograma, el costo y el riesgo, y presentar una solicitud formal de cambio\nLos cambios se evalúan por sus efectos en todo el proyecto y se solicitan formalmente para que quienes toman las decisiones puedan actuar.\nPor qué las otras opciones son incorrectas:\n- Modificar primero el modelo de datos y ver qué ocurre en las pruebas antes de avisar a alguien sobre el cambio: Cambiar antes de analizar puede causar efectos no deseados.\n- Esperar a que el patrocinador pregunte: Esperar retrasa una respuesta necesaria.\n- Pedir al equipo que absorba el efecto: Absorber sin análisis oculta los efectos y puede exceder la capacidad."
+  },
+  "pmp-2026-ai-original-business-environment-t03-10": {
+   "question": "Un equipo de producto nota que muchas solicitudes de cambio provienen de la falta de aportes tempranos de un departamento. ¿Qué debe hacer el director del proyecto para reducirlas?",
+   "options": {
+    "A": "Cobrar al departamento por cada cambio",
+    "B": "Involucrar al departamento antes en la planificación y el refinamiento para que se conozcan las necesidades antes de iniciar el trabajo",
+    "C": "Pedir al departamento que deje de hacer solicitudes",
+    "D": "Rechazar todas las solicitudes de ese departamento que lleguen después de que ya se haya realizado la reunión de planificación del sprint"
+   },
+   "explanation": "Respuesta correcta: Involucrar al departamento antes en la planificación y el refinamiento para que se conozcan las necesidades antes de iniciar el trabajo\nReducir los cambios evitables significa encontrar su origen y atenderlo, por ejemplo involucrando antes a los interesados.\nPor qué las otras opciones son incorrectas:\n- Rechazar todas las solicitudes de ese departamento que lleguen después de que ya se haya realizado la reunión de planificación del sprint: Rechazar todo ignora necesidades válidas.\n- Cobrar al departamento por cada cambio: Cobrar no atiende la causa y puede dañar la cooperación.\n- Pedir al departamento que deje de hacer solicitudes: Pedirles que dejen de solicitar silencia necesidades que siguen existiendo."
+  },
+  "pmp-2026-ai-original-business-environment-t03-11": {
+   "question": "En un proyecto predictivo, un representante del cliente pide al director del proyecto, en una conversación de pasillo, que agregue una nueva función de reportes. El equipo dice que podría hacerse en dos semanas. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Decir al equipo que construya la función discretamente y registre el cambio en los archivos del proyecto después de la entrega",
+    "B": "Pedir una solicitud formal de cambio, evaluar su impacto en el alcance, el cronograma, el costo y el riesgo, y llevarla por el proceso de control de cambios",
+    "C": "Rechazar toda solicitud de cambio, porque la línea base está aprobada y el cliente debe aceptar el plan tal como está",
+    "D": "Aprobar la función en el acto, ya que dos semanas es un esfuerzo pequeño que el equipo puede absorber sin una revisión formal"
+   },
+   "explanation": "Respuesta correcta: Pedir una solicitud formal de cambio, evaluar su impacto en el alcance, el cronograma, el costo y el riesgo, y llevarla por el proceso de control de cambios\nLas solicitudes de cambio se evalúan por su impacto y se deciden mediante el proceso definido de control de cambios, sin importar lo pequeñas que parezcan.\nPor qué las otras opciones son incorrectas:\n- Aprobar la función en el acto, ya que dos semanas es un esfuerzo pequeño que el equipo puede absorber sin una revisión formal: Aprobar sin análisis oculta los efectos en costo y cronograma y pasa por alto a quienes deben decidir.\n- Rechazar toda solicitud de cambio, porque la línea base está aprobada y el cliente debe aceptar el plan tal como está: Rechazar todos los cambios ignora que los cambios válidos aportan valor y que el proceso existe para evaluarlos.\n- Decir al equipo que construya la función discretamente y registre el cambio en los archivos del proyecto después de la entrega: El trabajo discreto rompe el proceso de control y deja el alcance, el costo y los registros desfasados de la realidad."
+  },
+  "pmp-2026-ai-original-business-environment-t03-12": {
+   "question": "A mitad de un sprint, una interesada de alto nivel pide al equipo que agregue una nueva historia importante para su departamento. El objetivo del sprint ya está en riesgo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Rechazar la historia de forma permanente, ya que el equipo nunca debe considerar ninguna solicitud que llegue durante un sprint",
+    "B": "Pedirle que lleve la solicitud al propietario del producto, quien la evalúa, ordena el backlog y decide cuándo puede hacerse",
+    "C": "Pedir al equipo que trabaje en la historia fuera del tablero del sprint para que el plan del sprint no cambie",
+    "D": "Agregar la historia al sprint de inmediato porque la interesada es de alto nivel y su departamento necesita la historia con urgencia, y retirar otra historia"
+   },
+   "explanation": "Respuesta correcta: Pedirle que lleve la solicitud al propietario del producto, quien la evalúa, ordena el backlog y decide cuándo puede hacerse\nEn el trabajo ágil, los cambios entran por el backlog, donde el propietario del producto los evalúa y decide su prioridad.\nPor qué las otras opciones son incorrectas:\n- Agregar la historia al sprint de inmediato porque la interesada es de alto nivel y su departamento necesita la historia con urgencia, y retirar otra historia: Agregar trabajo por jerarquía rompe el compromiso del sprint y pasa por alto la priorización del propietario del producto.\n- Rechazar la historia de forma permanente, ya que el equipo nunca debe considerar ninguna solicitud que llegue durante un sprint: Un rechazo permanente ignora el valor que la historia puede tener y el propósito del backlog de absorber el cambio.\n- Pedir al equipo que trabaje en la historia fuera del tablero del sprint para que el plan del sprint no cambie: El trabajo oculto reduce la transparencia y la capacidad que el equipo necesita para el objetivo del sprint."
+  },
+  "pmp-2026-ai-original-business-environment-t03-13": {
+   "question": "Un proyecto híbrido tiene una solicitud de cambio que lleva tres semanas en revisión. El solicitante sigue pidiendo noticias y otros equipos que dependen de la decisión están en incertidumbre. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Decir al solicitante que deje de preguntar, ya que el comité de revisión decidirá cuando termine su análisis",
+    "B": "Informar solo al solicitante en privado y dejar que los demás equipos se enteren del resultado cuando comience el trabajo o cuando lo pidan",
+    "C": "Aprobar la solicitud sin esperar al comité para que el solicitante y los demás equipos puedan avanzar",
+    "D": "Mantener un registro de cambios visible e informar al solicitante y a las partes afectadas en qué punto está la solicitud y cuándo se espera una decisión"
+   },
+   "explanation": "Respuesta correcta: Mantener un registro de cambios visible e informar al solicitante y a las partes afectadas en qué punto está la solicitud y cuándo se espera una decisión\nEl estado de los cambios propuestos se comunica al solicitante y a los afectados, lo que mantiene el proceso transparente.\nPor qué las otras opciones son incorrectas:\n- Decir al solicitante que deje de preguntar, ya que el comité de revisión decidirá cuando termine su análisis: El silencio deja al solicitante y a los equipos dependientes sin poder planificar y reduce la confianza en el proceso.\n- Aprobar la solicitud sin esperar al comité para que el solicitante y los demás equipos puedan avanzar: Aprobar sin el comité pasa por alto el proceso de cambios y su autoridad para decidir.\n- Informar solo al solicitante en privado y dejar que los demás equipos se enteren del resultado cuando comience el trabajo o cuando lo pidan: Informar solo al solicitante deja sin información a los equipos dependientes, que pueden desperdiciar esfuerzo."
+  },
+  "pmp-2026-ai-original-business-environment-t03-14": {
+   "question": "El comité de control de cambios de un proyecto predictivo ha aprobado un cambio de diseño que afecta a tres paquetes de trabajo. A los miembros del equipo aún no se les ha dicho cómo afecta a sus tareas. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Esperar a que los miembros del equipo noten el nuevo diseño en los documentos y hagan preguntas si lo necesitan",
+    "B": "Implementar el cambio personalmente e informar al comité solo cuando esté terminado y probado",
+    "C": "Pedir al equipo que continúe según lo planificado y aplique el nuevo diseño solo en el trabajo que comience el próximo trimestre, y que termine primero el trabajo abierto",
+    "D": "Actualizar los planes, asignar el trabajo, informar a los miembros del equipo afectados y dar seguimiento a la implementación del cambio aprobado"
+   },
+   "explanation": "Respuesta correcta: Actualizar los planes, asignar el trabajo, informar a los miembros del equipo afectados y dar seguimiento a la implementación del cambio aprobado\nLos cambios aprobados se implementan actualizando los planes, asignando el trabajo y comunicándose con los afectados, y se da seguimiento a su ejecución.\nPor qué las otras opciones son incorrectas:\n- Esperar a que los miembros del equipo noten el nuevo diseño en los documentos y hagan preguntas si lo necesitan: Esperar deja a las personas trabajando con el diseño anterior y genera retrabajo que el cambio debía haber evitado.\n- Pedir al equipo que continúe según lo planificado y aplique el nuevo diseño solo en el trabajo que comience el próximo trimestre, y que termine primero el trabajo abierto: Aplicarlo después deja el trabajo ya realizado en contradicción con la decisión aprobada.\n- Implementar el cambio personalmente e informar al comité solo cuando esté terminado y probado: La implementación personal pasa por alto al equipo y no da al comité visibilidad del avance hasta el final."
+  },
+  "pmp-2026-ai-original-business-environment-t03-15": {
+   "question": "Después de que el propietario del producto aprobó un cambio importante en el flujo de pago, el backlog, los criterios de aceptación y la guía del usuario siguen describiendo el flujo anterior. La próxima versión es en dos sprints. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Actualizar solo la guía del usuario y dejar que el backlog se corrija cuando el equipo encuentre las diferencias",
+    "B": "Asegurarse de que el backlog, los criterios de aceptación y los documentos relacionados se actualicen para reflejar el cambio aprobado",
+    "C": "Pedir a los probadores que recuerden el cambio y prueben conforme a él sin actualizar ningún criterio escrito",
+    "D": "Dejar los documentos como están porque lo ágil prefiere el software funcional a cualquier documento escrito, al menos hasta la versión"
+   },
+   "explanation": "Respuesta correcta: Asegurarse de que el backlog, los criterios de aceptación y los documentos relacionados se actualicen para reflejar el cambio aprobado\nDespués de aprobar un cambio, se actualiza la documentación relacionada para que todos trabajen con la misma información.\nPor qué las otras opciones son incorrectas:\n- Dejar los documentos como están porque lo ágil prefiere el software funcional a cualquier documento escrito, al menos hasta la versión: El software funcional importa, pero los criterios y guías desactualizados igualmente causan errores de prueba y confusión.\n- Actualizar solo la guía del usuario y dejar que el backlog se corrija cuando el equipo encuentre las diferencias: Actualizar un solo documento deja inconsistentes el backlog y los criterios, lo que lleva a un trabajo incorrecto.\n- Pedir a los probadores que recuerden el cambio y prueben conforme a él sin actualizar ningún criterio escrito: Confiar en la memoria no es fiable, y los nuevos miembros y las pruebas posteriores no tendrán la base correcta."
+  },
+  "pmp-2026-ai-original-business-environment-t03-16": {
+   "question": "Un proyecto híbrido se entera de una falla de seguridad crítica en un componente. El proceso estándar de cambios tarda dos semanas, pero la exposición a un ataque podría ocurrir en pocos días. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Esperar dos semanas a que termine el proceso estándar, porque seguir la vía habitual siempre es lo más seguro, sin importar la exposición",
+    "B": "Usar la vía de cambio acelerada que define el proceso, evaluar rápidamente el impacto y documentar la decisión y el resultado",
+    "C": "Pedir al equipo que desactive el componente y no presentar una solicitud de cambio porque la eliminación es solo temporal",
+    "D": "Aplicar la corrección de inmediato sin ningún registro y redactar la solicitud de cambio después de resolver el problema"
+   },
+   "explanation": "Respuesta correcta: Usar la vía de cambio acelerada que define el proceso, evaluar rápidamente el impacto y documentar la decisión y el resultado\nLos cambios urgentes siguen una vía acelerada dentro del proceso de cambios, de modo que la rapidez no elimine el control ni los registros.\nPor qué las otras opciones son incorrectas:\n- Aplicar la corrección de inmediato sin ningún registro y redactar la solicitud de cambio después de resolver el problema: Una corrección sin registro pasa por alto el control y no deja rastro de por qué ni cómo cambió el proyecto.\n- Esperar dos semanas a que termine el proceso estándar, porque seguir la vía habitual siempre es lo más seguro, sin importar la exposición: Esperar la vía normal deja al proyecto expuesto a un riesgo que podría materializarse en pocos días.\n- Pedir al equipo que desactive el componente y no presentar una solicitud de cambio porque la eliminación es solo temporal: Una eliminación temporal igualmente cambia el producto y debe evaluarse y registrarse como un cambio."
+  }
+ }
+}

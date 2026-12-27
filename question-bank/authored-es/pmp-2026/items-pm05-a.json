@@ -1,0 +1,552 @@
+{"questions": [
+{
+  "id": "pm05-001",
+  "d": "people",
+  "t": "people-t07",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En un proyecto predictivo de modernización de una planta de tratamiento de agua, el ingeniero que conoce los ajustes finos de los equipos se jubilará en cuatro meses y nadie más ha trabajado con ellos. ¿Qué debe hacer primero el director del proyecto?",
+  "o": [
+    "Inventariar el conocimiento que el proyecto necesita, ubicar quién lo posee y priorizarlo según el impacto de perderlo",
+    "Pedir al ingeniero que redacte un manual completo de todo lo que sabe antes de su fecha de salida del proyecto",
+    "Contratar de inmediato a un reemplazo con experiencia equivalente y dejar que aprenda por su cuenta con los equipos",
+    "Registrar la jubilación como un riesgo menor y esperar a que el ingeniero sugiera qué conviene documentar antes de irse"
+  ],
+  "m": 1,
+  "w": [
+    "Un manual exhaustivo sin priorización consume el tiempo limitado del experto en detalles de bajo valor y deja fuera el conocimiento tácito, que cuesta escribir.",
+    "Un reemplazo sin acompañamiento no recibe el conocimiento tácito del ingeniero, y aún no se sabe qué perfil ni qué conocimiento hay que transferir.",
+    "Minimizar el riesgo y depender de la iniciativa del experto es una postura reactiva; el director debe analizar de forma proactiva qué conocimiento es crítico."
+  ],
+  "e": "El primer paso de la gestión del conocimiento es identificar qué conocimiento es crítico, quién lo posee y qué tan difícil es reponerlo. Con ese análisis se priorizan las acciones de captura y transferencia dentro del tiempo disponible del experto."
+},
+{
+  "id": "pm05-002",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En la retrospectiva de una iteración, un equipo ágil nota que solo dos desarrolladores saben corregir las fallas del módulo de pagos, y que cuando uno de ellos se ausentó las historias de usuario relacionadas quedaron detenidas. ¿Qué actividad ayuda MEJOR a identificar este tipo de conocimiento crítico concentrado?",
+  "o": [
+    "Elaborar con el equipo un mapa de habilidades que muestre qué áreas dependen de una sola persona",
+    "Medir la velocidad individual de cada desarrollador durante las próximas tres iteraciones",
+    "Asignar las historias del módulo de pagos siempre a los dos desarrolladores que ya lo conocen",
+    "Pedir al propietario del producto que reduzca el alcance del módulo de pagos en el backlog"
+  ],
+  "m": 1,
+  "w": [
+    "La velocidad individual mide productividad, no la distribución del conocimiento; no revela qué áreas dependen de una sola persona ni qué se perdería.",
+    "Asignar siempre el trabajo a los mismos dos refuerza la dependencia y aumenta el riesgo, en lugar de identificar y reducir la concentración del conocimiento.",
+    "Recortar el alcance cambia lo que se entrega, pero no identifica el conocimiento crítico ni disminuye el riesgo de depender de dos personas."
+  ],
+  "e": "Un mapa de habilidades, o matriz de conocimiento, hace visible qué áreas dependen de pocas personas. Con él, el equipo prioriza acciones como la programación en parejas o la rotación de tareas para repartir ese conocimiento."
+},
+{
+  "id": "pm05-003",
+  "d": "people",
+  "t": "people-t07",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Un proveedor externo desarrolló la integración entre el sistema de facturación y el ERP de un banco, bajo un modelo híbrido con hitos contractuales fijos y desarrollo por iteraciones. Su contrato termina en tres meses y la documentación disponible es escasa. ¿Qué enfoque es el MÁS adecuado para decidir qué conocimiento proteger?",
+  "o": [
+    "Distinguir el conocimiento tácito de la integración del ya documentado y priorizar el primero según su efecto en los hitos restantes",
+    "Solicitar al proveedor toda la documentación técnica disponible y dar por cubierto el riesgo cuando la entregue completa y firmada",
+    "Priorizar el conocimiento que el proveedor considere más valioso desde su experiencia, sin contrastarlo con lo que necesitan los hitos restantes",
+    "Esperar a que el equipo interno encuentre fallas en la integración y consultar entonces al proveedor, mientras su contrato siga vigente"
+  ],
+  "m": 1,
+  "w": [
+    "La documentación recibida cubre solo el conocimiento explícito; las razones de diseño y los trucos de la integración, que son tácitos, quedan sin identificar.",
+    "El proveedor valora su trabajo con criterios propios; la criticidad debe medirse frente a las necesidades de los hitos restantes y del equipo interno.",
+    "Esperar a que aparezcan fallas es reactivo: el contrato vence en tres meses y después el acceso al proveedor podría tener costo adicional o no existir."
+  ],
+  "e": "El conocimiento crítico se identifica evaluando su impacto en los objetivos y la dificultad de reponerlo. El conocimiento tácito, que no consta en documentos, requiere atención especial porque solo se transfiere por interacción directa mientras la persona sigue disponible."
+},
+{
+  "id": "pm05-004",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Al preparar la salida a producción, un equipo ágil propone una lista de cuarenta temas sobre los que «hay que transferir conocimiento», pero solo hay tiempo para trabajar unos pocos. ¿Qué criterio debe usar el director del proyecto para decidir cuáles son críticos?",
+  "o": [
+    "El efecto que tendría su ausencia sobre los objetivos del proyecto y la dificultad de reponerlo por otras vías",
+    "La antigüedad en la organización de la persona que posee cada uno de esos conocimientos específicos",
+    "La cantidad de páginas que ya existen sobre cada tema dentro del repositorio documental del equipo",
+    "El número de integrantes del equipo que voten a favor de incluir cada tema en la lista de prioridades"
+  ],
+  "m": 1,
+  "w": [
+    "La antigüedad no implica que esa persona tenga conocimiento difícil de reponer; un integrante reciente puede ser el único con cierta habilidad.",
+    "El volumen de documentación indica lo que ya está escrito, no lo crítico; los temas más riesgosos suelen ser tácitos y tener pocas o ninguna página.",
+    "La votación mide popularidad o preferencia, no el impacto real de perder ese conocimiento; un tema con pocos votos podría ser indispensable."
+  ],
+  "e": "La criticidad del conocimiento se determina por el impacto de perderlo y por la dificultad de reponerlo, no por antigüedad, volumen documental ni popularidad. Este criterio enfoca el tiempo limitado en lo que protege el valor del proyecto."
+},
+{
+  "id": "pm05-005",
+  "d": "people",
+  "t": "people-t07",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En un proyecto predictivo de construcción de un puente, el capataz con veinte años de experiencia decide por observación cuándo el concreto alcanzó la resistencia adecuada para retirar el encofrado, sin seguir un procedimiento escrito. Su contrato termina pronto. ¿Cuál es la MEJOR forma de recopilar este conocimiento?",
+  "o": [
+    "Acompañarlo en decisiones reales y registrar con entrevistas y grabaciones los criterios que aplica y sus razones",
+    "Pedirle que escriba un procedimiento general por su cuenta y revisarlo con el equipo de calidad antes de que se retire",
+    "Reemplazar su criterio por una tabla de tiempos de curado tomada de una norma y capacitar a las cuadrillas en ella",
+    "Programar una charla expositiva de una hora antes de su salida y compartir la presentación con todo el equipo de obra"
+  ],
+  "m": 1,
+  "w": [
+    "Un procedimiento redactado a solas suele omitir los criterios de juicio que el capataz aplica de forma intuitiva, que es justo lo difícil de capturar.",
+    "Sustituir su criterio por una tabla no recopila su conocimiento; se pierde la experiencia sobre casos particulares que la tabla no contempla.",
+    "Una sola charla expositiva transmite información general, pero no registra los criterios reales ni permite preguntar durante decisiones concretas."
+  ],
+  "e": "El conocimiento tácito, basado en experiencia y juicio, se recopila mejor mediante interacción: observación en situaciones reales, entrevistas y registro de las razones detrás de cada decisión. Un documento redactado sin ese contexto pierde los matices."
+},
+{
+  "id": "pm05-006",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Un equipo ágil de comercio electrónico toma decisiones de arquitectura en conversaciones informales y, tres meses después, nadie recuerda por qué se eligió cierta base de datos. ¿Qué práctica ligera ayuda MEJOR a recopilar ese conocimiento sin frenar la entrega?",
+  "o": [
+    "Registrar cada decisión relevante en una nota breve con contexto y alternativas, dentro de la definición de terminado",
+    "Redactar al final del proyecto un documento de arquitectura detallado que recoja todas las decisiones que se tomaron",
+    "Grabar todas las reuniones del equipo y guardar los archivos sin transcribirlos ni indexarlos en el repositorio del proyecto",
+    "Pedir al arquitecto que conserve las razones en su memoria y las explique cuando algún integrante del equipo pregunte"
+  ],
+  "m": 1,
+  "w": [
+    "Dejar la documentación para el final depende de la memoria y llega tarde, cuando ya se olvidó el contexto de muchas decisiones.",
+    "Las grabaciones sin transcribir ni indexar son casi imposibles de consultar; acumulan datos, pero no producen conocimiento recuperable.",
+    "Depender de una sola persona recrea el riesgo de concentración; si el arquitecto se ausenta o se va, las razones desaparecen con él."
+  ],
+  "e": "Los registros breves de decisiones, mantenidos de forma continua y ligados a la definición de terminado, recopilan el contexto con poco esfuerzo. Así el conocimiento queda disponible cuando se necesita y no depende de la memoria de las personas."
+},
+{
+  "id": "pm05-007",
+  "d": "people",
+  "t": "people-t07",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En un proyecto híbrido de implementación de un sistema logístico, el equipo registra las lecciones aprendidas solo en la revisión de cierre de cada fase contractual, aunque trabaja con iteraciones de tres semanas. Varias lecciones ya perdieron detalle. ¿Qué cambio es el MÁS efectivo?",
+  "o": [
+    "Capturar las lecciones al terminar cada iteración en el repositorio común y consolidarlas en las revisiones de cada fase",
+    "Mantener solo las revisiones de fase, pero ampliar su duración para que cada participante recuerde con más detalle lo ocurrido",
+    "Pedir a cada miembro que conserve sus notas personales y las entregue al director del proyecto en la revisión de cierre",
+    "Sustituir el registro de lecciones por una encuesta anónima única que se aplique cuando termine todo el proyecto"
+  ],
+  "m": 1,
+  "w": [
+    "Alargar la revisión no resuelve que el recuerdo se deteriore con el tiempo; el problema es la frecuencia de captura, no la duración de la sesión.",
+    "Las notas personales quedan dispersas y sin compartir hasta el cierre, y no sirven al equipo durante el proyecto, cuando las lecciones aún podrían aplicarse.",
+    "Una encuesta única al final llega demasiado tarde para mejorar el trabajo en curso y pierde el contexto de cada situación."
+  ],
+  "e": "Las lecciones aprendidas se capturan de forma continua y no solo al cierre, porque el conocimiento fresco es más preciso y puede aplicarse mientras el proyecto sigue. En un enfoque híbrido, las iteraciones alimentan el repositorio y las revisiones de fase lo consolidan."
+},
+{
+  "id": "pm05-008",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Un equipo ágil de una aseguradora acumuló trescientas páginas en su wiki, pero los integrantes nuevos dicen que no encuentran nada útil y siguen preguntando a los veteranos. ¿Qué debe hacer el director del proyecto para que el conocimiento recopilado sea realmente aprovechable?",
+  "o": [
+    "Preguntar a quienes consultan qué necesitan encontrar y reorganizar la wiki con etiquetas, retirando lo obsoleto",
+    "Exigir a todos los integrantes que lean la wiki completa durante su primera semana de trabajo en el equipo",
+    "Duplicar la documentación en un segundo sistema con otra estructura para ofrecer más formas de buscar la información",
+    "Dejar la wiki como está y reforzar las preguntas directas a los veteranos como canal oficial de consulta del equipo"
+  ],
+  "m": 1,
+  "w": [
+    "Obligar a leer todo no corrige la mala organización; la lectura masiva de contenido desordenado u obsoleto es poco productiva y desmotiva.",
+    "Duplicar el contenido multiplica el mantenimiento y genera versiones contradictorias, sin resolver que el material actual no responde a lo que se busca.",
+    "Depender solo de los veteranos mantiene la concentración del conocimiento, desperdicia lo ya recopilado e interrumpe el trabajo de esas personas."
+  ],
+  "e": "Recopilar no basta: el conocimiento debe poder encontrarse y usarse. Validar con los usuarios qué necesitan, aplicar una estructura con etiquetas y retirar lo obsoleto convierte un conjunto de documentos en un recurso útil."
+},
+{
+  "id": "pm05-009",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En un equipo ágil, los especialistas de interfaz y de base de datos trabajan por separado y cada uno toma solo las historias de usuario de su área. Cuando uno falta, el trabajo se detiene. ¿Qué práctica debe fomentar el director del proyecto para generar un entorno de transferencia de conocimiento?",
+  "o": [
+    "Promover la programación en parejas y la rotación de tareas entre especialidades, con acompañamiento de quien más sabe",
+    "Contratar un especialista adicional por cada área para cubrir las ausencias del titular de cada especialidad del equipo",
+    "Pedir a cada especialista que prepare un documento de traspaso mensual dirigido al resto del equipo de desarrollo",
+    "Mantener la especialización estricta y nombrar un suplente por área que solo intervenga durante las ausencias del titular"
+  ],
+  "m": 1,
+  "w": [
+    "Sumar especialistas incrementa el costo y mantiene los silos; no crea un entorno donde las personas aprendan unas de otras.",
+    "Un documento mensual transmite poco conocimiento tácito y se vuelve una tarea burocrática; el aprendizaje práctico ocurre trabajando juntos.",
+    "Un suplente que solo actúa en las ausencias nunca practica el trabajo y llega sin contexto cuando se le necesita, por lo que el silo permanece."
+  ],
+  "e": "Prácticas como la programación en parejas y la rotación de tareas crean oportunidades diarias de aprender haciendo, la vía más eficaz para transferir conocimiento tácito. Reducen la dependencia de especialistas individuales y fortalecen al equipo multifuncional."
+},
+{
+  "id": "pm05-010",
+  "d": "people",
+  "t": "people-t07",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "En un proyecto híbrido de migración de datos, un analista senior evita compartir los scripts y criterios que desarrolló porque teme que, si otros los dominan, su puesto deje de ser indispensable. El director del proyecto ya sabe que esa información es crítica. ¿Cuál es la MEJOR acción?",
+  "o": [
+    "Conversar con él para entender su preocupación, reconocer su rol de mentor y vincular su desempeño con compartir lo que sabe",
+    "Exigirle por escrito que entregue los scripts en una fecha límite y advertirle de medidas disciplinarias si no cumple con ello",
+    "Pedir a otro analista que reconstruya los scripts desde cero para que el proyecto deje de depender de este especialista",
+    "Escalar el caso al patrocinador para que lo reasigne a otro proyecto de inmediato y se contrate a un sustituto"
+  ],
+  "m": 1,
+  "w": [
+    "La coerción obtiene archivos, pero no la explicación de los criterios ni la colaboración del analista; además daña la confianza y refuerza su temor de fondo.",
+    "Reconstruir desde cero duplica el esfuerzo y deja intacta la causa, por lo que el problema se repetirá con la siguiente persona que domine algo crítico.",
+    "Escalar y reasignarlo elimina el acceso a su conocimiento antes de transferirlo, y no se intentó antes un diálogo directo, que es lo esperado del director del proyecto."
+  ],
+  "e": "Cuando alguien retiene conocimiento por temor a perder su valor, la causa es cultural. Dialogar, reconocer la contribución de quien comparte y vincular su rol con la mentoría crea incentivos para transferir; la coerción solo consigue archivos, no comprensión."
+},
+{
+  "id": "pm05-011",
+  "d": "people",
+  "t": "people-t07",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t07"],
+  "q": "Una organización con varios equipos ágiles descubre que cada equipo resuelve por separado los mismos problemas de seguridad en sus aplicaciones. ¿Qué iniciativa fomenta MEJOR un entorno de intercambio de conocimiento entre los equipos?",
+  "o": [
+    "Crear una comunidad de práctica con reuniones periódicas donde los equipos compartan soluciones y dudas de seguridad",
+    "Centralizar toda la seguridad en un equipo único que atienda las solicitudes de los demás equipos de la organización",
+    "Enviar un boletín trimestral con la lista de las vulnerabilidades que corrigió cada uno de los equipos",
+    "Elaborar un estándar de seguridad obligatorio y verificar su cumplimiento una vez al año mediante una auditoría"
+  ],
+  "m": 1,
+  "w": [
+    "Un equipo central resuelve el problema por los demás, pero no transfiere conocimiento; los equipos seguirán sin saber resolverlo por sí mismos.",
+    "Un boletín trimestral es comunicación unidireccional y tardía; no permite preguntas ni intercambio, por lo que transfiere muy poco conocimiento práctico.",
+    "Un estándar auditado cada año controla el cumplimiento, pero no crea espacios de aprendizaje mutuo ni comparte cómo se resolvieron los problemas."
+  ],
+  "e": "Las comunidades de práctica reúnen con regularidad a personas de distintos equipos con un interés común para intercambiar experiencias. Facilitan la transferencia lateral de conocimiento, evitan trabajo duplicado y construyen una cultura de aprendizaje compartido."
+},
+{
+  "id": "pm05-012",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "El director de un proyecto predictivo de infraestructura vial con sesenta interesados en tres países recibe quejas: algunos reciben demasiada información y otros ninguna. ¿Qué debe hacer primero para definir una estrategia de comunicación eficaz?",
+  "o": [
+    "Analizar las necesidades de información de cada grupo y definir contenido, frecuencia, canal y responsable en el plan",
+    "Enviar el informe de avance completo a todos los interesados cada semana para que nadie quede sin información relevante",
+    "Reducir la comunicación a una reunión mensual con el patrocinador y pedirle que distribuya la información internamente",
+    "Elegir la herramienta de mensajería más popular de la organización y pedir que todos los interesados se incorporen a ella"
+  ],
+  "m": 1,
+  "w": [
+    "Enviar todo a todos agrava el exceso de información de quienes ya se quejan y no resuelve que cada grupo necesita contenido y frecuencia distintos.",
+    "Delegar la distribución en el patrocinador depende de su disponibilidad, filtra o retrasa la información y no atiende las necesidades de cada grupo.",
+    "Elegir primero la herramienta pone el canal antes del análisis; sin saber qué necesita cada grupo, el canal elegido puede no servir a varios de ellos."
+  ],
+  "e": "La estrategia de comunicación nace del análisis de los interesados y de sus necesidades de información. Con él se define qué se comunica, a quién, con qué frecuencia, por qué canal y quién es responsable, y se documenta en el plan de gestión de las comunicaciones."
+},
+{
+  "id": "pm05-013",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Un equipo ágil de nueve personas está distribuido en tres husos horarios que casi no se solapan, y el propietario del producto se queja de que las decisiones tardan días en tomarse. ¿Qué estrategia de comunicación debe proponer el director del proyecto?",
+  "o": [
+    "Combinar comunicación asíncrona documentada con una ventana corta de solapamiento reservada para las ceremonias y decisiones clave",
+    "Programar todas las reuniones en el horario local del propietario del producto y exigir la asistencia obligatoria de todo el equipo",
+    "Sustituir las ceremonias por informes escritos semanales y reducir al mínimo el contacto directo entre los integrantes",
+    "Concentrar las decisiones en un solo representante por huso horario, que comunique el resultado al resto cuando pueda"
+  ],
+  "m": 1,
+  "w": [
+    "Obligar a una parte del equipo a trabajar fuera de su horario no es sostenible, desgasta a las personas y puede reducir la calidad de sus aportes.",
+    "Eliminar las ceremonias quita los espacios de colaboración y retroalimentación rápidos del enfoque ágil; los informes solos no resuelven dudas.",
+    "Delegar en representantes crea intermediarios que filtran y retrasan la información, y le resta al equipo la autoorganización que se busca."
+  ],
+  "e": "En equipos distribuidos, la estrategia combina canales asíncronos, que mantienen el flujo de información sin depender de la hora, con una ventana de solapamiento breve y protegida para la interacción en tiempo real. Así se equilibran la colaboración y el bienestar del equipo."
+},
+{
+  "id": "pm05-014",
+  "d": "people",
+  "t": "people-t08",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "En un proyecto híbrido, un cambio de alcance aumentará el costo y retrasará un hito contractual. El director del proyecto debe informar al patrocinador, que ya mostró preocupación por el presupuesto. ¿Qué canal es el MÁS apropiado para comunicarlo?",
+  "o": [
+    "Una reunión directa, presencial o por videollamada, seguida de un resumen escrito de lo conversado",
+    "Un correo electrónico con el análisis completo adjunto, para que el patrocinador responda cuando lo haya revisado",
+    "Una publicación en el tablero compartido del proyecto, para que el patrocinador la consulte cuando ingrese a él",
+    "Una mención breve dentro del informe mensual de avance, junto con el resto de los indicadores del proyecto"
+  ],
+  "m": 1,
+  "w": [
+    "Un correo es comunicación unidireccional; para un mensaje sensible y de alto impacto no garantiza lectura inmediata ni permite aclarar dudas en el momento.",
+    "Publicar en el tablero es comunicación de tipo consulta: depende de que el patrocinador la encuentre y no sirve para un asunto urgente y delicado.",
+    "Diluir el cambio en el informe mensual retrasa la noticia y puede percibirse como ocultamiento; el patrocinador debe enterarse con oportunidad y claridad."
+  ],
+  "e": "Los mensajes complejos o sensibles se comunican mejor con comunicación interactiva, que permite el intercambio en ambos sentidos y aclarar dudas al instante. El resumen escrito posterior deja constancia de lo acordado y evita malentendidos."
+},
+{
+  "id": "pm05-015",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Los interesados de un proyecto ágil de una aplicación bancaria preguntan constantemente al equipo cómo va el trabajo, lo que interrumpe las iteraciones. ¿Qué práctica promueve MEJOR la transparencia sin sobrecargar al equipo?",
+  "o": [
+    "Mantener un tablero visible y actualizado con el estado real del trabajo, abierto a los interesados en todo momento",
+    "Enviar a cada interesado un resumen individual cada vez que cambie el estado de una historia de usuario del equipo",
+    "Permitir consultas solo durante la revisión de la iteración y pedir a los interesados que no pregunten fuera de ella",
+    "Preparar un informe de avance con indicadores favorables para evitar que los interesados se preocupen por los problemas"
+  ],
+  "m": 1,
+  "w": [
+    "Enviar mensajes individuales por cada cambio aumenta el trabajo de comunicación del equipo y llena de notificaciones a los interesados, justo lo que se quiere evitar.",
+    "Restringir las consultas a una sola ocasión limita el acceso a la información y reduce la confianza, en vez de dejarla disponible de forma permanente.",
+    "Embellecer los indicadores contradice la transparencia: oculta problemas reales y deteriora la confianza cuando los interesados descubren la diferencia."
+  ],
+  "e": "Un tablero visible y accesible, que funciona como radiador de información, hace transparente el trabajo real sin esfuerzo adicional de reporte y permite a los interesados informarse por sí mismos. La transparencia implica mostrar el estado real, incluidos los problemas."
+},
+{
+  "id": "pm05-016",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "En la fase de construcción de una planta industrial, el director del proyecto confirma una desviación de tres semanas en la ruta crítica por la tardanza de un proveedor. Aún no tiene un plan de recuperación definitivo y el comité de dirección se reunirá en dos días. ¿Cuál es la MEJOR acción?",
+  "o": [
+    "Informar la desviación en esa reunión, con causas conocidas, opciones de recuperación en análisis y fecha para presentar el plan",
+    "Esperar a la reunión siguiente para presentar la desviación junto con un plan de recuperación completo, validado con el proveedor y el equipo",
+    "Informar al patrocinador por separado y pedirle que decida si el comité de dirección debe conocer el retraso o no",
+    "Presentar el cronograma sin cambios y señalar que el atraso se recuperará cuando el proveedor entregue lo pendiente"
+  ],
+  "m": 1,
+  "w": [
+    "Retener la información hasta tener el plan priva al comité de decisiones oportunas y, si la desviación crece, la demora en informar erosiona la confianza.",
+    "Dejar que el patrocinador filtre la información deja al comité sin datos para decidir y le traslada una responsabilidad que corresponde al director del proyecto.",
+    "Presentar el cronograma sin cambios oculta un hecho conocido sobre la ruta crítica; suponer que el proveedor se recuperará no es una base sustentada."
+  ],
+  "e": "La transparencia exige informar con oportunidad los problemas conocidos, aunque aún no exista una solución completa. Presentar causas, opciones y una fecha de seguimiento permite al comité apoyar con decisiones y mantiene la confianza, mientras que ocultar o demorar la información agrava el impacto."
+},
+{
+  "id": "pm05-017",
+  "d": "people",
+  "t": "people-t08",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "En un programa híbrido, el equipo de infraestructura trabaja con un plan predictivo y el de aplicaciones con iteraciones. Ninguno conoce las dependencias del otro y ya hubo dos entregas bloqueadas. ¿Qué debe hacer el director del proyecto para promover la colaboración?",
+  "o": [
+    "Establecer una reunión conjunta de sincronización de dependencias y un espacio común donde ambos equipos vean hitos y backlog",
+    "Pedir que el equipo de aplicaciones adopte el cronograma predictivo para que ambos equipos trabajen con la misma herramienta",
+    "Designar a un enlace en cada equipo que informe cada semana por correo al director del proyecto sobre las dependencias",
+    "Documentar las dependencias en la línea base y revisarlas únicamente cuando ocurra una solicitud formal de cambio"
+  ],
+  "m": 1,
+  "w": [
+    "Imponer un solo método elimina la agilidad del equipo de aplicaciones y no crea el diálogo necesario; el problema es la falta de visibilidad mutua, no la herramienta.",
+    "Un enlace que solo reporta al director mantiene la comunicación indirecta y lo convierte en cuello de botella, en lugar de conectar a los equipos entre sí.",
+    "Revisar dependencias solo ante cambios formales deja pasar los bloqueos que ocurren entre revisiones, como los dos ya vividos, y no favorece la colaboración continua."
+  ],
+  "e": "En enfoques híbridos, la colaboración requiere visibilidad compartida y foros regulares donde los equipos coordinen dependencias directamente. Un espacio común con hitos y backlog, junto con una sincronización periódica, evita bloqueos sin imponer un único método de trabajo."
+},
+{
+  "id": "pm05-018",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Los interesados clave casi nunca asisten a la revisión de la iteración de un equipo ágil, y el propietario del producto llega a la siguiente iteración sin retroalimentación sobre lo construido. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Averiguar por qué no asisten y ajustar horario, duración o formato para obtener su retroalimentación con regularidad",
+    "Cancelar las revisiones de la iteración y recopilar la retroalimentación una sola vez, al final de la entrega completa del producto",
+    "Pedir al patrocinador que ordene la asistencia obligatoria de los interesados a todas las revisiones de la iteración",
+    "Dejar que el propietario del producto decida por su cuenta, dado que representa a todos los interesados en el proyecto"
+  ],
+  "m": 1,
+  "w": [
+    "Cancelar las revisiones elimina el ciclo corto de retroalimentación, que es lo que permite corregir el rumbo; solo posterga el descubrimiento de errores.",
+    "Imponer la asistencia sin conocer sus razones puede producir presencia sin participación y desgasta la relación; primero hay que entender el obstáculo.",
+    "El propietario del producto prioriza, pero no sustituye a todos los interesados; sin su aporte directo se pierden necesidades y se arriesga construir lo equivocado."
+  ],
+  "e": "El ciclo de retroalimentación frecuente es esencial en entornos ágiles. Cuando falla, el director debe entender la causa y adaptar la dinámica con un estilo servicial y colaborativo, en vez de eliminarla o imponerla."
+},
+{
+  "id": "pm05-019",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Una encuesta trimestral a los patrocinadores de un proyecto predictivo de telecomunicaciones muestra que los informes de estado son poco claros y difíciles de usar para decidir. ¿Qué debe hacer el director del proyecto con estos resultados?",
+  "o": [
+    "Analizar las respuestas con los patrocinadores, ajustar el contenido y formato de los informes y comunicarles los cambios hechos",
+    "Mantener los informes tal como están porque cumplen con la plantilla de la organización y archivar los resultados de la encuesta",
+    "Agregar más detalle técnico a los informes para que respondan cualquier duda que pudiera surgir a los patrocinadores",
+    "Aplicar la encuesta con más frecuencia hasta que las respuestas dejen de señalar este problema de claridad en los informes"
+  ],
+  "m": 1,
+  "w": [
+    "Cumplir una plantilla no garantiza utilidad; ignorar la retroalimentación deja el problema sin resolver y desperdicia el esfuerzo de quienes respondieron.",
+    "Más detalle técnico tiende a empeorar la claridad; lo señalado es la dificultad para decidir, no la falta de información.",
+    "Encuestar con más frecuencia sin cambiar nada mide el problema, pero no lo resuelve, y puede cansar a los patrocinadores."
+  ],
+  "e": "Un ciclo de retroalimentación cumple su función solo si la información recibida se analiza, se convierte en acciones y se comunica a quienes la dieron, lo que se llama cerrar el ciclo. Así mejora la comunicación y se fortalece la confianza y la participación futura."
+},
+{
+  "id": "pm05-020",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "En las últimas tres retrospectivas, el equipo de un proyecto ágil propuso mejoras para la comunicación con soporte técnico, pero no se vio ninguna acción y ahora los integrantes participan cada vez menos. ¿Cuál es la MEJOR acción del director del proyecto?",
+  "o": [
+    "Convertir las mejoras en acciones con responsable y fecha, con seguimiento visible, e informar al equipo lo que se hizo",
+    "Sustituir las retrospectivas por encuestas anónimas, para que los integrantes puedan expresarse con mayor libertad sobre estos temas",
+    "Recordar al equipo que la participación en la retrospectiva es una obligación de la ceremonia y registrar la asistencia",
+    "Esperar a que el propietario del producto incluya las mejoras en el backlog del producto cuando disponga de capacidad"
+  ],
+  "m": 1,
+  "w": [
+    "Cambiar el formato no atiende la causa: la gente se desanimó por no ver resultados, y una encuesta anónima tampoco generaría acciones por sí sola.",
+    "Exigir asistencia obtiene presencia, no compromiso; el desinterés viene de la falta de seguimiento, y la presión puede reducir aún más la franqueza.",
+    "Esperar a que haya capacidad deja las mejoras sin dueño ni fecha y repite el patrón que causó el desánimo; las acciones deben planificarse y verse."
+  ],
+  "e": "La retroalimentación genera valor cuando se actúa sobre ella y se informa lo hecho, lo que se llama cerrar el ciclo. Sin acciones visibles, las personas pierden confianza en el proceso y dejan de aportar; por eso el director debe asegurar responsables, fechas y seguimiento."
+},
+{
+  "id": "pm05-021",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Un proyecto predictivo de ampliación de una red hospitalaria recibe fondos de un organismo público que exige informes trimestrales con un formato y contenido específicos. ¿Qué debe hacer el director del proyecto desde el inicio para comprender estos requisitos de reporte?",
+  "o": [
+    "Obtener del organismo los requisitos de contenido, formato y calendario de sus informes y llevarlos al plan de comunicaciones",
+    "Preparar un informe trimestral con la estructura habitual de la organización y corregirlo solo si el organismo lo rechaza formalmente",
+    "Esperar a que el organismo envíe su primera observación formal para conocer qué datos le hacen falta en los informes",
+    "Asumir que los requisitos son los mismos que los de otros proyectos financiados con fondos públicos anteriormente"
+  ],
+  "m": 1,
+  "w": [
+    "Probar con una estructura propia y corregir tras un rechazo arriesga incumplir una condición del financiamiento y genera retrabajo evitable.",
+    "Esperar una observación formal convierte un requisito que se puede conocer de antemano en un incumplimiento; el director debe averiguarlo de forma proactiva.",
+    "Suponer que son iguales a los de otros proyectos puede ser falso, y un detalle de formato distinto podría comprometer el financiamiento."
+  ],
+  "e": "Comprender los requisitos de reporte implica preguntar de forma proactiva a quien los exige qué contenido, formato y frecuencia necesita, e incorporarlos al plan de comunicaciones. Así se planifica desde el inicio la recopilación de los datos requeridos."
+},
+{
+  "id": "pm05-022",
+  "d": "people",
+  "t": "people-t08",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "El patrocinador de un proyecto ágil pide un informe semanal de avance, aunque el equipo ya publica el gráfico de avance acumulado del backlog. ¿Qué debe hacer primero el director del proyecto?",
+  "o": [
+    "Preguntar al patrocinador qué decisiones necesita tomar con el informe y qué información le haría falta para ellas",
+    "Enviar el informe semanal tradicional con porcentajes de avance, aunque no refleje bien el trabajo del equipo ágil",
+    "Explicar al patrocinador que el gráfico existente sustituye cualquier informe y que no se elaborarán otros documentos",
+    "Pedir a los desarrolladores que estimen cada semana el porcentaje de avance de cada una de las historias de usuario"
+  ],
+  "m": 1,
+  "w": [
+    "Producir un informe que no refleja el trabajo ágil gasta esfuerzo en datos engañosos, sin saber qué necesita realmente el patrocinador.",
+    "Rechazar la solicitud ignora una necesidad legítima de información; sin conocerla no se puede afirmar que el gráfico existente sea suficiente.",
+    "Estimar porcentajes por historia añade carga y una exactitud aparente, y no aclara qué decisión necesita respaldar el patrocinador."
+  ],
+  "e": "Entender un requisito de reporte empieza por conocer la necesidad detrás de él: qué decisiones apoya y qué información la sostiene. Con esa claridad se determina si basta el gráfico de avance acumulado o si conviene complementarlo, sin crear reportes redundantes."
+},
+{
+  "id": "pm05-023",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "h",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "En un proyecto predictivo de construcción, el director ejecutivo quiere ver el estado en una sola página, mientras el comité técnico exige detalle de costos y cronograma por paquete de trabajo. Ambos reciben hoy el mismo informe de cuarenta páginas y ninguno está conforme. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Elaborar un resumen ejecutivo con indicadores clave del valor ganado y un anexo detallado para el comité técnico",
+    "Reducir el informe a veinte páginas con la información común a ambos y omitir los detalles específicos de cada grupo de lectores",
+    "Entregar al director ejecutivo solo el resumen y dar el detalle únicamente cuando el comité técnico lo solicite de forma expresa",
+    "Elaborar dos informes independientes, cada uno con datos recopilados por separado, para evitar conflictos entre los dos grupos"
+  ],
+  "m": 1,
+  "w": [
+    "Un informe de compromiso no satisface a ninguno: sigue siendo largo para el director ejecutivo y carece del detalle que necesita el comité técnico.",
+    "Dar el detalle solo cuando se pida hace depender al comité técnico de solicitudes y limita su seguimiento regular del costo y el cronograma.",
+    "Recopilar datos por separado para dos informes duplica el esfuerzo y puede producir cifras inconsistentes entre ambos grupos."
+  ],
+  "e": "Los reportes eficaces se adaptan a cada audiencia: los ejecutivos necesitan una vista resumida orientada a decisiones, y los técnicos requieren detalle. Un resumen con indicadores de valor ganado y un anexo, generados desde los mismos datos, satisface ambas necesidades con consistencia."
+},
+{
+  "id": "pm05-024",
+  "d": "people",
+  "t": "people-t08",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "Un proyecto híbrido de implementación de un sistema de gestión de pacientes tiene hitos contractuales fijos y desarrollo del software por iteraciones. El patrocinador dice que los informes actuales no le dejan ver si llegarán a la fecha comprometida. ¿Qué tipo de reporte debe crear el director del proyecto?",
+  "o": [
+    "Un tablero único que relacione el avance del backlog con los hitos de la línea base y proyecte la fecha probable de entrega",
+    "Dos informes separados, uno con los hitos y otro con las iteraciones, para que cada equipo conserve su método propio de medición",
+    "Un informe que muestre solo los hitos contractuales, que son los compromisos que más interesan al patrocinador",
+    "Un informe que muestre solo la velocidad del equipo en cada iteración, por ser la medida más objetiva de avance"
+  ],
+  "m": 1,
+  "w": [
+    "Dos informes separados obligan al patrocinador a unir por sí mismo la información y no responden a su pregunta sobre si se llegará a la fecha.",
+    "Los hitos solos indican qué se prometió, no cuánto trabajo falta; sin el avance real del backlog no se puede anticipar si se cumplirá.",
+    "La velocidad por sí sola no se conecta con los hitos contractuales ni con la fecha comprometida; es una métrica del equipo, no un pronóstico."
+  ],
+  "e": "Un reporte alineado con las expectativas del patrocinador responde a su pregunta de decisión. En entornos híbridos eso implica integrar medidas ágiles de avance con hitos predictivos y mostrar un pronóstico, en lugar de entregar vistas aisladas."
+},
+{
+  "id": "pm05-025",
+  "d": "people",
+  "t": "people-t08",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-people-t08"],
+  "q": "El comité de control de cambios de un proyecto predictivo de manufactura evaluará el jueves una solicitud para modificar el alcance. Como director del proyecto, usted apoya el proceso de gobernanza. ¿Qué debe entregar al comité antes de la reunión?",
+  "o": [
+    "Un análisis del impacto de la solicitud en alcance, cronograma, costo, calidad y riesgos, con una recomendación fundamentada",
+    "La solicitud de cambio original del solicitante, para que el comité forme su criterio sin influencia del director del proyecto",
+    "Un resumen del costo del cambio, dado que el presupuesto es el único factor que el comité necesita considerar",
+    "Una propuesta de aprobación inmediata, para no demorar el trabajo del equipo que depende de que el cambio se autorice"
+  ],
+  "m": 1,
+  "w": [
+    "La solicitud sin análisis obliga al comité a decidir sin conocer las consecuencias; el director debe aportar información objetiva para decidir.",
+    "El costo es solo una dimensión; un cambio de alcance también afecta cronograma, calidad y riesgos, y omitirlos lleva a una decisión parcial.",
+    "Presentar una propuesta de aprobación sin análisis presiona al comité y puede autorizar cambios con impactos no evaluados, lo que va contra el control integrado de cambios."
+  ],
+  "e": "Apoyar la gobernanza significa dar a quienes deciden información oportuna, objetiva y completa. En el control integrado de cambios, el análisis de impacto sobre las restricciones y los riesgos, junto con una recomendación, permite una decisión informada."
+}
+]}

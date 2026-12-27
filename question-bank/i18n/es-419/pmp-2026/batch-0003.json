@@ -1,0 +1,258 @@
+{
+ "questions": {
+  "pmp-2026-ai-original-business-environment-t03-17": {
+   "question": "Se ha aprobado una solicitud de cambio que agrega una nueva exportación de datos a un producto ágil. ¿Qué dos acciones debe tomar a continuación el director del proyecto? Elija DOS.",
+   "options": {
+    "A": "Informar solo al solicitante y dejar que los demás interesados se enteren del cambio por su cuenta",
+    "B": "Mantener sin cambios los documentos originales para que el equipo pueda compararlos después con el resultado final",
+    "C": "Informar a todos los interesados afectados sobre la decisión y su efecto en el alcance y el cronograma",
+    "D": "Esperar hasta la próxima revisión para ver si los interesados notan la nueva función de exportación en el producto",
+    "E": "Actualizar los elementos del backlog, los planes y los documentos afectados para reflejar el cambio aprobado"
+   },
+   "explanation": "Respuestas correctas: Informar a todos los interesados afectados sobre la decisión y su efecto en el alcance y el cronograma; Actualizar los elementos del backlog, los planes y los documentos afectados para reflejar el cambio aprobado\nUn cambio aprobado se comunica a todos los afectados y se refleja en los planes y los documentos.\nPor qué las otras opciones son incorrectas:\n- Esperar hasta la próxima revisión para ver si los interesados notan la nueva función de exportación en el producto: Esperar a que los interesados lo noten significa que las decisiones no se comunican y que las expectativas pueden ser erróneas.\n- Mantener sin cambios los documentos originales para que el equipo pueda compararlos después con el resultado final: Los documentos sin cambios hacen que los equipos trabajen con información desactualizada, aunque se guarde una copia como historial.\n- Informar solo al solicitante y dejar que los demás interesados se enteren del cambio por su cuenta: Informar solo al solicitante deja a las partes afectadas sin saber de cambios que tocan su trabajo."
+  },
+  "pmp-2026-ai-original-business-environment-t04-01": {
+   "question": "Un equipo scrum informa que un entorno de pruebas compartido no está disponible durante días seguidos y que el equipo no puede terminar sus historias. El scrum master lo ha planteado dos veces sin éxito. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Esperar a que el scrum master lo resuelva solo",
+    "B": "Extender el sprint para dar más tiempo",
+    "C": "Evaluar el impacto del impedimento, priorizarlo e intervenir con los responsables del entorno para eliminarlo",
+    "D": "Decir al equipo que trabaje en otras historias"
+   },
+   "explanation": "Respuesta correcta: Evaluar el impacto del impedimento, priorizarlo e intervenir con los responsables del entorno para eliminarlo\nEvaluar y priorizar los impedimentos y luego intervenir ante quienes pueden resolverlos es la función del director del proyecto para eliminar bloqueos.\nPor qué las otras opciones son incorrectas:\n- Decir al equipo que trabaje en otras historias: Cambiar de trabajo no elimina el impedimento y oculta la causa.\n- Esperar a que el scrum master lo resuelva solo: Dejarlo en manos del scrum master ignora que el director tiene influencia para eliminarlo.\n- Extender el sprint para dar más tiempo: Extender el sprint trata el síntoma y retrasa la retroalimentación."
+  },
+  "pmp-2026-ai-original-business-environment-t04-02": {
+   "question": "Se materializó el riesgo de que un proveedor clave entregara tarde, y el proveedor lleva ahora dos semanas de retraso, lo que afecta la ruta crítica. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Mantenerlo en el registro de riesgos y revisarlo más tarde, hasta que el retraso crezca lo suficiente como para afectar la fecha de entrega",
+    "B": "Reconocer que ahora es un problema, trabajar con los interesados en la resolución y actualizar el plan",
+    "C": "Esperar a que el proveedor entregue",
+    "D": "Ocultar el retraso al patrocinador"
+   },
+   "explanation": "Respuesta correcta: Reconocer que ahora es un problema, trabajar con los interesados en la resolución y actualizar el plan\nCuando un riesgo ocurre, se convierte en un problema. El director del proyecto lo gestiona con los interesados pertinentes y actualiza el plan.\nPor qué las otras opciones son incorrectas:\n- Mantenerlo en el registro de riesgos y revisarlo más tarde, hasta que el retraso crezca lo suficiente como para afectar la fecha de entrega: Un riesgo materializado es un problema y requiere acción, no solo monitoreo.\n- Esperar a que el proveedor entregue: Esperar deja el retraso sin control.\n- Ocultar el retraso al patrocinador: Ocultarlo elimina la posibilidad de recibir ayuda del patrocinador."
+  },
+  "pmp-2026-ai-original-business-environment-t04-03": {
+   "question": "El equipo enumera diez impedimentos con distintos efectos en la entrega. El director del proyecto tiene influencia y tiempo limitados. ¿Cómo deben manejarse los impedimentos?",
+   "options": {
+    "A": "Priorizarlos según su impacto en la entrega y atender primero los más altos",
+    "B": "Pedir al equipo que los resuelva todos por su cuenta",
+    "C": "Atenderlos en el orden en que los reportaron los miembros del equipo",
+    "D": "Atender primero los más fáciles para mostrar avance"
+   },
+   "explanation": "Respuesta correcta: Priorizarlos según su impacto en la entrega y atender primero los más altos\nLos impedimentos se priorizan según su impacto para que el esfuerzo se dirija a lo que desbloquea más valor.\nPor qué las otras opciones son incorrectas:\n- Atenderlos en el orden en que los reportaron los miembros del equipo: El orden de reporte no refleja la importancia.\n- Atender primero los más fáciles para mostrar avance: Los fáciles pueden tener poco efecto en la entrega.\n- Pedir al equipo que los resuelva todos por su cuenta: El equipo no puede resolver los problemas que requieren una autoridad externa."
+  },
+  "pmp-2026-ai-original-business-environment-t04-04": {
+   "question": "Un proyecto predictivo tiene un problema recurrente: las aprobaciones del departamento legal tardan tres semanas y retrasan las adquisiciones. El director del proyecto lo ha planteado individualmente cada vez. ¿Qué debe hacerse para reducir el efecto?",
+   "options": {
+    "A": "Seguir solicitando aprobaciones más rápidas cada vez",
+    "B": "Acordar con el área legal una estrategia de intervención, como tiempos de revisión definidos o una participación temprana, y darle seguimiento",
+    "C": "Omitir la aprobación legal",
+    "D": "Aceptar el retraso en los planes futuros sin discutirlo"
+   },
+   "explanation": "Respuesta correcta: Acordar con el área legal una estrategia de intervención, como tiempos de revisión definidos o una participación temprana, y darle seguimiento\nUn impedimento recurrente requiere una intervención estructural acordada con el responsable de la causa, y un seguimiento para confirmar que funciona.\nPor qué las otras opciones son incorrectas:\n- Seguir solicitando aprobaciones más rápidas cada vez: Repetir solicitudes individuales no cambia el proceso.\n- Omitir la aprobación legal: Omitir la aprobación rompe la gobernanza y arriesga una exposición legal.\n- Aceptar el retraso en los planes futuros sin discutirlo: Aceptarlo sin discusión deja el impedimento en su lugar."
+  },
+  "pmp-2026-ai-original-business-environment-t04-05": {
+   "question": "Un equipo de proyecto resolvió un impedimento, pero el mismo bloqueo vuelve en distintas formas cada mes. ¿Qué dos acciones ayudan a asegurar que los impedimentos se atiendan de forma continua? Elija DOS.",
+   "options": {
+    "A": "Informar solo los impedimentos que pueden resolverse de inmediato e ignorar los demás",
+    "B": "Dejar el asunto en manos del patrocinador y no dar seguimiento al estado de los impedimentos",
+    "C": "Analizar los bloqueos recurrentes para encontrar las causas raíz y acordar soluciones duraderas",
+    "D": "Cerrar cada elemento en cuanto se reporta para que el registro no se vuelva demasiado largo",
+    "E": "Mantener un registro de impedimentos revisado en los eventos periódicos del equipo"
+   },
+   "explanation": "Respuestas correctas: Mantener un registro de impedimentos revisado en los eventos periódicos del equipo; Analizar los bloqueos recurrentes para encontrar las causas raíz y acordar soluciones duraderas\nUn registro de impedimentos revisado y el análisis de causas raíz permiten al equipo atender los bloqueos recurrentes y verificar que las soluciones funcionan.\nPor qué las otras opciones son incorrectas:\n- Cerrar cada elemento en cuanto se reporta para que el registro no se vuelva demasiado largo: Cerrar al momento de reportar elimina el seguimiento antes de la resolución.\n- Informar solo los impedimentos que pueden resolverse de inmediato e ignorar los demás: Informar solo lo que se puede resolver oculta las restricciones reales.\n- Dejar el asunto en manos del patrocinador y no dar seguimiento al estado de los impedimentos: El patrocinador no puede actuar sobre los bloqueos sin información ni análisis."
+  },
+  "pmp-2026-ai-original-business-environment-t04-06": {
+   "question": "Una gerente bloquea a un miembro clave del equipo y se niega a liberarlo para una tarea crítica. El director del proyecto no tiene autoridad sobre esa gerente. ¿Qué debe hacerse?",
+   "options": {
+    "A": "Hablar con la gerente sobre el efecto en el proyecto y, de ser necesario, escalar por la vía de gobernanza acordada",
+    "B": "Reasignar el trabajo a alguien menos calificado",
+    "C": "Indicar al miembro del equipo que ignore a la gerente",
+    "D": "Retrasar la tarea indefinidamente"
+   },
+   "explanation": "Respuesta correcta: Hablar con la gerente sobre el efecto en el proyecto y, de ser necesario, escalar por la vía de gobernanza acordada\nCuando un impedimento depende de alguien fuera de la autoridad del director del proyecto, la colaboración y el escalamiento por la gobernanza son el camino adecuado.\nPor qué las otras opciones son incorrectas:\n- Reasignar el trabajo a alguien menos calificado: Reasignar a personal menos calificado arriesga la calidad y genera retrasos.\n- Indicar al miembro del equipo que ignore a la gerente: Ignorar a la gerente crea conflicto y perjudica al miembro del equipo.\n- Retrasar la tarea indefinidamente: Un retraso indefinido deja el problema sin resolver."
+  },
+  "pmp-2026-ai-original-business-environment-t04-07": {
+   "question": "Un proyecto híbrido tiene un problema que el patrocinador, el cliente y el equipo ven cada uno de manera distinta. El director del proyecto quiere resolverlo. ¿Cuál es el mejor enfoque?",
+   "options": {
+    "A": "Posponerlo hasta que el problema crezca",
+    "B": "Elegir la visión del equipo porque está cerca del trabajo y comprende todos los detalles técnicos",
+    "C": "Colaborar con los interesados pertinentes para acordar el problema y el enfoque para resolverlo",
+    "D": "Elegir la visión del patrocinador y actuar en consecuencia"
+   },
+   "explanation": "Respuesta correcta: Colaborar con los interesados pertinentes para acordar el problema y el enfoque para resolverlo\nResolver los problemas requiere una comprensión compartida del problema y un acuerdo sobre el enfoque entre los interesados involucrados.\nPor qué las otras opciones son incorrectas:\n- Elegir la visión del patrocinador y actuar en consecuencia: Elegir solo la visión del patrocinador puede no resolver el problema que ve el cliente.\n- Elegir la visión del equipo porque está cerca del trabajo y comprende todos los detalles técnicos: La visión del equipo puede pasar por alto las preocupaciones del cliente o del patrocinador.\n- Posponerlo hasta que el problema crezca: Esperar aumenta el costo y la complejidad."
+  },
+  "pmp-2026-ai-original-business-environment-t04-08": {
+   "question": "El director del proyecto ve que acaba de ocurrir un riesgo con un disparador y que la respuesta planificada no se había probado. ¿Qué acción debe tomarse primero?",
+   "options": {
+    "A": "Confirmar que el riesgo se materializó, evaluar el impacto y decidir la respuesta con las personas involucradas",
+    "B": "Activar todos los planes de contingencia del proyecto",
+    "C": "Cerrar el riesgo porque ya ocurrió",
+    "D": "Ignorar el disparador"
+   },
+   "explanation": "Respuesta correcta: Confirmar que el riesgo se materializó, evaluar el impacto y decidir la respuesta con las personas involucradas\nReconocer que un riesgo se convirtió en problema comienza con la confirmación y la evaluación del impacto, y luego la colaboración en la respuesta.\nPor qué las otras opciones son incorrectas:\n- Cerrar el riesgo porque ya ocurrió: Un riesgo que ocurrió necesita una respuesta y no se cierra.\n- Activar todos los planes de contingencia del proyecto: Activar todas las contingencias desperdicia recursos y puede causar daño.\n- Ignorar el disparador: Ignorar un disparador deja el efecto sin gestionar."
+  },
+  "pmp-2026-ai-original-business-environment-t04-09": {
+   "question": "Un bloqueo del equipo es que el propietario del producto casi nunca está disponible para responder preguntas, por lo que las historias quedan en espera. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Plantear el impacto al propietario del producto y acordar su disponibilidad o un delegado que resuelva las preguntas",
+    "B": "Retirar las historias del sprint",
+    "C": "Pedir al equipo que adivine las respuestas a las preguntas abiertas y siga trabajando en las historias para mantener el ritmo",
+    "D": "Reemplazar al propietario del producto sin discutirlo"
+   },
+   "explanation": "Respuesta correcta: Plantear el impacto al propietario del producto y acordar su disponibilidad o un delegado que resuelva las preguntas\nUn responsable de decisiones no disponible es un impedimento común, y la solución es acordar su disponibilidad o una delegación.\nPor qué las otras opciones son incorrectas:\n- Pedir al equipo que adivine las respuestas a las preguntas abiertas y siga trabajando en las historias para mantener el ritmo: Adivinar lleva a retrabajo y a resultados equivocados.\n- Reemplazar al propietario del producto sin discutirlo: Reemplazar sin discutir perturba el rol y puede no resolver la disponibilidad.\n- Retirar las historias del sprint: Retirar historias no atiende el bloqueo de fondo."
+  },
+  "pmp-2026-ai-original-business-environment-t04-10": {
+   "question": "Después de resolver un impedimento, el director del proyecto quiere asegurarse de que los bloqueos no vuelvan. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Dar seguimiento solo a los impedimentos que informen directamente el patrocinador u otros interesados de alto nivel",
+    "B": "Cerrar el tema de forma permanente",
+    "C": "Suponer que el impedimento no volverá",
+    "D": "Reevaluar con regularidad para confirmar que el impedimento sigue eliminado y que los nuevos se detectan temprano"
+   },
+   "explanation": "Respuesta correcta: Reevaluar con regularidad para confirmar que el impedimento sigue eliminado y que los nuevos se detectan temprano\nLa gestión de impedimentos es continua. La reevaluación periódica confirma que las soluciones se mantienen y detecta pronto los nuevos bloqueos.\nPor qué las otras opciones son incorrectas:\n- Cerrar el tema de forma permanente: El cierre permanente ignora que las condiciones cambian.\n- Suponer que el impedimento no volverá: Suponer impide la detección temprana.\n- Dar seguimiento solo a los impedimentos que informen directamente el patrocinador u otros interesados de alto nivel: Limitarse a una sola fuente pasa por alto los bloqueos del nivel del equipo."
+  },
+  "pmp-2026-ai-original-business-environment-t04-11": {
+   "question": "Un proyecto predictivo espera un permiso de construcción que la autoridad no ha emitido. Varios paquetes de trabajo no pueden comenzar, y el director del proyecto debe decidir cuánta atención merece el retraso. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Tratar el retraso como normal en los trámites de permisos y esperar a que la autoridad responda antes de cualquier otro análisis",
+    "B": "Decir al equipo que inicie de todos modos los paquetes de trabajo bloqueados y que solicite el permiso con una fecha posterior",
+    "C": "Mover el permiso al final de la lista, porque solo la autoridad puede resolver el problema y no el proyecto",
+    "D": "Evaluar el impacto del retraso en la ruta crítica, priorizarlo frente a otros impedimentos y hacerlo visible en el registro de problemas"
+   },
+   "explanation": "Respuesta correcta: Evaluar el impacto del retraso en la ruta crítica, priorizarlo frente a otros impedimentos y hacerlo visible en el registro de problemas\nLos impedimentos se evalúan por su impacto, se priorizan y se hacen visibles, para que el esfuerzo se dirija a los que más amenazan los objetivos.\nPor qué las otras opciones son incorrectas:\n- Tratar el retraso como normal en los trámites de permisos y esperar a que la autoridad responda antes de cualquier otro análisis: Esperar sin analizar puede dejar crecer un retraso en la ruta crítica sin un plan de respuesta.\n- Mover el permiso al final de la lista, porque solo la autoridad puede resolver el problema y no el proyecto: Una dependencia externa igualmente requiere seguimiento, y relegarla al final oculta su efecto en el cronograma.\n- Decir al equipo que inicie de todos modos los paquetes de trabajo bloqueados y que solicite el permiso con una fecha posterior: Iniciar trabajo sin permiso puede ser ilegal y exigir una demolición o multas más adelante."
+  },
+  "pmp-2026-ai-original-business-environment-t04-12": {
+   "question": "Los miembros de un equipo de un proyecto ágil mencionan bloqueos en las reuniones diarias, pero nadie los registra y varios se han repetido durante semanas. Los interesados no saben qué frena al equipo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Decir al equipo que resuelva sus propios bloqueos sin participación del director del proyecto ni de los interesados",
+    "B": "Pedir al equipo que deje de mencionar los bloqueos en las reuniones diarias y que los envíe al director del proyecto en un mensaje privado, una vez por semana",
+    "C": "Esperar hasta la retrospectiva y tratar todos los bloqueos juntos en una sola discusión que cierre el sprint",
+    "D": "Mantener una lista visible de impedimentos, ordenada por su efecto en el objetivo del sprint, y revisarla con regularidad con el equipo"
+   },
+   "explanation": "Respuesta correcta: Mantener una lista visible de impedimentos, ordenada por su efecto en el objetivo del sprint, y revisarla con regularidad con el equipo\nLos impedimentos se priorizan y se hacen visibles para que el equipo y los interesados vean qué frena el trabajo y actúen.\nPor qué las otras opciones son incorrectas:\n- Pedir al equipo que deje de mencionar los bloqueos en las reuniones diarias y que los envíe al director del proyecto en un mensaje privado, una vez por semana: Los mensajes privados ocultan los problemas al equipo y a los interesados y no ayudan a priorizarlos.\n- Esperar hasta la retrospectiva y tratar todos los bloqueos juntos en una sola discusión que cierre el sprint: Esperar a la retrospectiva deja los bloqueos vigentes durante semanas y reduce la entrega del equipo.\n- Decir al equipo que resuelva sus propios bloqueos sin participación del director del proyecto ni de los interesados: El equipo no puede eliminar los bloqueos que escapan a su control, y el rol del director del proyecto es ayudar con ellos."
+  },
+  "pmp-2026-ai-original-business-environment-t04-13": {
+   "question": "Un proyecto híbrido no puede iniciar las pruebas porque el equipo especializado llegará cinco semanas más tarde de lo planificado. De lo contrario, el equipo de pruebas estaría inactivo. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Pedir al patrocinador que cancele el pedido y compre de inmediato otro tipo de equipo a otro proveedor, y aceptar el nuevo plazo de entrega",
+    "B": "Considerar opciones como negociar una entrega anticipada, alquilar equipo o reordenar el trabajo, y aplicar la estrategia más adecuada",
+    "C": "Reducir el alcance de las pruebas en silencio para que el proyecto aún pueda terminar dentro de las fechas originales",
+    "D": "Esperar el equipo y dejar que el equipo de pruebas dedique las cinco semanas a cualquier trabajo disponible que encuentre"
+   },
+   "explanation": "Respuesta correcta: Considerar opciones como negociar una entrega anticipada, alquilar equipo o reordenar el trabajo, y aplicar la estrategia más adecuada\nSe elige una estrategia para eliminar o minimizar un impedimento entre las opciones disponibles y luego se aplica.\nPor qué las otras opciones son incorrectas:\n- Esperar el equipo y dejar que el equipo de pruebas dedique las cinco semanas a cualquier trabajo disponible que encuentre: Esperar pasivamente desperdicia la capacidad del equipo y acepta un retraso que podría reducirse.\n- Pedir al patrocinador que cancele el pedido y compre de inmediato otro tipo de equipo a otro proveedor, y aceptar el nuevo plazo de entrega: Cancelar el pedido sin análisis puede costar más y añadir un retraso aún mayor.\n- Reducir el alcance de las pruebas en silencio para que el proyecto aún pueda terminar dentro de las fechas originales: Reducir el alcance en silencio oculta el efecto a los interesados y arriesga problemas de calidad más adelante."
+  },
+  "pmp-2026-ai-original-business-environment-t04-14": {
+   "question": "Un equipo ágil tuvo hace dos sprints un bloqueo causado por la falta de un derecho de acceso, y el director del proyecto gestionó una solución temporal. Cada semana aparecen nuevos bloqueos. ¿Cómo debe manejar el director del proyecto la lista de impedimentos?",
+   "options": {
+    "A": "Considerar el problema de acceso cerrado definitivamente y centrarse solo en los nuevos bloqueos que aparezcan cada semana",
+    "B": "Revisar con regularidad los impedimentos abiertos, comprobar que la solución anterior funciona y actualizar la lista a medida que cambia la situación",
+    "C": "Delegar los impedimentos en un miembro del equipo y pedir un informe solo al final del proyecto",
+    "D": "Esperar a que un bloqueo haya detenido al equipo varios días antes de examinar su causa y su solución, y luego consultar al patrocinador"
+   },
+   "explanation": "Respuesta correcta: Revisar con regularidad los impedimentos abiertos, comprobar que la solución anterior funciona y actualizar la lista a medida que cambia la situación\nLos impedimentos se reevalúan de forma continua para confirmar que los bloqueos se están atendiendo y que las soluciones anteriores siguen funcionando.\nPor qué las otras opciones son incorrectas:\n- Considerar el problema de acceso cerrado definitivamente y centrarse solo en los nuevos bloqueos que aparezcan cada semana: Una solución temporal puede fallar, y cerrar el problema sin comprobarlo puede hacer volver el bloqueo.\n- Esperar a que un bloqueo haya detenido al equipo varios días antes de examinar su causa y su solución, y luego consultar al patrocinador: Esperar a que el trabajo se detenga pierde la oportunidad de actuar temprano y aumenta el retraso.\n- Delegar los impedimentos en un miembro del equipo y pedir un informe solo al final del proyecto: Delegar con un informe solo al final no da supervisión ni oportunidad de corregir el rumbo."
+  },
+  "pmp-2026-ai-original-business-environment-t04-15": {
+   "question": "El registro de riesgos de un proyecto predictivo incluye un retraso del proveedor como riesgo medio. Esta mañana el proveedor confirmó que la entrega se retrasará tres semanas. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Cerrar la entrada del registro de riesgos y no tomar más acciones, ya que el proveedor ya dijo qué ocurrirá, y seguir adelante",
+    "B": "Esperar a que el proveedor proponga una solución y considerar el problema cuando llegue la propuesta",
+    "C": "Mantener el elemento en el registro de riesgos con la misma probabilidad, porque el registro es el lugar para este asunto",
+    "D": "Reconocer que el riesgo se ha convertido en un problema, registrarlo en el registro de problemas e iniciar la respuesta planificada con los interesados"
+   },
+   "explanation": "Respuesta correcta: Reconocer que el riesgo se ha convertido en un problema, registrarlo en el registro de problemas e iniciar la respuesta planificada con los interesados\nCuando un riesgo ocurre, se convierte en un problema, y el director del proyecto lo gestiona con la respuesta acordada para esa situación.\nPor qué las otras opciones son incorrectas:\n- Mantener el elemento en el registro de riesgos con la misma probabilidad, porque el registro es el lugar para este asunto: Un riesgo que ocurrió ya no es incierto, por lo que necesita gestión de problemas y no la calificación anterior.\n- Cerrar la entrada del registro de riesgos y no tomar más acciones, ya que el proveedor ya dijo qué ocurrirá, y seguir adelante: Cerrar la entrada sin actuar abandona un problema conocido con impacto en el cronograma y el costo.\n- Esperar a que el proveedor proponga una solución y considerar el problema cuando llegue la propuesta: Esperar pasivamente deja al proyecto sin su propio plan y da al proveedor el control de la respuesta."
+  },
+  "pmp-2026-ai-original-business-environment-t04-16": {
+   "question": "Un proyecto híbrido recibió lotes de componentes que no pasan la inspección, y el proveedor y el equipo de calidad se culpan mutuamente. La producción depende de los lotes. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Reemplazar al proveedor de inmediato y decir al equipo de producción que use mientras tanto los componentes defectuosos",
+    "B": "Dejar que el equipo de calidad maneje la disputa por sí solo, porque el problema se refiere a los resultados de la inspección, e informar cuando termine",
+    "C": "Reunir al proveedor, al equipo de calidad y al patrocinador para acordar los hechos y un enfoque para resolver el problema",
+    "D": "Esperar a que el proveedor envíe una carta de explicación antes de cualquier conversación con el equipo de calidad"
+   },
+   "explanation": "Respuesta correcta: Reunir al proveedor, al equipo de calidad y al patrocinador para acordar los hechos y un enfoque para resolver el problema\nLos problemas se resuelven trabajando con los interesados pertinentes en un enfoque acordado, basado en hechos compartidos.\nPor qué las otras opciones son incorrectas:\n- Dejar que el equipo de calidad maneje la disputa por sí solo, porque el problema se refiere a los resultados de la inspección, e informar cuando termine: El problema también afecta a la producción, al cronograma y al contrato, por lo que el equipo de calidad no puede decidirlo solo.\n- Reemplazar al proveedor de inmediato y decir al equipo de producción que use mientras tanto los componentes defectuosos: Usar componentes defectuosos incumple los requisitos de calidad, y reemplazar al proveedor sin hechos puede costar más.\n- Esperar a que el proveedor envíe una carta de explicación antes de cualquier conversación con el equipo de calidad: Esperar una carta retrasa el trabajo, y los hechos no están acordados por quienes deben actuar."
+  },
+  "pmp-2026-ai-original-business-environment-t04-17": {
+   "question": "Un equipo ágil no puede probar su trabajo porque el entorno de pruebas compartido no está disponible desde hace tres días, y el objetivo del sprint está en riesgo. ¿Qué dos acciones debe tomar el director del proyecto? Elija DOS.",
+   "options": {
+    "A": "Esperar a que el responsable del entorno resuelva el problema y mantener el bloqueo fuera de los informes de las reuniones diarias",
+    "B": "Decir al equipo que posponga el objetivo del sprint sin preguntar si el entorno puede restablecerse",
+    "C": "Evaluar cómo afecta el trabajo bloqueado al objetivo del sprint y quién más depende del entorno",
+    "D": "Pedir a los miembros del equipo que construyan una copia privada del entorno, cueste lo que cueste y tarde lo que tarde, y la conserven después",
+    "E": "Elegir y aplicar una intervención, como escalar al responsable del entorno o una solución alternativa temporal"
+   },
+   "explanation": "Respuestas correctas: Evaluar cómo afecta el trabajo bloqueado al objetivo del sprint y quién más depende del entorno; Elegir y aplicar una intervención, como escalar al responsable del entorno o una solución alternativa temporal\nEl director del proyecto evalúa cuánto importa el impedimento y aplica una estrategia adecuada para eliminarlo o reducir sus efectos.\nPor qué las otras opciones son incorrectas:\n- Decir al equipo que posponga el objetivo del sprint sin preguntar si el entorno puede restablecerse: Posponer el objetivo sin intentar eliminar el bloqueo acepta una pérdida que quizá se pueda evitar.\n- Esperar a que el responsable del entorno resuelva el problema y mantener el bloqueo fuera de los informes de las reuniones diarias: Mantenerlo fuera de los informes oculta el problema y elimina la presión que ayudaría a resolverlo.\n- Pedir a los miembros del equipo que construyan una copia privada del entorno, cueste lo que cueste y tarde lo que tarde, y la conserven después: Las copias privadas pueden ser costosas e inconsistentes, y no atienden la causa compartida."
+  },
+  "pmp-2026-ai-original-business-environment-t05-01": {
+   "question": "Un director del proyecto comienza a planificar la migración de un centro de datos. El equipo enumera los riesgos mediante una lluvia de ideas, pero solo participó personal técnico. ¿Qué debe hacer el director del proyecto para mejorar la identificación de riesgos?",
+   "options": {
+    "A": "Esperar a que los riesgos aparezcan durante la ejecución",
+    "B": "Aceptar la lista porque el personal técnico conoce mejor el sistema",
+    "C": "Copiar la lista de riesgos de otro proyecto",
+    "D": "Involucrar a otros interesados y usar fuentes adicionales, como las lecciones aprendidas y las listas de verificación, para identificar más riesgos"
+   },
+   "explanation": "Respuesta correcta: Involucrar a otros interesados y usar fuentes adicionales, como las lecciones aprendidas y las listas de verificación, para identificar más riesgos\nLa identificación de riesgos recurre a personas y fuentes diversas para encontrar más riesgos con anticipación.\nPor qué las otras opciones son incorrectas:\n- Aceptar la lista porque el personal técnico conoce mejor el sistema: Otros interesados ven riesgos del negocio y de operación que el personal técnico puede pasar por alto.\n- Esperar a que los riesgos aparezcan durante la ejecución: Esperar significa que los riesgos se descubren cuando las respuestas son costosas.\n- Copiar la lista de riesgos de otro proyecto: La lista de otro proyecto puede no ajustarse a la situación."
+  },
+  "pmp-2026-ai-original-business-environment-t05-02": {
+   "question": "Un proyecto tiene 40 riesgos identificados y el equipo dispone de poco tiempo. El patrocinador quiere centrarse en los más importantes. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Analizar la probabilidad y el impacto para priorizar los riesgos y planificar respuestas para los de mayor prioridad",
+    "B": "Responder a los riesgos en orden alfabético",
+    "C": "Responder solo a los riesgos que mencione el patrocinador durante las reuniones mensuales de revisión con todo el equipo",
+    "D": "Responder a todos los riesgos por igual"
+   },
+   "explanation": "Respuesta correcta: Analizar la probabilidad y el impacto para priorizar los riesgos y planificar respuestas para los de mayor prioridad\nEl análisis de riesgos clasifica los riesgos por probabilidad e impacto, de modo que el esfuerzo se dirija a lo que importa.\nPor qué las otras opciones son incorrectas:\n- Responder a todos los riesgos por igual: Tratarlos por igual desperdicia esfuerzo en riesgos menores.\n- Responder a los riesgos en orden alfabético: El orden alfabético no guarda relación con la importancia.\n- Responder solo a los riesgos que mencione el patrocinador durante las reuniones mensuales de revisión con todo el equipo: Es posible que el patrocinador no conozca todos los riesgos significativos."
+  },
+  "pmp-2026-ai-original-business-environment-t05-03": {
+   "question": "Un equipo ágil revisa los riesgos solo al inicio del proyecto. Una nueva dependencia ha creado un riesgo que nadie monitorea. ¿Qué debe recomendar el director del proyecto?",
+   "options": {
+    "A": "Incluir la revisión de riesgos en los eventos periódicos del equipo, de modo que los riesgos se identifiquen, evalúen y sigan de forma continua",
+    "B": "Crear un nuevo plan de riesgos una vez al año",
+    "C": "Pedir al patrocinador que dé seguimiento a los riesgos",
+    "D": "Mantener sin cambios la lista original de riesgos porque el patrocinador la aprobó al inicio del proyecto"
+   },
+   "explanation": "Respuesta correcta: Incluir la revisión de riesgos en los eventos periódicos del equipo, de modo que los riesgos se identifiquen, evalúen y sigan de forma continua\nLa revisión periódica de riesgos en los eventos del equipo mantiene actualizado el panorama de riesgos, lo que se ajusta a un enfoque iterativo.\nPor qué las otras opciones son incorrectas:\n- Mantener sin cambios la lista original de riesgos porque el patrocinador la aprobó al inicio del proyecto: Una lista sin cambios no refleja los riesgos nuevos.\n- Crear un nuevo plan de riesgos una vez al año: Una vez al año es muy poco frecuente para el trabajo adaptativo.\n- Pedir al patrocinador que dé seguimiento a los riesgos: El patrocinador no puede dar seguimiento a los riesgos del nivel del equipo."
+  },
+  "pmp-2026-ai-original-business-environment-t05-04": {
+   "question": "Se necesita un plan de gestión de riesgos para un programa con varios proyectos y distintos niveles de apetito de riesgo. ¿Qué debe incluir el plan para ser útil?",
+   "options": {
+    "A": "Los nombres de las personas a quienes culpar si ocurren riesgos",
+    "B": "Una lista de todos los riesgos posibles que podrían afectar al proyecto, de los más probables a los menos probables",
+    "C": "Solo las preferencias de riesgo del patrocinador",
+    "D": "El enfoque, los roles, los umbrales, las categorías y la frecuencia de revisión acordados con los interesados"
+   },
+   "explanation": "Respuesta correcta: El enfoque, los roles, los umbrales, las categorías y la frecuencia de revisión acordados con los interesados\nEl plan de gestión de riesgos define cómo se gestionará el riesgo, incluidos los roles, los umbrales y la frecuencia de revisión.\nPor qué las otras opciones son incorrectas:\n- Una lista de todos los riesgos posibles que podrían afectar al proyecto, de los más probables a los menos probables: Una lista de riesgos es función del registro, no del plan.\n- Solo las preferencias de riesgo del patrocinador: Ignorar el apetito de los demás interesados deja el plan incompleto.\n- Los nombres de las personas a quienes culpar si ocurren riesgos: Asignar culpas no ayuda a gestionar el riesgo."
+  },
+  "pmp-2026-ai-original-business-environment-t05-05": {
+   "question": "Un proyecto para construir un almacén enfrenta el riesgo de que una tormenta dañe los materiales en el sitio. El director del proyecto decide que el equipo contratará un seguro que cubra la pérdida en lugar de cambiar el trabajo. ¿Qué estrategia de respuesta al riesgo es esta?",
+   "options": {
+    "A": "Aceptar",
+    "B": "Evitar",
+    "C": "Mitigar",
+    "D": "Transferir"
+   },
+   "explanation": "Respuesta correcta: Transferir\nEl seguro traslada las consecuencias financieras de un riesgo a otra parte, que es la estrategia de transferencia.\nPor qué las otras opciones son incorrectas:\n- Evitar: Evitar elimina la causa del riesgo, algo que el seguro no hace.\n- Aceptar: Aceptar significa asumir las consecuencias sin una respuesta, no contratar una cobertura.\n- Mitigar: Mitigar reduce la probabilidad o el impacto, mientras que el seguro traslada el efecto financiero a un tercero."
+  },
+  "pmp-2026-ai-original-business-environment-t05-06": {
+   "question": "Un proyecto híbrido tiene el riesgo de que la aprobación regulatoria se retrase, lo que afectaría el lanzamiento. El equipo podría preparar un plan de lanzamiento alternativo o iniciar antes el proceso de aprobación. ¿Qué dos acciones son respuestas adecuadas? Elija DOS.",
+   "options": {
+    "A": "Esperar a ver si la aprobación se retrasa antes de tomar cualquier acción sobre la fecha de lanzamiento",
+    "B": "Decir al patrocinador que el riesgo no concierne al proyecto porque el regulador controla la aprobación",
+    "C": "Eliminar el riesgo del registro porque es incierto y no se puede medir con precisión",
+    "D": "Preparar un plan de lanzamiento alternativo para reducir el impacto si ocurre un retraso",
+    "E": "Iniciar antes el proceso de aprobación para reducir la probabilidad de retraso"
+   },
+   "explanation": "Respuestas correctas: Iniciar antes el proceso de aprobación para reducir la probabilidad de retraso; Preparar un plan de lanzamiento alternativo para reducir el impacto si ocurre un retraso\nComenzar temprano reduce la probabilidad y un plan alternativo reduce el impacto, que son dos acciones de mitigación.\nPor qué las otras opciones son incorrectas:\n- Eliminar el riesgo del registro porque es incierto y no se puede medir con precisión: Eliminar un riesgo porque es incierto no tiene sentido, ya que los riesgos son inciertos por naturaleza.\n- Esperar a ver si la aprobación se retrasa antes de tomar cualquier acción sobre la fecha de lanzamiento: Esperar sin una respuesta acepta todo el impacto sin haberlo elegido.\n- Decir al patrocinador que el riesgo no concierne al proyecto porque el regulador controla la aprobación: El patrocinador necesita conocer los riesgos que afectan el lanzamiento."
+  },
+  "pmp-2026-ai-original-business-environment-t05-07": {
+   "question": "Un director del proyecto mantiene un registro de riesgos, pero nota que no se ha actualizado en dos meses y que algunos responsables ignoran cuáles son sus riesgos. ¿Qué debe hacer el director del proyecto?",
+   "options": {
+    "A": "Dejarlo sin cambios porque el plan fue aprobado",
+    "B": "Asignar todos los riesgos al director del proyecto",
+    "C": "Eliminar los riesgos que no han cambiado desde la última revisión para que el registro sea más corto y claro",
+    "D": "Revisar el registro con los responsables, actualizar los estados y establecer un ritmo de revisión regular"
+   },
+   "explanation": "Respuesta correcta: Revisar el registro con los responsables, actualizar los estados y establecer un ritmo de revisión regular\nUn registro de riesgos sigue siendo útil cuando se conocen los responsables y se revisa y actualiza con regularidad.\nPor qué las otras opciones son incorrectas:\n- Eliminar los riesgos que no han cambiado desde la última revisión para que el registro sea más corto y claro: Eliminar los riesgos sin cambios puede quitar los que siguen vigentes.\n- Dejarlo sin cambios porque el plan fue aprobado: Un registro desactualizado engaña a los interesados.\n- Asignar todos los riesgos al director del proyecto: Asignar todo al director elimina la responsabilidad de los responsables."
+  }
+ }
+}

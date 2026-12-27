@@ -1,0 +1,557 @@
+{"questions": [
+{
+  "id": "pr03-026",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "En un programa híbrido participan cinco proveedores con contratos diferentes. El director del proyecto quiere revisar periódicamente su desempeño de forma objetiva y comparable, usando métricas pactadas en los contratos como cumplimiento de plazos, calidad y capacidad de respuesta. ¿Qué herramienta es la más adecuada?",
+  "o": [
+    "Un cuadro de evaluación del proveedor con indicadores y umbrales acordados en el contrato",
+    "Una encuesta anónima de satisfacción que se aplique solo al equipo del proveedor",
+    "Un registro de lecciones aprendidas que se actualice cuando termine cada contrato",
+    "Una matriz de poder e interés que ubique a cada proveedor según su influencia"
+  ],
+  "m": 1,
+  "w": [
+    "Una encuesta al equipo del proveedor recoge su percepción interna y no mide el cumplimiento de plazos ni de calidad frente a lo pactado.",
+    "Las lecciones aprendidas se consolidan al cierre; la revisión periódica requiere un seguimiento continuo durante la vigencia del contrato.",
+    "La matriz de poder e interés sirve para planificar el involucramiento de interesados, no para evaluar con métricas objetivas el desempeño contractual."
+  ],
+  "e": "Un cuadro de evaluación del proveedor traduce las métricas y los niveles de servicio del contrato en indicadores comparables que se revisan con regularidad. Facilita detectar desvíos a tiempo, sustentar acciones correctivas y comparar a varios proveedores bajo criterios homogéneos."
+},
+{
+  "id": "pr03-027",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "El proveedor notifica que concluyó la instalación de un sistema de climatización en un hospital, y el contrato condiciona el pago final a que el trabajo cumpla las especificaciones. ¿Qué debe hacer el director del proyecto antes de aceptar formalmente y autorizar el pago?",
+  "o": [
+    "Inspeccionar los entregables frente a las especificaciones y a los criterios de aceptación del contrato",
+    "Autorizar el pago, porque la notificación del proveedor constituye prueba suficiente de conformidad",
+    "Esperar a que los usuarios del hospital reporten fallas durante el uso para decidir si acepta el trabajo",
+    "Pedir al proveedor un certificado propio de calidad y aceptar el trabajo con base en él"
+  ],
+  "m": 1,
+  "w": [
+    "La notificación del proveedor es una declaración de terminado, no una verificación; el comprador debe confirmar que se cumple lo pactado antes de pagar.",
+    "Aceptar sin verificar traslada el riesgo al hospital y debilita la posición del comprador para exigir correcciones dentro de los plazos del contrato.",
+    "Un certificado emitido por el propio proveedor no sustituye la verificación independiente del comprador frente a los criterios de aceptación pactados."
+  ],
+  "e": "Antes de la aceptación formal, el comprador verifica que los entregables cumplan lo estipulado mediante inspecciones, pruebas o auditorías, y documenta el resultado. La aceptación y el pago final deben depender de ese resultado y no solo de la declaración del proveedor."
+},
+{
+  "id": "pr03-028",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un contrato de desarrollo de un sistema exige una disponibilidad medida mínima de 99.5 % en los primeros treinta días para liberar el pago del hito, y en ese lapso el sistema registró 99.1 %. El proveedor alega que la diferencia es mínima y pide el pago completo. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Documentar el incumplimiento y aplicar el mecanismo de corrección que establece el contrato",
+    "Aprobar el pago del hito, ya que la diferencia es de apenas cuatro décimas porcentuales",
+    "Rechazar el sistema y rescindir el contrato de inmediato por no cumplir la disponibilidad",
+    "Renegociar de manera verbal el umbral de disponibilidad para facilitar el pago del hito"
+  ],
+  "m": 1,
+  "w": [
+    "Aprobar un pago condicionado a un criterio objetivo que no se cumplió sienta un precedente y debilita el contrato; las excepciones requieren un cambio formal.",
+    "Rescindir de inmediato es desproporcionado para un incumplimiento corregible; el contrato suele prever notificación y plazo de corrección antes de medidas extremas.",
+    "Un acuerdo verbal no tiene respaldo formal; cualquier cambio del umbral debe pasar por el control de cambios y quedar por escrito."
+  ],
+  "e": "Cuando el entregable no cumple los criterios de aceptación, el comprador debe documentar la no conformidad, notificarla al proveedor y activar los recursos pactados (corrección, retención de pagos, penalizaciones) sin modificar criterios de forma informal. Así se protege el objetivo del acuerdo dentro del marco contractual."
+},
+{
+  "id": "pr03-029",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un proveedor desarrolla incrementos de un producto bajo un contrato que paga por historias aceptadas. Al terminar la iteración, el propietario del producto duda si una historia presentada por el proveedor está realmente terminada. ¿Qué criterio debe usarse para decidir su aceptación?",
+  "o": [
+    "La definición de terminado y los criterios de aceptación acordados con el proveedor antes de empezar",
+    "La opinión del líder técnico del proveedor sobre la calidad del trabajo que su propio equipo realizó",
+    "El porcentaje de horas ya consumidas en la historia respecto de la estimación que hizo el proveedor",
+    "La cantidad de puntos de historia que el proveedor asignó durante el refinamiento del backlog"
+  ],
+  "m": 1,
+  "w": [
+    "La valoración del propio proveedor es subjetiva y parcial; la aceptación debe basarse en criterios objetivos previamente acordados.",
+    "Las horas consumidas miden esfuerzo, no cumplimiento; una historia puede gastar las horas estimadas sin estar terminada.",
+    "Los puntos de historia son estimaciones relativas de tamaño y no indican si la historia cumple su definición de terminado."
+  ],
+  "e": "La definición de terminado y los criterios de aceptación de cada historia, acordados con el proveedor antes de iniciar, dan una base objetiva para verificar que el incremento cumple el objetivo del acuerdo. Sirven también como condición para liberar pagos asociados a incrementos aceptados."
+},
+{
+  "id": "pr03-030",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un contrato híbrido paga al proveedor por hitos de un plan predictivo, pero el trabajo se entrega por incrementos en iteraciones de un tablero ágil. El director del proyecto busca que el pago refleje el avance real y no se libere por entregables incompletos. ¿Qué debe hacer?",
+  "o": [
+    "Atar cada pago de hito a incrementos aceptados según criterios objetivos fijados en el contrato",
+    "Pagar cada hito en la fecha prevista y regularizar las diferencias al momento del cierre del contrato",
+    "Pagar por las horas que el proveedor registre en el tablero durante cada iteración trabajada",
+    "Liberar el pago cuando el proveedor declare por escrito que el hito quedó completado"
+  ],
+  "m": 1,
+  "w": [
+    "Pagar por fecha sin verificar el avance libera dinero por trabajo no aceptado y deja la corrección para un momento en que ya no hay palanca de pago.",
+    "Pagar por horas registradas cambia la base del contrato hacia el esfuerzo y no asegura que se cumplan los entregables de cada hito.",
+    "La declaración del proveedor no sustituye la verificación del comprador; sin criterios objetivos de aceptación no hay control sobre lo entregado."
+  ],
+  "e": "En contratos híbridos conviene que los pagos por hitos dependan de incrementos aceptados con criterios objetivos, de modo que el plan predictivo del comprador y la entrega iterativa del proveedor queden conectados. Esto alinea los incentivos con el valor realmente entregado."
+}
+,
+{
+  "id": "pr03-031",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "En la negociación de las tarifas de un contrato de mantenimiento de equipos, el representante del proveedor se mantiene en una cifra y la conversación se vuelve tensa. El director del proyecto quiere lograr un acuerdo que beneficie a ambas partes. ¿Qué debe hacer?",
+  "o": [
+    "Centrarse en los intereses de ambas partes y proponer criterios objetivos, como tarifas del mercado",
+    "Mantener su posición inicial sin cambios hasta que el proveedor ceda, para no sentar un precedente",
+    "Aceptar la cifra del proveedor para preservar la relación y dar por cerrada la negociación cuanto antes",
+    "Interrumpir la reunión y pedir al patrocinador que asuma la negociación en su lugar"
+  ],
+  "m": 1,
+  "w": [
+    "Aferrarse a una posición convierte la negociación en una disputa competitiva y reduce la posibilidad de un acuerdo beneficioso para ambos.",
+    "Ceder por completo sacrifica los intereses del proyecto y no resuelve la diferencia de fondo sobre cuál es una tarifa justa.",
+    "Trasladar la negociación al patrocinador es una escalación prematura; el director del proyecto puede reconducir la conversación hacia intereses y datos."
+  ],
+  "e": "Una negociación eficaz se centra en intereses y no en posiciones, y usa criterios objetivos (referencias de mercado, índices, históricos) para llegar a un acuerdo en el que ambas partes ganan. Mantener la calma y separar a las personas del problema ayuda a avanzar cuando el ambiente se tensa."
+},
+{
+  "id": "pr03-032",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "El área jurídica propone que el contrato con un proveedor de desarrollo defina un alcance cerrado y penalice cualquier cambio. El propietario del producto sabe que las prioridades cambiarán en cada iteración. Como participante en la negociación, ¿qué debe plantear el director del proyecto?",
+  "o": [
+    "Un equipo de capacidad fija con libertad para reordenar el backlog del producto dentro de límites pactados",
+    "Un alcance cerrado acompañado de una lista exhaustiva de cambios permitidos con su precio por cada uno",
+    "Un contrato sin alcance ni límites de gasto, para que el propietario del producto decida con libertad",
+    "Un alcance cerrado con revisión mensual de cada solicitud de cambio por un comité de control"
+  ],
+  "m": 1,
+  "w": [
+    "Predecir y valorar todos los cambios posibles no es realista en un producto de prioridades inestables, y la lista se quedaría corta rápidamente.",
+    "Sin alcance ni límites el comprador pierde el control del gasto y el proveedor carece de un compromiso claro; la flexibilidad debe tener un marco contractual.",
+    "Una revisión mensual de cada cambio frena el reordenamiento del backlog en cada iteración y retrasa el valor que se busca entregar."
+  ],
+  "e": "En una negociación para trabajo adaptativo conviene pactar capacidad (tamaño del equipo, tarifa, ritmo) y un marco de gobierno del backlog en lugar de un alcance fijo. Así el comprador reordena prioridades dentro de límites conocidos y el proveedor obtiene un compromiso claro de dedicación."
+},
+{
+  "id": "pr03-033",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Durante la negociación de un contrato de desarrollo de producto por iteraciones, el patrocinador teme invertir en un proveedor sin saber si el producto generará valor. ¿Qué cláusula debe proponer el director del proyecto para limitar ese riesgo sin frenar la entrega ágil?",
+  "o": [
+    "Permitir terminar el contrato al cierre de cualquier iteración, con preaviso corto y sin penalización",
+    "Exigir el pago del valor total del contrato aun cuando se decida terminarlo de forma anticipada",
+    "Impedir cambios en la prioridad de las historias de usuario una vez que el contrato se haya firmado",
+    "Obligar al proveedor a entregar el alcance completo antes de realizar el primer pago"
+  ],
+  "m": 1,
+  "w": [
+    "Pagar el contrato completo aun al terminar antes elimina la posibilidad de salir si el valor no aparece; aumenta el riesgo del patrocinador.",
+    "Congelar prioridades impide adaptarse a lo aprendido en cada iteración, que es la manera de reducir el riesgo de valor.",
+    "Condicionar todo pago a la entrega completa desalienta al proveedor, encarece la oferta y contradice la entrega incremental por iteraciones."
+  ],
+  "e": "Las cláusulas de terminación por conveniencia al final de una iteración permiten al comprador reducir pérdidas si el producto no genera el valor esperado, y mantienen intacta la cadencia de entrega incremental. Es una forma contractual de gestionar el riesgo con inspección y adaptación continuas."
+},
+{
+  "id": "pr03-034",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "En una reunión de negociación, ambas partes acuerdan de palabra una extensión de dos semanas del plazo de entrega a cambio de un ajuste menor del precio. El proveedor ya inició su trabajo con el nuevo plazo. ¿Qué debe asegurar el director del proyecto?",
+  "o": [
+    "Que el acuerdo conste en una modificación escrita del contrato, firmada por quienes tienen autoridad",
+    "Que la minuta interna del proyecto registre el acuerdo verbal, sin necesidad de modificar el contrato",
+    "Que el proveedor confirme el acuerdo por mensaje de chat para dejar constancia de lo hablado",
+    "Que el nuevo plazo se refleje en el cronograma y que la formalización se haga cuando se realice el pago"
+  ],
+  "m": 1,
+  "w": [
+    "La minuta interna no obliga al proveedor; los cambios al plazo y al precio deben quedar en una enmienda del propio contrato.",
+    "Un mensaje de chat deja evidencia informal, pero no es una modificación contractual firmada por representantes autorizados.",
+    "Formalizar después del pago deja el acuerdo sin respaldo mientras se ejecuta el trabajo y aumenta el riesgo de disputas."
+  ],
+  "e": "Todo cambio negociado que afecte plazo, precio o alcance debe incorporarse mediante una modificación escrita del contrato, firmada por las partes autorizadas, conforme al control de cambios. Los acuerdos verbales carecen de fuerza contractual y generan riesgo de disputas."
+},
+{
+  "id": "pr03-035",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "El contrato del equipo externo que desarrolla un producto ágil vence en dos meses y el proveedor propone una tarifa 20 % mayor para renovarlo. Antes de reunirse con él, ¿qué debe definir el director del proyecto para fortalecer su posición en la negociación?",
+  "o": [
+    "Su mejor alternativa a un acuerdo negociado, como contratar a otro proveedor o internalizar al equipo",
+    "Un monto máximo que está dispuesto a pagar, para comunicárselo al proveedor desde el inicio",
+    "Las quejas acumuladas sobre el proveedor, para presentarlas al comienzo de la negociación",
+    "Una cláusula de renovación automática que obligue al proveedor a mantener la tarifa actual"
+  ],
+  "m": 1,
+  "w": [
+    "Revelar su límite máximo desde el principio entrega ventaja al proveedor y no mejora su posición; lo que fortalece es conocer sus alternativas reales.",
+    "Las quejas pueden servir como contexto, pero no construyen poder de negociación ni ofrecen una opción concreta si el proveedor no cede.",
+    "Esa cláusula no existe en el contrato vigente; no puede imponerse de forma unilateral y tampoco es una alternativa si fracasa la negociación."
+  ],
+  "e": "La mejor alternativa a un acuerdo negociado (MAAN) es la opción que tendría una parte si no se llega a un acuerdo. Conocerla fija el punto de retirada y da poder de negociación, porque permite rechazar ofertas peores que esa alternativa."
+}
+,
+{
+  "id": "pr03-036",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Una organización firmará un acuerdo de dos años con un proveedor cuyo equipo trabajará integrado al del producto, en iteraciones continuas. La relación será larga y depende de la confianza mutua. ¿Qué estrategia de negociación conviene al director del proyecto?",
+  "o": [
+    "Una estrategia colaborativa que busque beneficios mutuos y preserve la relación de largo plazo",
+    "Una estrategia competitiva que obtenga la mayor concesión posible en cada punto de la negociación",
+    "Una estrategia de evasión que posponga los temas difíciles hasta que surjan problemas",
+    "Una estrategia de acomodación que acepte todas las condiciones del proveedor"
+  ],
+  "m": 1,
+  "w": [
+    "Ganar cada punto desgasta la confianza que este vínculo largo requiere, y el proveedor reaccionará con menos compromiso durante la ejecución.",
+    "Postergar los temas difíciles deja riesgos sin resolver en el contrato y los traslada a la ejecución, cuando es más costoso corregirlos.",
+    "Aceptar todo puede dañar los intereses del proyecto y genera condiciones desequilibradas que tampoco sostienen una relación sana."
+  ],
+  "e": "Cuando la relación será prolongada y depende de la confianza, una negociación colaborativa busca acuerdos que satisfagan los intereses de ambos y construyan la relación. Las tácticas puramente competitivas o evasivas suelen deteriorar la cooperación necesaria durante la ejecución."
+},
+{
+  "id": "pr03-037",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Una empresa quiere contratar un servicio de desarrollo de una plataforma innovadora, pero no está segura de que el mercado la adoptará. Al definir su estrategia de negociación, ¿qué estructura contractual conviene proponer?",
+  "o": [
+    "Un compromiso inicial corto y opciones de ampliación que se ejercen si el valor se confirma",
+    "Un compromiso total por dos años a cambio del mayor descuento por volumen que ofrezca el proveedor",
+    "Un contrato de precio fijo por toda la plataforma antes de validar la aceptación del mercado",
+    "Un compromiso mínimo sin opciones, de modo que haya que licitar de nuevo después de cada iteración"
+  ],
+  "m": 1,
+  "w": [
+    "Comprometerse por dos años concentra la inversión antes de conocer la aceptación del mercado; el descuento no compensa el riesgo de desperdiciarla.",
+    "Un precio fijo por toda la plataforma exige definir el alcance de antemano, algo poco realista en un producto innovador, y compromete todo el presupuesto.",
+    "Volver a licitar tras cada iteración genera costos de transacción, pérdida de conocimiento acumulado y demoras que frenan la entrega."
+  ],
+  "e": "Los contratos con opciones, o con compromisos por etapas, permiten contratar poco al inicio y ampliar solo si los resultados demuestran valor. Es una estrategia de negociación que reduce el riesgo del comprador y mantiene la relación, con precios y condiciones de la ampliación pactados de antemano."
+},
+{
+  "id": "pr03-038",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un director de proyecto prepara la negociación con el proveedor de equipos de un proyecto híbrido. Su análisis indica que la fecha de entrega es crítica para los hitos del plan predictivo, mientras que el precio tiene margen de flexibilidad dentro del presupuesto. ¿Qué estrategia debe seguir?",
+  "o": [
+    "Priorizar los temas y conceder flexibilidad en precio a cambio de compromisos firmes sobre la fecha",
+    "Abrir la negociación con el precio como tema principal y tratar la fecha de entrega al final",
+    "Presentar todos los temas con la misma prioridad para evitar que el proveedor adivine los límites",
+    "Defender la fecha y el precio como condiciones innegociables desde la primera reunión"
+  ],
+  "m": 1,
+  "w": [
+    "Tratar el precio primero y la fecha al final gasta la energía de la negociación en lo menos crítico y deja el punto vital con menos margen de acuerdo.",
+    "No priorizar impide intercambiar concesiones; sin una escala de importancia no se pueden ceder asuntos secundarios para asegurar los vitales.",
+    "Declarar ambos temas innegociables elimina el margen de intercambio y aumenta el riesgo de estancamiento; el precio sí tiene flexibilidad."
+  ],
+  "e": "Una estrategia de negociación eficaz identifica los intereses propios, los clasifica por importancia y planifica intercambios de lo menos valioso por lo más valioso. Aquí la fecha es lo crítico y el precio tiene holgura, así que se usa como moneda de cambio."
+},
+{
+  "id": "pr03-039",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Durante la construcción de una subestación eléctrica, el contratista presenta una reclamación por costos adicionales, alegando que la entidad contratante demoró tres semanas en entregar el acceso al terreno. Los registros del proyecto confirman parte del retraso. ¿Qué debe hacer primero el director del proyecto?",
+  "o": [
+    "Revisar la cláusula de reclamaciones del contrato y la documentación del retraso para evaluar su procedencia",
+    "Rechazar la reclamación por escrito, porque el contratista debió prever el posible retraso del acceso",
+    "Pagar el monto reclamado de inmediato para evitar una disputa y no afectar la relación",
+    "Iniciar un arbitraje, pues las reclamaciones siempre se resuelven mediante un tercero"
+  ],
+  "m": 1,
+  "w": [
+    "Rechazar sin analizar la evidencia desconoce que los registros confirman parte del retraso causado por el comprador y puede escalar la disputa sin necesidad.",
+    "Pagar sin validar el monto ni el sustento contractual puede reconocer costos no procedentes y sienta un precedente.",
+    "El arbitraje y la mediación son pasos posteriores de resolución de disputas cuando la negociación directa fracasa, no el primer paso."
+  ],
+  "e": "La administración de reclamaciones comienza por revisar los términos del contrato y la evidencia (registros, comunicaciones, línea base) para determinar si la reclamación procede y por cuánto. Si las partes no logran acordar mediante negociación, se pasa a los mecanismos de resolución de controversias previstos, como la mediación o el arbitraje."
+},
+{
+  "id": "pr03-040",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un contrato por capacidad de equipo paga un monto fijo por iteración. Antes de la planificación de la siguiente iteración, el propietario del producto coloca una historia nueva por encima de otra ya estimada, y el proveedor exige una orden de cambio con cobro adicional. ¿Qué debe aclarar el director del proyecto?",
+  "o": [
+    "Que reordenar el backlog por prioridad dentro de la capacidad contratada no genera un cobro adicional",
+    "Que cada historia nueva es un cambio de alcance y debe tramitarse por el control integrado de cambios",
+    "Que el proveedor puede cobrar cada historia nueva según el tamaño estimado por su equipo",
+    "Que las historias nuevas solo pueden ingresar al backlog al comienzo de cada trimestre"
+  ],
+  "m": 1,
+  "w": [
+    "En un contrato por capacidad lo contratado es el equipo y su ritmo; reordenar el backlog es gestión normal del producto y no un cambio de alcance contractual.",
+    "Cobrar por historia convertiría el contrato en uno por unidad de alcance, distinto del pactado, que paga el mismo monto por cada iteración.",
+    "Restringir el ingreso a un trimestre impide reaccionar a las prioridades del negocio, que es lo que este contrato busca permitir."
+  ],
+  "e": "En un contrato de capacidad fija el comprador paga por un equipo y su cadencia, no por historias individuales. Reordenar o sustituir elementos del backlog por trabajo de tamaño comparable queda dentro del alcance contractual, y solo se tramita un cambio si se modifica la capacidad, el precio o las condiciones del contrato."
+}
+,
+{
+  "id": "pr03-041",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "e",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un proveedor con sede en otra ciudad desarrolla parte de un producto ágil, y el equipo interno descubre con frecuencia, al final de la iteración, que el proveedor estuvo bloqueado por falta de información. ¿Qué práctica mejora la gestión del proveedor durante la ejecución del contrato?",
+  "o": [
+    "Incluir al equipo del proveedor en las reuniones diarias y compartir un tablero visible para ambos",
+    "Exigir un informe escrito semanal con las horas trabajadas y los problemas encontrados",
+    "Reunirse con el proveedor solo en la revisión de la iteración para presentar resultados",
+    "Limitar la comunicación al líder del proveedor para evitar interrupciones al equipo"
+  ],
+  "m": 1,
+  "w": [
+    "Un informe semanal llega tarde: los bloqueos se descubren días después de que ocurrieron, y las horas no muestran dónde está atascado el trabajo.",
+    "Reunirse solo en la revisión sigue descubriendo los bloqueos al final de la iteración, justo el problema que se quiere evitar.",
+    "Centralizar todo en un solo contacto crea un cuello de botella informativo y retrasa la visibilidad de los bloqueos del resto del equipo del proveedor."
+  ],
+  "e": "La colaboración continua con el proveedor, mediante reuniones diarias breves y tableros compartidos, da visibilidad inmediata del avance y de los impedimentos. En adquisiciones ágiles, integrar al proveedor al ritmo del equipo reduce sorpresas y hace más eficaz la gestión del contrato."
+},
+{
+  "id": "pr03-042",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "En un proyecto híbrido, el proveedor de integración de sistemas ha cambiado a tres de sus ingenieros clave en dos meses, y el equipo del proyecto nota demoras y errores repetidos. ¿Qué debe hacer el director del proyecto?",
+  "o": [
+    "Reunirse con la gerencia del proveedor y acordar un plan de transferencia de conocimiento según el contrato",
+    "Reemplazar de inmediato al proveedor por el siguiente mejor oferente de la evaluación original",
+    "Absorber las demoras dentro del equipo y dejar el problema registrado para las lecciones aprendidas",
+    "Reducir las pruebas de integración para recuperar el tiempo que se perdió por el cambio de personal"
+  ],
+  "m": 1,
+  "w": [
+    "Reemplazar al proveedor sin analizar las obligaciones ni intentar corregir implica costos, riesgos de transición y quizá incumplir el propio contrato.",
+    "Absorber las demoras sin actuar deja que el problema crezca; las lecciones aprendidas sirven para el futuro, no para corregir el desempeño actual.",
+    "Reducir las pruebas eleva el riesgo de defectos de integración y traslada el problema a etapas posteriores, donde corregirlo es más costoso."
+  ],
+  "e": "Gestionar proveedores implica actuar de forma proactiva cuando su desempeño se ve afectado: se revisa con su gerencia lo que el contrato exige (personal clave, continuidad, transferencia de conocimiento) y se acuerdan acciones correctivas. Cambiar de proveedor es una medida de último recurso."
+},
+{
+  "id": "pr03-043",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Una universidad construirá un edificio de laboratorios y quiere un único responsable del diseño y la construcción, de modo que las obras empiecen mientras se terminan los planos y se evite que cada parte culpe a la otra por las fallas. ¿Qué método de entrega debe adoptar en su estrategia de adquisiciones?",
+  "o": [
+    "Diseño y construcción a cargo de un solo contratista responsable de ambas etapas",
+    "Diseño, licitación y construcción en etapas sucesivas, con contratistas distintos para cada una",
+    "Contratos separados de diseño y construcción, con un acuerdo de coordinación entre los dos proveedores",
+    "Administración directa de cada oficio por parte de la universidad, sin un contratista general"
+  ],
+  "m": 1,
+  "w": [
+    "El método de etapas sucesivas separa el diseño de la construcción: no permite iniciar obras mientras se termina el diseño y diluye la responsabilidad entre contratistas.",
+    "Con dos proveedores distintos persiste la división de responsabilidad que la universidad quiere evitar, aunque exista un acuerdo de coordinación.",
+    "Administrar cada oficio directamente concentra la coordinación en la universidad, no en un responsable único, y exige capacidades de gestión que quizá no tenga."
+  ],
+  "e": "En el método de diseño y construcción un solo contratista asume ambas fases, lo que permite solapar el diseño con la ejecución y centraliza la responsabilidad. Elegir el método de entrega forma parte de la estrategia de adquisiciones, junto con los tipos de contrato y las fases."
+},
+{
+  "id": "pr03-044",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Las tres propuestas recibidas para un servicio de implementación de software superan en más de 40 % el presupuesto del proyecto, y el comité sospecha que los precios podrían estar inflados. ¿Qué debe hacer el director del proyecto para validar si las ofertas son razonables antes de decidir?",
+  "o": [
+    "Obtener una estimación independiente de costos y compararla con los precios ofrecidos",
+    "Adjudicar a la oferta más baja de las tres, porque la competencia ya garantiza que el precio sea justo",
+    "Solicitar al patrocinador que aumente el presupuesto en el porcentaje exacto de las ofertas",
+    "Descartar las tres propuestas y volver a emitir la solicitud con el mismo alcance y presupuesto"
+  ],
+  "m": 1,
+  "w": [
+    "La más baja de tres ofertas altas sigue pudiendo estar inflada; sin una referencia independiente no se sabe si el precio es razonable.",
+    "Ampliar el presupuesto sin validar si las ofertas son razonables convalida precios potencialmente inflados y compromete fondos sin análisis.",
+    "Volver a emitir sin analizar la causa repite el mismo resultado; primero se debe determinar si el problema es el precio de los oferentes o el presupuesto."
+  ],
+  "e": "La estimación independiente la elabora el comprador o un experto externo para tener una referencia con la cual contrastar los precios propuestos. Si hay diferencias significativas, puede indicar que el alcance se entendió mal o que los precios no son razonables, y así se decide con evidencia."
+},
+{
+  "id": "pr03-045",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "El plan de una plataforma digital depende de varios componentes, como autenticación, pagos y analítica, que se liberarán en distintos lanzamientos. La organización teme quedar atada a un solo proveedor si el producto cambia de rumbo. ¿Qué estrategia de adquisiciones es más adecuada?",
+  "o": [
+    "Dividir las compras en contratos modulares alineados con los lanzamientos y con interfaces claras",
+    "Firmar un solo contrato marco por todos los componentes con el proveedor de menor precio",
+    "Contratar los tres componentes con el mismo proveedor a cambio de un descuento por compromiso total",
+    "Posponer toda la contratación hasta que el producto esté completamente especificado"
+  ],
+  "m": 1,
+  "w": [
+    "Un solo contrato por todos los componentes concentra el riesgo en un proveedor y genera justo la dependencia que se quiere evitar.",
+    "El descuento por compromiso total ata a la organización a un solo proveedor para todo el producto, aunque el rumbo cambie.",
+    "Esperar la especificación completa choca con la naturaleza evolutiva del producto y retrasa componentes que se necesitan en los primeros lanzamientos."
+  ],
+  "e": "Dividir la adquisición en módulos alineados con el plan de lanzamientos reduce la dependencia de un proveedor, permite cambiar de rumbo con menor costo y facilita contratar cada componente cuando se necesita. Requiere definir interfaces claras para integrar lo que aporta cada proveedor."
+}
+,
+{
+  "id": "pr03-046",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Un proveedor financieramente frágil es el único con la tecnología necesaria para un componente crítico de un proyecto híbrido, y su caída dejaría detenido el trabajo. ¿Qué debe incluir el director del proyecto en la estrategia de adquisiciones para gestionar ese riesgo?",
+  "o": [
+    "Una garantía de cumplimiento y una revisión de su situación financiera antes de adjudicar",
+    "Un pago anticipado por el total del contrato, para darle liquidez durante todo el desarrollo",
+    "Una cláusula que lo exima de penalizaciones si su situación financiera llegara a empeorar",
+    "Una reducción de las pruebas de aceptación para que el proveedor concluya más rápido"
+  ],
+  "m": 1,
+  "w": [
+    "Pagar todo por adelantado aumenta la exposición del comprador: si el proveedor quiebra, se pierde el dinero y también el componente.",
+    "Eximirlo de penalizaciones transfiere el riesgo al comprador y elimina los incentivos de cumplimiento justo cuando su fragilidad lo vuelve más probable.",
+    "Reducir las pruebas de aceptación solo traslada defectos a etapas posteriores y no mitiga el riesgo de insolvencia del proveedor."
+  ],
+  "e": "Cuando un proveedor crítico es financieramente frágil, la estrategia puede incluir diligencia previa sobre su solidez, garantías de cumplimiento (fianzas o avales), pagos ligados a entregables y planes de contingencia. Son respuestas a riesgos de adquisición que protegen la continuidad del proyecto."
+},
+{
+  "id": "pr03-047",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Una organización debe elegir entre dos proveedores para desarrollar un motor de recomendaciones que usará datos propios y cuya viabilidad técnica es incierta. Ambos presentan propuestas atractivas. ¿Qué debe hacer el director del proyecto para decidir con menor riesgo?",
+  "o": [
+    "Encargar a ambos una prueba de concepto corta y evaluar resultados reales antes de adjudicar el total",
+    "Elegir al proveedor con las diapositivas comerciales más convincentes y negociar el precio después",
+    "Adjudicar todo el trabajo al proveedor más barato y exigirle una garantía de resultados al terminar",
+    "Pedir a ambos que presenten una especificación completa del motor antes de cualquier trabajo"
+  ],
+  "m": 1,
+  "w": [
+    "Una presentación comercial no demuestra que el proveedor pueda trabajar con los datos propios; la incertidumbre técnica sigue sin resolverse.",
+    "Adjudicar todo al más barato concentra el riesgo técnico, y una garantía al final no devuelve el tiempo ni la inversión si no es viable.",
+    "Exigir una especificación completa de un producto incierto es costoso y poco confiable; el aprendizaje llega al probar, no al documentar."
+  ],
+  "e": "Una prueba de concepto o piloto corto, con trabajo real, reduce la incertidumbre técnica antes de comprometer todo el presupuesto y permite comparar a los proveedores con evidencia. Es una forma ágil de desarrollar la solución de entrega: se aprende temprano y se decide con datos."
+},
+{
+  "id": "pr03-048",
+  "d": "process",
+  "t": "process-t05",
+  "a": "h",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Para un nuevo portal de atención a clientes, el equipo evalúa construirlo con personal interno, comprar un producto comercial configurable o contratar un desarrollo a medida. Hay restricciones de plazo, costo, seguridad e integración. ¿Qué técnica ayuda a elegir la solución de entrega de forma objetiva?",
+  "o": [
+    "Una matriz de decisión con criterios ponderados que califique cada alternativa",
+    "Un diagrama de Pareto con las causas más frecuentes de falla en proyectos similares",
+    "Un análisis de la ruta crítica de la alternativa que resulte más económica",
+    "Una encuesta general de preferencias aplicada a los usuarios finales del portal"
+  ],
+  "m": 1,
+  "w": [
+    "El diagrama de Pareto prioriza causas de problemas; no compara alternativas de solución frente a criterios como plazo, costo y seguridad.",
+    "La ruta crítica analiza la secuencia de actividades de un plan ya elegido, y no ayuda a seleccionar entre construir, comprar o contratar.",
+    "Una encuesta de preferencias recoge opiniones, pero no pondera las restricciones de costo, plazo, seguridad e integración ni permite comparar de forma objetiva."
+  ],
+  "e": "La matriz de decisión con criterios ponderados evalúa cada alternativa de solución frente a los criterios relevantes (plazo, costo, seguridad, integración, riesgo) y produce una puntuación comparable. Así la elección entre construir, comprar o contratar se basa en evidencia y no en preferencias."
+},
+{
+  "id": "pr03-049",
+  "d": "process",
+  "t": "process-t05",
+  "a": "p",
+  "df": "m",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "En un proyecto de construcción, la instalación de los ascensores la hará un proveedor con un cronograma propio, que entregará los equipos seis semanas después de lo que requiere la obra civil. Al integrar la solución de entrega, ¿qué debe hacer el director del proyecto?",
+  "o": [
+    "Incluir los hitos del proveedor como dependencias externas del cronograma y analizar el efecto en la ruta crítica",
+    "Mantener los cronogramas separados y revisar las fechas únicamente cuando el proveedor haga la entrega",
+    "Exigir al proveedor que adopte el cronograma del proyecto sin analizar su capacidad real de cumplirlo",
+    "Registrar la diferencia como lección aprendida y seguir con la obra civil sin hacer ningún ajuste"
+  ],
+  "m": 1,
+  "w": [
+    "Revisar solo al momento de la entrega descubre la brecha de seis semanas cuando ya no hay margen para mitigarla.",
+    "Imponer el cronograma sin analizar la capacidad del proveedor traslada la presión sin resolver la causa, y puede deteriorar la relación o la calidad.",
+    "Las lecciones aprendidas sirven para proyectos futuros; no corrigen un retraso conocido que afectará a la obra civil de este proyecto."
+  ],
+  "e": "El cronograma del proveedor forma parte del cronograma del proyecto como dependencia externa. Integrar sus hitos permite ver el impacto en la ruta crítica, analizar alternativas (negociar fechas, reordenar actividades, comprimir) y decidir a tiempo, en lugar de descubrir la brecha cuando llegan los equipos."
+},
+{
+  "id": "pr03-050",
+  "d": "process",
+  "t": "process-t05",
+  "a": "a",
+  "df": "h",
+  "r": ["eco-url", "eco-process-t05"],
+  "q": "Dos proveedores desarrollan componentes distintos de un mismo producto ágil. En cada revisión de la iteración, los componentes funcionan por separado pero fallan al integrarse, y el problema se detecta recién al final. ¿Qué debe exigir el director del proyecto a los proveedores en la solución de entrega?",
+  "o": [
+    "Integrar sus componentes en un entorno compartido con integración continua y pruebas automáticas en cada iteración",
+    "Una fase de integración al final del proyecto, con un presupuesto separado para corregir todas las fallas que se detecten",
+    "Una especificación de interfaces definitiva que cada proveedor deba firmar antes de comenzar cualquier desarrollo",
+    "Un informe de cumplimiento que firme cada proveedor al terminar la parte que le corresponde de cada iteración"
+  ],
+  "m": 1,
+  "w": [
+    "Dejar la integración para el final acumula riesgo y retrabajo; los defectos de interfaz se descubren cuando son más caros de corregir.",
+    "Una especificación definitiva congelada antes de comenzar es poco realista en un producto evolutivo y tampoco verifica que los componentes se integren en la práctica.",
+    "Un informe firmado es una declaración, no una prueba; no demuestra que los componentes funcionen juntos."
+  ],
+  "e": "En el desarrollo iterativo con varios proveedores, la integración continua con pruebas automáticas en un entorno compartido hace visibles pronto los problemas de interfaz y obliga a que cada incremento funcione de punta a punta. Integrar desde la primera iteración reduce el riesgo de la combinación de componentes."
+}
+
+]}

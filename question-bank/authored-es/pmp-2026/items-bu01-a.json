@@ -1,0 +1,554 @@
+{
+  "questions": [
+    {
+      "id": "bu01-001",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "Usted fue asignado como director del proyecto de implementación de un sistema de planificación de recursos en una empresa que ya cuenta con una PMO, políticas de gestión de proyectos y plantillas de reporte. ¿Qué debe hacer primero para establecer la gobernanza de su proyecto?",
+      "o": [
+        "Revisar las políticas, los procedimientos y las plantillas de gobernanza que la organización ya tiene y adaptarlos al proyecto",
+        "Diseñar desde cero una estructura de gobernanza propia, para que se ajuste exactamente a las características de este proyecto",
+        "Esperar a que el comité directivo entregue una estructura de gobernanza completa antes de iniciar cualquier actividad de planificación",
+        "Replicar sin cambios la gobernanza del último proyecto que dirigió, porque ya demostró funcionar bien en otro contexto"
+      ],
+      "m": 1,
+      "w": [
+        "Crear todo desde cero ignora los activos de los procesos de la organización y genera un esquema que la PMO y el comité podrían no reconocer ni apoyar.",
+        "El director del proyecto debe participar activamente en definir la gobernanza; esperar pasivamente retrasa la planificación y deja sin voz las necesidades del proyecto.",
+        "Copiar sin adaptar desconoce las diferencias de alcance, riesgo y complejidad; la gobernanza debe ajustarse al proyecto actual dentro del marco organizacional."
+      ],
+      "e": "La gobernanza del proyecto se apoya en las políticas, los procedimientos y las plantillas que forman parte de los activos de los procesos de la organización. El director los revisa y los adapta al proyecto, en coordinación con la PMO y el patrocinador, para mantener la alineación con el marco corporativo sin imponer carga innecesaria."
+    },
+    {
+      "id": "bu01-002",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "El patrocinador de una aplicación móvil para clientes de una cadena de farmacias pregunta cómo sabrá si el producto fue exitoso. El equipo ágil solo reporta su velocidad por iteración, mientras que el negocio espera mayor uso de la aplicación y más recompras. ¿Cuál es la MEJOR acción del director del proyecto?",
+      "o": [
+        "Acordar con el patrocinador y el propietario del producto métricas de resultado, como adopción y recompra, junto con las de entrega del equipo",
+        "Mantener la velocidad como única métrica de éxito, porque es objetiva, está completamente bajo el control del equipo y evita discusiones con el negocio",
+        "Posponer la definición de las métricas hasta después del lanzamiento, cuando existan datos reales de uso para decidir qué conviene medir",
+        "Adoptar las métricas del último producto de la compañía, que ya fueron validadas por la dirección y no necesitan ajustes"
+      ],
+      "m": 1,
+      "w": [
+        "La velocidad mide la producción del equipo, no el valor para el negocio; un equipo puede mantener velocidad alta y no lograr adopción ni recompra.",
+        "Sin métricas definidas antes no hay línea base ni forma de orientar las prioridades del backlog; medir después impide guiar las decisiones a tiempo.",
+        "Cada producto persigue beneficios distintos; reutilizar métricas ajenas sin validarlas con el patrocinador puede medir resultados que a este negocio no le importan."
+      ],
+      "e": "Las métricas de éxito deben reflejar los beneficios que el negocio espera, no solo la actividad del equipo. Combinar indicadores de resultado (adopción, recompra) con indicadores de entrega permite al propietario del producto priorizar el backlog según el valor y al patrocinador evaluar el avance con criterios acordados desde el inicio."
+    },
+    {
+      "id": "bu01-003",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "En un proyecto de construcción de una planta de tratamiento de aguas, el plan de gobernanza exige escalar al comité directivo toda desviación de costo proyectada superior al 5 %. El director del proyecto calcula una desviación proyectada del 7 % por el aumento del precio del acero. ¿Qué debe hacer?",
+      "o": [
+        "Escalar al comité directivo según la ruta definida, presentando el análisis de la causa, el impacto proyectado y las opciones de respuesta",
+        "Cubrir la diferencia con la reserva de gestión del proyecto y reportar el uso de esa reserva en el siguiente informe mensual",
+        "Recortar el alcance de los entregables menos visibles hasta ubicar de nuevo la desviación proyectada por debajo del umbral del 5 %",
+        "Esperar al siguiente corte del valor ganado para confirmar que la tendencia persiste antes de informar al comité sobre el desvío"
+      ],
+      "m": 1,
+      "w": [
+        "Disponer de la reserva de gestión requiere aprobación y el umbral ya se superó, por lo que la ruta de escalamiento define quién debe decidir.",
+        "Reducir el alcance por iniciativa propia para quedar bajo el umbral oculta el problema y modifica la línea base sin pasar por el control integrado de cambios.",
+        "La desviación proyectada ya supera el umbral; esperar otro ciclo de medición retrasa una decisión que corresponde al comité y reduce las opciones de respuesta."
+      ],
+      "e": "Los umbrales de escalamiento establecen cuándo una desviación deja de estar dentro de la autoridad del director y requiere la decisión de un nivel superior. Al superarse un umbral se debe escalar sin demora, con análisis y alternativas, para que el comité decida con información completa."
+    },
+    {
+      "id": "bu01-004",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "En el desarrollo de un software para un dispositivo médico, la PMO exige compuertas de fase mensuales con aprobación del comité, mientras el equipo ágil quiere reordenar el backlog sin autorización previa. El director del proyecto debe definir cómo funcionará la gobernanza. ¿Qué enfoque es el MEJOR?",
+      "o": [
+        "Separar los derechos de decisión: el comité aprueba presupuesto, riesgos y compuertas regulatorias, y el propietario del producto prioriza el backlog",
+        "Exigir en cada iteración la misma aprobación formal de compuerta que en las fases, para que todo el trabajo reciba el mismo nivel de supervisión del comité",
+        "Eximir al equipo ágil de la gobernanza de la PMO, ya que las reuniones de cada iteración ofrecen suficiente transparencia y no requieren otro control",
+        "Sustituir las compuertas de fase por las revisiones de iteración, porque el comité recibiría la misma información sin sumar reuniones al calendario"
+      ],
+      "m": 1,
+      "w": [
+        "Una compuerta formal por iteración elimina la agilidad y satura al comité con decisiones que el propietario del producto puede tomar dentro de límites definidos.",
+        "En un producto regulado, la supervisión del comité sobre riesgos y cumplimiento sigue siendo necesaria; eximir al equipo deja sin control decisiones de alto impacto.",
+        "Las revisiones de iteración no sustituyen las aprobaciones regulatorias ni de presupuesto que el comité debe dar en las compuertas de un dispositivo médico."
+      ],
+      "e": "En un entorno híbrido, la gobernanza debe distinguir qué decisiones son estratégicas (presupuesto, riesgo, cumplimiento regulatorio) y cuáles son tácticas (orden del backlog). Delegar las segundas con límites claros conserva la agilidad del equipo, y mantener las primeras en el comité preserva el control exigido por el regulador."
+    },
+    {
+      "id": "bu01-005",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "En el proyecto de traslado de un centro de datos, el patrocinador define el éxito como terminar en la fecha prevista, operaciones lo define como cero interrupciones del servicio y finanzas como reducir el costo operativo anual. Estos criterios compiten entre sí. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Facilitar una sesión con los tres grupos para acordar y documentar criterios de éxito medibles y priorizados, con el aval del patrocinador",
+        "Adoptar los criterios del patrocinador, que aprueba el acta de constitución, e informar a los demás grupos que esa será la medida de éxito del proyecto",
+        "Medir el éxito únicamente con el cumplimiento del cronograma y del presupuesto, porque son las restricciones objetivas y verificables de todo proyecto",
+        "Permitir que cada grupo evalúe el éxito con su propio criterio al cierre, y presentar los tres resultados sin priorizar entre ellos"
+      ],
+      "m": 1,
+      "w": [
+        "Imponer el criterio de un solo interesado ignora a quienes recibirán el servicio y el beneficio; el desacuerdo reaparecerá al evaluar los resultados.",
+        "El cronograma y el presupuesto no capturan la continuidad del servicio ni el ahorro operativo, que son justo los beneficios que los demás grupos esperan.",
+        "Sin criterios acordados y priorizados desde el inicio no se pueden orientar las decisiones de compromiso durante la ejecución; el conflicto solo se traslada al cierre."
+      ],
+      "e": "Las métricas de éxito deben acordarse con los interesados clave al inicio, de forma medible y priorizada, porque guían las decisiones de compromiso durante todo el proyecto. Cuando los criterios compiten, el director facilita el acuerdo y lo documenta con el aval del patrocinador, en lugar de elegir unilateralmente."
+    },
+    {
+      "id": "bu01-006",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "Un equipo ágil que desarrolla una plataforma de reservas lleva tres iteraciones sin poder integrar su trabajo porque el comité de arquitectura no aprueba el acceso al ambiente de pruebas. El equipo ya intentó resolverlo por sí mismo. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Escalar el impedimento por la ruta definida, mostrando al comité su impacto en el objetivo de la iteración y en el valor que se retrasa",
+        "Esperar a la siguiente retrospectiva para que el equipo proponga una solución alterna y evitar saturar a la dirección con consultas",
+        "Instruir al equipo para que trabaje con un ambiente simulado y no reporte el tema, de modo que el avance aparente se mantenga",
+        "Solicitar directamente al director general que ordene la aprobación, para evitar los niveles intermedios y obtener una respuesta más rápida"
+      ],
+      "m": 1,
+      "w": [
+        "El equipo ya agotó sus propias alternativas durante tres iteraciones; esperar otra retrospectiva prolonga un impedimento que está fuera de su autoridad.",
+        "Ocultar el problema con un ambiente simulado genera una integración falsa y riesgo acumulado, y priva a la dirección de información para resolver el bloqueo real.",
+        "Saltarse los niveles definidos de escalamiento erosiona la gobernanza y la confianza del comité; la ruta establecida existe precisamente para resolver estos bloqueos."
+      ],
+      "e": "Una ruta de escalamiento define a quién acudir cuando un impedimento excede la autoridad del equipo. El director debe usarla oportunamente y aportar el impacto sobre los objetivos y el valor, en lugar de esperar, ocultar el problema o saltarse niveles."
+    },
+    {
+      "id": "bu01-007",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "En una aseguradora, un equipo ágil recién formado pregunta a su director del proyecto quién puede aprobar cambios mayores de alcance, cada cuánto deben informar el avance y qué conducta se espera de todos. ¿Qué elemento del proyecto reúne esas respuestas?",
+      "o": [
+        "El marco de gobernanza del proyecto: roles de decisión, frecuencia de reporte y reglas de conducta",
+        "El backlog del producto, donde las historias de usuario se ordenan según el valor para el negocio y la urgencia de cada necesidad",
+        "El registro de lecciones aprendidas, que recopila las experiencias de proyectos anteriores para mejorar el desempeño futuro de la organización",
+        "El gráfico de avance de la iteración, que muestra el trabajo pendiente y completado frente al tiempo que queda disponible al equipo"
+      ],
+      "m": 1,
+      "w": [
+        "El backlog del producto lista y ordena el trabajo, pero no establece quién aprueba cambios de alcance ni cómo se informa o qué conducta se espera del equipo.",
+        "Las lecciones aprendidas documentan experiencias pasadas y mejoran el futuro, pero no son la fuente de las reglas vigentes de decisión y de reporte.",
+        "El gráfico de avance refleja el progreso del trabajo; no define autoridades, frecuencias de informe ni normas de conducta."
+      ],
+      "e": "La gobernanza del proyecto es el marco de estructura, reglas, procedimientos y políticas que orienta cómo se toman las decisiones, quién las toma, cómo se reporta y qué conducta ética se espera. Es distinta de los artefactos de planificación del trabajo, como el backlog, que organizan qué se construye."
+    },
+    {
+      "id": "bu01-008",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "Un programa de renovación de sucursales bancarias combina obra civil, con un cronograma predictivo, y una aplicación desarrollada por equipos ágiles. La dirección quiere un solo reporte de éxito del programa. ¿Cómo debe el director del proyecto definir las métricas?",
+      "o": [
+        "Vincular ambos componentes a los mismos objetivos de negocio, con hitos y costo en la obra y métricas de valor entregado en la aplicación",
+        "Convertir todo el trabajo ágil a valor ganado, estimando el costo de las historias para aplicar a los dos componentes la misma fórmula",
+        "Permitir que cada componente defina y reporte sus propias métricas, sin vincularlas, y entregar a la dirección los reportes por separado",
+        "Reportar solo las métricas de la obra civil, porque tienen línea base formal y son las únicas fáciles de auditar por la dirección"
+      ],
+      "m": 1,
+      "w": [
+        "Forzar la misma fórmula del valor ganado al trabajo ágil distorsiona lo que se mide, porque su valor se evidencia en incrementos funcionales y no en un plan fijo de costos.",
+        "Reportes separados y sin relación con objetivos comunes impiden a la dirección ver si el programa en conjunto logra los beneficios esperados.",
+        "Omitir las métricas del componente ágil deja sin visibilidad la mitad de la entrega de valor del programa y oculta los riesgos de ese componente."
+      ],
+      "e": "En un enfoque híbrido, las métricas de éxito deben ser coherentes con los objetivos de negocio comunes, pero adecuadas a la naturaleza de cada componente: hitos y costos para el trabajo predictivo e indicadores de valor entregado para el ágil. Así se consolida una visión integrada sin deformar la medición."
+    },
+    {
+      "id": "bu01-009",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "En un proyecto de refinería, el director del proyecto negocia con un gerente funcional que retiene a un ingeniero clave. El plan de gobernanza fija tres niveles de escalamiento: director de la PMO, comité directivo y patrocinador ejecutivo. Tras conversar sin llegar a un acuerdo, ¿a quién debe acudir primero?",
+      "o": [
+        "Al director de la PMO, que es el primer nivel definido, aportando el impacto documentado sobre el cronograma",
+        "Al patrocinador ejecutivo, porque es la persona con más autoridad y puede resolver el conflicto con mayor rapidez",
+        "Al comité directivo, ya que la disputa involucra a un gerente de otra área y supera la autoridad de la PMO",
+        "Al gerente general de la compañía, que tiene autoridad sobre todas las áreas funcionales involucradas en la disputa"
+      ],
+      "m": 1,
+      "w": [
+        "Saltar niveles omite el primer paso acordado en la gobernanza y puede dañar la relación con el gerente funcional; el patrocinador interviene si los niveles previos no resuelven.",
+        "Que el gerente pertenezca a otra área no cambia la ruta establecida: el comité entra en segundo lugar, si la PMO no logra resolver el conflicto.",
+        "Acudir al gerente general sale por completo de la ruta definida y trata como crisis corporativa un conflicto que los niveles establecidos pueden resolver."
+      ],
+      "e": "Las rutas de escalamiento definen niveles ordenados de decisión. Se asciende un nivel a la vez, cuando el anterior no resuelve, y se aporta evidencia del impacto. Saltar niveles debilita la gobernanza y puede deteriorar relaciones, mientras que seguir la ruta mantiene la trazabilidad de las decisiones."
+    },
+    {
+      "id": "bu01-010",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "Una pequeña actualización de red de bajo riesgo, en una empresa con PMO madura, debe seguir la política corporativa de seis compuertas de revisión diseñadas para proyectos grandes. El director del proyecto considera excesiva esa carga para este caso. ¿Qué debe hacer?",
+      "o": [
+        "Proponer a la PMO una adaptación de la gobernanza, justificada por el tamaño y el riesgo, y aplicar solo los cambios que ella apruebe",
+        "Omitir las compuertas que considera innecesarias y documentar la decisión al finalizar el proyecto, cuando se presente el informe de cierre",
+        "Cumplir las seis compuertas sin ninguna excepción, porque cambiar lo que dicta la política corporativa corresponde solo al comité de gobierno",
+        "Crear un procedimiento informal paralelo con revisiones internas del equipo, para evitar el trámite sin comunicarlo a la PMO"
+      ],
+      "m": 1,
+      "w": [
+        "Omitir compuertas por iniciativa propia viola la gobernanza vigente y se conocería hasta el cierre, cuando ya no puede corregirse.",
+        "La adaptación proporcional al tamaño y al riesgo es legítima; exigir la carga completa sin analizarla agrega costo sin valor, y no hace falta modificar la política general.",
+        "Un procedimiento paralelo no comunicado a la PMO elude el marco corporativo y quita transparencia a los patrocinadores sobre cómo se controla el proyecto."
+      ],
+      "e": "La gobernanza se adapta al tamaño, riesgo y complejidad del proyecto, siempre dentro del marco organizacional. El director propone la adaptación con su justificación y la PMO o el órgano de gobierno la aprueba; así se conserva el control sin imponer carga innecesaria."
+    },
+    {
+      "id": "bu01-011",
+      "d": "business-environment",
+      "t": "business-environment-t01",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t01"],
+      "q": "En una migración a la nube con equipos ágiles y un hito contractual predictivo, el comité directivo se reúne cada trimestre y es el único nivel de escalamiento definido. Decisiones sencillas de los equipos tardan semanas en resolverse. ¿Qué debe proponer el director del proyecto?",
+      "o": [
+        "Definir un nivel intermedio con autoridad delegada y tolerancias claras, que resuelva lo cotidiano y eleve al comité solo lo que las exceda",
+        "Pedir al comité reuniones semanales durante todo el proyecto, para que cada decisión llegue a la misma instancia en pocos días",
+        "Autorizar a los equipos a decidir sin límites para no esperar al comité, e informar de esas decisiones en la siguiente sesión trimestral del comité",
+        "Mantener el esquema vigente, porque modificar la ruta de escalamiento durante la ejecución obliga a replanificar el proyecto completo"
+      ],
+      "m": 1,
+      "w": [
+        "Reuniones semanales consumen el tiempo de directivos en decisiones que un nivel delegado podría resolver, y no escalan al resto del programa.",
+        "Decidir sin límites quita el control sobre decisiones de alto impacto, como costos o hitos contractuales, que justo se escalan por umbrales.",
+        "Ajustar la ruta de escalamiento es posible mediante cambios a la gobernanza aprobados por el comité; no exige replanificar todo el proyecto."
+      ],
+      "e": "Las rutas y los umbrales de escalamiento deben ajustarse al ritmo del trabajo. Delegar decisiones dentro de tolerancias definidas a un nivel intermedio, y reservar al comité lo que excede esos límites, acelera la resolución sin perder control; es especialmente importante cuando conviven equipos ágiles y compromisos predictivos."
+    },
+    {
+      "id": "bu01-012",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Un equipo ágil desarrolla una aplicación de telemedicina que almacenará historias clínicas. El propietario del producto propone ocuparse del cumplimiento normativo cerca del lanzamiento para no frenar las primeras iteraciones. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Confirmar con el área legal las normas de protección de datos de salud aplicables y traducirlas ya en criterios de aceptación y backlog",
+        "Aceptar la propuesta y programar una iteración final de endurecimiento, dedicada a revisar todo el producto contra las normas aplicables",
+        "Suponer que bastan las normas generales de seguridad de la información de la empresa y continuar sin consultar a especialistas",
+        "Pedir al equipo de desarrollo que investigue por su cuenta las normas durante la primera retrospectiva y las aplique según su criterio"
+      ],
+      "m": 1,
+      "w": [
+        "Dejar el cumplimiento para el final expone el trabajo ya hecho a retrabajo costoso y puede obligar a rediseñar el almacenamiento de datos que ya está construido.",
+        "Los datos de salud suelen tener obligaciones específicas que van más allá de las políticas generales; asumirlas como suficientes es una conjetura sin confirmar.",
+        "Los requisitos legales deben confirmarse con quienes conocen la normativa; delegar la interpretación al equipo sin apoyo legal conlleva el riesgo de aplicar mal las reglas."
+      ],
+      "e": "Confirmar los requisitos de cumplimiento aplicables (regulatorios, de seguridad, de salud) al inicio y con apoyo de especialistas permite incorporarlos como criterios de aceptación y elementos del backlog. Así se construye el producto con el cumplimiento integrado en lugar de corregirlo cuando el costo de cambiar es mayor."
+    },
+    {
+      "id": "bu01-013",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "p",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Una constructora será contratada para edificar una planta de procesamiento de alimentos en una región donde nunca ha trabajado. Antes de elaborar la línea base, el director del proyecto debe saber qué permisos y normas sanitarias, ambientales y de seguridad aplican. ¿Qué debe hacer primero?",
+      "o": [
+        "Consultar a especialistas legales y a las autoridades competentes para identificar y documentar los requisitos aplicables a esa ubicación",
+        "Suponer que los contratistas locales conocen todas las normas y que sus ofertas ya incluyen cada permiso necesario para operar",
+        "Iniciar la construcción y gestionar los permisos a medida que las autoridades realicen sus inspecciones durante la obra",
+        "Aplicar los requisitos de cumplimiento de otro proyecto reciente de la constructora, ejecutado en una región distinta"
+      ],
+      "m": 1,
+      "w": [
+        "Los supuestos sobre lo que cada contratista incluye pueden fallar, y la responsabilidad de confirmar los requisitos del proyecto no puede delegarse por suposición.",
+        "Descubrir requisitos durante las inspecciones expone la obra a paralizaciones, sanciones y retrabajo cuando ya se han invertido costos significativos.",
+        "Las normas varían según la región; los requisitos de otro lugar pueden faltar u omitir obligaciones locales, por eso deben confirmarse para esta ubicación."
+      ],
+      "e": "El primer paso del cumplimiento es confirmar, con fuentes autorizadas, qué requisitos legales, de seguridad, salud y ambientales aplican al proyecto. Esa confirmación precede a la planificación detallada, porque define restricciones que afectan el alcance, el costo y el cronograma."
+    },
+    {
+      "id": "bu01-014",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "El equipo de un producto de banca en línea reunió más de treinta requisitos de cumplimiento: leyes de privacidad, cláusulas contractuales con un cliente, políticas internas de seguridad y un estándar voluntario de la industria. ¿Cómo debe el director del proyecto organizarlos para gestionarlos mejor?",
+      "o": [
+        "Clasificarlos por origen y obligatoriedad, y asignar a cada categoría un responsable y la forma de verificar su cumplimiento",
+        "Registrarlos todos en el backlog con la misma prioridad, en el orden en que fueron recibidos, para tratarlos de manera uniforme",
+        "Ordenarlos únicamente según el esfuerzo estimado de implementación, comenzando por los que el equipo pueda cubrir más rápido",
+        "Dejar que cada desarrollador interprete cuáles aplican a las historias que le toquen, para evitar burocracia dentro del equipo"
+      ],
+      "m": 1,
+      "w": [
+        "Tratar una ley de privacidad igual que un estándar voluntario ignora que sus consecuencias y su flexibilidad son distintas; el orden de llegada no refleja su criticidad.",
+        "El esfuerzo no indica la obligatoriedad ni la consecuencia de incumplir; así podrían quedar para el final requisitos legales que no admiten postergación.",
+        "Dejar la interpretación a cada persona genera criterios inconsistentes y huecos, porque nadie tiene responsabilidad clara sobre cada tipo de requisito."
+      ],
+      "e": "Clasificar los requisitos de cumplimiento por categoría (legal, contractual, de política interna, estándar voluntario) permite distinguir qué es obligatorio, quién es el dueño de cada uno, cómo se verifica y qué consecuencias tiene incumplirlo. Esa base facilita priorizar y planificar acciones específicas."
+    },
+    {
+      "id": "bu01-015",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Un programa híbrido de pagos opera en dos países. El requisito de almacenar los datos de clientes dentro del territorio es una ley obligatoria en el país A, pero solo una práctica recomendada por el regulador del país B. ¿Cómo debe clasificarlo el director del proyecto?",
+      "o": [
+        "Como obligatorio para los componentes sujetos a la jurisdicción A y como recomendación en B, decidiendo con el patrocinador si conviene unificarlo",
+        "Como recomendación en todo el programa, porque la jurisdicción más permisiva reduce el esfuerzo y el costo de la solución técnica en ambos países",
+        "Dejarlo sin clasificar hasta que alguna de las autoridades notifique formalmente una exigencia o realice una inspección del programa",
+        "Como política interna del programa, porque la organización decide libremente dónde almacenar sus datos en ambos países"
+      ],
+      "m": 1,
+      "w": [
+        "La jurisdicción más permisiva no elimina la obligación legal del país A; clasificarlo como recomendación expone al programa a sanciones allí.",
+        "Esperar una notificación formal es reactivo: el requisito legal ya existe y debe gestionarse desde la planificación, no cuando una autoridad lo reclame.",
+        "No es una política interna: en el país A deriva de una ley y no depende de la decisión de la organización, por lo que no puede tratarse como opcional."
+      ],
+      "e": "Clasificar por categoría y jurisdicción determina cuáles requisitos son obligatorios por ley, cuáles son recomendaciones y qué alcance tiene cada uno. Un mismo requisito puede ser obligatorio en un lugar y opcional en otro; la clasificación correcta permite planificar acciones proporcionales y decidir con el patrocinador si conviene unificarlo."
+    },
+    {
+      "id": "bu01-016",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "p",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Durante la planificación de una planta de tratamiento de aguas residuales con varios subcontratistas y permisos ambientales, el director del proyecto quiere detectar con anticipación qué factores podrían poner en riesgo el cumplimiento normativo. ¿Qué enfoque es el MÁS efectivo?",
+      "o": [
+        "Revisar la EDT y la cadena de proveedores con especialistas legales, ambientales y de seguridad, y registrar las amenazas como riesgos",
+        "Esperar la primera inspección de la autoridad ambiental para conocer en la práctica cuáles requisitos no se están cumpliendo en la obra y corregirlos",
+        "Pedir a cada subcontratista una carta donde declare que cumplirá toda la normativa, y archivarla como evidencia suficiente",
+        "Reutilizar la lista de amenazas de una planta anterior ya concluida, porque ese proyecto no tuvo sanciones ni paralizaciones"
+      ],
+      "m": 1,
+      "w": [
+        "Descubrir las amenazas en la inspección es reactivo y puede derivar en sanciones o paralización, cuando ya no hay margen para prevenirlas.",
+        "Una declaración del subcontratista no verifica capacidad, certificaciones ni condiciones reales; es una promesa, no un análisis de amenazas.",
+        "Que una planta anterior no haya tenido sanciones no garantiza que las amenazas de esta sean iguales: ubicación, subcontratistas y normas pueden diferir."
+      ],
+      "e": "Determinar amenazas al cumplimiento exige analizar el alcance, los entregables y los proveedores junto con especialistas, para anticipar dónde podría fallar el cumplimiento. Los hallazgos se registran en el registro de riesgos con sus respuestas, de modo que la gestión sea proactiva."
+    },
+    {
+      "id": "bu01-017",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Durante el refinamiento del backlog, un desarrollador propone integrar una biblioteca de código abierto cuya licencia obliga a publicar el código fuente del producto, algo que la política de la empresa prohíbe para este producto comercial. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Registrar la amenaza al cumplimiento, validarla con el área legal y evaluar alternativas antes de incorporar la biblioteca",
+        "Permitir la integración para ganar tiempo y revisar el tema de la licencia cuando el producto ya esté listo para su lanzamiento",
+        "Prohibir en adelante el uso de cualquier componente de código abierto, para que el equipo no vuelva a encontrar este problema",
+        "Dejar que el propio desarrollador decida si la licencia es aceptable, ya que es quien mejor conoce el componente técnico"
+      ],
+      "m": 1,
+      "w": [
+        "Integrar primero y revisar después puede obligar a retirar código ya entrelazado en el producto y a retrasar el lanzamiento; la amenaza debe atenderse antes.",
+        "Una prohibición general elimina componentes con licencias compatibles que ahorran esfuerzo; el problema es esta licencia concreta, no el código abierto en sí.",
+        "La interpretación de licencias es un asunto legal y de política; el desarrollador conoce lo técnico, pero no le corresponde decidir el riesgo de cumplimiento."
+      ],
+      "e": "Cuando un cambio en el backlog introduce una posible amenaza al cumplimiento, se registra, se consulta a quienes tienen la competencia (el área legal) y se evalúan alternativas antes de comprometer el producto. Atenderla pronto evita retrabajo y sanciones; ignorarla o responder con medidas excesivas empeora el resultado."
+    },
+    {
+      "id": "bu01-018",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Un equipo ágil desarrolla un portal de pagos que debe cumplir un estándar de seguridad de la información. El propietario del producto sugiere concentrar las verificaciones de seguridad en una iteración final de endurecimiento antes del lanzamiento. ¿Qué método apoya mejor el cumplimiento durante el desarrollo?",
+      "o": [
+        "Incluir las verificaciones de seguridad en la definición de terminado y automatizarlas en cada integración del código",
+        "Concentrar las pruebas en la iteración final, tal como propone el propietario del producto, para no interrumpir el flujo de valor",
+        "Contratar una auditoría externa cuando el portal esté en producción y corregir lo que esta encuentre en iteraciones posteriores",
+        "Encargar al área de calidad una revisión manual de seguridad cada trimestre, con independencia de las iteraciones del equipo"
+      ],
+      "m": 1,
+      "w": [
+        "Dejar las verificaciones para una iteración final acumula defectos de seguridad que serán más costosos de corregir y puede impedir lanzar el producto a tiempo.",
+        "Una auditoría posterior al lanzamiento detecta incumplimientos cuando el producto ya está expuesto; es un control tardío, no un método de apoyo durante el desarrollo.",
+        "Una revisión trimestral manual deja períodos largos sin verificación y no se integra a las iteraciones, por lo que los incumplimientos pasan inadvertidos."
+      ],
+      "e": "Integrar el cumplimiento en la definición de terminado y automatizar las verificaciones en el flujo de integración continua detecta los desvíos en cada incremento. Es un método preventivo y continuo, coherente con la entrega incremental, a diferencia de las revisiones tardías o esporádicas."
+    },
+    {
+      "id": "bu01-019",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "p",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "En la construcción de un hospital hay 140 requisitos normativos. El auditor del patrocinador pide demostrar, requisito por requisito, que cada uno está cubierto en el diseño y se verifica antes de la entrega. ¿Qué herramienta o método debe usar el director del proyecto para sustentarlo?",
+      "o": [
+        "Una matriz de trazabilidad que vincule cada requisito normativo con su entregable, la prueba que lo verifica y la evidencia obtenida",
+        "Auditorías de calidad al final de cada fase, cuyos informes resumen los hallazgos globales de la revisión del diseño y de la obra",
+        "Un registro de incidentes donde se anoten las no conformidades que los inspectores detecten durante la construcción de la obra",
+        "Una lista de verificación del cierre del contrato, que confirme que se entregaron los planos, los manuales y las garantías"
+      ],
+      "m": 1,
+      "w": [
+        "Las auditorías por fase verifican procesos y entregables en conjunto, pero un informe global no muestra la cobertura requisito por requisito que pide el auditor.",
+        "Un registro de incidentes es reactivo: documenta lo que ya falló, no demuestra que cada requisito se diseñó y se verificó antes de entregar.",
+        "La lista del cierre del contrato confirma la entrega de documentos, no el vínculo entre cada requisito normativo y su verificación."
+      ],
+      "e": "La matriz de trazabilidad conecta cada requisito (aquí normativo) con el entregable que lo satisface, la prueba que lo verifica y la evidencia obtenida. Es el método que permite demostrar cobertura y verificación requisito por requisito, mientras que auditorías y registros complementan pero no sustituyen ese vínculo."
+    },
+    {
+      "id": "bu01-020",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "A dos semanas del lanzamiento de una tienda en línea, el propietario del producto propone omitir la función de consentimiento de cookies exigida por la normativa de privacidad aplicable, para cumplir la fecha de un evento comercial. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Analizar con el área legal las consecuencias de incumplir y presentarlas, con alternativas de fecha, al patrocinador y al propietario del producto",
+        "Aprobar la omisión, porque el valor comercial del evento supera cualquier posible sanción, y corregir la función después del lanzamiento del producto",
+        "Asumir que la sanción sería mínima, por tratarse de una función menor, y pedir al equipo que continúe con la fecha original",
+        "Rechazar la propuesta sin más análisis y suspender el lanzamiento hasta nuevo aviso, para evitar cualquier riesgo de sanción"
+      ],
+      "m": 1,
+      "w": [
+        "Afirmar que el valor supera la sanción sin cuantificar ni consultar a legal es una apuesta; las consecuencias pueden incluir multas, bloqueos y daño reputacional.",
+        "Suponer una sanción mínima sin análisis es una conjetura; el efecto de incumplir una norma de privacidad puede ser mayor que el de una función menor.",
+        "Suspender sin analizar alternativas deja de lado opciones, como un lanzamiento reducido; la decisión debe basarse en el análisis y tomarla quien tiene la autoridad."
+      ],
+      "e": "Analizar las consecuencias del incumplimiento (sanciones, bloqueos operativos, daño reputacional, responsabilidad legal) permite decidir con datos si se mantiene el requisito y cómo ajustar fecha o alcance. El director colabora con el área legal y presenta opciones a quienes tienen autoridad de decisión, en lugar de aceptar o descartar el riesgo por intuición."
+    },
+    {
+      "id": "bu01-021",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "h",
+      "df": "h",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "En un programa híbrido para un banco, cumplir a tiempo un nuevo requisito de reporte regulatorio exige retrasar dos semanas un hito contractual que implica una penalización pactada. El director del proyecto debe preparar el análisis para el patrocinador. ¿Qué debe incluir ese análisis?",
+      "o": [
+        "Una comparación de las consecuencias financieras y no financieras de ambos caminos, como multas, licencia y reputación, frente a la penalización",
+        "Un cálculo que compare únicamente el monto de la multa regulatoria con el de la penalización contractual, por ser los efectos medibles",
+        "La recomendación automática de cumplir siempre el contrato, porque las penalizaciones contractuales son seguras y las sanciones regulatorias solo posibles",
+        "El parecer del área legal del banco como único insumo, sin cuantificar ni considerar el efecto sobre la reputación o el negocio"
+      ],
+      "m": 1,
+      "w": [
+        "Limitarse a los montos deja fuera consecuencias que pueden pesar más, como restricciones a la licencia de operación o la pérdida de confianza de clientes y reguladores.",
+        "Una regla fija de cumplir siempre el contrato ignora que una sanción regulatoria puede ser mayor y de naturaleza distinta; el análisis debe sopesar ambos casos.",
+        "La opinión legal es necesaria, pero por sí sola no cuantifica los efectos en costo y negocio que el patrocinador necesita para decidir con información completa."
+      ],
+      "e": "Analizar las consecuencias del incumplimiento implica considerar impactos financieros (multas, penalizaciones) y no financieros (restricciones a licencias, reputación, continuidad). Compararlos de manera estructurada con los de la alternativa permite al patrocinador decidir con información completa."
+    },
+    {
+      "id": "bu01-022",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Un equipo ágil de un producto de salud debe obtener una certificación externa que exige evidencia documentada de pruebas y revisiones, algo que el equipo no genera por defecto porque prefiere documentación mínima. ¿Qué enfoque debe adoptar el director del proyecto?",
+      "o": [
+        "Adaptar la forma de trabajo para generar la evidencia dentro del flujo normal y programar la auditoría en el plan de lanzamientos",
+        "Abandonar el enfoque ágil y pasar todo el proyecto a un modelo en cascada, que produce documentos de manera sistemática",
+        "Pedir al ente certificador que acepte demostraciones en vivo de cada iteración en lugar de la evidencia documentada que solicita para certificar",
+        "Asignar a una persona externa la redacción de los documentos al final del proyecto, a partir de lo que recuerde el equipo"
+      ],
+      "m": 1,
+      "w": [
+        "Cambiar todo el modelo de trabajo excede lo necesario; basta adaptar lo que se requiere, sin renunciar a los beneficios de la entrega iterativa.",
+        "Las exigencias de un ente certificador no son negociables por el proyecto; sustituir su evidencia documentada por demostraciones puede hacer que se rechace la certificación.",
+        "Reconstruir la evidencia al final a partir de la memoria produce registros incompletos o inexactos, y no demuestra lo ocurrido durante el desarrollo."
+      ],
+      "e": "Para atender un requisito de cumplimiento se define un enfoque y acciones proporcionales: aquí, adaptar el método ágil para producir la evidencia como parte del trabajo (por ejemplo, registros de pruebas y revisiones) y planificar la auditoría. Se cumple lo requerido sin abandonar el ciclo iterativo."
+    },
+    {
+      "id": "bu01-023",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "e",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "En la revisión de la iteración de un producto de salud, el equipo descubre que una historia ya marcada como terminada no cumple el requisito de accesibilidad exigido por la regulación aplicable. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Reabrir la historia, priorizar la corrección con el propietario del producto y no considerarla terminada hasta que cumpla el requisito",
+        "Aceptar la historia y documentar el incumplimiento como una excepción, para que no afecte el cierre de la iteración actual",
+        "Esperar a la auditoría externa para que sea el auditor quien confirme si realmente existe un incumplimiento del requisito",
+        "Pedir al patrocinador que gestione una exención general de accesibilidad para todo el producto y evitar nuevas revisiones"
+      ],
+      "m": 1,
+      "w": [
+        "Una historia que incumple un requisito regulatorio no cumple la definición de terminado; aceptarla con una excepción traslada el riesgo al producto lanzado.",
+        "El incumplimiento ya fue identificado por el equipo; esperar a un auditor retrasa la corrección y aumenta el costo del cambio.",
+        "Una exención general es poco realista y no corresponde: la accesibilidad es un requisito legal que no se elimina por conveniencia del proyecto."
+      ],
+      "e": "Cuando se detecta que un entregable no satisface un requisito de cumplimiento, la acción es corregirlo y mantenerlo fuera de lo terminado hasta que cumpla. El trabajo reabierto se ordena en el backlog con el propietario del producto, de modo que la corrección se planifique en la siguiente iteración."
+    },
+    {
+      "id": "bu01-024",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "a",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "El patrocinador de un producto de seguros pide evidencia de cómo avanza el cumplimiento de los requisitos normativos. Hasta ahora, el equipo ágil solo ha informado su velocidad por iteración. ¿Qué debe hacer el director del proyecto?",
+      "o": [
+        "Definir indicadores de cumplimiento, como el porcentaje de historias que pasan las verificaciones normativas, y presentarlos en cada revisión",
+        "Informar la velocidad como evidencia, pues un equipo veloz entrega más funciones y, por tanto, cubre más requisitos del producto en menos tiempo",
+        "Esperar a la auditoría externa posterior al lanzamiento para que el patrocinador conozca el grado real de cumplimiento",
+        "Encuestar al equipo sobre su percepción del cumplimiento y reportar el promedio como medida objetiva del avance"
+      ],
+      "m": 1,
+      "w": [
+        "La velocidad mide la cantidad de trabajo completado, no si ese trabajo cumple los requisitos normativos; un equipo veloz puede incumplir más rápido.",
+        "Esperar a la auditoría deja al patrocinador sin información durante el desarrollo, cuando todavía puede corregirse a bajo costo.",
+        "La percepción del equipo es subjetiva y no sustituye evidencias verificables como los resultados de pruebas y los hallazgos abiertos."
+      ],
+      "e": "Medir el grado de cumplimiento exige indicadores específicos, basados en evidencia verificable, como el porcentaje de elementos que pasan las verificaciones normativas y los hallazgos abiertos por severidad. Reportarlos con regularidad permite a patrocinador y equipo corregir el rumbo antes de la auditoría."
+    },
+    {
+      "id": "bu01-025",
+      "d": "business-environment",
+      "t": "business-environment-t02",
+      "a": "h",
+      "df": "m",
+      "r": ["eco-url", "eco-business-environment-t02"],
+      "q": "Un programa híbrido combina obras físicas con compuertas de fase y desarrollo de software por iteraciones. Ambos componentes están sujetos a la misma normativa, pero reportan su cumplimiento con formatos y criterios distintos. ¿Qué debe hacer el director del proyecto para medirlo de forma integrada?",
+      "o": [
+        "Acordar indicadores comunes, como el porcentaje de requisitos verificados con evidencia y las no conformidades por severidad, en un solo reporte",
+        "Permitir que cada componente use su propio semáforo de cumplimiento y calcular el promedio simple entre ambos resultados",
+        "Contar solo los requisitos que ya están documentados, ya que la existencia del documento indica que el componente los atendió",
+        "Reportar únicamente el número total de no conformidades abiertas, sin distinguir su severidad ni el componente donde ocurren, para simplificar el informe"
+      ],
+      "m": 1,
+      "w": [
+        "Semáforos distintos y subjetivos, promediados, no son comparables y ocultan problemas serios detrás de un resultado aparentemente aceptable.",
+        "Un requisito documentado no está necesariamente cumplido ni verificado; la medición debe basarse en evidencia de verificación, no en la existencia de un documento.",
+        "Un total sin severidad ni origen no permite priorizar: tres hallazgos menores pesan menos que uno crítico, y no se sabe qué componente requiere acción."
+      ],
+      "e": "Medir el cumplimiento de forma integrada requiere indicadores comunes y verificables, como la proporción de requisitos con evidencia de verificación y las no conformidades por severidad. Con ellos se compara y consolida el estado de componentes predictivos y ágiles, y se priorizan las acciones."
+    }
+  ]
+}

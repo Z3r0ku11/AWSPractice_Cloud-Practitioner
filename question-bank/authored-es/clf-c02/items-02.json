@@ -1,0 +1,3196 @@
+{
+ "questions": [
+  {
+   "id": "mass-001-1",
+   "d": "D1",
+   "r": [
+    "cloud-types"
+   ],
+   "q": "Una organización necesita que los equipos usen recursos de un proveedor público sin comprar ni mantener el hardware subyacente. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Nube pública",
+    "Nube privada dedicada a una sola organización",
+    "Centro de datos local sin servicios externos",
+    "Red de distribución de contenido"
+   ],
+   "e": "La nube pública ofrece recursos de un proveedor a varios clientes mediante un modelo de consumo.",
+   "w": [
+    "No satisface el requisito principal: nube privada dedicada a una sola organización.",
+    "No es la opción adecuada porque centro de datos local sin servicios externos.",
+    "No resuelve el escenario descrito: red de distribución de contenido."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-2",
+   "d": "D1",
+   "r": [
+    "cloud-types"
+   ],
+   "q": "Durante el diseño de una solución se establece que los equipos usen recursos de un proveedor público sin comprar ni mantener el hardware subyacente. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Nube pública",
+    "Nube privada dedicada a una sola organización",
+    "Centro de datos local sin servicios externos",
+    "Red de distribución de contenido"
+   ],
+   "e": "La nube pública ofrece recursos de un proveedor a varios clientes mediante un modelo de consumo.",
+   "w": [
+    "No satisface el requisito principal: nube privada dedicada a una sola organización.",
+    "No es la opción adecuada porque centro de datos local sin servicios externos.",
+    "No resuelve el escenario descrito: red de distribución de contenido."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-3",
+   "d": "D1",
+   "r": [
+    "cloud-types"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los equipos usen recursos de un proveedor público sin comprar ni mantener el hardware subyacente. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Nube pública",
+    "Nube privada dedicada a una sola organización",
+    "Centro de datos local sin servicios externos",
+    "Red de distribución de contenido"
+   ],
+   "e": "La nube pública ofrece recursos de un proveedor a varios clientes mediante un modelo de consumo.",
+   "w": [
+    "No satisface el requisito principal: nube privada dedicada a una sola organización.",
+    "No es la opción adecuada porque centro de datos local sin servicios externos.",
+    "No resuelve el escenario descrito: red de distribución de contenido."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-001-4",
+   "d": "D1",
+   "r": [
+    "cloud-types"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los equipos usen recursos de un proveedor público sin comprar ni mantener el hardware subyacente. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Nube pública",
+    "Nube privada dedicada a una sola organización",
+    "Centro de datos local sin servicios externos",
+    "Red de distribución de contenido"
+   ],
+   "e": "La nube pública ofrece recursos de un proveedor a varios clientes mediante un modelo de consumo.",
+   "w": [
+    "No satisface el requisito principal: nube privada dedicada a una sola organización.",
+    "No es la opción adecuada porque centro de datos local sin servicios externos.",
+    "No resuelve el escenario descrito: red de distribución de contenido."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-1",
+   "d": "D1",
+   "r": [
+    "cloud-types"
+   ],
+   "q": "Una organización necesita que una parte de la carga permanezca local y otra parte se ejecute en AWS con integración entre ambas. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Nube híbrida",
+    "Nube pública sin integración local",
+    "Nube privada aislada sin conexión",
+    "Infraestructura como código"
+   ],
+   "e": "La nube híbrida combina infraestructura local con recursos de nube conectados.",
+   "w": [
+    "No satisface el requisito principal: nube pública sin integración local.",
+    "No es la opción adecuada porque nube privada aislada sin conexión.",
+    "No resuelve el escenario descrito: infraestructura como código."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-2",
+   "d": "D1",
+   "r": [
+    "cloud-types"
+   ],
+   "q": "Durante el diseño de una solución se establece que una parte de la carga permanezca local y otra parte se ejecute en AWS con integración entre ambas. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Nube híbrida",
+    "Nube pública sin integración local",
+    "Nube privada aislada sin conexión",
+    "Infraestructura como código"
+   ],
+   "e": "La nube híbrida combina infraestructura local con recursos de nube conectados.",
+   "w": [
+    "No satisface el requisito principal: nube pública sin integración local.",
+    "No es la opción adecuada porque nube privada aislada sin conexión.",
+    "No resuelve el escenario descrito: infraestructura como código."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-3",
+   "d": "D1",
+   "r": [
+    "cloud-types"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una parte de la carga permanezca local y otra parte se ejecute en AWS con integración entre ambas. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Nube híbrida",
+    "Nube pública sin integración local",
+    "Nube privada aislada sin conexión",
+    "Infraestructura como código"
+   ],
+   "e": "La nube híbrida combina infraestructura local con recursos de nube conectados.",
+   "w": [
+    "No satisface el requisito principal: nube pública sin integración local.",
+    "No es la opción adecuada porque nube privada aislada sin conexión.",
+    "No resuelve el escenario descrito: infraestructura como código."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-002-4",
+   "d": "D1",
+   "r": [
+    "cloud-types"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una parte de la carga permanezca local y otra parte se ejecute en AWS con integración entre ambas. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Nube híbrida",
+    "Nube pública sin integración local",
+    "Nube privada aislada sin conexión",
+    "Infraestructura como código"
+   ],
+   "e": "La nube híbrida combina infraestructura local con recursos de nube conectados.",
+   "w": [
+    "No satisface el requisito principal: nube pública sin integración local.",
+    "No es la opción adecuada porque nube privada aislada sin conexión.",
+    "No resuelve el escenario descrito: infraestructura como código."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-1",
+   "d": "D1",
+   "r": [
+    "global-infra"
+   ],
+   "q": "Una organización necesita que la aplicación se despliegue en varias zonas aisladas dentro de la misma región para resistir un fallo local. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Varias zonas de disponibilidad",
+    "Una sola ubicación periférica",
+    "Una única instancia grande",
+    "Un solo volumen de almacenamiento"
+   ],
+   "e": "Las zonas de disponibilidad están separadas físicamente y permiten diseñar alta disponibilidad dentro de una región.",
+   "w": [
+    "No satisface el requisito principal: una sola ubicación periférica.",
+    "No es la opción adecuada porque una única instancia grande.",
+    "No resuelve el escenario descrito: un solo volumen de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-2",
+   "d": "D1",
+   "r": [
+    "global-infra"
+   ],
+   "q": "Durante el diseño de una solución se establece que la aplicación se despliegue en varias zonas aisladas dentro de la misma región para resistir un fallo local. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Varias zonas de disponibilidad",
+    "Una sola ubicación periférica",
+    "Una única instancia grande",
+    "Un solo volumen de almacenamiento"
+   ],
+   "e": "Las zonas de disponibilidad están separadas físicamente y permiten diseñar alta disponibilidad dentro de una región.",
+   "w": [
+    "No satisface el requisito principal: una sola ubicación periférica.",
+    "No es la opción adecuada porque una única instancia grande.",
+    "No resuelve el escenario descrito: un solo volumen de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-3",
+   "d": "D1",
+   "r": [
+    "global-infra"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que la aplicación se despliegue en varias zonas aisladas dentro de la misma región para resistir un fallo local. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Varias zonas de disponibilidad",
+    "Una sola ubicación periférica",
+    "Una única instancia grande",
+    "Un solo volumen de almacenamiento"
+   ],
+   "e": "Las zonas de disponibilidad están separadas físicamente y permiten diseñar alta disponibilidad dentro de una región.",
+   "w": [
+    "No satisface el requisito principal: una sola ubicación periférica.",
+    "No es la opción adecuada porque una única instancia grande.",
+    "No resuelve el escenario descrito: un solo volumen de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-003-4",
+   "d": "D1",
+   "r": [
+    "global-infra"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que la aplicación se despliegue en varias zonas aisladas dentro de la misma región para resistir un fallo local. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Varias zonas de disponibilidad",
+    "Una sola ubicación periférica",
+    "Una única instancia grande",
+    "Un solo volumen de almacenamiento"
+   ],
+   "e": "Las zonas de disponibilidad están separadas físicamente y permiten diseñar alta disponibilidad dentro de una región.",
+   "w": [
+    "No satisface el requisito principal: una sola ubicación periférica.",
+    "No es la opción adecuada porque una única instancia grande.",
+    "No resuelve el escenario descrito: un solo volumen de almacenamiento."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-1",
+   "d": "D1",
+   "r": [
+    "global-infra"
+   ],
+   "q": "Una organización necesita que los datos residan cerca de los usuarios de una región concreta para reducir latencia y cumplir requisitos locales. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Elegir una región de AWS adecuada",
+    "Elegir una zona de disponibilidad al azar",
+    "Usar siempre la región más cercana al equipo de desarrollo",
+    "Cambiar el tipo de licencia del software"
+   ],
+   "e": "La selección de región considera latencia, requisitos legales, servicios disponibles y costo.",
+   "w": [
+    "No satisface el requisito principal: elegir una zona de disponibilidad al azar.",
+    "No es la opción adecuada porque usar siempre la región más cercana al equipo de desarrollo.",
+    "No resuelve el escenario descrito: cambiar el tipo de licencia del software."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-2",
+   "d": "D1",
+   "r": [
+    "global-infra"
+   ],
+   "q": "Durante el diseño de una solución se establece que los datos residan cerca de los usuarios de una región concreta para reducir latencia y cumplir requisitos locales. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Elegir una región de AWS adecuada",
+    "Elegir una zona de disponibilidad al azar",
+    "Usar siempre la región más cercana al equipo de desarrollo",
+    "Cambiar el tipo de licencia del software"
+   ],
+   "e": "La selección de región considera latencia, requisitos legales, servicios disponibles y costo.",
+   "w": [
+    "No satisface el requisito principal: elegir una zona de disponibilidad al azar.",
+    "No es la opción adecuada porque usar siempre la región más cercana al equipo de desarrollo.",
+    "No resuelve el escenario descrito: cambiar el tipo de licencia del software."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-3",
+   "d": "D1",
+   "r": [
+    "global-infra"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los datos residan cerca de los usuarios de una región concreta para reducir latencia y cumplir requisitos locales. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Elegir una región de AWS adecuada",
+    "Elegir una zona de disponibilidad al azar",
+    "Usar siempre la región más cercana al equipo de desarrollo",
+    "Cambiar el tipo de licencia del software"
+   ],
+   "e": "La selección de región considera latencia, requisitos legales, servicios disponibles y costo.",
+   "w": [
+    "No satisface el requisito principal: elegir una zona de disponibilidad al azar.",
+    "No es la opción adecuada porque usar siempre la región más cercana al equipo de desarrollo.",
+    "No resuelve el escenario descrito: cambiar el tipo de licencia del software."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-004-4",
+   "d": "D1",
+   "r": [
+    "global-infra"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los datos residan cerca de los usuarios de una región concreta para reducir latencia y cumplir requisitos locales. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Elegir una región de AWS adecuada",
+    "Elegir una zona de disponibilidad al azar",
+    "Usar siempre la región más cercana al equipo de desarrollo",
+    "Cambiar el tipo de licencia del software"
+   ],
+   "e": "La selección de región considera latencia, requisitos legales, servicios disponibles y costo.",
+   "w": [
+    "No satisface el requisito principal: elegir una zona de disponibilidad al azar.",
+    "No es la opción adecuada porque usar siempre la región más cercana al equipo de desarrollo.",
+    "No resuelve el escenario descrito: cambiar el tipo de licencia del software."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-1",
+   "d": "D1",
+   "r": [
+    "cloudfront"
+   ],
+   "q": "Una organización necesita que el contenido estático se entregue desde ubicaciones cercanas a usuarios distribuidos por el mundo. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Una ubicación periférica de CloudFront",
+    "Una tabla de DynamoDB global",
+    "Un usuario raíz de IAM",
+    "Un volumen EBS"
+   ],
+   "e": "CloudFront almacena contenido en caché en ubicaciones periféricas cercanas a los usuarios.",
+   "w": [
+    "No satisface el requisito principal: una tabla de dynamodb global.",
+    "No es la opción adecuada porque un usuario raíz de iam.",
+    "No resuelve el escenario descrito: un volumen ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-2",
+   "d": "D1",
+   "r": [
+    "cloudfront"
+   ],
+   "q": "Durante el diseño de una solución se establece que el contenido estático se entregue desde ubicaciones cercanas a usuarios distribuidos por el mundo. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Una ubicación periférica de CloudFront",
+    "Una tabla de DynamoDB global",
+    "Un usuario raíz de IAM",
+    "Un volumen EBS"
+   ],
+   "e": "CloudFront almacena contenido en caché en ubicaciones periféricas cercanas a los usuarios.",
+   "w": [
+    "No satisface el requisito principal: una tabla de dynamodb global.",
+    "No es la opción adecuada porque un usuario raíz de iam.",
+    "No resuelve el escenario descrito: un volumen ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-3",
+   "d": "D1",
+   "r": [
+    "cloudfront"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el contenido estático se entregue desde ubicaciones cercanas a usuarios distribuidos por el mundo. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Una ubicación periférica de CloudFront",
+    "Una tabla de DynamoDB global",
+    "Un usuario raíz de IAM",
+    "Un volumen EBS"
+   ],
+   "e": "CloudFront almacena contenido en caché en ubicaciones periféricas cercanas a los usuarios.",
+   "w": [
+    "No satisface el requisito principal: una tabla de dynamodb global.",
+    "No es la opción adecuada porque un usuario raíz de iam.",
+    "No resuelve el escenario descrito: un volumen ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-005-4",
+   "d": "D1",
+   "r": [
+    "cloudfront"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el contenido estático se entregue desde ubicaciones cercanas a usuarios distribuidos por el mundo. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Una ubicación periférica de CloudFront",
+    "Una tabla de DynamoDB global",
+    "Un usuario raíz de IAM",
+    "Un volumen EBS"
+   ],
+   "e": "CloudFront almacena contenido en caché en ubicaciones periféricas cercanas a los usuarios.",
+   "w": [
+    "No satisface el requisito principal: una tabla de dynamodb global.",
+    "No es la opción adecuada porque un usuario raíz de iam.",
+    "No resuelve el escenario descrito: un volumen ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-1",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Una organización necesita que la organización defina cómo medir el valor de negocio y alinear la adopción de nube con su estrategia. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "La perspectiva de negocio del AWS CAF",
+    "La perspectiva de plataforma",
+    "La perspectiva de operaciones",
+    "La perspectiva de seguridad física"
+   ],
+   "e": "La perspectiva de negocio alinea la transformación con resultados, estrategia y valor de la organización.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de plataforma.",
+    "No es la opción adecuada porque la perspectiva de operaciones.",
+    "No resuelve el escenario descrito: la perspectiva de seguridad física."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-2",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Durante el diseño de una solución se establece que la organización defina cómo medir el valor de negocio y alinear la adopción de nube con su estrategia. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "La perspectiva de negocio del AWS CAF",
+    "La perspectiva de plataforma",
+    "La perspectiva de operaciones",
+    "La perspectiva de seguridad física"
+   ],
+   "e": "La perspectiva de negocio alinea la transformación con resultados, estrategia y valor de la organización.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de plataforma.",
+    "No es la opción adecuada porque la perspectiva de operaciones.",
+    "No resuelve el escenario descrito: la perspectiva de seguridad física."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-3",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que la organización defina cómo medir el valor de negocio y alinear la adopción de nube con su estrategia. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "La perspectiva de negocio del AWS CAF",
+    "La perspectiva de plataforma",
+    "La perspectiva de operaciones",
+    "La perspectiva de seguridad física"
+   ],
+   "e": "La perspectiva de negocio alinea la transformación con resultados, estrategia y valor de la organización.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de plataforma.",
+    "No es la opción adecuada porque la perspectiva de operaciones.",
+    "No resuelve el escenario descrito: la perspectiva de seguridad física."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-006-4",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que la organización defina cómo medir el valor de negocio y alinear la adopción de nube con su estrategia. ¿Qué opción es la más adecuada?",
+   "o": [
+    "La perspectiva de negocio del AWS CAF",
+    "La perspectiva de plataforma",
+    "La perspectiva de operaciones",
+    "La perspectiva de seguridad física"
+   ],
+   "e": "La perspectiva de negocio alinea la transformación con resultados, estrategia y valor de la organización.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de plataforma.",
+    "No es la opción adecuada porque la perspectiva de operaciones.",
+    "No resuelve el escenario descrito: la perspectiva de seguridad física."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-1",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Una organización necesita que se definan políticas, controles y responsabilidades para gestionar riesgos durante la adopción de nube. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "La perspectiva de gobernanza del AWS CAF",
+    "La perspectiva de personas",
+    "La perspectiva de plataforma",
+    "La perspectiva de operaciones"
+   ],
+   "e": "La gobernanza aborda decisiones, controles, riesgos y responsabilidades para dirigir la adopción.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de personas.",
+    "No es la opción adecuada porque la perspectiva de plataforma.",
+    "No resuelve el escenario descrito: la perspectiva de operaciones."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-2",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Durante el diseño de una solución se establece que se definan políticas, controles y responsabilidades para gestionar riesgos durante la adopción de nube. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "La perspectiva de gobernanza del AWS CAF",
+    "La perspectiva de personas",
+    "La perspectiva de plataforma",
+    "La perspectiva de operaciones"
+   ],
+   "e": "La gobernanza aborda decisiones, controles, riesgos y responsabilidades para dirigir la adopción.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de personas.",
+    "No es la opción adecuada porque la perspectiva de plataforma.",
+    "No resuelve el escenario descrito: la perspectiva de operaciones."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-3",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se definan políticas, controles y responsabilidades para gestionar riesgos durante la adopción de nube. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "La perspectiva de gobernanza del AWS CAF",
+    "La perspectiva de personas",
+    "La perspectiva de plataforma",
+    "La perspectiva de operaciones"
+   ],
+   "e": "La gobernanza aborda decisiones, controles, riesgos y responsabilidades para dirigir la adopción.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de personas.",
+    "No es la opción adecuada porque la perspectiva de plataforma.",
+    "No resuelve el escenario descrito: la perspectiva de operaciones."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-007-4",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se definan políticas, controles y responsabilidades para gestionar riesgos durante la adopción de nube. ¿Qué opción es la más adecuada?",
+   "o": [
+    "La perspectiva de gobernanza del AWS CAF",
+    "La perspectiva de personas",
+    "La perspectiva de plataforma",
+    "La perspectiva de operaciones"
+   ],
+   "e": "La gobernanza aborda decisiones, controles, riesgos y responsabilidades para dirigir la adopción.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de personas.",
+    "No es la opción adecuada porque la perspectiva de plataforma.",
+    "No resuelve el escenario descrito: la perspectiva de operaciones."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-1",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Una organización necesita que se prepare al personal con capacitación y se gestione el cambio cultural de la adopción. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "La perspectiva de personas del AWS CAF",
+    "La perspectiva de gobernanza",
+    "La perspectiva de infraestructura física",
+    "La perspectiva de facturación"
+   ],
+   "e": "La perspectiva de personas considera habilidades, cultura, estructura y cambio organizacional.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de gobernanza.",
+    "No es la opción adecuada porque la perspectiva de infraestructura física.",
+    "No resuelve el escenario descrito: la perspectiva de facturación."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-2",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Durante el diseño de una solución se establece que se prepare al personal con capacitación y se gestione el cambio cultural de la adopción. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "La perspectiva de personas del AWS CAF",
+    "La perspectiva de gobernanza",
+    "La perspectiva de infraestructura física",
+    "La perspectiva de facturación"
+   ],
+   "e": "La perspectiva de personas considera habilidades, cultura, estructura y cambio organizacional.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de gobernanza.",
+    "No es la opción adecuada porque la perspectiva de infraestructura física.",
+    "No resuelve el escenario descrito: la perspectiva de facturación."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-3",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se prepare al personal con capacitación y se gestione el cambio cultural de la adopción. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "La perspectiva de personas del AWS CAF",
+    "La perspectiva de gobernanza",
+    "La perspectiva de infraestructura física",
+    "La perspectiva de facturación"
+   ],
+   "e": "La perspectiva de personas considera habilidades, cultura, estructura y cambio organizacional.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de gobernanza.",
+    "No es la opción adecuada porque la perspectiva de infraestructura física.",
+    "No resuelve el escenario descrito: la perspectiva de facturación."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-008-4",
+   "d": "D1",
+   "r": [
+    "caf"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se prepare al personal con capacitación y se gestione el cambio cultural de la adopción. ¿Qué opción es la más adecuada?",
+   "o": [
+    "La perspectiva de personas del AWS CAF",
+    "La perspectiva de gobernanza",
+    "La perspectiva de infraestructura física",
+    "La perspectiva de facturación"
+   ],
+   "e": "La perspectiva de personas considera habilidades, cultura, estructura y cambio organizacional.",
+   "w": [
+    "No satisface el requisito principal: la perspectiva de gobernanza.",
+    "No es la opción adecuada porque la perspectiva de infraestructura física.",
+    "No resuelve el escenario descrito: la perspectiva de facturación."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-1",
+   "d": "D1",
+   "r": [
+    "mig-strategies"
+   ],
+   "q": "Una organización necesita que la aplicación se mueva a AWS con cambios pequeños, como cambiar la base de datos por un servicio administrado. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Replataformar (replatforming)",
+    "Rehospedar sin cambiar nada",
+    "Retirar la aplicación",
+    "Recomprar un producto completamente distinto"
+   ],
+   "e": "Replataformar moderniza una parte de la aplicación sin rediseñarla por completo.",
+   "w": [
+    "No satisface el requisito principal: rehospedar sin cambiar nada.",
+    "No es la opción adecuada porque retirar la aplicación.",
+    "No resuelve el escenario descrito: recomprar un producto completamente distinto."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-2",
+   "d": "D1",
+   "r": [
+    "mig-strategies"
+   ],
+   "q": "Durante el diseño de una solución se establece que la aplicación se mueva a AWS con cambios pequeños, como cambiar la base de datos por un servicio administrado. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Replataformar (replatforming)",
+    "Rehospedar sin cambiar nada",
+    "Retirar la aplicación",
+    "Recomprar un producto completamente distinto"
+   ],
+   "e": "Replataformar moderniza una parte de la aplicación sin rediseñarla por completo.",
+   "w": [
+    "No satisface el requisito principal: rehospedar sin cambiar nada.",
+    "No es la opción adecuada porque retirar la aplicación.",
+    "No resuelve el escenario descrito: recomprar un producto completamente distinto."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-3",
+   "d": "D1",
+   "r": [
+    "mig-strategies"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que la aplicación se mueva a AWS con cambios pequeños, como cambiar la base de datos por un servicio administrado. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Replataformar (replatforming)",
+    "Rehospedar sin cambiar nada",
+    "Retirar la aplicación",
+    "Recomprar un producto completamente distinto"
+   ],
+   "e": "Replataformar moderniza una parte de la aplicación sin rediseñarla por completo.",
+   "w": [
+    "No satisface el requisito principal: rehospedar sin cambiar nada.",
+    "No es la opción adecuada porque retirar la aplicación.",
+    "No resuelve el escenario descrito: recomprar un producto completamente distinto."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-009-4",
+   "d": "D1",
+   "r": [
+    "mig-strategies"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que la aplicación se mueva a AWS con cambios pequeños, como cambiar la base de datos por un servicio administrado. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Replataformar (replatforming)",
+    "Rehospedar sin cambiar nada",
+    "Retirar la aplicación",
+    "Recomprar un producto completamente distinto"
+   ],
+   "e": "Replataformar moderniza una parte de la aplicación sin rediseñarla por completo.",
+   "w": [
+    "No satisface el requisito principal: rehospedar sin cambiar nada.",
+    "No es la opción adecuada porque retirar la aplicación.",
+    "No resuelve el escenario descrito: recomprar un producto completamente distinto."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-1",
+   "d": "D1",
+   "r": [
+    "mig-strategies"
+   ],
+   "q": "Una organización necesita que una carga permanezca en su ubicación actual porque todavía no existe una razón suficiente para migrarla. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Retener (retain)",
+    "Rehospedar",
+    "Recomprar",
+    "Refactorizar"
+   ],
+   "e": "Retener significa mantener la carga donde está y revisarla más adelante.",
+   "w": [
+    "No satisface el requisito principal: rehospedar.",
+    "No es la opción adecuada porque recomprar.",
+    "No resuelve el escenario descrito: refactorizar."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-2",
+   "d": "D1",
+   "r": [
+    "mig-strategies"
+   ],
+   "q": "Durante el diseño de una solución se establece que una carga permanezca en su ubicación actual porque todavía no existe una razón suficiente para migrarla. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Retener (retain)",
+    "Rehospedar",
+    "Recomprar",
+    "Refactorizar"
+   ],
+   "e": "Retener significa mantener la carga donde está y revisarla más adelante.",
+   "w": [
+    "No satisface el requisito principal: rehospedar.",
+    "No es la opción adecuada porque recomprar.",
+    "No resuelve el escenario descrito: refactorizar."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-3",
+   "d": "D1",
+   "r": [
+    "mig-strategies"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una carga permanezca en su ubicación actual porque todavía no existe una razón suficiente para migrarla. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Retener (retain)",
+    "Rehospedar",
+    "Recomprar",
+    "Refactorizar"
+   ],
+   "e": "Retener significa mantener la carga donde está y revisarla más adelante.",
+   "w": [
+    "No satisface el requisito principal: rehospedar.",
+    "No es la opción adecuada porque recomprar.",
+    "No resuelve el escenario descrito: refactorizar."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-010-4",
+   "d": "D1",
+   "r": [
+    "mig-strategies"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una carga permanezca en su ubicación actual porque todavía no existe una razón suficiente para migrarla. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Retener (retain)",
+    "Rehospedar",
+    "Recomprar",
+    "Refactorizar"
+   ],
+   "e": "Retener significa mantener la carga donde está y revisarla más adelante.",
+   "w": [
+    "No satisface el requisito principal: rehospedar.",
+    "No es la opción adecuada porque recomprar.",
+    "No resuelve el escenario descrito: refactorizar."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-1",
+   "d": "D2",
+   "r": [
+    "iam-intro"
+   ],
+   "q": "Una organización necesita que cada persona tenga una identidad propia y permisos gestionados de manera independiente. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Usuarios y políticas de IAM",
+    "Compartir una sola credencial de administrador",
+    "Usar la contraseña del usuario raíz para todos",
+    "Hacer públicos los recursos"
+   ],
+   "e": "IAM permite gestionar identidades y permisos individuales para controlar el acceso a AWS.",
+   "w": [
+    "No satisface el requisito principal: compartir una sola credencial de administrador.",
+    "No es la opción adecuada porque usar la contraseña del usuario raíz para todos.",
+    "No resuelve el escenario descrito: hacer públicos los recursos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-2",
+   "d": "D2",
+   "r": [
+    "iam-intro"
+   ],
+   "q": "Durante el diseño de una solución se establece que cada persona tenga una identidad propia y permisos gestionados de manera independiente. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Usuarios y políticas de IAM",
+    "Compartir una sola credencial de administrador",
+    "Usar la contraseña del usuario raíz para todos",
+    "Hacer públicos los recursos"
+   ],
+   "e": "IAM permite gestionar identidades y permisos individuales para controlar el acceso a AWS.",
+   "w": [
+    "No satisface el requisito principal: compartir una sola credencial de administrador.",
+    "No es la opción adecuada porque usar la contraseña del usuario raíz para todos.",
+    "No resuelve el escenario descrito: hacer públicos los recursos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-3",
+   "d": "D2",
+   "r": [
+    "iam-intro"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que cada persona tenga una identidad propia y permisos gestionados de manera independiente. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Usuarios y políticas de IAM",
+    "Compartir una sola credencial de administrador",
+    "Usar la contraseña del usuario raíz para todos",
+    "Hacer públicos los recursos"
+   ],
+   "e": "IAM permite gestionar identidades y permisos individuales para controlar el acceso a AWS.",
+   "w": [
+    "No satisface el requisito principal: compartir una sola credencial de administrador.",
+    "No es la opción adecuada porque usar la contraseña del usuario raíz para todos.",
+    "No resuelve el escenario descrito: hacer públicos los recursos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-011-4",
+   "d": "D2",
+   "r": [
+    "iam-intro"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que cada persona tenga una identidad propia y permisos gestionados de manera independiente. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Usuarios y políticas de IAM",
+    "Compartir una sola credencial de administrador",
+    "Usar la contraseña del usuario raíz para todos",
+    "Hacer públicos los recursos"
+   ],
+   "e": "IAM permite gestionar identidades y permisos individuales para controlar el acceso a AWS.",
+   "w": [
+    "No satisface el requisito principal: compartir una sola credencial de administrador.",
+    "No es la opción adecuada porque usar la contraseña del usuario raíz para todos.",
+    "No resuelve el escenario descrito: hacer públicos los recursos."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-1",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Una organización necesita que una aplicación solo pueda leer los objetos que necesita y no pueda borrarlos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "El principio de privilegio mínimo",
+    "Conceder AdministratorAccess",
+    "Permitir todas las acciones de S3",
+    "Usar credenciales del usuario raíz"
+   ],
+   "e": "El privilegio mínimo concede solo las acciones y recursos necesarios para la tarea.",
+   "w": [
+    "No satisface el requisito principal: conceder administratoraccess.",
+    "No es la opción adecuada porque permitir todas las acciones de s3.",
+    "No resuelve el escenario descrito: usar credenciales del usuario raíz."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-2",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Durante el diseño de una solución se establece que una aplicación solo pueda leer los objetos que necesita y no pueda borrarlos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "El principio de privilegio mínimo",
+    "Conceder AdministratorAccess",
+    "Permitir todas las acciones de S3",
+    "Usar credenciales del usuario raíz"
+   ],
+   "e": "El privilegio mínimo concede solo las acciones y recursos necesarios para la tarea.",
+   "w": [
+    "No satisface el requisito principal: conceder administratoraccess.",
+    "No es la opción adecuada porque permitir todas las acciones de s3.",
+    "No resuelve el escenario descrito: usar credenciales del usuario raíz."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-3",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una aplicación solo pueda leer los objetos que necesita y no pueda borrarlos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "El principio de privilegio mínimo",
+    "Conceder AdministratorAccess",
+    "Permitir todas las acciones de S3",
+    "Usar credenciales del usuario raíz"
+   ],
+   "e": "El privilegio mínimo concede solo las acciones y recursos necesarios para la tarea.",
+   "w": [
+    "No satisface el requisito principal: conceder administratoraccess.",
+    "No es la opción adecuada porque permitir todas las acciones de s3.",
+    "No resuelve el escenario descrito: usar credenciales del usuario raíz."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-012-4",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una aplicación solo pueda leer los objetos que necesita y no pueda borrarlos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "El principio de privilegio mínimo",
+    "Conceder AdministratorAccess",
+    "Permitir todas las acciones de S3",
+    "Usar credenciales del usuario raíz"
+   ],
+   "e": "El privilegio mínimo concede solo las acciones y recursos necesarios para la tarea.",
+   "w": [
+    "No satisface el requisito principal: conceder administratoraccess.",
+    "No es la opción adecuada porque permitir todas las acciones de s3.",
+    "No resuelve el escenario descrito: usar credenciales del usuario raíz."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-1",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Una organización necesita que una cuenta esté protegida aunque se comprometa una contraseña. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Habilitar MFA",
+    "Desactivar la autenticación multifactor",
+    "Compartir la contraseña con otro administrador",
+    "Crear claves raíz y guardarlas en un repositorio"
+   ],
+   "e": "MFA añade un factor adicional y reduce el riesgo de que una contraseña comprometida sea suficiente.",
+   "w": [
+    "No satisface el requisito principal: desactivar la autenticación multifactor.",
+    "No es la opción adecuada porque compartir la contraseña con otro administrador.",
+    "No resuelve el escenario descrito: crear claves raíz y guardarlas en un repositorio."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-2",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Durante el diseño de una solución se establece que una cuenta esté protegida aunque se comprometa una contraseña. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Habilitar MFA",
+    "Desactivar la autenticación multifactor",
+    "Compartir la contraseña con otro administrador",
+    "Crear claves raíz y guardarlas en un repositorio"
+   ],
+   "e": "MFA añade un factor adicional y reduce el riesgo de que una contraseña comprometida sea suficiente.",
+   "w": [
+    "No satisface el requisito principal: desactivar la autenticación multifactor.",
+    "No es la opción adecuada porque compartir la contraseña con otro administrador.",
+    "No resuelve el escenario descrito: crear claves raíz y guardarlas en un repositorio."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-3",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una cuenta esté protegida aunque se comprometa una contraseña. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Habilitar MFA",
+    "Desactivar la autenticación multifactor",
+    "Compartir la contraseña con otro administrador",
+    "Crear claves raíz y guardarlas en un repositorio"
+   ],
+   "e": "MFA añade un factor adicional y reduce el riesgo de que una contraseña comprometida sea suficiente.",
+   "w": [
+    "No satisface el requisito principal: desactivar la autenticación multifactor.",
+    "No es la opción adecuada porque compartir la contraseña con otro administrador.",
+    "No resuelve el escenario descrito: crear claves raíz y guardarlas en un repositorio."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-013-4",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una cuenta esté protegida aunque se comprometa una contraseña. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Habilitar MFA",
+    "Desactivar la autenticación multifactor",
+    "Compartir la contraseña con otro administrador",
+    "Crear claves raíz y guardarlas en un repositorio"
+   ],
+   "e": "MFA añade un factor adicional y reduce el riesgo de que una contraseña comprometida sea suficiente.",
+   "w": [
+    "No satisface el requisito principal: desactivar la autenticación multifactor.",
+    "No es la opción adecuada porque compartir la contraseña con otro administrador.",
+    "No resuelve el escenario descrito: crear claves raíz y guardarlas en un repositorio."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-1",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Una organización necesita que el usuario raíz se use solo para tareas que no pueden hacerse con una identidad administrativa delegada. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Limitar el uso del usuario raíz",
+    "Usar el usuario raíz para el trabajo diario",
+    "Crear claves raíz para cada desarrollador",
+    "Desactivar los controles de seguridad"
+   ],
+   "e": "AWS recomienda proteger el usuario raíz y no usarlo para las tareas cotidianas.",
+   "w": [
+    "No satisface el requisito principal: usar el usuario raíz para el trabajo diario.",
+    "No es la opción adecuada porque crear claves raíz para cada desarrollador.",
+    "No resuelve el escenario descrito: desactivar los controles de seguridad."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-2",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Durante el diseño de una solución se establece que el usuario raíz se use solo para tareas que no pueden hacerse con una identidad administrativa delegada. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Limitar el uso del usuario raíz",
+    "Usar el usuario raíz para el trabajo diario",
+    "Crear claves raíz para cada desarrollador",
+    "Desactivar los controles de seguridad"
+   ],
+   "e": "AWS recomienda proteger el usuario raíz y no usarlo para las tareas cotidianas.",
+   "w": [
+    "No satisface el requisito principal: usar el usuario raíz para el trabajo diario.",
+    "No es la opción adecuada porque crear claves raíz para cada desarrollador.",
+    "No resuelve el escenario descrito: desactivar los controles de seguridad."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-3",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el usuario raíz se use solo para tareas que no pueden hacerse con una identidad administrativa delegada. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Limitar el uso del usuario raíz",
+    "Usar el usuario raíz para el trabajo diario",
+    "Crear claves raíz para cada desarrollador",
+    "Desactivar los controles de seguridad"
+   ],
+   "e": "AWS recomienda proteger el usuario raíz y no usarlo para las tareas cotidianas.",
+   "w": [
+    "No satisface el requisito principal: usar el usuario raíz para el trabajo diario.",
+    "No es la opción adecuada porque crear claves raíz para cada desarrollador.",
+    "No resuelve el escenario descrito: desactivar los controles de seguridad."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-014-4",
+   "d": "D2",
+   "r": [
+    "iam-bp"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el usuario raíz se use solo para tareas que no pueden hacerse con una identidad administrativa delegada. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Limitar el uso del usuario raíz",
+    "Usar el usuario raíz para el trabajo diario",
+    "Crear claves raíz para cada desarrollador",
+    "Desactivar los controles de seguridad"
+   ],
+   "e": "AWS recomienda proteger el usuario raíz y no usarlo para las tareas cotidianas.",
+   "w": [
+    "No satisface el requisito principal: usar el usuario raíz para el trabajo diario.",
+    "No es la opción adecuada porque crear claves raíz para cada desarrollador.",
+    "No resuelve el escenario descrito: desactivar los controles de seguridad."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-1",
+   "d": "D2",
+   "r": [
+    "iam-roles"
+   ],
+   "q": "Una organización necesita que una función de EC2 obtenga credenciales temporales sin guardar claves de acceso en el código. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Un rol de IAM asociado a la instancia",
+    "Claves de acceso incrustadas en el código",
+    "Credenciales del usuario raíz",
+    "Un bucket público con las claves"
+   ],
+   "e": "Los roles entregan credenciales temporales y evitan almacenar claves de larga duración.",
+   "w": [
+    "No satisface el requisito principal: claves de acceso incrustadas en el código.",
+    "No es la opción adecuada porque credenciales del usuario raíz.",
+    "No resuelve el escenario descrito: un bucket público con las claves."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-2",
+   "d": "D2",
+   "r": [
+    "iam-roles"
+   ],
+   "q": "Durante el diseño de una solución se establece que una función de EC2 obtenga credenciales temporales sin guardar claves de acceso en el código. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Un rol de IAM asociado a la instancia",
+    "Claves de acceso incrustadas en el código",
+    "Credenciales del usuario raíz",
+    "Un bucket público con las claves"
+   ],
+   "e": "Los roles entregan credenciales temporales y evitan almacenar claves de larga duración.",
+   "w": [
+    "No satisface el requisito principal: claves de acceso incrustadas en el código.",
+    "No es la opción adecuada porque credenciales del usuario raíz.",
+    "No resuelve el escenario descrito: un bucket público con las claves."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-3",
+   "d": "D2",
+   "r": [
+    "iam-roles"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una función de EC2 obtenga credenciales temporales sin guardar claves de acceso en el código. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Un rol de IAM asociado a la instancia",
+    "Claves de acceso incrustadas en el código",
+    "Credenciales del usuario raíz",
+    "Un bucket público con las claves"
+   ],
+   "e": "Los roles entregan credenciales temporales y evitan almacenar claves de larga duración.",
+   "w": [
+    "No satisface el requisito principal: claves de acceso incrustadas en el código.",
+    "No es la opción adecuada porque credenciales del usuario raíz.",
+    "No resuelve el escenario descrito: un bucket público con las claves."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-015-4",
+   "d": "D2",
+   "r": [
+    "iam-roles"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una función de EC2 obtenga credenciales temporales sin guardar claves de acceso en el código. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Un rol de IAM asociado a la instancia",
+    "Claves de acceso incrustadas en el código",
+    "Credenciales del usuario raíz",
+    "Un bucket público con las claves"
+   ],
+   "e": "Los roles entregan credenciales temporales y evitan almacenar claves de larga duración.",
+   "w": [
+    "No satisface el requisito principal: claves de acceso incrustadas en el código.",
+    "No es la opción adecuada porque credenciales del usuario raíz.",
+    "No resuelve el escenario descrito: un bucket público con las claves."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-1",
+   "d": "D2",
+   "r": [
+    "srm"
+   ],
+   "q": "Una organización necesita que AWS mantenga los centros de datos y el cliente configure los permisos y los datos de su cuenta. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "El modelo de responsabilidad compartida",
+    "Una responsabilidad exclusiva del cliente",
+    "Una responsabilidad exclusiva de AWS para todo",
+    "Un contrato de soporte"
+   ],
+   "e": "AWS protege la infraestructura de la nube y el cliente protege lo que configura y almacena en ella.",
+   "w": [
+    "No satisface el requisito principal: una responsabilidad exclusiva del cliente.",
+    "No es la opción adecuada porque una responsabilidad exclusiva de aws para todo.",
+    "No resuelve el escenario descrito: un contrato de soporte."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-2",
+   "d": "D2",
+   "r": [
+    "srm"
+   ],
+   "q": "Durante el diseño de una solución se establece que AWS mantenga los centros de datos y el cliente configure los permisos y los datos de su cuenta. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "El modelo de responsabilidad compartida",
+    "Una responsabilidad exclusiva del cliente",
+    "Una responsabilidad exclusiva de AWS para todo",
+    "Un contrato de soporte"
+   ],
+   "e": "AWS protege la infraestructura de la nube y el cliente protege lo que configura y almacena en ella.",
+   "w": [
+    "No satisface el requisito principal: una responsabilidad exclusiva del cliente.",
+    "No es la opción adecuada porque una responsabilidad exclusiva de aws para todo.",
+    "No resuelve el escenario descrito: un contrato de soporte."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-3",
+   "d": "D2",
+   "r": [
+    "srm"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que AWS mantenga los centros de datos y el cliente configure los permisos y los datos de su cuenta. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "El modelo de responsabilidad compartida",
+    "Una responsabilidad exclusiva del cliente",
+    "Una responsabilidad exclusiva de AWS para todo",
+    "Un contrato de soporte"
+   ],
+   "e": "AWS protege la infraestructura de la nube y el cliente protege lo que configura y almacena en ella.",
+   "w": [
+    "No satisface el requisito principal: una responsabilidad exclusiva del cliente.",
+    "No es la opción adecuada porque una responsabilidad exclusiva de aws para todo.",
+    "No resuelve el escenario descrito: un contrato de soporte."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-016-4",
+   "d": "D2",
+   "r": [
+    "srm"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que AWS mantenga los centros de datos y el cliente configure los permisos y los datos de su cuenta. ¿Qué opción es la más adecuada?",
+   "o": [
+    "El modelo de responsabilidad compartida",
+    "Una responsabilidad exclusiva del cliente",
+    "Una responsabilidad exclusiva de AWS para todo",
+    "Un contrato de soporte"
+   ],
+   "e": "AWS protege la infraestructura de la nube y el cliente protege lo que configura y almacena en ella.",
+   "w": [
+    "No satisface el requisito principal: una responsabilidad exclusiva del cliente.",
+    "No es la opción adecuada porque una responsabilidad exclusiva de aws para todo.",
+    "No resuelve el escenario descrito: un contrato de soporte."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-1",
+   "d": "D2",
+   "r": [
+    "cloudtrail"
+   ],
+   "q": "Una organización necesita que se conserve quién ejecutó una llamada a la API, desde dónde y en qué momento. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS CloudTrail",
+    "Amazon CloudWatch únicamente",
+    "AWS Pricing Calculator",
+    "Amazon Route 53"
+   ],
+   "e": "CloudTrail registra la actividad de la cuenta y las llamadas a la API para auditoría.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudwatch únicamente.",
+    "No es la opción adecuada porque aws pricing calculator.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-2",
+   "d": "D2",
+   "r": [
+    "cloudtrail"
+   ],
+   "q": "Durante el diseño de una solución se establece que se conserve quién ejecutó una llamada a la API, desde dónde y en qué momento. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS CloudTrail",
+    "Amazon CloudWatch únicamente",
+    "AWS Pricing Calculator",
+    "Amazon Route 53"
+   ],
+   "e": "CloudTrail registra la actividad de la cuenta y las llamadas a la API para auditoría.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudwatch únicamente.",
+    "No es la opción adecuada porque aws pricing calculator.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-3",
+   "d": "D2",
+   "r": [
+    "cloudtrail"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se conserve quién ejecutó una llamada a la API, desde dónde y en qué momento. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS CloudTrail",
+    "Amazon CloudWatch únicamente",
+    "AWS Pricing Calculator",
+    "Amazon Route 53"
+   ],
+   "e": "CloudTrail registra la actividad de la cuenta y las llamadas a la API para auditoría.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudwatch únicamente.",
+    "No es la opción adecuada porque aws pricing calculator.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-017-4",
+   "d": "D2",
+   "r": [
+    "cloudtrail"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se conserve quién ejecutó una llamada a la API, desde dónde y en qué momento. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS CloudTrail",
+    "Amazon CloudWatch únicamente",
+    "AWS Pricing Calculator",
+    "Amazon Route 53"
+   ],
+   "e": "CloudTrail registra la actividad de la cuenta y las llamadas a la API para auditoría.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudwatch únicamente.",
+    "No es la opción adecuada porque aws pricing calculator.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-1",
+   "d": "D2",
+   "r": [
+    "guardduty"
+   ],
+   "q": "Una organización necesita que se detecten de forma continua indicios de actividad maliciosa en una cuenta AWS. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon GuardDuty",
+    "AWS Artifact",
+    "Amazon S3 Glacier",
+    "AWS Budgets"
+   ],
+   "e": "GuardDuty analiza señales de la cuenta para detectar amenazas y actividad sospechosa.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon s3 glacier.",
+    "No resuelve el escenario descrito: aws budgets."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-2",
+   "d": "D2",
+   "r": [
+    "guardduty"
+   ],
+   "q": "Durante el diseño de una solución se establece que se detecten de forma continua indicios de actividad maliciosa en una cuenta AWS. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon GuardDuty",
+    "AWS Artifact",
+    "Amazon S3 Glacier",
+    "AWS Budgets"
+   ],
+   "e": "GuardDuty analiza señales de la cuenta para detectar amenazas y actividad sospechosa.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon s3 glacier.",
+    "No resuelve el escenario descrito: aws budgets."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-3",
+   "d": "D2",
+   "r": [
+    "guardduty"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se detecten de forma continua indicios de actividad maliciosa en una cuenta AWS. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon GuardDuty",
+    "AWS Artifact",
+    "Amazon S3 Glacier",
+    "AWS Budgets"
+   ],
+   "e": "GuardDuty analiza señales de la cuenta para detectar amenazas y actividad sospechosa.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon s3 glacier.",
+    "No resuelve el escenario descrito: aws budgets."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-018-4",
+   "d": "D2",
+   "r": [
+    "guardduty"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se detecten de forma continua indicios de actividad maliciosa en una cuenta AWS. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon GuardDuty",
+    "AWS Artifact",
+    "Amazon S3 Glacier",
+    "AWS Budgets"
+   ],
+   "e": "GuardDuty analiza señales de la cuenta para detectar amenazas y actividad sospechosa.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon s3 glacier.",
+    "No resuelve el escenario descrito: aws budgets."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-1",
+   "d": "D2",
+   "r": [
+    "inspector"
+   ],
+   "q": "Una organización necesita que se identifiquen vulnerabilidades de software en instancias y cargas compatibles. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon Inspector",
+    "AWS WAF",
+    "Amazon CloudFront",
+    "AWS Organizations"
+   ],
+   "e": "Inspector evalúa vulnerabilidades y exposición de las cargas, mientras WAF filtra solicitudes web.",
+   "w": [
+    "No satisface el requisito principal: aws waf.",
+    "No es la opción adecuada porque amazon cloudfront.",
+    "No resuelve el escenario descrito: aws organizations."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-2",
+   "d": "D2",
+   "r": [
+    "inspector"
+   ],
+   "q": "Durante el diseño de una solución se establece que se identifiquen vulnerabilidades de software en instancias y cargas compatibles. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon Inspector",
+    "AWS WAF",
+    "Amazon CloudFront",
+    "AWS Organizations"
+   ],
+   "e": "Inspector evalúa vulnerabilidades y exposición de las cargas, mientras WAF filtra solicitudes web.",
+   "w": [
+    "No satisface el requisito principal: aws waf.",
+    "No es la opción adecuada porque amazon cloudfront.",
+    "No resuelve el escenario descrito: aws organizations."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-3",
+   "d": "D2",
+   "r": [
+    "inspector"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se identifiquen vulnerabilidades de software en instancias y cargas compatibles. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon Inspector",
+    "AWS WAF",
+    "Amazon CloudFront",
+    "AWS Organizations"
+   ],
+   "e": "Inspector evalúa vulnerabilidades y exposición de las cargas, mientras WAF filtra solicitudes web.",
+   "w": [
+    "No satisface el requisito principal: aws waf.",
+    "No es la opción adecuada porque amazon cloudfront.",
+    "No resuelve el escenario descrito: aws organizations."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-019-4",
+   "d": "D2",
+   "r": [
+    "inspector"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se identifiquen vulnerabilidades de software en instancias y cargas compatibles. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon Inspector",
+    "AWS WAF",
+    "Amazon CloudFront",
+    "AWS Organizations"
+   ],
+   "e": "Inspector evalúa vulnerabilidades y exposición de las cargas, mientras WAF filtra solicitudes web.",
+   "w": [
+    "No satisface el requisito principal: aws waf.",
+    "No es la opción adecuada porque amazon cloudfront.",
+    "No resuelve el escenario descrito: aws organizations."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-1",
+   "d": "D2",
+   "r": [
+    "artifact"
+   ],
+   "q": "Una organización necesita que un auditor descargue informes de cumplimiento de AWS. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "AWS Lambda",
+    "Amazon EFS"
+   ],
+   "e": "Artifact ofrece acceso bajo demanda a informes de seguridad y cumplimiento de AWS.",
+   "w": [
+    "No satisface el requisito principal: amazon guardduty.",
+    "No es la opción adecuada porque aws lambda.",
+    "No resuelve el escenario descrito: amazon efs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-2",
+   "d": "D2",
+   "r": [
+    "artifact"
+   ],
+   "q": "Durante el diseño de una solución se establece que un auditor descargue informes de cumplimiento de AWS. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "AWS Lambda",
+    "Amazon EFS"
+   ],
+   "e": "Artifact ofrece acceso bajo demanda a informes de seguridad y cumplimiento de AWS.",
+   "w": [
+    "No satisface el requisito principal: amazon guardduty.",
+    "No es la opción adecuada porque aws lambda.",
+    "No resuelve el escenario descrito: amazon efs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-3",
+   "d": "D2",
+   "r": [
+    "artifact"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un auditor descargue informes de cumplimiento de AWS. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "AWS Lambda",
+    "Amazon EFS"
+   ],
+   "e": "Artifact ofrece acceso bajo demanda a informes de seguridad y cumplimiento de AWS.",
+   "w": [
+    "No satisface el requisito principal: amazon guardduty.",
+    "No es la opción adecuada porque aws lambda.",
+    "No resuelve el escenario descrito: amazon efs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-020-4",
+   "d": "D2",
+   "r": [
+    "artifact"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un auditor descargue informes de cumplimiento de AWS. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "AWS Lambda",
+    "Amazon EFS"
+   ],
+   "e": "Artifact ofrece acceso bajo demanda a informes de seguridad y cumplimiento de AWS.",
+   "w": [
+    "No satisface el requisito principal: amazon guardduty.",
+    "No es la opción adecuada porque aws lambda.",
+    "No resuelve el escenario descrito: amazon efs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-1",
+   "d": "D3",
+   "r": [
+    "s3"
+   ],
+   "q": "Una organización necesita que los objetos tengan varias versiones recuperables después de una eliminación accidental. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Versionado de Amazon S3",
+    "Un volumen EBS sin copias",
+    "Una regla de DNS",
+    "Un grupo de seguridad"
+   ],
+   "e": "El versionado conserva versiones de los objetos y ayuda a recuperarlos tras sobrescrituras o eliminaciones.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs sin copias.",
+    "No es la opción adecuada porque una regla de dns.",
+    "No resuelve el escenario descrito: un grupo de seguridad."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-2",
+   "d": "D3",
+   "r": [
+    "s3"
+   ],
+   "q": "Durante el diseño de una solución se establece que los objetos tengan varias versiones recuperables después de una eliminación accidental. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Versionado de Amazon S3",
+    "Un volumen EBS sin copias",
+    "Una regla de DNS",
+    "Un grupo de seguridad"
+   ],
+   "e": "El versionado conserva versiones de los objetos y ayuda a recuperarlos tras sobrescrituras o eliminaciones.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs sin copias.",
+    "No es la opción adecuada porque una regla de dns.",
+    "No resuelve el escenario descrito: un grupo de seguridad."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-3",
+   "d": "D3",
+   "r": [
+    "s3"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los objetos tengan varias versiones recuperables después de una eliminación accidental. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Versionado de Amazon S3",
+    "Un volumen EBS sin copias",
+    "Una regla de DNS",
+    "Un grupo de seguridad"
+   ],
+   "e": "El versionado conserva versiones de los objetos y ayuda a recuperarlos tras sobrescrituras o eliminaciones.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs sin copias.",
+    "No es la opción adecuada porque una regla de dns.",
+    "No resuelve el escenario descrito: un grupo de seguridad."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-021-4",
+   "d": "D3",
+   "r": [
+    "s3"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los objetos tengan varias versiones recuperables después de una eliminación accidental. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Versionado de Amazon S3",
+    "Un volumen EBS sin copias",
+    "Una regla de DNS",
+    "Un grupo de seguridad"
+   ],
+   "e": "El versionado conserva versiones de los objetos y ayuda a recuperarlos tras sobrescrituras o eliminaciones.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs sin copias.",
+    "No es la opción adecuada porque una regla de dns.",
+    "No resuelve el escenario descrito: un grupo de seguridad."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-1",
+   "d": "D3",
+   "r": [
+    "s3-classes"
+   ],
+   "q": "Una organización necesita que los objetos poco accedidos se almacenen con menor costo, manteniendo acceso milisegundos cuando se necesiten. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "S3 Standard-IA",
+    "S3 Standard para todos los objetos",
+    "Amazon EBS",
+    "Almacenamiento temporal de instancia"
+   ],
+   "e": "Standard-IA está diseñado para datos accedidos con poca frecuencia que deben estar disponibles rápidamente.",
+   "w": [
+    "No satisface el requisito principal: s3 standard para todos los objetos.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: almacenamiento temporal de instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-2",
+   "d": "D3",
+   "r": [
+    "s3-classes"
+   ],
+   "q": "Durante el diseño de una solución se establece que los objetos poco accedidos se almacenen con menor costo, manteniendo acceso milisegundos cuando se necesiten. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "S3 Standard-IA",
+    "S3 Standard para todos los objetos",
+    "Amazon EBS",
+    "Almacenamiento temporal de instancia"
+   ],
+   "e": "Standard-IA está diseñado para datos accedidos con poca frecuencia que deben estar disponibles rápidamente.",
+   "w": [
+    "No satisface el requisito principal: s3 standard para todos los objetos.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: almacenamiento temporal de instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-3",
+   "d": "D3",
+   "r": [
+    "s3-classes"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los objetos poco accedidos se almacenen con menor costo, manteniendo acceso milisegundos cuando se necesiten. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "S3 Standard-IA",
+    "S3 Standard para todos los objetos",
+    "Amazon EBS",
+    "Almacenamiento temporal de instancia"
+   ],
+   "e": "Standard-IA está diseñado para datos accedidos con poca frecuencia que deben estar disponibles rápidamente.",
+   "w": [
+    "No satisface el requisito principal: s3 standard para todos los objetos.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: almacenamiento temporal de instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-022-4",
+   "d": "D3",
+   "r": [
+    "s3-classes"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los objetos poco accedidos se almacenen con menor costo, manteniendo acceso milisegundos cuando se necesiten. ¿Qué opción es la más adecuada?",
+   "o": [
+    "S3 Standard-IA",
+    "S3 Standard para todos los objetos",
+    "Amazon EBS",
+    "Almacenamiento temporal de instancia"
+   ],
+   "e": "Standard-IA está diseñado para datos accedidos con poca frecuencia que deben estar disponibles rápidamente.",
+   "w": [
+    "No satisface el requisito principal: s3 standard para todos los objetos.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: almacenamiento temporal de instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-1",
+   "d": "D3",
+   "r": [
+    "s3-classes"
+   ],
+   "q": "Una organización necesita que los datos de auditoría se conserven a muy bajo costo y se acepten tiempos de recuperación largos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "S3 Glacier Deep Archive",
+    "S3 Standard",
+    "Amazon EFS",
+    "Amazon EC2"
+   ],
+   "e": "Glacier Deep Archive está orientado al archivado de muy largo plazo y bajo costo.",
+   "w": [
+    "No satisface el requisito principal: s3 standard.",
+    "No es la opción adecuada porque amazon efs.",
+    "No resuelve el escenario descrito: amazon ec2."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-2",
+   "d": "D3",
+   "r": [
+    "s3-classes"
+   ],
+   "q": "Durante el diseño de una solución se establece que los datos de auditoría se conserven a muy bajo costo y se acepten tiempos de recuperación largos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "S3 Glacier Deep Archive",
+    "S3 Standard",
+    "Amazon EFS",
+    "Amazon EC2"
+   ],
+   "e": "Glacier Deep Archive está orientado al archivado de muy largo plazo y bajo costo.",
+   "w": [
+    "No satisface el requisito principal: s3 standard.",
+    "No es la opción adecuada porque amazon efs.",
+    "No resuelve el escenario descrito: amazon ec2."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-3",
+   "d": "D3",
+   "r": [
+    "s3-classes"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los datos de auditoría se conserven a muy bajo costo y se acepten tiempos de recuperación largos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "S3 Glacier Deep Archive",
+    "S3 Standard",
+    "Amazon EFS",
+    "Amazon EC2"
+   ],
+   "e": "Glacier Deep Archive está orientado al archivado de muy largo plazo y bajo costo.",
+   "w": [
+    "No satisface el requisito principal: s3 standard.",
+    "No es la opción adecuada porque amazon efs.",
+    "No resuelve el escenario descrito: amazon ec2."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-023-4",
+   "d": "D3",
+   "r": [
+    "s3-classes"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los datos de auditoría se conserven a muy bajo costo y se acepten tiempos de recuperación largos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "S3 Glacier Deep Archive",
+    "S3 Standard",
+    "Amazon EFS",
+    "Amazon EC2"
+   ],
+   "e": "Glacier Deep Archive está orientado al archivado de muy largo plazo y bajo costo.",
+   "w": [
+    "No satisface el requisito principal: s3 standard.",
+    "No es la opción adecuada porque amazon efs.",
+    "No resuelve el escenario descrito: amazon ec2."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-1",
+   "d": "D3",
+   "r": [
+    "ebs"
+   ],
+   "q": "Una organización necesita que una instancia EC2 tenga un disco persistente de bloques que pueda conservarse al detener la instancia. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon EBS",
+    "Amazon S3",
+    "Amazon Route 53",
+    "Amazon CloudFront"
+   ],
+   "e": "EBS proporciona volúmenes persistentes de almacenamiento en bloques para EC2.",
+   "w": [
+    "No satisface el requisito principal: amazon s3.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon cloudfront."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-2",
+   "d": "D3",
+   "r": [
+    "ebs"
+   ],
+   "q": "Durante el diseño de una solución se establece que una instancia EC2 tenga un disco persistente de bloques que pueda conservarse al detener la instancia. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon EBS",
+    "Amazon S3",
+    "Amazon Route 53",
+    "Amazon CloudFront"
+   ],
+   "e": "EBS proporciona volúmenes persistentes de almacenamiento en bloques para EC2.",
+   "w": [
+    "No satisface el requisito principal: amazon s3.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon cloudfront."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-3",
+   "d": "D3",
+   "r": [
+    "ebs"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una instancia EC2 tenga un disco persistente de bloques que pueda conservarse al detener la instancia. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon EBS",
+    "Amazon S3",
+    "Amazon Route 53",
+    "Amazon CloudFront"
+   ],
+   "e": "EBS proporciona volúmenes persistentes de almacenamiento en bloques para EC2.",
+   "w": [
+    "No satisface el requisito principal: amazon s3.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon cloudfront."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-024-4",
+   "d": "D3",
+   "r": [
+    "ebs"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una instancia EC2 tenga un disco persistente de bloques que pueda conservarse al detener la instancia. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon EBS",
+    "Amazon S3",
+    "Amazon Route 53",
+    "Amazon CloudFront"
+   ],
+   "e": "EBS proporciona volúmenes persistentes de almacenamiento en bloques para EC2.",
+   "w": [
+    "No satisface el requisito principal: amazon s3.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: amazon cloudfront."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-1",
+   "d": "D3",
+   "r": [
+    "efs"
+   ],
+   "q": "Una organización necesita que varias instancias Linux monten simultáneamente un sistema de archivos compartido. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon EFS",
+    "Un volumen EBS para una sola instancia",
+    "Amazon S3 Glacier",
+    "AWS KMS"
+   ],
+   "e": "EFS ofrece un sistema de archivos elástico que pueden montar varias instancias.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs para una sola instancia.",
+    "No es la opción adecuada porque amazon s3 glacier.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-2",
+   "d": "D3",
+   "r": [
+    "efs"
+   ],
+   "q": "Durante el diseño de una solución se establece que varias instancias Linux monten simultáneamente un sistema de archivos compartido. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon EFS",
+    "Un volumen EBS para una sola instancia",
+    "Amazon S3 Glacier",
+    "AWS KMS"
+   ],
+   "e": "EFS ofrece un sistema de archivos elástico que pueden montar varias instancias.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs para una sola instancia.",
+    "No es la opción adecuada porque amazon s3 glacier.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-3",
+   "d": "D3",
+   "r": [
+    "efs"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que varias instancias Linux monten simultáneamente un sistema de archivos compartido. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon EFS",
+    "Un volumen EBS para una sola instancia",
+    "Amazon S3 Glacier",
+    "AWS KMS"
+   ],
+   "e": "EFS ofrece un sistema de archivos elástico que pueden montar varias instancias.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs para una sola instancia.",
+    "No es la opción adecuada porque amazon s3 glacier.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-025-4",
+   "d": "D3",
+   "r": [
+    "efs"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que varias instancias Linux monten simultáneamente un sistema de archivos compartido. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon EFS",
+    "Un volumen EBS para una sola instancia",
+    "Amazon S3 Glacier",
+    "AWS KMS"
+   ],
+   "e": "EFS ofrece un sistema de archivos elástico que pueden montar varias instancias.",
+   "w": [
+    "No satisface el requisito principal: un volumen ebs para una sola instancia.",
+    "No es la opción adecuada porque amazon s3 glacier.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-1",
+   "d": "D3",
+   "r": [
+    "rds"
+   ],
+   "q": "Una organización necesita que AWS se encargue de parches, copias de seguridad y tareas operativas de una base de datos relacional. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon RDS",
+    "Amazon DynamoDB",
+    "Amazon S3",
+    "Amazon VPC"
+   ],
+   "e": "RDS es un servicio administrado para bases de datos relacionales.",
+   "w": [
+    "No satisface el requisito principal: amazon dynamodb.",
+    "No es la opción adecuada porque amazon s3.",
+    "No resuelve el escenario descrito: amazon vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-2",
+   "d": "D3",
+   "r": [
+    "rds"
+   ],
+   "q": "Durante el diseño de una solución se establece que AWS se encargue de parches, copias de seguridad y tareas operativas de una base de datos relacional. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon RDS",
+    "Amazon DynamoDB",
+    "Amazon S3",
+    "Amazon VPC"
+   ],
+   "e": "RDS es un servicio administrado para bases de datos relacionales.",
+   "w": [
+    "No satisface el requisito principal: amazon dynamodb.",
+    "No es la opción adecuada porque amazon s3.",
+    "No resuelve el escenario descrito: amazon vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-3",
+   "d": "D3",
+   "r": [
+    "rds"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que AWS se encargue de parches, copias de seguridad y tareas operativas de una base de datos relacional. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon RDS",
+    "Amazon DynamoDB",
+    "Amazon S3",
+    "Amazon VPC"
+   ],
+   "e": "RDS es un servicio administrado para bases de datos relacionales.",
+   "w": [
+    "No satisface el requisito principal: amazon dynamodb.",
+    "No es la opción adecuada porque amazon s3.",
+    "No resuelve el escenario descrito: amazon vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-026-4",
+   "d": "D3",
+   "r": [
+    "rds"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que AWS se encargue de parches, copias de seguridad y tareas operativas de una base de datos relacional. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon RDS",
+    "Amazon DynamoDB",
+    "Amazon S3",
+    "Amazon VPC"
+   ],
+   "e": "RDS es un servicio administrado para bases de datos relacionales.",
+   "w": [
+    "No satisface el requisito principal: amazon dynamodb.",
+    "No es la opción adecuada porque amazon s3.",
+    "No resuelve el escenario descrito: amazon vpc."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-1",
+   "d": "D3",
+   "r": [
+    "dynamodb"
+   ],
+   "q": "Una organización necesita que la aplicación use una base de datos NoSQL de clave-valor sin administrar servidores. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon DynamoDB",
+    "Amazon RDS",
+    "Amazon EBS",
+    "Amazon Route 53"
+   ],
+   "e": "DynamoDB es una base de datos NoSQL administrada y escalable.",
+   "w": [
+    "No satisface el requisito principal: amazon rds.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-2",
+   "d": "D3",
+   "r": [
+    "dynamodb"
+   ],
+   "q": "Durante el diseño de una solución se establece que la aplicación use una base de datos NoSQL de clave-valor sin administrar servidores. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon DynamoDB",
+    "Amazon RDS",
+    "Amazon EBS",
+    "Amazon Route 53"
+   ],
+   "e": "DynamoDB es una base de datos NoSQL administrada y escalable.",
+   "w": [
+    "No satisface el requisito principal: amazon rds.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-3",
+   "d": "D3",
+   "r": [
+    "dynamodb"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que la aplicación use una base de datos NoSQL de clave-valor sin administrar servidores. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon DynamoDB",
+    "Amazon RDS",
+    "Amazon EBS",
+    "Amazon Route 53"
+   ],
+   "e": "DynamoDB es una base de datos NoSQL administrada y escalable.",
+   "w": [
+    "No satisface el requisito principal: amazon rds.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-027-4",
+   "d": "D3",
+   "r": [
+    "dynamodb"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que la aplicación use una base de datos NoSQL de clave-valor sin administrar servidores. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon DynamoDB",
+    "Amazon RDS",
+    "Amazon EBS",
+    "Amazon Route 53"
+   ],
+   "e": "DynamoDB es una base de datos NoSQL administrada y escalable.",
+   "w": [
+    "No satisface el requisito principal: amazon rds.",
+    "No es la opción adecuada porque amazon ebs.",
+    "No resuelve el escenario descrito: amazon route 53."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-1",
+   "d": "D3",
+   "r": [
+    "vpc"
+   ],
+   "q": "Una organización necesita que los recursos se ejecuten en una red virtual aislada con subredes y rangos IP definidos por el cliente. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon VPC",
+    "Amazon CloudFront",
+    "Amazon SQS",
+    "AWS Artifact"
+   ],
+   "e": "VPC permite definir una red virtual lógicamente aislada en AWS.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudfront.",
+    "No es la opción adecuada porque amazon sqs.",
+    "No resuelve el escenario descrito: aws artifact."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-2",
+   "d": "D3",
+   "r": [
+    "vpc"
+   ],
+   "q": "Durante el diseño de una solución se establece que los recursos se ejecuten en una red virtual aislada con subredes y rangos IP definidos por el cliente. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon VPC",
+    "Amazon CloudFront",
+    "Amazon SQS",
+    "AWS Artifact"
+   ],
+   "e": "VPC permite definir una red virtual lógicamente aislada en AWS.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudfront.",
+    "No es la opción adecuada porque amazon sqs.",
+    "No resuelve el escenario descrito: aws artifact."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-3",
+   "d": "D3",
+   "r": [
+    "vpc"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los recursos se ejecuten en una red virtual aislada con subredes y rangos IP definidos por el cliente. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon VPC",
+    "Amazon CloudFront",
+    "Amazon SQS",
+    "AWS Artifact"
+   ],
+   "e": "VPC permite definir una red virtual lógicamente aislada en AWS.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudfront.",
+    "No es la opción adecuada porque amazon sqs.",
+    "No resuelve el escenario descrito: aws artifact."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-028-4",
+   "d": "D3",
+   "r": [
+    "vpc"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los recursos se ejecuten en una red virtual aislada con subredes y rangos IP definidos por el cliente. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon VPC",
+    "Amazon CloudFront",
+    "Amazon SQS",
+    "AWS Artifact"
+   ],
+   "e": "VPC permite definir una red virtual lógicamente aislada en AWS.",
+   "w": [
+    "No satisface el requisito principal: amazon cloudfront.",
+    "No es la opción adecuada porque amazon sqs.",
+    "No resuelve el escenario descrito: aws artifact."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-1",
+   "d": "D3",
+   "r": [
+    "route53"
+   ],
+   "q": "Una organización necesita que los nombres de dominio se resuelvan mediante un servicio DNS escalable. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon Route 53",
+    "Amazon EBS",
+    "AWS Lambda",
+    "Amazon KMS"
+   ],
+   "e": "Route 53 proporciona DNS administrado y escalable.",
+   "w": [
+    "No satisface el requisito principal: amazon ebs.",
+    "No es la opción adecuada porque aws lambda.",
+    "No resuelve el escenario descrito: amazon kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-2",
+   "d": "D3",
+   "r": [
+    "route53"
+   ],
+   "q": "Durante el diseño de una solución se establece que los nombres de dominio se resuelvan mediante un servicio DNS escalable. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon Route 53",
+    "Amazon EBS",
+    "AWS Lambda",
+    "Amazon KMS"
+   ],
+   "e": "Route 53 proporciona DNS administrado y escalable.",
+   "w": [
+    "No satisface el requisito principal: amazon ebs.",
+    "No es la opción adecuada porque aws lambda.",
+    "No resuelve el escenario descrito: amazon kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-3",
+   "d": "D3",
+   "r": [
+    "route53"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los nombres de dominio se resuelvan mediante un servicio DNS escalable. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon Route 53",
+    "Amazon EBS",
+    "AWS Lambda",
+    "Amazon KMS"
+   ],
+   "e": "Route 53 proporciona DNS administrado y escalable.",
+   "w": [
+    "No satisface el requisito principal: amazon ebs.",
+    "No es la opción adecuada porque aws lambda.",
+    "No resuelve el escenario descrito: amazon kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-029-4",
+   "d": "D3",
+   "r": [
+    "route53"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los nombres de dominio se resuelvan mediante un servicio DNS escalable. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon Route 53",
+    "Amazon EBS",
+    "AWS Lambda",
+    "Amazon KMS"
+   ],
+   "e": "Route 53 proporciona DNS administrado y escalable.",
+   "w": [
+    "No satisface el requisito principal: amazon ebs.",
+    "No es la opción adecuada porque aws lambda.",
+    "No resuelve el escenario descrito: amazon kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-1",
+   "d": "D3",
+   "r": [
+    "cloudfront"
+   ],
+   "q": "Una organización necesita que las respuestas de una aplicación web se almacenen en caché cerca de los usuarios. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon CloudFront",
+    "Amazon RDS",
+    "AWS CloudTrail",
+    "Amazon SQS"
+   ],
+   "e": "CloudFront es una CDN que reduce latencia mediante caché en ubicaciones periféricas.",
+   "w": [
+    "No satisface el requisito principal: amazon rds.",
+    "No es la opción adecuada porque aws cloudtrail.",
+    "No resuelve el escenario descrito: amazon sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-2",
+   "d": "D3",
+   "r": [
+    "cloudfront"
+   ],
+   "q": "Durante el diseño de una solución se establece que las respuestas de una aplicación web se almacenen en caché cerca de los usuarios. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon CloudFront",
+    "Amazon RDS",
+    "AWS CloudTrail",
+    "Amazon SQS"
+   ],
+   "e": "CloudFront es una CDN que reduce latencia mediante caché en ubicaciones periféricas.",
+   "w": [
+    "No satisface el requisito principal: amazon rds.",
+    "No es la opción adecuada porque aws cloudtrail.",
+    "No resuelve el escenario descrito: amazon sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-3",
+   "d": "D3",
+   "r": [
+    "cloudfront"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las respuestas de una aplicación web se almacenen en caché cerca de los usuarios. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon CloudFront",
+    "Amazon RDS",
+    "AWS CloudTrail",
+    "Amazon SQS"
+   ],
+   "e": "CloudFront es una CDN que reduce latencia mediante caché en ubicaciones periféricas.",
+   "w": [
+    "No satisface el requisito principal: amazon rds.",
+    "No es la opción adecuada porque aws cloudtrail.",
+    "No resuelve el escenario descrito: amazon sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-030-4",
+   "d": "D3",
+   "r": [
+    "cloudfront"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las respuestas de una aplicación web se almacenen en caché cerca de los usuarios. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon CloudFront",
+    "Amazon RDS",
+    "AWS CloudTrail",
+    "Amazon SQS"
+   ],
+   "e": "CloudFront es una CDN que reduce latencia mediante caché en ubicaciones periféricas.",
+   "w": [
+    "No satisface el requisito principal: amazon rds.",
+    "No es la opción adecuada porque aws cloudtrail.",
+    "No resuelve el escenario descrito: amazon sqs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-031-1",
+   "d": "D3",
+   "r": [
+    "elb"
+   ],
+   "q": "Una organización necesita que las solicitudes entrantes se distribuyan entre varias instancias sanas. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Elastic Load Balancing",
+    "AWS Artifact",
+    "Amazon Macie",
+    "Amazon EBS"
+   ],
+   "e": "Elastic Load Balancing distribuye tráfico entre destinos registrados y sanos.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon macie.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-031-2",
+   "d": "D3",
+   "r": [
+    "elb"
+   ],
+   "q": "Durante el diseño de una solución se establece que las solicitudes entrantes se distribuyan entre varias instancias sanas. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Elastic Load Balancing",
+    "AWS Artifact",
+    "Amazon Macie",
+    "Amazon EBS"
+   ],
+   "e": "Elastic Load Balancing distribuye tráfico entre destinos registrados y sanos.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon macie.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-031-3",
+   "d": "D3",
+   "r": [
+    "elb"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las solicitudes entrantes se distribuyan entre varias instancias sanas. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Elastic Load Balancing",
+    "AWS Artifact",
+    "Amazon Macie",
+    "Amazon EBS"
+   ],
+   "e": "Elastic Load Balancing distribuye tráfico entre destinos registrados y sanos.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon macie.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-031-4",
+   "d": "D3",
+   "r": [
+    "elb"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las solicitudes entrantes se distribuyan entre varias instancias sanas. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Elastic Load Balancing",
+    "AWS Artifact",
+    "Amazon Macie",
+    "Amazon EBS"
+   ],
+   "e": "Elastic Load Balancing distribuye tráfico entre destinos registrados y sanos.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon macie.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-032-1",
+   "d": "D3",
+   "r": [
+    "autoscaling"
+   ],
+   "q": "Una organización necesita que el número de instancias aumente y disminuya automáticamente según métricas. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon EC2 Auto Scaling",
+    "AWS Direct Connect",
+    "Amazon Route 53",
+    "AWS KMS"
+   ],
+   "e": "EC2 Auto Scaling ajusta la capacidad según políticas y demanda.",
+   "w": [
+    "No satisface el requisito principal: aws direct connect.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-032-2",
+   "d": "D3",
+   "r": [
+    "autoscaling"
+   ],
+   "q": "Durante el diseño de una solución se establece que el número de instancias aumente y disminuya automáticamente según métricas. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon EC2 Auto Scaling",
+    "AWS Direct Connect",
+    "Amazon Route 53",
+    "AWS KMS"
+   ],
+   "e": "EC2 Auto Scaling ajusta la capacidad según políticas y demanda.",
+   "w": [
+    "No satisface el requisito principal: aws direct connect.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-032-3",
+   "d": "D3",
+   "r": [
+    "autoscaling"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el número de instancias aumente y disminuya automáticamente según métricas. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon EC2 Auto Scaling",
+    "AWS Direct Connect",
+    "Amazon Route 53",
+    "AWS KMS"
+   ],
+   "e": "EC2 Auto Scaling ajusta la capacidad según políticas y demanda.",
+   "w": [
+    "No satisface el requisito principal: aws direct connect.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-032-4",
+   "d": "D3",
+   "r": [
+    "autoscaling"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el número de instancias aumente y disminuya automáticamente según métricas. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon EC2 Auto Scaling",
+    "AWS Direct Connect",
+    "Amazon Route 53",
+    "AWS KMS"
+   ],
+   "e": "EC2 Auto Scaling ajusta la capacidad según políticas y demanda.",
+   "w": [
+    "No satisface el requisito principal: aws direct connect.",
+    "No es la opción adecuada porque amazon route 53.",
+    "No resuelve el escenario descrito: aws kms."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-033-1",
+   "d": "D3",
+   "r": [
+    "cloudwatch"
+   ],
+   "q": "Una organización necesita que se recopilen métricas y se genere una alarma al superar un umbral. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon CloudWatch",
+    "AWS CloudTrail exclusivamente",
+    "AWS Artifact",
+    "Amazon S3 Glacier"
+   ],
+   "e": "CloudWatch recopila métricas y permite configurar alarmas.",
+   "w": [
+    "No satisface el requisito principal: aws cloudtrail exclusivamente.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon s3 glacier."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-033-2",
+   "d": "D3",
+   "r": [
+    "cloudwatch"
+   ],
+   "q": "Durante el diseño de una solución se establece que se recopilen métricas y se genere una alarma al superar un umbral. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon CloudWatch",
+    "AWS CloudTrail exclusivamente",
+    "AWS Artifact",
+    "Amazon S3 Glacier"
+   ],
+   "e": "CloudWatch recopila métricas y permite configurar alarmas.",
+   "w": [
+    "No satisface el requisito principal: aws cloudtrail exclusivamente.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon s3 glacier."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-033-3",
+   "d": "D3",
+   "r": [
+    "cloudwatch"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se recopilen métricas y se genere una alarma al superar un umbral. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon CloudWatch",
+    "AWS CloudTrail exclusivamente",
+    "AWS Artifact",
+    "Amazon S3 Glacier"
+   ],
+   "e": "CloudWatch recopila métricas y permite configurar alarmas.",
+   "w": [
+    "No satisface el requisito principal: aws cloudtrail exclusivamente.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon s3 glacier."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-033-4",
+   "d": "D3",
+   "r": [
+    "cloudwatch"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se recopilen métricas y se genere una alarma al superar un umbral. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon CloudWatch",
+    "AWS CloudTrail exclusivamente",
+    "AWS Artifact",
+    "Amazon S3 Glacier"
+   ],
+   "e": "CloudWatch recopila métricas y permite configurar alarmas.",
+   "w": [
+    "No satisface el requisito principal: aws cloudtrail exclusivamente.",
+    "No es la opción adecuada porque aws artifact.",
+    "No resuelve el escenario descrito: amazon s3 glacier."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-034-1",
+   "d": "D3",
+   "r": [
+    "sqs"
+   ],
+   "q": "Una organización necesita que un productor y un consumidor trabajen a ritmos distintos sin acoplarse directamente. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Amazon SQS",
+    "Amazon Route 53",
+    "AWS KMS",
+    "Amazon EBS"
+   ],
+   "e": "SQS desacopla componentes mediante una cola administrada.",
+   "w": [
+    "No satisface el requisito principal: amazon route 53.",
+    "No es la opción adecuada porque aws kms.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-034-2",
+   "d": "D3",
+   "r": [
+    "sqs"
+   ],
+   "q": "Durante el diseño de una solución se establece que un productor y un consumidor trabajen a ritmos distintos sin acoplarse directamente. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Amazon SQS",
+    "Amazon Route 53",
+    "AWS KMS",
+    "Amazon EBS"
+   ],
+   "e": "SQS desacopla componentes mediante una cola administrada.",
+   "w": [
+    "No satisface el requisito principal: amazon route 53.",
+    "No es la opción adecuada porque aws kms.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-034-3",
+   "d": "D3",
+   "r": [
+    "sqs"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un productor y un consumidor trabajen a ritmos distintos sin acoplarse directamente. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Amazon SQS",
+    "Amazon Route 53",
+    "AWS KMS",
+    "Amazon EBS"
+   ],
+   "e": "SQS desacopla componentes mediante una cola administrada.",
+   "w": [
+    "No satisface el requisito principal: amazon route 53.",
+    "No es la opción adecuada porque aws kms.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-034-4",
+   "d": "D3",
+   "r": [
+    "sqs"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un productor y un consumidor trabajen a ritmos distintos sin acoplarse directamente. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Amazon SQS",
+    "Amazon Route 53",
+    "AWS KMS",
+    "Amazon EBS"
+   ],
+   "e": "SQS desacopla componentes mediante una cola administrada.",
+   "w": [
+    "No satisface el requisito principal: amazon route 53.",
+    "No es la opción adecuada porque aws kms.",
+    "No resuelve el escenario descrito: amazon ebs."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-035-1",
+   "d": "D3",
+   "r": [
+    "cloudformation"
+   ],
+   "q": "Una organización necesita que la infraestructura se defina en plantillas y se despliegue de forma repetible. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS CloudFormation",
+    "Amazon Inspector",
+    "AWS Budgets",
+    "Amazon GuardDuty"
+   ],
+   "e": "CloudFormation permite gestionar infraestructura como código mediante plantillas.",
+   "w": [
+    "No satisface el requisito principal: amazon inspector.",
+    "No es la opción adecuada porque aws budgets.",
+    "No resuelve el escenario descrito: amazon guardduty."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-035-2",
+   "d": "D3",
+   "r": [
+    "cloudformation"
+   ],
+   "q": "Durante el diseño de una solución se establece que la infraestructura se defina en plantillas y se despliegue de forma repetible. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS CloudFormation",
+    "Amazon Inspector",
+    "AWS Budgets",
+    "Amazon GuardDuty"
+   ],
+   "e": "CloudFormation permite gestionar infraestructura como código mediante plantillas.",
+   "w": [
+    "No satisface el requisito principal: amazon inspector.",
+    "No es la opción adecuada porque aws budgets.",
+    "No resuelve el escenario descrito: amazon guardduty."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-035-3",
+   "d": "D3",
+   "r": [
+    "cloudformation"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que la infraestructura se defina en plantillas y se despliegue de forma repetible. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS CloudFormation",
+    "Amazon Inspector",
+    "AWS Budgets",
+    "Amazon GuardDuty"
+   ],
+   "e": "CloudFormation permite gestionar infraestructura como código mediante plantillas.",
+   "w": [
+    "No satisface el requisito principal: amazon inspector.",
+    "No es la opción adecuada porque aws budgets.",
+    "No resuelve el escenario descrito: amazon guardduty."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-035-4",
+   "d": "D3",
+   "r": [
+    "cloudformation"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que la infraestructura se defina en plantillas y se despliegue de forma repetible. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS CloudFormation",
+    "Amazon Inspector",
+    "AWS Budgets",
+    "Amazon GuardDuty"
+   ],
+   "e": "CloudFormation permite gestionar infraestructura como código mediante plantillas.",
+   "w": [
+    "No satisface el requisito principal: amazon inspector.",
+    "No es la opción adecuada porque aws budgets.",
+    "No resuelve el escenario descrito: amazon guardduty."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-036-1",
+   "d": "D4",
+   "r": [
+    "ec2-pricing"
+   ],
+   "q": "Una organización necesita que una carga tolerante a interrupciones use capacidad sobrante con el menor costo posible. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Instancias Spot",
+    "Hosts dedicados",
+    "Instancias bajo demanda para toda la carga",
+    "Una reserva fija para una carga impredecible"
+   ],
+   "e": "Spot ofrece descuentos sobre capacidad sobrante, pero puede interrumpirse.",
+   "w": [
+    "No satisface el requisito principal: hosts dedicados.",
+    "No es la opción adecuada porque instancias bajo demanda para toda la carga.",
+    "No resuelve el escenario descrito: una reserva fija para una carga impredecible."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-036-2",
+   "d": "D4",
+   "r": [
+    "ec2-pricing"
+   ],
+   "q": "Durante el diseño de una solución se establece que una carga tolerante a interrupciones use capacidad sobrante con el menor costo posible. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Instancias Spot",
+    "Hosts dedicados",
+    "Instancias bajo demanda para toda la carga",
+    "Una reserva fija para una carga impredecible"
+   ],
+   "e": "Spot ofrece descuentos sobre capacidad sobrante, pero puede interrumpirse.",
+   "w": [
+    "No satisface el requisito principal: hosts dedicados.",
+    "No es la opción adecuada porque instancias bajo demanda para toda la carga.",
+    "No resuelve el escenario descrito: una reserva fija para una carga impredecible."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-036-3",
+   "d": "D4",
+   "r": [
+    "ec2-pricing"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una carga tolerante a interrupciones use capacidad sobrante con el menor costo posible. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Instancias Spot",
+    "Hosts dedicados",
+    "Instancias bajo demanda para toda la carga",
+    "Una reserva fija para una carga impredecible"
+   ],
+   "e": "Spot ofrece descuentos sobre capacidad sobrante, pero puede interrumpirse.",
+   "w": [
+    "No satisface el requisito principal: hosts dedicados.",
+    "No es la opción adecuada porque instancias bajo demanda para toda la carga.",
+    "No resuelve el escenario descrito: una reserva fija para una carga impredecible."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-036-4",
+   "d": "D4",
+   "r": [
+    "ec2-pricing"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una carga tolerante a interrupciones use capacidad sobrante con el menor costo posible. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Instancias Spot",
+    "Hosts dedicados",
+    "Instancias bajo demanda para toda la carga",
+    "Una reserva fija para una carga impredecible"
+   ],
+   "e": "Spot ofrece descuentos sobre capacidad sobrante, pero puede interrumpirse.",
+   "w": [
+    "No satisface el requisito principal: hosts dedicados.",
+    "No es la opción adecuada porque instancias bajo demanda para toda la carga.",
+    "No resuelve el escenario descrito: una reserva fija para una carga impredecible."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-037-1",
+   "d": "D4",
+   "r": [
+    "savings-plans"
+   ],
+   "q": "Una organización necesita que una carga estable obtenga descuento mediante un compromiso de uso sin quedar atada a una instancia concreta. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Compute Savings Plans",
+    "Instancias Spot para una base de datos crítica",
+    "Pago bajo demanda sin compromiso",
+    "Un host dedicado para cada instancia"
+   ],
+   "e": "Compute Savings Plans aplican descuentos a distintas configuraciones a cambio de un compromiso de uso.",
+   "w": [
+    "No satisface el requisito principal: instancias spot para una base de datos crítica.",
+    "No es la opción adecuada porque pago bajo demanda sin compromiso.",
+    "No resuelve el escenario descrito: un host dedicado para cada instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-037-2",
+   "d": "D4",
+   "r": [
+    "savings-plans"
+   ],
+   "q": "Durante el diseño de una solución se establece que una carga estable obtenga descuento mediante un compromiso de uso sin quedar atada a una instancia concreta. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Compute Savings Plans",
+    "Instancias Spot para una base de datos crítica",
+    "Pago bajo demanda sin compromiso",
+    "Un host dedicado para cada instancia"
+   ],
+   "e": "Compute Savings Plans aplican descuentos a distintas configuraciones a cambio de un compromiso de uso.",
+   "w": [
+    "No satisface el requisito principal: instancias spot para una base de datos crítica.",
+    "No es la opción adecuada porque pago bajo demanda sin compromiso.",
+    "No resuelve el escenario descrito: un host dedicado para cada instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-037-3",
+   "d": "D4",
+   "r": [
+    "savings-plans"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una carga estable obtenga descuento mediante un compromiso de uso sin quedar atada a una instancia concreta. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Compute Savings Plans",
+    "Instancias Spot para una base de datos crítica",
+    "Pago bajo demanda sin compromiso",
+    "Un host dedicado para cada instancia"
+   ],
+   "e": "Compute Savings Plans aplican descuentos a distintas configuraciones a cambio de un compromiso de uso.",
+   "w": [
+    "No satisface el requisito principal: instancias spot para una base de datos crítica.",
+    "No es la opción adecuada porque pago bajo demanda sin compromiso.",
+    "No resuelve el escenario descrito: un host dedicado para cada instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-037-4",
+   "d": "D4",
+   "r": [
+    "savings-plans"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una carga estable obtenga descuento mediante un compromiso de uso sin quedar atada a una instancia concreta. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Compute Savings Plans",
+    "Instancias Spot para una base de datos crítica",
+    "Pago bajo demanda sin compromiso",
+    "Un host dedicado para cada instancia"
+   ],
+   "e": "Compute Savings Plans aplican descuentos a distintas configuraciones a cambio de un compromiso de uso.",
+   "w": [
+    "No satisface el requisito principal: instancias spot para una base de datos crítica.",
+    "No es la opción adecuada porque pago bajo demanda sin compromiso.",
+    "No resuelve el escenario descrito: un host dedicado para cada instancia."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-038-1",
+   "d": "D4",
+   "r": [
+    "cost-explorer"
+   ],
+   "q": "Una organización necesita que un gerente compare el uso y el costo de AWS por servicio y periodo. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "AWS Cost Explorer",
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "AWS WAF"
+   ],
+   "e": "Cost Explorer permite visualizar y analizar costos y uso históricos.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon guardduty.",
+    "No resuelve el escenario descrito: aws waf."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-038-2",
+   "d": "D4",
+   "r": [
+    "cost-explorer"
+   ],
+   "q": "Durante el diseño de una solución se establece que un gerente compare el uso y el costo de AWS por servicio y periodo. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "AWS Cost Explorer",
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "AWS WAF"
+   ],
+   "e": "Cost Explorer permite visualizar y analizar costos y uso históricos.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon guardduty.",
+    "No resuelve el escenario descrito: aws waf."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-038-3",
+   "d": "D4",
+   "r": [
+    "cost-explorer"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un gerente compare el uso y el costo de AWS por servicio y periodo. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "AWS Cost Explorer",
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "AWS WAF"
+   ],
+   "e": "Cost Explorer permite visualizar y analizar costos y uso históricos.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon guardduty.",
+    "No resuelve el escenario descrito: aws waf."
+   ],
+   "df": "m"
+  },
+  {
+   "id": "mass-038-4",
+   "d": "D4",
+   "r": [
+    "cost-explorer"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un gerente compare el uso y el costo de AWS por servicio y periodo. ¿Qué opción es la más adecuada?",
+   "o": [
+    "AWS Cost Explorer",
+    "AWS Artifact",
+    "Amazon GuardDuty",
+    "AWS WAF"
+   ],
+   "e": "Cost Explorer permite visualizar y analizar costos y uso históricos.",
+   "w": [
+    "No satisface el requisito principal: aws artifact.",
+    "No es la opción adecuada porque amazon guardduty.",
+    "No resuelve el escenario descrito: aws waf."
+   ],
+   "df": "m"
+  }
+ ]
+}

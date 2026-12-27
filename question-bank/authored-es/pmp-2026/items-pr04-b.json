@@ -1,0 +1,452 @@
+{"questions": [
+{
+"id": "pr04-026", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Una gerente de finanzas exige que el equipo ágil de un proyecto de comercio electrónico entregue cada mes un informe de valor ganado con índices CPI y SPI sobre un cronograma detallado. El equipo trabaja con backlog y por iteraciones, y no mantiene un cronograma de actividades. ¿Cuál es la MEJOR acción del director del proyecto?",
+"o": [
+"Acordar con finanzas métricas adaptativas que cubran su necesidad de control, como avance acumulado, valor entregado y pronóstico de finalización",
+"Crear en paralelo un cronograma detallado de actividades solo para producir los índices, aunque el equipo no lo use para trabajar ni lo mantenga actualizado",
+"Rechazar la solicitud porque el valor ganado es una técnica incompatible con los proyectos que usan métodos ágiles",
+"Entregar el informe solicitado con valores estimados por el director, sin informar a finanzas ni al equipo sobre las suposiciones usadas"
+],
+"m": 1,
+"w": [
+"Mantener un cronograma paralelo solo para cumplir un formato duplica el trabajo, no refleja cómo se trabaja y produce índices poco confiables.",
+"Rechazar la solicitud choca con la necesidad legítima de control de finanzas; el valor ganado puede adaptarse y, de todos modos, existen métricas equivalentes que ofrecer.",
+"Inventar valores sin transparencia vulnera la confianza y vuelve poco fiable el reporte; las suposiciones deben ser conocidas y acordadas."
+],
+"e": "Un director colaborativo busca satisfacer la necesidad que hay detrás del formato: control financiero y pronóstico. Métricas como el avance acumulado del presupuesto frente al valor entregado y proyecciones basadas en la velocidad cumplen esa necesidad sin imponer artefactos ajenos al enfoque adaptativo."
+},
+{
+"id": "pr04-027", "d": "process", "t": "process-t06", "a": "p", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Los informes financieros de un proyecto de implementación de ERP muestran únicamente el gasto real contra el presupuesto de cada mes. Al llegar al 70 % del cronograma, el patrocinador se sorprende al saber que se necesitarán fondos adicionales. Al replanificar el reporte financiero, ¿qué debe incorporar el director del proyecto?",
+"o": [
+"Pronósticos de costo a la conclusión y variaciones con su análisis de causas, junto con las acciones recomendadas para cada desvío",
+"Mayor detalle de las facturas ya pagadas, ordenadas por proveedor y por fecha, para que el patrocinador audite el gasto histórico",
+"Un informe semanal con el mismo formato actual, ya que una mayor frecuencia hará visibles las desviaciones de forma automática",
+"Solo indicadores favorables en el resumen ejecutivo, para evitar alarmas, y reservar los desvíos para el informe final del proyecto"
+],
+"m": 1,
+"w": [
+"Más detalle histórico no anticipa nada; el patrocinador necesita saber hacia dónde va el costo, no auditar lo ya gastado.",
+"Aumentar la frecuencia del mismo informe sigue mostrando solo el pasado; sin proyección, la sorpresa del patrocinador se repetiría con más frecuencia.",
+"Ocultar desvíos priva a la gobernanza de información para decidir y erosiona la confianza; el director debe ser transparente y proactivo."
+],
+"e": "Un reporte útil para decidir combina el desempeño pasado con el pronóstico: estimación a la conclusión, variaciones, causas y acciones sugeridas. Así el patrocinador identifica con tiempo la necesidad de fondos o de ajustes de alcance, en lugar de descubrirla cuando ya es tarde."
+},
+{
+"id": "pr04-028", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un equipo ágil de una aseguradora publica su tablero de seguimiento en un espacio abierto para toda la organización y para tres proveedores externos. La PMO propone agregar al tablero el costo por iteración y las tarifas negociadas con cada proveedor. ¿Qué debe hacer el director del proyecto al planificar el reporte financiero?",
+"o": [
+"Definir niveles de acceso: mostrar al equipo y a los proveedores información agregada y reservar las tarifas contractuales a quienes deban conocerlas",
+"Publicar todas las tarifas en el tablero abierto, porque la transparencia total es un principio de los métodos ágiles",
+"Retirar toda la información financiera del tablero y manejarla únicamente en reuniones privadas con el patrocinador",
+"Pedir a cada proveedor que apruebe por escrito la publicación de sus tarifas, y publicarlas si no responde en cinco días"
+],
+"m": 1,
+"w": [
+"La transparencia ágil se refiere al trabajo y su progreso; no exige exponer tarifas contractuales confidenciales a competidores ni a quienes no las necesitan.",
+"Eliminar toda la información financiera priva al equipo de datos útiles, como el gasto agregado por iteración, y reduce la transparencia sin necesidad.",
+"Tomar el silencio como consentimiento no es una base válida para divulgar información comercial sensible y expone a la organización a conflictos contractuales."
+],
+"e": "El plan de reporte debe equilibrar transparencia con confidencialidad. Se comparte lo que ayuda a decidir (gasto agregado, avance, pronóstico) y se restringe la información comercial sensible, como las tarifas negociadas, mediante niveles de acceso acordados con los responsables."
+},
+{
+"id": "pr04-029", "d": "process", "t": "process-t06", "a": "p", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "El cronograma de un proyecto de energía solar indica que en el tercer trimestre se gastarán 900 mil por la compra de paneles, pero el financiamiento aprobado libera solo 600 mil en ese trimestre. La directora del proyecto detecta la brecha con seis meses de anticipación. ¿Qué debe hacer para anticipar este desafío financiero?",
+"o": [
+"Conciliar el gasto con el límite de financiamiento evaluando opciones como reprogramar compras o fraccionar pagos, y tramitar el cambio por el control integrado de cambios",
+"Reprogramar de inmediato las compras al trimestre siguiente, sin analizar el efecto en la ruta crítica ni consultar al patrocinador, aunque eso retrase la fecha de entrega comprometida",
+"Mantener el plan y esperar que el patrocinador libere fondos adicionales cuando llegue el trimestre, sin gestionar antes la brecha",
+"Reducir por cuenta propia la cantidad de paneles del alcance para que el gasto trimestral calce con el financiamiento liberado"
+],
+"m": 1,
+"w": [
+"Mover las compras sin evaluar la ruta crítica puede retrasar la fecha de fin; la conciliación exige analizar el impacto en el cronograma antes de decidir.",
+"Confiar en fondos extra no aprobados es esperar sin gestionar; con seis meses de anticipación lo proactivo es resolver la brecha ahora.",
+"Recortar el alcance de forma unilateral cambia lo que se entregará sin la aprobación de los interesados ni del proceso de control de cambios."
+],
+"e": "La conciliación de límites de financiamiento compara el gasto planificado con los fondos disponibles por periodo y ajusta el trabajo (reprogramación, fraccionamiento de pagos, reordenamiento de actividades) para evitar brechas. Los ajustes que afectan la línea base se tramitan por el control integrado de cambios."
+},
+{
+"id": "pr04-030", "d": "process", "t": "process-t06", "a": "h", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Una operadora de telecomunicaciones contrata a un proveedor extranjero para el equipo de red de un proyecto híbrido de 24 meses. El contrato se paga en la moneda del proveedor, mientras que el presupuesto del proyecto está en moneda local, que se ha devaluado en los últimos meses. ¿Qué debe hacer el director del proyecto para anticipar este desafío?",
+"o": [
+"Evaluar con finanzas una cobertura cambiaria o negociar el pago en moneda local, y registrar la exposición residual en el registro de riesgos",
+"Posponer los pagos al proveedor hasta que el tipo de cambio mejore, aunque el contrato fije fechas de pago",
+"Aumentar en un mismo porcentaje todos los paquetes de trabajo del presupuesto, incluso los que no dependen del proveedor",
+"Pedir al patrocinador que cubra cualquier diferencia cambiaria cuando ocurra, sin analizar la exposición con anticipación"
+],
+"m": 1,
+"w": [
+"Posponer pagos contra lo pactado genera incumplimiento contractual, multas o interrupción del suministro; además, apostar al tipo de cambio es especular.",
+"Un incremento general infla paquetes sin exposición cambiaria y no responde a la verdadera fuente del riesgo.",
+"Esperar a que ocurra y pedir fondos es reactivo; la exposición puede cuantificarse y mitigarse ahora, y el patrocinador necesita ese análisis para decidir."
+],
+"e": "El riesgo cambiario se anticipa identificando la exposición (pagos en otra moneda), cuantificándola y eligiendo respuestas como coberturas, contratos en moneda local o reservas específicas. La parte residual se registra y se monitorea, en lugar de esperar a que el tipo de cambio afecte el presupuesto."
+},
+{
+"id": "pr04-031", "d": "process", "t": "process-t06", "a": "a", "df": "e",
+"r": ["eco-url", "eco-process-t06"],
+"q": "El patrocinador de un producto de e-learning advierte que el próximo año fiscal podría recortarse el financiamiento en un 30 %, aunque aún no está confirmado. El equipo trabaja por iteraciones con un backlog amplio. ¿Qué debe hacer el director del proyecto para anticiparse a este desafío?",
+"o": [
+"Verificar con el propietario del producto que el backlog esté ordenado por valor y planificar lanzamientos tempranos de incrementos utilizables",
+"Detener la planificación de nuevas iteraciones hasta que el patrocinador confirme el presupuesto del próximo año",
+"Acelerar el consumo del presupuesto actual en las primeras iteraciones para asegurar que los fondos no se pierdan",
+"Asignar primero las historias más grandes y complejas para tener avanzadas las partes de mayor esfuerzo antes del recorte"
+],
+"m": 1,
+"w": [
+"Detener la planificación paraliza al equipo y desperdicia valor; la incertidumbre se gestiona con priorización, no con parálisis.",
+"Gastar más rápido por temor a perder fondos es un mal comportamiento financiero que no genera valor y agrava la situación si el recorte se concreta.",
+"Empezar por lo más grande aplaza la entrega de valor; si el recorte llega, quedaría trabajo avanzado sin incrementos utilizables."
+],
+"e": "Ante un posible recorte, la mejor defensa en enfoques adaptativos es entregar primero lo más valioso y publicar incrementos utilizables de forma temprana. Así, aunque el financiamiento disminuya, el producto ya habrá generado beneficios y la organización decide con información real."
+},
+{
+"id": "pr04-032", "d": "process", "t": "process-t06", "a": "h", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un proyecto híbrido construirá un centro de datos en 30 meses. Los equipos eléctricos se comprarán por etapas, con precios que se fijan al emitir cada orden de compra, y el software de gestión se desarrollará por iteraciones. Los precios del cobre y de los semiconductores han mostrado alta volatilidad. ¿Cuál es la MEJOR forma de anticipar este desafío financiero?",
+"o": [
+"Incluir en los contratos cláusulas de ajuste de precio con índices acordados y reflejar la exposición residual en el análisis de riesgos y en las reservas",
+"Comprar de inmediato todos los equipos de los 30 meses para fijar los precios actuales, sin considerar almacenamiento ni obsolescencia",
+"Presupuestar a los precios de hoy y sin reserva, porque los contratos a precio fijo por orden eliminan cualquier riesgo de precios",
+"Excluir los equipos de la línea base y solicitar fondos a medida que se emitan las órdenes de compra de cada etapa"
+],
+"m": 1,
+"w": [
+"Comprar todo por adelantado inmoviliza capital, genera costos de almacenamiento y riesgo de obsolescencia, y puede ser inviable con la entrega por etapas prevista.",
+"Los precios solo se fijan al emitir cada orden, de modo que las etapas futuras siguen expuestas; presupuestar a precios de hoy sin reserva ignora esa exposición.",
+"Excluir los equipos de la línea base elimina el control del gasto más grande y dificulta evaluar el desempeño; el riesgo debe cuantificarse, no ocultarse."
+],
+"e": "Las variaciones de precios de insumos se anticipan con mecanismos contractuales (cláusulas de ajuste ligadas a índices) y con reservas dimensionadas según la exposición. Esto reparte el riesgo de manera explícita y mantiene el presupuesto como una referencia realista."
+},
+{
+"id": "pr04-033", "d": "process", "t": "process-t06", "a": "p", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un proyecto de modernización tiene un presupuesto total de 2 000 000. Al corte de este mes, el valor planificado es 500 000, el valor ganado 450 000 y el costo real 540 000. La directora del proyecto considera que la ineficiencia de costos actual se mantendrá durante el resto del trabajo. ¿Cuál es la estimación a la conclusión?",
+"o": [
+"2 400 000, el presupuesto total dividido entre el índice de desempeño de costos",
+"2 090 000, el costo real más el trabajo restante al costo presupuestado",
+"2 222 000, el presupuesto total dividido entre el índice de desempeño del cronograma",
+"2 607 000, el costo real más el trabajo restante dividido entre el producto de ambos índices"
+],
+"m": 1,
+"w": [
+"Esta fórmula supone que lo restante se hará al costo presupuestado, es decir, que la desviación fue un hecho aislado, lo contrario de lo que plantea el escenario.",
+"Dividir entre el índice del cronograma mide el efecto del atraso y no la eficiencia del costo; el supuesto del escenario es una ineficiencia de costos sostenida.",
+"Incorporar el índice del cronograma supone que el atraso también encarece el trabajo restante; el escenario solo habla de la ineficiencia de costos."
+],
+"e": "Si se espera que el desempeño de costos acumulado continúe, la estimación a la conclusión es el presupuesto total dividido entre el CPI. Aquí el CPI es 450 000 / 540 000 = 0.83 y 2 000 000 / 0.83 da cerca de 2 400 000, es decir, 400 000 por encima del presupuesto."
+},
+{
+"id": "pr04-034", "d": "process", "t": "process-t06", "a": "a", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un equipo ágil gasta exactamente lo planificado por iteración, pero su velocidad cayó 30 % durante tres iteraciones consecutivas. Con la velocidad actual, el backlog priorizado requeriría dos iteraciones más de las financiadas. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Analizar con el equipo las causas de la caída y presentar al patrocinador el pronóstico con opciones, como reducir alcance de menor valor o ampliar el financiamiento",
+"Pedir al equipo que trabaje horas extra hasta recuperar la velocidad anterior, para no modificar el financiamiento aprobado",
+"Esperar a que el presupuesto se agote para informar al patrocinador, dado que el gasto por iteración sigue siendo el planificado",
+"Reestimar a la baja las historias pendientes para que el pronóstico muestre que el backlog cabe en las iteraciones financiadas"
+],
+"m": 1,
+"w": [
+"El sobretiempo sostenido deteriora la calidad y la moral y rara vez recupera la velocidad; además oculta el problema real en vez de investigarlo.",
+"Aunque el gasto por iteración es el esperado, el pronóstico ya muestra un faltante; esperar al agotamiento priva al patrocinador de decidir con tiempo.",
+"Reestimar a la baja solo para ajustar el pronóstico manipula el dato y pierde credibilidad; la velocidad real debe usarse para proyectar."
+],
+"e": "En un proyecto ágil el gasto por iteración puede estar en línea con el plan mientras el valor entregado se rezaga. Al monitorear variaciones se combinan costo y velocidad para pronosticar; si el pronóstico excede los fondos, se analiza la causa y se llevan opciones al proceso de gobernanza."
+},
+{
+"id": "pr04-035", "d": "process", "t": "process-t06", "a": "p", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "El plan de gestión de costos de un proyecto de oleoducto establece que un CPI menor que 0.9 debe analizarse y reportarse. En el último periodo el CPI cayó a 0.85 porque el proveedor de tuberías aplicó un aumento contractual de precio. El director del proyecto ya verificó que los datos son correctos. ¿Qué debe hacer a continuación?",
+"o": [
+"Analizar las opciones de recuperación y, si se requiere usar reservas o modificar la línea base, presentar una solicitud de cambio al comité de control de cambios",
+"Actualizar la línea base de costos con el gasto real para que el CPI vuelva a 1 y el informe no muestre variaciones",
+"Recortar el esfuerzo de pruebas y de inspección para compensar el sobrecosto dentro del mismo periodo, sin evaluar su impacto",
+"Esperar al próximo informe mensual para ver si el índice se recupera por sí solo antes de informar a la gobernanza"
+],
+"m": 1,
+"w": [
+"Reescribir la línea base para absorber la desviación oculta el problema y destruye la referencia de control; los cambios de línea base requieren aprobación formal.",
+"Reducir pruebas e inspecciones sin evaluar el impacto traslada el problema a la calidad y puede generar retrabajos más costosos.",
+"El umbral del plan ya se superó; el procedimiento exige análisis y reporte ahora, y esperar un periodo más retrasa la acción correctiva."
+],
+"e": "Cuando una variación supera el umbral definido en el plan de gestión de costos, el director analiza causas y alternativas, y escala por el proceso de gobernanza lo que requiere reservas o cambios en la línea base. La línea base solo se modifica mediante el control integrado de cambios, nunca para esconder desviaciones."
+},
+{
+"id": "pr04-036", "d": "process", "t": "process-t06", "a": "h", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "En un proyecto híbrido, la propietaria del producto reemplazó tres funcionalidades del backlog por otras de mayor valor, y el gasto del equipo sigue dentro del monto aprobado para el producto. El gerente de la PMO considera el reemplazo una desviación de alcance que debe pasar por el comité de cambios. ¿Cuál es la MEJOR respuesta del director del proyecto?",
+"o": [
+"Explicar que los ajustes del backlog dentro del monto aprobado los gestiona la propietaria del producto, y elevar al comité solo lo que supere umbrales o altere el monto",
+"Someter cada reemplazo del backlog al comité de cambios antes de ejecutarlo, para cumplir sin excepciones la política de la PMO, aunque cada trámite demore varias semanas",
+"Omitir los reemplazos en los informes financieros para evitar conflictos con la PMO, ya que el gasto total no cambió",
+"Congelar el backlog hasta el cierre del proyecto, para que todo el alcance quede alineado con la línea base original"
+],
+"m": 1,
+"w": [
+"Exigir aprobación del comité para cada ajuste dentro del monto aprobado anula la agilidad del enfoque y satura la gobernanza sin aportar control adicional.",
+"Ocultar información rompe la transparencia y la confianza; la solución es aclarar las reglas de autoridad, no esconder los cambios.",
+"Congelar el backlog elimina la capacidad de adaptarse al valor, que es la razón de usar un componente iterativo."
+],
+"e": "Al monitorear variaciones en un entorno híbrido, la gobernanza define qué cambios se gestionan dentro de un monto aprobado (priorización del backlog por la propietaria del producto) y cuáles se elevan por superar umbrales o alterar ese monto. Esa claridad mantiene el control sin perder adaptabilidad."
+},
+{
+"id": "pr04-037", "d": "process", "t": "process-t06", "a": "p", "df": "e",
+"r": ["eco-url", "eco-process-t06"],
+"q": "En el informe de este mes de un proyecto de construcción, el valor planificado es 400 mil, el valor ganado 420 mil y el costo real 525 mil. El patrocinador pregunta cómo va el proyecto. ¿Cuál es la interpretación correcta de esos datos?",
+"o": [
+"El proyecto avanza ligeramente adelantado respecto del cronograma, pero está gastando más de lo que corresponde al trabajo realizado",
+"El proyecto está atrasado y gasta menos de lo previsto, porque el valor ganado supera al valor planificado",
+"El proyecto está adelantado y dentro del presupuesto, porque el valor ganado es mayor que el valor planificado",
+"El proyecto va según lo planificado en cronograma y costo, porque ambos índices están cerca de 1"
+],
+"m": 1,
+"w": [
+"El valor ganado superior al planificado indica adelanto (SPI de 1.05), no atraso, y un costo real mayor que el valor ganado indica sobrecosto, no ahorro.",
+"El adelanto es cierto (SPI de 1.05), pero el costo real de 525 mil supera el valor ganado de 420 mil; el CPI de 0.8 indica sobrecosto, no cumplimiento del presupuesto.",
+"El CPI de 0.8 está lejos de 1: por cada unidad gastada solo se obtienen 0.8 unidades de valor, una desviación importante."
+],
+"e": "El SPI es VG/VP = 420/400 = 1.05, por lo que hay un ligero adelanto. El CPI es VG/CR = 420/525 = 0.80, por lo que cada unidad gastada produce 0.80 de valor y hay sobrecosto (variación de costo de −105 mil). Un valor ganado mayor que el planificado no garantiza eficiencia de costos."
+},
+{
+"id": "pr04-038", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Un equipo ágil tiene una reserva para contingencias de 50 mil asignada al riesgo de que un especialista clave abandone el proyecto. El especialista renunció y contratar a un reemplazo temporal por seis semanas costará 30 mil. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Usar la reserva asignada a ese riesgo, registrar el uso y actualizar el registro de riesgos y el pronóstico, sin solicitar fondos adicionales",
+"Solicitar al patrocinador fondos nuevos para la contratación y conservar intacta la reserva para otros riesgos futuros",
+"Absorber el costo del reemplazo en el presupuesto de las próximas iteraciones, reduciendo la capacidad del equipo para otras funcionalidades",
+"Utilizar la reserva de gestión del patrocinador, aunque esté prevista para imprevistos, y mantener sin tocar la contingencia"
+],
+"m": 1,
+"w": [
+"La reserva existe precisamente para este riesgo identificado; pedir fondos nuevos desconoce lo ya aprobado y retrasa la respuesta.",
+"Absorberlo en las iteraciones reduce la capacidad y el valor entregado, cuando existe una reserva destinada específicamente a cubrirlo.",
+"La reserva de gestión es para imprevistos no identificados y requiere aprobación; este riesgo estaba identificado y tiene contingencia propia."
+],
+"e": "Las reservas para contingencias se asignan a riesgos identificados y el director las usa cuando el riesgo ocurre, dentro del proceso definido. Es importante registrar el uso y actualizar el registro de riesgos, la reserva restante y los pronósticos para mantener la trazabilidad."
+},
+{
+"id": "pr04-039", "d": "process", "t": "process-t06", "a": "p", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Durante la ejecución de un proyecto de manufactura apareció un problema que no figuraba en el registro de riesgos: un molde defectuoso exige un rediseño que costará 80 mil. La reserva para contingencias ya fue consumida por otros riesgos, y el presupuesto incluye una reserva de gestión bajo control del patrocinador. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Solicitar la aprobación del patrocinador mediante el control integrado de cambios para usar la reserva de gestión y actualizar la línea base de costos",
+"Tomar los fondos de la reserva de gestión de inmediato y notificar al patrocinador al terminar el rediseño",
+"Usar presupuesto de los paquetes de trabajo pendientes y compensarlo luego con ahorros que se espera lograr más adelante",
+"Detener el proyecto hasta que el patrocinador asigne un presupuesto adicional que cubra el rediseño y futuros imprevistos"
+],
+"m": 1,
+"w": [
+"La reserva de gestión no está bajo control del director; usarla sin aprobación vulnera la gobernanza y puede tener consecuencias contractuales.",
+"Tomar presupuesto de paquetes pendientes pone en riesgo esos trabajos y asume ahorros que no están garantizados, ocultando la desviación.",
+"Detener todo el proyecto es desproporcionado cuando existe una reserva de gestión prevista para esto; el proceso de cambio permite continuar."
+],
+"e": "La reserva de gestión cubre trabajo imprevisto dentro del alcance y se libera solo con la aprobación del patrocinador o del nivel de gobierno definido. Al usarla, el costo se incorpora a la línea base mediante el control integrado de cambios, conservando la trazabilidad de la modificación presupuestaria."
+},
+{
+"id": "pr04-040", "d": "process", "t": "process-t06", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t06"],
+"q": "Tras la iteración 8 de las 12 previstas, el propietario del producto y los usuarios consideran que las funcionalidades esenciales ya generan el valor esperado. El backlog restante es de bajo valor y queda el 25 % del presupuesto. ¿Qué debe hacer el director del proyecto con esos fondos?",
+"o": [
+"Presentar al patrocinador la opción de cerrar el proyecto antes y liberar los fondos, o de reinvertirlos en elementos de mayor valor aprobados por la gobernanza",
+"Continuar con las cuatro iteraciones restantes para completar todo el backlog, de modo que el presupuesto no utilizado no se considere un mal pronóstico",
+"Mantener los fondos sobrantes como reserva del equipo, sin registrarlos, por si surgen necesidades adicionales más adelante",
+"Transferir los fondos a otro proyecto de la PMO sin consultar al patrocinador, para aprovechar cuanto antes la capacidad ociosa"
+],
+"m": 1,
+"w": [
+"Gastar el saldo en trabajo de bajo valor solo por agotar el presupuesto desperdicia fondos que podrían usarse mejor; la meta es el valor, no el gasto.",
+"Mantener fondos sin registrar elimina la trazabilidad y la transparencia, y priva a la organización de decidir sobre un recurso que le pertenece.",
+"Los fondos pertenecen al patrocinador y a la gobernanza; moverlos sin consulta infringe las reglas de autoridad financiera del proyecto."
+],
+"e": "Gestionar las reservas y los fondos remanentes implica decidir con el patrocinador según el valor: terminar antes si ya se logró lo esencial, o reinvertir en lo más valioso. En enfoques adaptativos, entregar el valor con menos gasto es un buen resultado y no un fallo de planificación."
+},
+{
+"id": "pr04-041", "d": "process", "t": "process-t06", "a": "h", "df": "h",
+"r": ["eco-url", "eco-process-t06"],
+"q": "En un proyecto híbrido de apertura de una sucursal bancaria, la reserva para contingencias incluye 60 mil para el riesgo de que el regulador demore la licencia de operación. La licencia fue otorgada hace un mes y la ventana de ese riesgo expiró. La gerencia comercial pide usar esa reserva para agregar una funcionalidad nueva a la aplicación. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Cerrar el riesgo, documentar la liberación de la reserva y llevar su destino a la gobernanza, evaluando el pedido de la funcionalidad como un cambio",
+"Reasignar la reserva a la nueva funcionalidad por ser la manera más rápida de aprovechar los fondos disponibles",
+"Mantener la reserva asignada hasta el cierre del proyecto, porque nunca se sabe cuándo se necesitará para otro fin",
+"Repartir la reserva liberada entre los equipos como incentivo, porque el riesgo se evitó gracias a su buen desempeño"
+],
+"m": 1,
+"w": [
+"Usar contingencia para agregar alcance financia cambios por la puerta de atrás; el alcance nuevo requiere evaluación y aprobación por el control de cambios.",
+"Mantener fondos inmovilizados para un riesgo extinguido distorsiona el pronóstico y priva a la organización de usarlos; las reservas se revisan y se liberan.",
+"Repartir fondos como incentivo no está contemplado en el presupuesto ni en la gobernanza; las reservas liberadas se destinan según decisión del patrocinador."
+],
+"e": "Las reservas para contingencias se revisan de manera periódica: cuando un riesgo expira se cierra y los fondos se liberan según la política. Las solicitudes nuevas, como una funcionalidad adicional, se evalúan como cambios y no se financian automáticamente con la contingencia."
+},
+{
+"id": "pr04-042", "d": "process", "t": "process-t07", "a": "h", "df": "h",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Un proyecto híbrido desarrolla una plataforma de pagos para varios países. A mitad del proyecto entra en vigor una nueva norma de protección de datos personales que exige consentimiento explícito y registro de accesos, algo que el diseño actual no contempla. ¿Qué debe hacer primero el director del proyecto?",
+"o": [
+"Consultar a la asesoría legal y de cumplimiento los requisitos exactos y evaluar el impacto en alcance, cronograma y costo, para gestionarlo por el proceso de cambios",
+"Continuar con el diseño actual y abordar la norma después del lanzamiento, cuando ya haya clientes que puedan reclamar, asumiendo que la norma se aplicará de forma gradual",
+"Incorporar de inmediato los cambios que el equipo técnico considere necesarios, sin la intervención de legales, para ganar tiempo",
+"Pedir al patrocinador que solicite una excepción a la norma por el tamaño del proyecto, sin analizar los requisitos"
+],
+"m": 1,
+"w": [
+"Lanzar sin cumplir expone a la organización a sanciones y reclamos, y corregir después un diseño ya construido cuesta mucho más.",
+"Interpretar una norma legal sin asesoría puede llevar a cambios incompletos o innecesarios; el cumplimiento requiere criterio experto antes de modificar el diseño.",
+"Una excepción no está garantizada ni suele corresponder a la escala del proyecto; solicitarla sin analizar los requisitos retrasa la acción y no resuelve el cumplimiento."
+],
+"e": "El cumplimiento regulatorio no es negociable. Cuando cambia una norma, el director confirma los requisitos con expertos, analiza su impacto en alcance, cronograma, costo y calidad, y tramita los ajustes con el proceso de cambios o la priorización del backlog, dejando evidencia de cumplimiento."
+},
+{
+"id": "pr04-043", "d": "process", "t": "process-t07", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Un equipo ágil desarrolla un sistema de liquidación de operaciones para una entidad financiera regulada. Los auditores exigirán evidencia de pruebas, aprobaciones y trazabilidad de cada cambio. Un integrante propone postergar toda la documentación de cumplimiento a una iteración final porque lo importante es el software funcionando. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Incorporar los requisitos regulatorios a los criterios de aceptación y a la definición de terminado, y generar la evidencia de cumplimiento en cada iteración",
+"Aceptar la propuesta, porque el manifiesto ágil prioriza el software funcionando sobre la documentación exhaustiva y el cumplimiento puede acreditarse al final del proyecto",
+"Exigir que toda la documentación regulatoria se complete antes de la primera iteración, antes de escribir código alguno",
+"Contratar a un tercero para elaborar la documentación después del lanzamiento a partir de lo que recuerde el equipo"
+],
+"m": 1,
+"w": [
+"Postergar la evidencia hasta el final puede volverla imposible de reconstruir y arriesga incumplir lo que exigen los auditores; valorar el software no elimina las obligaciones regulatorias.",
+"Exigir toda la documentación antes de empezar es una conducta rígida que ignora lo aprendido durante las iteraciones y genera documentos que quedan obsoletos.",
+"Reconstruir evidencia de memoria después del lanzamiento carece de fiabilidad y no demostraría el cumplimiento en el momento de cada cambio."
+],
+"e": "En entornos regulados el cumplimiento se integra al flujo de trabajo: los requisitos normativos se convierten en criterios de aceptación y en parte de la definición de terminado, de modo que la evidencia (pruebas, aprobaciones, trazabilidad) se genera a la par del producto en cada iteración."
+},
+{
+"id": "pr04-044", "d": "process", "t": "process-t07", "a": "p", "df": "m",
+"r": ["eco-url", "eco-process-t07"],
+"q": "El análisis de costos de calidad de un proyecto de fabricación de equipos muestra que el 3 % del presupuesto se destina a capacitación y revisiones de diseño, y el 14 % se pierde en retrabajo, reparaciones en garantía y devoluciones. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Aumentar la inversión en prevención y evaluación hasta el punto en que el ahorro en fallas supere el costo adicional",
+"Reducir la inversión en capacitación y revisiones de diseño, ya que el costo de conformidad es una pérdida sin retorno directo",
+"Mantener la misma distribución de gasto, porque el retrabajo y las garantías son costos normales de fabricar equipos",
+"Eliminar las inspecciones de recepción de materiales para reducir el costo de evaluación y destinar ese dinero a más reparaciones"
+],
+"m": 1,
+"w": [
+"Recortar la prevención incrementaría los defectos y, por tanto, los costos de falla; contradice la evidencia de que las fallas ya son altas.",
+"Aceptar el retrabajo y las garantías como normales deja un 14 % del presupuesto en costos de no conformidad que podrían reducirse con prevención.",
+"Eliminar inspecciones deja pasar materiales defectuosos y aumenta las fallas internas y externas; además, destinar dinero a reparar es financiar el problema."
+],
+"e": "El costo de la calidad incluye costos de conformidad (prevención y evaluación) y de no conformidad (fallas internas y externas). Cuando las fallas pesan mucho más que la prevención, invertir más en esta reduce el costo total hasta un punto de equilibrio donde el ahorro marginal iguala la inversión."
+},
+{
+"id": "pr04-045", "d": "process", "t": "process-t07", "a": "a", "df": "m",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Un equipo ágil omite desde hace seis iteraciones la refactorización y la automatización de pruebas para entregar más funcionalidades. Los defectos reportados por los usuarios se duplicaron y cada nueva historia tarda más que las anteriores. ¿Qué debe hacer el director del proyecto al gestionar el costo de la calidad?",
+"o": [
+"Explicar al propietario del producto el costo creciente de la deuda técnica y reservar capacidad en cada iteración para refactorizar y automatizar pruebas",
+"Pedir al equipo que continúe entregando funcionalidades al ritmo actual y deje la limpieza del código para una fase posterior",
+"Aumentar el tamaño del equipo con más desarrolladores para compensar el tiempo adicional que requiere cada historia",
+"Prohibir cualquier nueva funcionalidad hasta resolver toda la deuda técnica acumulada, durante el tiempo que sea necesario"
+],
+"m": 1,
+"w": [
+"Aplazar la limpieza deja que la deuda siga creciendo con intereses; el costo de cada historia seguirá aumentando y los defectos seguirán llegando a los usuarios.",
+"Sumar personas sin atacar la causa traslada el problema a un grupo mayor y añade costo de coordinación; el código deficiente seguirá frenando el avance.",
+"Detener toda la entrega por tiempo indefinido deja sin valor al negocio y es desproporcionado; la deuda se gestiona de forma continua y acordada con el propietario del producto."
+],
+"e": "La deuda técnica es un costo de no conformidad diferido: se ahorra hoy en prevención y se paga después con retrabajo, defectos y menor velocidad. Asignar de forma recurrente capacidad a refactorizar y automatizar pruebas es inversión en prevención y mantiene sostenible el ritmo de entrega."
+},
+{
+"id": "pr04-046", "d": "process", "t": "process-t07", "a": "a", "df": "e",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Una empresa desarrolla un producto de monitoreo con sensores y una plataforma en la nube, y su política corporativa exige reducir el impacto ambiental. El equipo trabaja por iteraciones y nadie ha definido cómo se medirá la sostenibilidad. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Acordar con el propietario del producto criterios de sostenibilidad medibles, como el consumo de energía por unidad procesada, e incluirlos en el backlog",
+"Dejar la sostenibilidad como una declaración de intenciones en el acta de constitución, sin indicadores asociados a los entregables ni responsables de su seguimiento",
+"Evaluar la sostenibilidad solo al final del proyecto, cuando el producto esté terminado y ya no se pueda modificar su diseño",
+"Dar por hecho que la sostenibilidad se cumple automáticamente al usar servicios en la nube y no incluir ninguna verificación"
+],
+"m": 1,
+"w": [
+"Una declaración sin indicadores no puede verificarse ni orientar decisiones de diseño; la sostenibilidad debe expresarse como requisito medible.",
+"Evaluar al final llega cuando cambiar el diseño es muy costoso; las decisiones con mayor efecto ambiental se toman al inicio del desarrollo.",
+"Usar la nube no garantiza eficiencia: el consumo depende del diseño y de la carga; sin verificación no se cumple la política corporativa."
+],
+"e": "La sostenibilidad forma parte de la calidad del producto y del proceso. Para gestionarla se definen criterios medibles (energía, materiales, vida útil) como requisitos y se verifican de forma continua, de modo que las decisiones de diseño consideren su costo ambiental y no solo el económico."
+},
+{
+"id": "pr04-047", "d": "process", "t": "process-t07", "a": "p", "df": "h",
+"r": ["eco-url", "eco-process-t07"],
+"q": "En la línea de embotellado de una planta nueva, el gráfico de control del llenado muestra siete mediciones consecutivas por encima de la media, todas dentro de los límites de control superior e inferior. El supervisor opina que no hay problema porque ningún punto salió de los límites. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Investigar la causa asignable, porque siete puntos seguidos de un mismo lado de la media indican que el proceso probablemente está fuera de control",
+"No actuar, porque todos los puntos están dentro de los límites y el proceso se considera estable, y revisar el gráfico nuevamente al cierre del turno siguiente",
+"Ampliar los límites de control para incluir esa tendencia como variación normal del proceso",
+"Detener la línea de inmediato y rechazar todo el lote, porque el proceso ya excedió las especificaciones del cliente"
+],
+"m": 1,
+"w": [
+"Estar dentro de los límites no basta; una racha de siete puntos del mismo lado es una señal estadística de causa asignable, aun sin puntos fuera.",
+"Ampliar los límites para acomodar la tendencia oculta el problema y destruye la capacidad del gráfico para detectar cambios en el proceso.",
+"Los puntos están dentro de los límites de control, lo que no implica que superen las especificaciones del cliente; rechazar el lote sería prematuro sin evidencia."
+],
+"e": "En un gráfico de control, la regla de los siete puntos indica que una racha de siete mediciones consecutivas del mismo lado de la media sugiere un desplazamiento no aleatorio, aunque todas estén dentro de los límites. Se responde investigando la causa asignable antes de que aparezcan puntos fuera de control o fuera de especificación."
+},
+{
+"id": "pr04-048", "d": "process", "t": "process-t07", "a": "a", "df": "e",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Un equipo ágil muestra su producto a los usuarios solo al final de cada trimestre, y en esas demostraciones aparecen defectos de usabilidad que obligan a rehacer pantallas completas. ¿Qué debe hacer el director del proyecto para realizar revisiones de calidad continuas?",
+"o": [
+"Acortar el ciclo de retroalimentación con demostraciones al final de cada iteración con usuarios representativos, y sumar revisiones por pares durante el desarrollo",
+"Mantener las demostraciones trimestrales y agregar un informe escrito más detallado de cada defecto al terminar el trimestre",
+"Pedir a los usuarios que documenten por escrito todos sus requisitos de usabilidad antes de comenzar a construir las pantallas",
+"Delegar la revisión de usabilidad en un área externa que audite el producto una sola vez, al terminar la versión final"
+],
+"m": 1,
+"w": [
+"Un informe más detallado no acorta el tiempo hasta detectar el problema; los defectos seguirían descubriéndose después de construir pantallas completas.",
+"Exigir todos los requisitos de usabilidad por adelantado supone que los usuarios los conocen sin ver el producto; la retroalimentación sobre incrementos reales es más eficaz.",
+"Una auditoría única al final detecta los problemas cuando rehacer es más costoso; la revisión debe repetirse a lo largo del desarrollo."
+],
+"e": "Las revisiones de calidad continuas acortan el ciclo entre construir y recibir retroalimentación. Las demostraciones por iteración con usuarios y las revisiones por pares detectan defectos de usabilidad cuando corregirlos es barato, en lugar de descubrirlos tras acumular trabajo."
+},
+{
+"id": "pr04-049", "d": "process", "t": "process-t07", "a": "a", "df": "h",
+"r": ["eco-url", "eco-process-t07"],
+"q": "En tres retrospectivas seguidas, el equipo identificó que las historias llegan a la iteración sin criterios claros, y en cada ocasión se acordó mejorar el refinamiento. Sin embargo, no hubo cambios y el problema persiste. ¿Qué debe hacer el director del proyecto para implementar la mejora continua?",
+"o": [
+"Convertir la mejora en acciones concretas, con responsable y criterio de éxito, agregarlas al backlog del equipo y revisar su resultado en la siguiente retrospectiva",
+"Cancelar las retrospectivas, porque tres sesiones sin resultados demuestran que no aportan valor al equipo",
+"Imponer una plantilla detallada de refinamiento diseñada por la PMO, sin consultar al equipo, y exigir su uso desde la siguiente iteración en todos los equipos de la organización",
+"Registrar el problema en la lista de lecciones aprendidas del proyecto para que se aborde en proyectos futuros"
+],
+"m": 1,
+"w": [
+"Cancelar la retrospectiva elimina el mecanismo de mejora; el problema no es la reunión sino la falta de seguimiento de lo acordado.",
+"Imponer una solución desde afuera sin consultar al equipo reduce el compromiso; la mejora sostenible surge de quienes realizan el trabajo.",
+"Dejarlo para proyectos futuros no resuelve el problema actual, que sigue afectando cada iteración; la lección debe aplicarse ahora."
+],
+"e": "La mejora continua exige convertir los hallazgos en acciones específicas, con responsable y criterio de éxito, y darles seguimiento en la siguiente retrospectiva. Sin esa disciplina, las retrospectivas se vuelven una conversación sin efecto sobre el proceso."
+},
+{
+"id": "pr04-050", "d": "process", "t": "process-t07", "a": "a", "df": "e",
+"r": ["eco-url", "eco-process-t07"],
+"q": "Un equipo de desarrollo nota que cerca del 40 % de los ciclos de integración continua falla los lunes por la mañana, y cada vez alguien los reinicia a mano. El director del proyecto quiere impulsar la mejora continua. ¿Qué debe hacer?",
+"o": [
+"Facilitar un análisis de causa raíz con el equipo, por ejemplo con los cinco porqués, corregir el origen del fallo y medir si la tasa de fallas baja",
+"Seguir reiniciando manualmente cada ciclo fallido y registrar cuántos reinicios ocurren por semana",
+"Identificar al último desarrollador que integró cambios el viernes y pedirle que revise su trabajo antes de cada fin de semana",
+"Desactivar las pruebas que fallan los lunes para que la integración continua se muestre en verde y se recupere la confianza de los interesados en la compilación"
+],
+"m": 1,
+"w": [
+"Reiniciar cada vez soluciona el síntoma sin tocar la causa; el fallo seguirá apareciendo y consumiendo tiempo cada semana.",
+"Buscar culpables daña la confianza y no revela la causa del sistema; la mejora continua analiza procesos, no personas.",
+"Desactivar pruebas oculta los defectos y elimina la red de seguridad de calidad; la integración parecería sana mientras los errores llegan a producción."
+],
+"e": "La mejora continua ataca causas raíz y no síntomas. Técnicas como los cinco porqués llevan al equipo a identificar el origen del problema, aplicar una corrección y medir su efecto, lo que cierra el ciclo de planificar, hacer, verificar y actuar."
+}
+]}

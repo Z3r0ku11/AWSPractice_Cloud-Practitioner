@@ -1,0 +1,505 @@
+{
+  "questions": [
+    {
+      "id": "ai01-026",
+      "d": "D1",
+      "df": "e",
+      "r": ["comprehend", "what-is-ml"],
+      "q": "Una aseguradora analiza reclamos escritos en texto libre para extraer nombres de personas, fechas y lugares. ¿A qué área de la IA pertenece principalmente esta tarea?",
+      "o": [
+        "Procesamiento de lenguaje natural",
+        "Visión por computadora",
+        "Aprendizaje por refuerzo",
+        "Robótica autónoma"
+      ],
+      "m": 1,
+      "w": [
+        "La visión por computadora interpreta imágenes y video; aquí la entrada es texto escrito.",
+        "El aprendizaje por refuerzo es un paradigma de entrenamiento con recompensas, no un área definida por trabajar con texto.",
+        "La robótica autónoma busca que máquinas físicas actúen en un entorno; extraer entidades de un texto no lo requiere."
+      ],
+      "e": "El procesamiento de lenguaje natural (NLP) permite a las computadoras interpretar el lenguaje humano. Extraer entidades, como personas, fechas o lugares, de texto libre es una tarea típica de NLP que servicios como Amazon Comprehend ofrecen listos para usar."
+    },
+    {
+      "id": "ai01-027",
+      "d": "D1",
+      "df": "e",
+      "r": ["what-is-ml"],
+      "q": "Un equipo entrena un modelo con una tabla de clientes que incluye edad, antigüedad, plan contratado y una columna que indica si el cliente canceló el servicio (sí o no). Si el objetivo es predecir esa última columna, ¿cómo se llama?",
+      "o": [
+        "Etiqueta (variable objetivo)",
+        "Característica (variable de entrada)",
+        "Hiperparámetro de entrenamiento",
+        "Sesgo del modelo"
+      ],
+      "m": 1,
+      "w": [
+        "Edad, antigüedad y plan son las características que el modelo usa para predecir; la columna que se quiere predecir no lo es.",
+        "Los hiperparámetros son configuraciones del entrenamiento definidas por el equipo, no columnas del conjunto de datos.",
+        "El sesgo del modelo es un tipo de error o un término interno del modelo, no una columna del conjunto de datos."
+      ],
+      "e": "En el aprendizaje supervisado, las características son las variables de entrada y la etiqueta (o variable objetivo) es el valor que se quiere predecir; en este caso, la cancelación del servicio."
+    },
+    {
+      "id": "ai01-028",
+      "d": "D1",
+      "df": "e",
+      "r": ["foundation-models"],
+      "q": "¿Qué distingue a un modelo de IA generativa de un clasificador tradicional de ML?",
+      "o": [
+        "Crea contenido nuevo, como texto o imágenes, en lugar de solo asignar una categoría a una entrada",
+        "Solo funciona con datos numéricos organizados en tablas y no admite texto, imágenes ni audio como entrada",
+        "No necesita ser entrenado con datos antes de producir resultados, porque ya contiene todo el conocimiento",
+        "Predice siempre un único valor numérico a partir de un conjunto fijo de variables de entrada"
+      ],
+      "m": 1,
+      "w": [
+        "Los modelos generativos trabajan principalmente con texto, imágenes, audio y código, no solo con tablas numéricas.",
+        "Los modelos generativos también se entrenan, mediante un preentrenamiento con grandes volúmenes de datos, antes de usarse.",
+        "Predecir un único valor numérico describe a la regresión, no a los modelos generativos."
+      ],
+      "e": "Un clasificador predice una etiqueta o un valor a partir de una entrada; un modelo generativo aprende la distribución de los datos y puede producir contenido nuevo (texto, imágenes, audio o código) con características similares a las de los datos con que se entrenó."
+    },
+    {
+      "id": "ai01-029",
+      "d": "D1",
+      "df": "h",
+      "r": ["what-is-ml"],
+      "q": "Un equipo dispone de tres años de ventas diarias y quiere evaluar un modelo de pronóstico. ¿Cuál es la forma más adecuada de separar los datos de entrenamiento y de prueba?",
+      "o": [
+        "Entrenar con los periodos más antiguos y evaluar con los más recientes, respetando el orden cronológico",
+        "Mezclar todos los días al azar y reservar un 20 % aleatorio para la prueba, para evitar sesgos de temporada",
+        "Entrenar con los últimos tres meses y probar con los primeros tres meses de la serie histórica",
+        "Repetir los mismos días en ambos conjuntos para que los resultados sean comparables entre sí"
+      ],
+      "m": 1,
+      "w": [
+        "Mezclar al azar deja que el modelo vea días posteriores a los de prueba, lo que filtra información del futuro e infla la métrica.",
+        "Entrenar con el pasado reciente y probar con fechas anteriores invierte el uso real: el modelo debe predecir el futuro.",
+        "Repetir los mismos días en ambos conjuntos genera fuga de datos y no mide la capacidad de generalizar."
+      ],
+      "e": "En las series de tiempo importa el orden: el modelo se entrena con el pasado y se evalúa con periodos posteriores, simulando su uso real. Una división aleatoria introduce fuga de información del futuro y produce estimaciones demasiado optimistas."
+    },
+    {
+      "id": "ai01-030",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml"],
+      "q": "Una empresa tiene dos millones de fotos de productos, pero solo 3 000 están etiquetadas por especialistas. ¿Qué enfoque aprovecha tanto las fotos etiquetadas como las no etiquetadas durante el entrenamiento?",
+      "o": [
+        "Aprendizaje semisupervisado",
+        "Aprendizaje por refuerzo basado en recompensas",
+        "Regresión lineal múltiple sobre las características",
+        "Aprendizaje supervisado usando solo las fotos etiquetadas"
+      ],
+      "m": 1,
+      "w": [
+        "El refuerzo aprende de las recompensas de un entorno; no es una forma de aprovechar datos sin etiquetas.",
+        "La regresión lineal predice valores numéricos y no define cómo combinar datos con y sin etiquetas.",
+        "Descartaría los casi dos millones de fotos sin etiquetar, por lo que no aprovecha ambos tipos de datos."
+      ],
+      "e": "El aprendizaje semisupervisado combina una cantidad pequeña de datos etiquetados con muchos datos sin etiquetar para mejorar el modelo, lo cual resulta útil cuando etiquetar es costoso o lento."
+    },
+    {
+      "id": "ai01-031",
+      "d": "D1",
+      "df": "h",
+      "r": ["what-is-ml"],
+      "q": "¿Cuál es la ventaja más característica del aprendizaje profundo frente a algoritmos clásicos como la regresión logística cuando se trabaja con imágenes o audio?",
+      "o": [
+        "Aprende por sí solo representaciones útiles de los datos brutos, sin que se diseñen las características a mano",
+        "Requiere menos datos y menos capacidad de cómputo que los algoritmos clásicos para alcanzar buenos resultados",
+        "Produce modelos más fáciles de interpretar para auditores y reguladores que una regresión logística",
+        "Garantiza que no habrá sobreajuste aunque el conjunto de entrenamiento sea muy pequeño"
+      ],
+      "m": 1,
+      "w": [
+        "Suele necesitar más datos y más cómputo (por ejemplo, GPU) que los algoritmos clásicos.",
+        "Las redes profundas son más difíciles de interpretar que modelos como la regresión logística.",
+        "Una red profunda entrenada con pocos datos tiende justamente a sobreajustar; no existe tal garantía."
+      ],
+      "e": "Las redes profundas extraen automáticamente características jerárquicas de datos no estructurados (bordes, formas y objetos en imágenes), lo que evita la ingeniería manual de características, a costa de más datos, más cómputo y menor interpretabilidad."
+    },
+    {
+      "id": "ai01-032",
+      "d": "D1",
+      "df": "h",
+      "r": ["what-is-ml"],
+      "q": "¿Qué papel cumple una función de activación no lineal, como ReLU, dentro de una red neuronal?",
+      "o": [
+        "Permite aprender relaciones no lineales; sin ella, varias capas equivaldrían a una sola transformación lineal",
+        "Desactiva al azar un porcentaje de las neuronas en cada paso del entrenamiento para reducir el sobreajuste",
+        "Divide los datos en conjuntos de entrenamiento, validación y prueba antes de iniciar el entrenamiento de la red",
+        "Elige automáticamente la mejor tasa de aprendizaje para cada capa mientras la red se entrena con los datos"
+      ],
+      "m": 1,
+      "w": [
+        "Eso describe el dropout, una técnica de regularización distinta de la función de activación.",
+        "La partición de los datos se hace en el preprocesamiento; la función de activación opera dentro de cada neurona.",
+        "La tasa de aprendizaje es un hiperparámetro del optimizador; no la decide la función de activación."
+      ],
+      "e": "Una función de activación aplica una transformación no lineal a la salida de cada neurona. Sin ella, la composición de capas seguiría siendo lineal y la red no podría modelar patrones complejos como los de imágenes o lenguaje."
+    },
+    {
+      "id": "ai01-033",
+      "d": "D1",
+      "df": "m",
+      "r": ["clarify", "responsible-ai"],
+      "q": "Un banco debe poder explicar a sus clientes por qué se rechazó una solicitud de crédito, y prefiere un modelo cuyas decisiones sean fáciles de seguir. ¿Qué modelo ofrece naturalmente mayor interpretabilidad?",
+      "o": [
+        "Un árbol de decisión de poca profundidad",
+        "Una red neuronal profunda con muchas capas ocultas",
+        "Un modelo de lenguaje grande preentrenado con miles de millones de parámetros",
+        "Un ensamble de cientos de árboles combinados mediante votación"
+      ],
+      "m": 1,
+      "w": [
+        "Una red profunda tiene millones de parámetros interdependientes, por lo que sus decisiones son difíciles de explicar.",
+        "Un modelo de lenguaje grande es un modelo opaco con miles de millones de parámetros; no es el más interpretable.",
+        "Un ensamble de cientos de árboles pierde la trazabilidad de un árbol individual, pues cada decisión resulta de muchos caminos."
+      ],
+      "e": "Los árboles de decisión pequeños y los modelos lineales son interpretables: se pueden seguir las reglas o los coeficientes que llevaron a la predicción. Los modelos más complejos suelen ofrecer más exactitud a costa de explicabilidad."
+    },
+    {
+      "id": "ai01-034",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml"],
+      "q": "En terminología de aprendizaje automático, ¿qué es el «modelo» que se obtiene al terminar el entrenamiento?",
+      "o": [
+        "El resultado de aplicar un algoritmo a los datos: los patrones aprendidos, listos para predecir",
+        "El conjunto de datos etiquetados que se utilizó para enseñar al algoritmo durante el entrenamiento",
+        "El procedimiento matemático de optimización que se ejecuta paso a paso durante el entrenamiento",
+        "La infraestructura de cómputo que recibe y ejecuta las solicitudes de predicción de las aplicaciones"
+      ],
+      "m": 1,
+      "w": [
+        "Los datos etiquetados son la entrada del entrenamiento, no su resultado.",
+        "Ese procedimiento es el algoritmo de aprendizaje; el modelo es lo que se obtiene tras ejecutarlo con los datos.",
+        "La infraestructura (instancias o endpoints) aloja el modelo, pero no es el modelo en sí."
+      ],
+      "e": "El algoritmo es el procedimiento de aprendizaje y el modelo es el artefacto resultante tras aplicarlo a los datos: contiene los parámetros aprendidos y es lo que se despliega para realizar inferencias."
+    },
+    {
+      "id": "ai01-035",
+      "d": "D1",
+      "df": "h",
+      "r": ["textract", "rekognition"],
+      "q": "Una aseguradora recibe formularios de reclamos escaneados con campos como «Nombre» y «Monto», además de tablas de gastos. Debe obtener cada campo con su valor y conservar la estructura de las tablas. ¿Qué servicio es el más adecuado?",
+      "o": [
+        "Amazon Textract, con análisis de formularios y tablas",
+        "Amazon Rekognition, con detección de texto en imágenes",
+        "Amazon Comprehend, con extracción de frases clave",
+        "Amazon Translate, con traducción de documentos"
+      ],
+      "m": 1,
+      "w": [
+        "La detección de texto de Rekognition lee texto en escenas (letreros, matrículas), pero no devuelve pares campo-valor ni tablas.",
+        "Comprehend analiza texto ya digital; no lee imágenes escaneadas ni reconstruye tablas o formularios.",
+        "Translate traduce texto entre idiomas; no extrae campos ni tablas de documentos escaneados."
+      ],
+      "e": "Amazon Textract va más allá del OCR: identifica pares clave-valor de formularios y reconstruye tablas con su estructura de filas y columnas. La detección de texto de Rekognition está orientada a texto en escenas y fotografías, sin interpretar la estructura de un documento."
+    },
+    {
+      "id": "ai01-036",
+      "d": "D1",
+      "df": "h",
+      "r": ["transcribe"],
+      "q": "Un hospital usa Amazon Transcribe para convertir dictados médicos en texto, pero el servicio confunde con frecuencia nombres de fármacos poco comunes. ¿Qué acción mejora el reconocimiento de esos términos?",
+      "o": [
+        "Crear un vocabulario personalizado con los nombres de los fármacos",
+        "Reducir la frecuencia de muestreo del audio para suavizar el ruido de fondo",
+        "Traducir la transcripción al inglés antes de que el personal la revise",
+        "Analizar el sentimiento del texto resultante con Amazon Comprehend"
+      ],
+      "m": 1,
+      "w": [
+        "Reducir la frecuencia de muestreo degrada la calidad del audio y empeora, no mejora, el reconocimiento.",
+        "Traducir no corrige el reconocimiento de palabras; los errores ya están presentes en la transcripción original.",
+        "El análisis de sentimiento clasifica opiniones; no corrige los términos mal transcritos."
+      ],
+      "e": "Los vocabularios personalizados de Amazon Transcribe permiten indicar términos específicos del dominio, como nombres de fármacos o de marcas, para que el servicio los reconozca con mayor precisión durante la transcripción."
+    },
+    {
+      "id": "ai01-037",
+      "d": "D1",
+      "df": "m",
+      "r": ["personalize", "sagemaker"],
+      "q": "Una plataforma de videos quiere mostrar a cada usuario una lista de series sugeridas según su historial de reproducciones. El equipo no tiene especialistas en ML ni desea administrar modelos. ¿Qué servicio es el más adecuado?",
+      "o": [
+        "Amazon Personalize",
+        "Un algoritmo propio entrenado y alojado manualmente en Amazon SageMaker AI",
+        "Amazon Comprehend",
+        "Amazon Rekognition"
+      ],
+      "m": 1,
+      "w": [
+        "Funcionaría técnicamente, pero exige especialistas y administración del modelo, justo lo que el equipo quiere evitar.",
+        "Comprehend analiza texto (sentimiento, entidades); no genera recomendaciones a partir de las interacciones de los usuarios.",
+        "Rekognition analiza imágenes y video; no recomienda contenido según el historial de reproducción."
+      ],
+      "e": "Amazon Personalize es un servicio administrado que entrena y aloja modelos de recomendación a partir del historial de interacciones de los usuarios, sin requerir experiencia en aprendizaje automático."
+    },
+    {
+      "id": "ai01-038",
+      "d": "D1",
+      "df": "m",
+      "r": ["sm-canvas"],
+      "q": "Una analista de planeación, sin experiencia en programación, tiene un archivo con dos años de ventas semanales por producto y quiere generar pronósticos para el próximo trimestre mediante una interfaz visual. ¿Qué servicio le conviene?",
+      "o": [
+        "Amazon SageMaker Canvas",
+        "Amazon SageMaker Feature Store",
+        "Amazon SageMaker Pipelines",
+        "Amazon Polly"
+      ],
+      "m": 1,
+      "w": [
+        "Feature Store almacena y sirve características; no construye modelos ni genera pronósticos con una interfaz visual.",
+        "Pipelines automatiza flujos de ML definidos con código o con un editor; no es una herramienta de predicción para analistas de negocio.",
+        "Polly convierte texto en voz; no pronostica series de tiempo."
+      ],
+      "e": "Amazon SageMaker Canvas es una interfaz sin código que permite importar datos, crear modelos (incluido el pronóstico de series de tiempo), evaluarlos y generar predicciones sin escribir código."
+    },
+    {
+      "id": "ai01-039",
+      "d": "D1",
+      "df": "m",
+      "r": ["comprehend"],
+      "q": "Un centro de soporte tiene 20 000 tickets ya clasificados por personas en las categorías «facturación», «acceso» y «devoluciones». Quiere clasificar automáticamente los tickets nuevos sin programar algoritmos de ML. ¿Qué capacidad conviene?",
+      "o": [
+        "Clasificación personalizada de Amazon Comprehend",
+        "Análisis de sentimiento preentrenado de Amazon Comprehend",
+        "Detección del idioma dominante de Amazon Comprehend",
+        "Amazon Polly con voz neuronal"
+      ],
+      "m": 1,
+      "w": [
+        "El sentimiento solo distingue positivo, negativo, neutro o mixto; no asigna las categorías propias de la empresa.",
+        "La detección de idioma identifica en qué idioma está escrito el texto; no lo clasifica por tema.",
+        "Polly sintetiza voz a partir de texto; no categoriza documentos."
+      ],
+      "e": "La clasificación personalizada de Amazon Comprehend entrena un clasificador con ejemplos etiquetados propios mediante AutoML, sin programar el algoritmo, y asigna a los textos nuevos las categorías definidas por la organización."
+    },
+    {
+      "id": "ai01-040",
+      "d": "D1",
+      "df": "m",
+      "r": ["what-is-ml"],
+      "q": "Un equipo de mantenimiento construye dos modelos para sus bombas: el primero indica si una bomba fallará en los próximos 7 días (sí o no) y el segundo estima cuántas horas de operación le quedan. ¿Qué tipo de problema resuelve cada modelo, en ese orden?",
+      "o": [
+        "Clasificación binaria y regresión",
+        "Regresión y clasificación binaria",
+        "Agrupamiento y regresión",
+        "Clasificación multiclase y agrupamiento"
+      ],
+      "m": 1,
+      "w": [
+        "Está invertido: un resultado sí/no es una clase (clasificación) y las horas restantes son un valor numérico continuo (regresión).",
+        "El agrupamiento descubre grupos sin etiquetas y no responde sí o no; el primer modelo predice una clase conocida.",
+        "Un resultado sí/no tiene solo dos clases, no varias, y el segundo modelo predice un número, no grupos."
+      ],
+      "e": "Cuando la salida es una categoría (falla o no falla), el problema es de clasificación, y con dos categorías es binaria. Cuando la salida es un valor numérico continuo (horas restantes), el problema es de regresión."
+    },
+    {
+      "id": "ai01-041",
+      "d": "D1",
+      "df": "h",
+      "r": ["what-is-ml"],
+      "q": "Un medio digital quiere etiquetar cada artículo con todos los temas que trate, ya que un mismo artículo puede pertenecer a «deportes» y «economía» al mismo tiempo. ¿Qué tipo de problema es?",
+      "o": [
+        "Clasificación multietiqueta",
+        "Clasificación multiclase",
+        "Clasificación binaria con un umbral de decisión",
+        "Regresión"
+      ],
+      "m": 1,
+      "w": [
+        "En la multiclase cada artículo recibe exactamente una clase; aquí puede recibir varias a la vez.",
+        "La binaria solo distingue dos resultados posibles para una sola pregunta; aquí hay muchos temas simultáneos.",
+        "La regresión predice valores numéricos continuos; no asigna temas a documentos."
+      ],
+      "e": "En la clasificación multietiqueta cada ejemplo puede tener varias etiquetas simultáneas; en la multiclase, en cambio, se asigna una sola clase entre varias posibles mutuamente excluyentes."
+    },
+    {
+      "id": "ai01-042",
+      "d": "D1",
+      "df": "m",
+      "r": ["personalize"],
+      "q": "Un servicio de música sugiere a Laura una canción porque otros usuarios con historiales de escucha muy parecidos al de ella la reprodujeron mucho, sin analizar el género ni la letra. ¿Qué técnica de recomendación se aplica?",
+      "o": [
+        "Filtrado colaborativo",
+        "Filtrado basado en contenido",
+        "Recomendación por reglas fijas de negocio",
+        "Detección de anomalías"
+      ],
+      "m": 1,
+      "w": [
+        "El filtrado basado en contenido compara atributos de los elementos (género, letra); aquí no se usan.",
+        "Las reglas fijas aplican criterios definidos a mano; no aprenden de las similitudes entre usuarios.",
+        "La detección de anomalías busca comportamientos atípicos, mientras que recomendar implica identificar afinidades."
+      ],
+      "e": "El filtrado colaborativo infiere preferencias a partir del comportamiento de usuarios similares, sin necesitar atributos de los elementos. El basado en contenido, en cambio, recomienda elementos parecidos a los que el usuario ya consumió según sus atributos."
+    },
+    {
+      "id": "ai01-043",
+      "d": "D1",
+      "df": "m",
+      "r": ["rekognition"],
+      "q": "Una cadena de tiendas quiere contar cuántas botellas hay en la foto de un estante y saber en qué parte de la imagen está cada una. ¿Qué tarea de visión por computadora corresponde?",
+      "o": [
+        "Detección de objetos",
+        "Clasificación de imágenes",
+        "Reconocimiento óptico de caracteres",
+        "Comparación de rostros"
+      ],
+      "m": 1,
+      "w": [
+        "La clasificación asigna una etiqueta a toda la foto (por ejemplo, «estante»); no cuenta ni ubica objetos individuales.",
+        "El OCR extrae texto de la imagen, como las etiquetas impresas, pero no cuenta ni localiza botellas.",
+        "La comparación de rostros mide la similitud entre caras; no sirve para contar botellas."
+      ],
+      "e": "La detección de objetos identifica cada instancia de una clase en la imagen y devuelve su ubicación mediante un cuadro delimitador, lo que permite contarlas y localizarlas, a diferencia de la clasificación, que etiqueta la imagen completa."
+    },
+    {
+      "id": "ai01-044",
+      "d": "D1",
+      "df": "m",
+      "r": ["sm-autopilot"],
+      "q": "Un equipo de ciencia de datos con experiencia en programación quiere que el servicio pruebe automáticamente varios algoritmos, preprocesamientos e hiperparámetros sobre un conjunto de datos tabular y devuelva los modelos candidatos ordenados por su métrica objetivo. ¿Qué capacidad de Amazon SageMaker AI es la más adecuada?",
+      "o": [
+        "Amazon SageMaker Autopilot",
+        "Amazon SageMaker Feature Store",
+        "Amazon SageMaker Model Registry",
+        "Amazon SageMaker Pipelines"
+      ],
+      "m": 1,
+      "w": [
+        "Feature Store almacena y comparte características; no entrena ni compara modelos candidatos de forma automática.",
+        "Model Registry cataloga modelos que ya existen; no explora algoritmos ni ajusta hiperparámetros.",
+        "Pipelines automatiza la ejecución de pasos que el equipo define; no decide por sí mismo qué algoritmos probar."
+      ],
+      "e": "Autopilot automatiza el flujo de AutoML sobre datos tabulares: analiza y preprocesa los datos, prueba distintos algoritmos, optimiza hiperparámetros, entrena y evalúa los candidatos, y los ordena por la métrica objetivo para elegir el mejor."
+    },
+    {
+      "id": "ai01-045",
+      "d": "D1",
+      "df": "m",
+      "r": ["sm-pipelines", "sm-model-registry"],
+      "q": "Un equipo de MLOps quiere (1) automatizar como flujo repetible los pasos de procesamiento de datos, entrenamiento y evaluación, y (2) versionar cada modelo resultante con un estado de aprobación antes de desplegarlo. Seleccione DOS capacidades de Amazon SageMaker AI que debe usar.",
+      "o": [
+        "Amazon SageMaker Pipelines",
+        "Amazon SageMaker Model Registry",
+        "Amazon SageMaker Canvas",
+        "Amazon SageMaker JumpStart",
+        "Amazon SageMaker Feature Store"
+      ],
+      "m": 2,
+      "w": [
+        "Canvas es una interfaz sin código para analistas; no orquesta pasos encadenados ni gestiona la aprobación de versiones.",
+        "JumpStart ofrece modelos preentrenados y plantillas de solución; no orquesta el flujo ni versiona los modelos propios del equipo.",
+        "Feature Store almacena características para entrenamiento e inferencia; no automatiza el flujo ni versiona modelos."
+      ],
+      "e": "SageMaker Pipelines orquesta los pasos del flujo de ML como un proceso repetible (procesamiento, entrenamiento, evaluación y registro), y SageMaker Model Registry cataloga las versiones de cada modelo con metadatos y estado de aprobación antes del despliegue, con integración a CI/CD."
+    },
+    {
+      "id": "ai01-046",
+      "d": "D1",
+      "df": "h",
+      "r": ["sm-data-wrangler", "overfitting"],
+      "q": "Un modelo que predice si un cliente cancelará su suscripción logra 99 % de exactitud en validación, pero falla en producción. Se descubre que una de las características es «fecha de baja confirmada», que solo existe después de la cancelación. ¿Qué problema explica el resultado?",
+      "o": [
+        "Fuga de datos del objetivo: una característica incluye información posterior al evento que se predice",
+        "Subajuste, porque el modelo es demasiado simple para captar el patrón de cancelación de los clientes",
+        "Deriva de concepto, porque la relación entre las variables cambió después de desplegar el modelo",
+        "Desbalance de clases, porque hay muy pocos clientes que cancelan frente a los que permanecen"
+      ],
+      "m": 1,
+      "w": [
+        "El subajuste produciría errores altos también en validación, no un 99 % de exactitud.",
+        "La deriva de concepto ocurre cuando la relación cambia con el tiempo; aquí el modelo falla desde el inicio por la característica.",
+        "El desbalance puede distorsionar las métricas, pero no explica que una característica use información posterior al evento."
+      ],
+      "e": "Hay fuga del objetivo cuando una característica incluye información generada después del evento que se quiere predecir. El modelo parece excelente en validación, pero en producción esa variable no existe en el momento de la predicción."
+    },
+    {
+      "id": "ai01-047",
+      "d": "D1",
+      "df": "h",
+      "r": ["sm-tuning"],
+      "q": "Tras 100 pruebas de ajuste automático de hiperparámetros, un equipo elige el modelo con mejor AUC de validación (0,95). Al medirlo por primera vez con datos nuevos obtiene 0,82. ¿Cuál es la explicación más probable y la práctica que la evita?",
+      "o": [
+        "Sobreajuste al conjunto de validación por probar muchas configuraciones; se evita con un conjunto de prueba independiente",
+        "El AUC no puede calcularse con datos nuevos; se evita sustituyéndolo por la exactitud medida en producción cada semana",
+        "Se hicieron muy pocas pruebas de ajuste; se evita ampliando el rango de la tasa de aprendizaje en cada una",
+        "Los datos nuevos tienen más registros que los de validación; se evita reduciendo el tamaño del conjunto de validación"
+      ],
+      "m": 1,
+      "w": [
+        "El AUC se calcula sin problema con datos nuevos; la caída refleja optimismo en la selección, no que la métrica deje de aplicar.",
+        "Más pruebas no corrigen el sesgo de selección sobre el mismo conjunto de validación; podrían amplificar la sobreoptimización.",
+        "El tamaño de los datos nuevos no causa una caída tan marcada, y reducir la validación empeoraría la estimación."
+      ],
+      "e": "Probar muchas configuraciones y quedarse con la de mejor métrica de validación hace que esa métrica sea optimista, porque el conjunto de validación influyó en la elección. Un conjunto de prueba independiente, usado solo al final, da una estimación imparcial."
+    },
+    {
+      "id": "ai01-048",
+      "d": "D1",
+      "df": "e",
+      "r": ["sm-jumpstart"],
+      "q": "Un equipo quiere empezar rápido con un modelo de código abierto ya preentrenado, ajustarlo con sus datos y desplegarlo, o lanzar una plantilla de solución para un caso común. ¿Qué capacidad de Amazon SageMaker AI le conviene?",
+      "o": [
+        "Amazon SageMaker JumpStart",
+        "Amazon SageMaker Model Registry",
+        "Amazon SageMaker Feature Store",
+        "Amazon SageMaker Pipelines"
+      ],
+      "m": 1,
+      "w": [
+        "Model Registry cataloga y versiona modelos que el equipo ya tiene; no ofrece modelos preentrenados para comenzar.",
+        "Feature Store gestiona características para entrenar y servir modelos; no provee modelos ni plantillas de solución.",
+        "Pipelines orquesta los pasos de un flujo de ML; no es un catálogo de modelos preentrenados."
+      ],
+      "e": "JumpStart ofrece modelos preentrenados de código abierto que se pueden ajustar y desplegar, además de plantillas de solución y cuadernos de ejemplo para casos de uso comunes, lo que acelera el inicio de un proyecto de ML."
+    },
+    {
+      "id": "ai01-049",
+      "d": "D1",
+      "df": "m",
+      "r": ["sm-deploy"],
+      "q": "Cada noche, una aseguradora debe calcular la probabilidad de renovación de 8 millones de pólizas. Los resultados se consultan al día siguiente y no hay requisito de respuesta inmediata. ¿Qué opción de inferencia de Amazon SageMaker AI es la más adecuada?",
+      "o": [
+        "Transformación por lotes (batch transform)",
+        "Endpoint de inferencia en tiempo real siempre activo",
+        "Endpoint de inferencia sin servidor con una solicitud por póliza",
+        "Reentrenar el modelo con las 8 millones de pólizas cada noche"
+      ],
+      "m": 1,
+      "w": [
+        "Un endpoint en tiempo real permanece activo y se factura por horas de instancia; es innecesario sin requisito de baja latencia.",
+        "Un endpoint sin servidor atiende solicitudes individuales e intermitentes; procesar millones de registros uno a uno es ineficiente.",
+        "Reentrenar produce un modelo nuevo, no genera predicciones; el modelo ya existe y solo debe usarse."
+      ],
+      "e": "La transformación por lotes procesa conjuntos grandes de datos almacenados en Amazon S3 y escribe las predicciones de vuelta, sin mantener un endpoint permanente; es ideal cuando no se requiere una respuesta inmediata."
+    },
+    {
+      "id": "ai01-050",
+      "d": "D1",
+      "df": "e",
+      "r": ["polly", "transcribe"],
+      "q": "¿Cuál de las siguientes asociaciones entre un servicio de AWS y su función principal es correcta?",
+      "o": [
+        "Amazon Polly: convierte texto en voz hablada",
+        "Amazon Transcribe: convierte texto escrito en voz hablada",
+        "Amazon Translate: detecta objetos y rostros en imágenes",
+        "Amazon Comprehend: transcribe el audio de las llamadas a texto"
+      ],
+      "m": 1,
+      "w": [
+        "Está invertido: Transcribe convierte voz en texto, mientras que Polly hace el proceso contrario.",
+        "Translate traduce texto entre idiomas; la detección de objetos y rostros corresponde a Rekognition.",
+        "Comprehend analiza texto (entidades, sentimiento); la transcripción de audio la realiza Amazon Transcribe."
+      ],
+      "e": "Amazon Polly es el servicio de conversión de texto a voz; Amazon Transcribe hace lo contrario (voz a texto), Amazon Translate traduce texto y Amazon Rekognition analiza imágenes y video. Cada uno atiende una modalidad distinta."
+    }
+  ]
+}

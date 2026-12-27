@@ -1,0 +1,208 @@
+{
+  "thresholds": {
+    "semanticQuestionJaccard": 0.8,
+    "semanticOptionJaccard": 0.5,
+    "contradictionQuestionJaccard": 0.9,
+    "contradictionOptionJaccard": 0.8
+  },
+  "certifications": {
+    "clf-c02": {
+      "sources": {
+        "aws-ccp-trainer": {
+          "read": 400,
+          "structural_valid": 400,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 0,
+          "exact_duplicates_merged": 0,
+          "authorized": 400,
+          "quarantined": 0,
+          "pending": 0,
+          "quarantined_by_reason": {}
+        },
+        "awsPractice": {
+          "read": 1235,
+          "structural_valid": 1235,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 6,
+          "exact_duplicates_merged": 365,
+          "authorized": 0,
+          "quarantined": 1235,
+          "pending": 0,
+          "quarantined_by_reason": {
+            "contradiction": 6,
+            "provenance-not-documented": 1229
+          }
+        },
+        "cloudcertprep": {
+          "read": 1050,
+          "structural_valid": 1050,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 12,
+          "exact_duplicates_merged": 0,
+          "authorized": 1038,
+          "quarantined": 12,
+          "pending": 0,
+          "quarantined_by_reason": {
+            "contradiction": 12
+          }
+        },
+        "original": {
+          "read": 1142,
+          "structural_valid": 1142,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 16,
+          "exact_duplicates_merged": 154,
+          "authorized": 0,
+          "quarantined": 1142,
+          "pending": 0,
+          "quarantined_by_reason": {
+            "contradiction": 16,
+            "provenance-not-documented": 1126
+          }
+        }
+      },
+      "cert": {
+        "records_read": 3827,
+        "authorized_records": 1438,
+        "quarantined_records": 1870,
+        "pending_records": 0,
+        "exact_duplicate_groups": 495,
+        "exact_contradiction_items": 25,
+        "semantic_candidate_pairs": 250,
+        "semantic_contradiction_items": 9,
+        "quarantined_exact_duplicate_of_authorized": 700,
+        "classification_authorized": {
+          "records": 1438,
+          "withDomainId": 1438,
+          "withTaskId": 404,
+          "withServices": 295,
+          "unclassified": 0,
+          "suggestedTopicsForUnclassified": {}
+        }
+      }
+    },
+    "aif-c01": {
+      "sources": {
+        "cloudcertprep": {
+          "read": 419,
+          "structural_valid": 409,
+          "structural_invalid": 10,
+          "technical_invalid": 10,
+          "contradiction": 0,
+          "exact_duplicates_merged": 0,
+          "authorized": 409,
+          "quarantined": 10,
+          "pending": 0,
+          "quarantined_by_reason": {
+            "unsupported-question-type": 10
+          }
+        }
+      },
+      "cert": {
+        "records_read": 419,
+        "authorized_records": 409,
+        "quarantined_records": 10,
+        "pending_records": 0,
+        "exact_duplicate_groups": 0,
+        "exact_contradiction_items": 0,
+        "semantic_candidate_pairs": 0,
+        "semantic_contradiction_items": 0,
+        "quarantined_exact_duplicate_of_authorized": 0,
+        "classification_authorized": {
+          "records": 409,
+          "withDomainId": 409,
+          "withTaskId": 409,
+          "withServices": 156,
+          "unclassified": 0,
+          "suggestedTopicsForUnclassified": {}
+        }
+      }
+    },
+    "saa-c03": {
+      "sources": {
+        "ai-original": {
+          "read": 500,
+          "structural_valid": 500,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 0,
+          "exact_duplicates_merged": 0,
+          "authorized": 500,
+          "quarantined": 0,
+          "pending": 0,
+          "quarantined_by_reason": {}
+        },
+        "cloudcertprep": {
+          "read": 20,
+          "structural_valid": 20,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 0,
+          "exact_duplicates_merged": 0,
+          "authorized": 20,
+          "quarantined": 0,
+          "pending": 0,
+          "quarantined_by_reason": {}
+        }
+      },
+      "cert": {
+        "records_read": 520,
+        "authorized_records": 520,
+        "quarantined_records": 0,
+        "pending_records": 0,
+        "exact_duplicate_groups": 0,
+        "exact_contradiction_items": 0,
+        "semantic_candidate_pairs": 0,
+        "semantic_contradiction_items": 0,
+        "quarantined_exact_duplicate_of_authorized": 0,
+        "classification_authorized": {
+          "records": 520,
+          "withDomainId": 520,
+          "withTaskId": 500,
+          "withServices": 500,
+          "unclassified": 0,
+          "suggestedTopicsForUnclassified": {}
+        }
+      }
+    },
+    "pmp-2026": {
+      "sources": {
+        "ai-original": {
+          "read": 500,
+          "structural_valid": 500,
+          "structural_invalid": 0,
+          "technical_invalid": 0,
+          "contradiction": 0,
+          "exact_duplicates_merged": 0,
+          "authorized": 500,
+          "quarantined": 0,
+          "pending": 0,
+          "quarantined_by_reason": {}
+        }
+      },
+      "cert": {
+        "records_read": 500,
+        "authorized_records": 500,
+        "quarantined_records": 0,
+        "pending_records": 0,
+        "exact_duplicate_groups": 0,
+        "exact_contradiction_items": 0,
+        "semantic_candidate_pairs": 0,
+        "semantic_contradiction_items": 0,
+        "quarantined_exact_duplicate_of_authorized": 0,
+        "classification_authorized": {
+          "records": 500,
+          "withDomainId": 500,
+          "withTaskId": 500,
+          "withServices": 0,
+          "unclassified": 0,
+          "suggestedTopicsForUnclassified": {}
+        }
+      }
+    }
+  }
+}

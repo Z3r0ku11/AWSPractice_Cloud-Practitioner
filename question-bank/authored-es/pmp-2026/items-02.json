@@ -1,0 +1,3891 @@
+{
+ "questions": [
+  {
+   "id": "mass-001-1",
+   "d": "people",
+   "r": [
+    "eco-people-t02"
+   ],
+   "q": "Una organización necesita que dos miembros discrepen sobre una decisión y el conflicto ya afecte al trabajo. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Facilitar una conversación para entender intereses y buscar una solución colaborativa",
+    "Imponer una decisión sin escuchar",
+    "Ignorar el conflicto",
+    "Escalarlo sin intentar resolverlo"
+   ],
+   "e": "La colaboración aborda la causa y busca una solución aceptable para las partes.",
+   "w": [
+    "No satisface el requisito principal: imponer una decisión sin escuchar.",
+    "No es la opción adecuada porque ignorar el conflicto.",
+    "No resuelve el escenario descrito: escalarlo sin intentar resolverlo."
+   ],
+   "df": "m",
+   "t": "people-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-001-2",
+   "d": "people",
+   "r": [
+    "eco-people-t02"
+   ],
+   "q": "Durante el diseño de una solución se establece que dos miembros discrepen sobre una decisión y el conflicto ya afecte al trabajo. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Facilitar una conversación para entender intereses y buscar una solución colaborativa",
+    "Imponer una decisión sin escuchar",
+    "Ignorar el conflicto",
+    "Escalarlo sin intentar resolverlo"
+   ],
+   "e": "La colaboración aborda la causa y busca una solución aceptable para las partes.",
+   "w": [
+    "No satisface el requisito principal: imponer una decisión sin escuchar.",
+    "No es la opción adecuada porque ignorar el conflicto.",
+    "No resuelve el escenario descrito: escalarlo sin intentar resolverlo."
+   ],
+   "df": "m",
+   "t": "people-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-001-3",
+   "d": "people",
+   "r": [
+    "eco-people-t02"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que dos miembros discrepen sobre una decisión y el conflicto ya afecte al trabajo. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Facilitar una conversación para entender intereses y buscar una solución colaborativa",
+    "Imponer una decisión sin escuchar",
+    "Ignorar el conflicto",
+    "Escalarlo sin intentar resolverlo"
+   ],
+   "e": "La colaboración aborda la causa y busca una solución aceptable para las partes.",
+   "w": [
+    "No satisface el requisito principal: imponer una decisión sin escuchar.",
+    "No es la opción adecuada porque ignorar el conflicto.",
+    "No resuelve el escenario descrito: escalarlo sin intentar resolverlo."
+   ],
+   "df": "m",
+   "t": "people-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-001-4",
+   "d": "people",
+   "r": [
+    "eco-people-t02"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que dos miembros discrepen sobre una decisión y el conflicto ya afecte al trabajo. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Facilitar una conversación para entender intereses y buscar una solución colaborativa",
+    "Imponer una decisión sin escuchar",
+    "Ignorar el conflicto",
+    "Escalarlo sin intentar resolverlo"
+   ],
+   "e": "La colaboración aborda la causa y busca una solución aceptable para las partes.",
+   "w": [
+    "No satisface el requisito principal: imponer una decisión sin escuchar.",
+    "No es la opción adecuada porque ignorar el conflicto.",
+    "No resuelve el escenario descrito: escalarlo sin intentar resolverlo."
+   ],
+   "df": "m",
+   "t": "people-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-002-1",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Una organización necesita que el equipo necesite autonomía y apoyo para quitar impedimentos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Practicar liderazgo de servicio",
+    "Supervisar cada tarea al detalle",
+    "Centralizar todas las decisiones",
+    "Evitar que el equipo participe"
+   ],
+   "e": "El liderazgo de servicio apoya al equipo y elimina obstáculos.",
+   "w": [
+    "No satisface el requisito principal: supervisar cada tarea al detalle.",
+    "No es la opción adecuada porque centralizar todas las decisiones.",
+    "No resuelve el escenario descrito: evitar que el equipo participe."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-002-2",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Durante el diseño de una solución se establece que el equipo necesite autonomía y apoyo para quitar impedimentos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Practicar liderazgo de servicio",
+    "Supervisar cada tarea al detalle",
+    "Centralizar todas las decisiones",
+    "Evitar que el equipo participe"
+   ],
+   "e": "El liderazgo de servicio apoya al equipo y elimina obstáculos.",
+   "w": [
+    "No satisface el requisito principal: supervisar cada tarea al detalle.",
+    "No es la opción adecuada porque centralizar todas las decisiones.",
+    "No resuelve el escenario descrito: evitar que el equipo participe."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-002-3",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el equipo necesite autonomía y apoyo para quitar impedimentos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Practicar liderazgo de servicio",
+    "Supervisar cada tarea al detalle",
+    "Centralizar todas las decisiones",
+    "Evitar que el equipo participe"
+   ],
+   "e": "El liderazgo de servicio apoya al equipo y elimina obstáculos.",
+   "w": [
+    "No satisface el requisito principal: supervisar cada tarea al detalle.",
+    "No es la opción adecuada porque centralizar todas las decisiones.",
+    "No resuelve el escenario descrito: evitar que el equipo participe."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-002-4",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el equipo necesite autonomía y apoyo para quitar impedimentos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Practicar liderazgo de servicio",
+    "Supervisar cada tarea al detalle",
+    "Centralizar todas las decisiones",
+    "Evitar que el equipo participe"
+   ],
+   "e": "El liderazgo de servicio apoya al equipo y elimina obstáculos.",
+   "w": [
+    "No satisface el requisito principal: supervisar cada tarea al detalle.",
+    "No es la opción adecuada porque centralizar todas las decisiones.",
+    "No resuelve el escenario descrito: evitar que el equipo participe."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-003-1",
+   "d": "people",
+   "r": [
+    "eco-people-t01"
+   ],
+   "q": "Una organización necesita que los miembros no compartan una comprensión del propósito del proyecto. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Crear y comunicar una visión común",
+    "Enviar solo una lista de tareas",
+    "Aumentar horas sin explicar el propósito",
+    "Cambiar al equipo completo"
+   ],
+   "e": "Una visión común alinea y motiva al equipo.",
+   "w": [
+    "No satisface el requisito principal: enviar solo una lista de tareas.",
+    "No es la opción adecuada porque aumentar horas sin explicar el propósito.",
+    "No resuelve el escenario descrito: cambiar al equipo completo."
+   ],
+   "df": "m",
+   "t": "people-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-003-2",
+   "d": "people",
+   "r": [
+    "eco-people-t01"
+   ],
+   "q": "Durante el diseño de una solución se establece que los miembros no compartan una comprensión del propósito del proyecto. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Crear y comunicar una visión común",
+    "Enviar solo una lista de tareas",
+    "Aumentar horas sin explicar el propósito",
+    "Cambiar al equipo completo"
+   ],
+   "e": "Una visión común alinea y motiva al equipo.",
+   "w": [
+    "No satisface el requisito principal: enviar solo una lista de tareas.",
+    "No es la opción adecuada porque aumentar horas sin explicar el propósito.",
+    "No resuelve el escenario descrito: cambiar al equipo completo."
+   ],
+   "df": "m",
+   "t": "people-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-003-3",
+   "d": "people",
+   "r": [
+    "eco-people-t01"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los miembros no compartan una comprensión del propósito del proyecto. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Crear y comunicar una visión común",
+    "Enviar solo una lista de tareas",
+    "Aumentar horas sin explicar el propósito",
+    "Cambiar al equipo completo"
+   ],
+   "e": "Una visión común alinea y motiva al equipo.",
+   "w": [
+    "No satisface el requisito principal: enviar solo una lista de tareas.",
+    "No es la opción adecuada porque aumentar horas sin explicar el propósito.",
+    "No resuelve el escenario descrito: cambiar al equipo completo."
+   ],
+   "df": "m",
+   "t": "people-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-003-4",
+   "d": "people",
+   "r": [
+    "eco-people-t01"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los miembros no compartan una comprensión del propósito del proyecto. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Crear y comunicar una visión común",
+    "Enviar solo una lista de tareas",
+    "Aumentar horas sin explicar el propósito",
+    "Cambiar al equipo completo"
+   ],
+   "e": "Una visión común alinea y motiva al equipo.",
+   "w": [
+    "No satisface el requisito principal: enviar solo una lista de tareas.",
+    "No es la opción adecuada porque aumentar horas sin explicar el propósito.",
+    "No resuelve el escenario descrito: cambiar al equipo completo."
+   ],
+   "df": "m",
+   "t": "people-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-004-1",
+   "d": "people",
+   "r": [
+    "eco-people-t04"
+   ],
+   "q": "Una organización necesita que un interesado tenga alto poder y alto interés. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Gestionarlo de cerca con participación activa",
+    "Monitorearlo con mínimo esfuerzo",
+    "Mantenerlo informado de forma general",
+    "Excluirlo del registro"
+   ],
+   "e": "Los interesados con poder e interés altos requieren gestión cercana.",
+   "w": [
+    "No satisface el requisito principal: monitorearlo con mínimo esfuerzo.",
+    "No es la opción adecuada porque mantenerlo informado de forma general.",
+    "No resuelve el escenario descrito: excluirlo del registro."
+   ],
+   "df": "m",
+   "t": "people-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-004-2",
+   "d": "people",
+   "r": [
+    "eco-people-t04"
+   ],
+   "q": "Durante el diseño de una solución se establece que un interesado tenga alto poder y alto interés. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Gestionarlo de cerca con participación activa",
+    "Monitorearlo con mínimo esfuerzo",
+    "Mantenerlo informado de forma general",
+    "Excluirlo del registro"
+   ],
+   "e": "Los interesados con poder e interés altos requieren gestión cercana.",
+   "w": [
+    "No satisface el requisito principal: monitorearlo con mínimo esfuerzo.",
+    "No es la opción adecuada porque mantenerlo informado de forma general.",
+    "No resuelve el escenario descrito: excluirlo del registro."
+   ],
+   "df": "m",
+   "t": "people-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-004-3",
+   "d": "people",
+   "r": [
+    "eco-people-t04"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un interesado tenga alto poder y alto interés. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Gestionarlo de cerca con participación activa",
+    "Monitorearlo con mínimo esfuerzo",
+    "Mantenerlo informado de forma general",
+    "Excluirlo del registro"
+   ],
+   "e": "Los interesados con poder e interés altos requieren gestión cercana.",
+   "w": [
+    "No satisface el requisito principal: monitorearlo con mínimo esfuerzo.",
+    "No es la opción adecuada porque mantenerlo informado de forma general.",
+    "No resuelve el escenario descrito: excluirlo del registro."
+   ],
+   "df": "m",
+   "t": "people-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-004-4",
+   "d": "people",
+   "r": [
+    "eco-people-t04"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un interesado tenga alto poder y alto interés. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Gestionarlo de cerca con participación activa",
+    "Monitorearlo con mínimo esfuerzo",
+    "Mantenerlo informado de forma general",
+    "Excluirlo del registro"
+   ],
+   "e": "Los interesados con poder e interés altos requieren gestión cercana.",
+   "w": [
+    "No satisface el requisito principal: monitorearlo con mínimo esfuerzo.",
+    "No es la opción adecuada porque mantenerlo informado de forma general.",
+    "No resuelve el escenario descrito: excluirlo del registro."
+   ],
+   "df": "m",
+   "t": "people-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-005-1",
+   "d": "people",
+   "r": [
+    "eco-people-t05"
+   ],
+   "q": "Una organización necesita que las expectativas del patrocinador superen el alcance aprobado. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Revisar el alcance y alinear expectativas con el patrocinador",
+    "Aceptar el alcance sin cambiar el plan",
+    "Ignorar el comentario",
+    "Trabajar sin registrar el cambio"
+   ],
+   "e": "Alinear expectativas evita malentendidos y crecimiento no controlado del alcance.",
+   "w": [
+    "No satisface el requisito principal: aceptar el alcance sin cambiar el plan.",
+    "No es la opción adecuada porque ignorar el comentario.",
+    "No resuelve el escenario descrito: trabajar sin registrar el cambio."
+   ],
+   "df": "m",
+   "t": "people-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-005-2",
+   "d": "people",
+   "r": [
+    "eco-people-t05"
+   ],
+   "q": "Durante el diseño de una solución se establece que las expectativas del patrocinador superen el alcance aprobado. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Revisar el alcance y alinear expectativas con el patrocinador",
+    "Aceptar el alcance sin cambiar el plan",
+    "Ignorar el comentario",
+    "Trabajar sin registrar el cambio"
+   ],
+   "e": "Alinear expectativas evita malentendidos y crecimiento no controlado del alcance.",
+   "w": [
+    "No satisface el requisito principal: aceptar el alcance sin cambiar el plan.",
+    "No es la opción adecuada porque ignorar el comentario.",
+    "No resuelve el escenario descrito: trabajar sin registrar el cambio."
+   ],
+   "df": "m",
+   "t": "people-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-005-3",
+   "d": "people",
+   "r": [
+    "eco-people-t05"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las expectativas del patrocinador superen el alcance aprobado. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Revisar el alcance y alinear expectativas con el patrocinador",
+    "Aceptar el alcance sin cambiar el plan",
+    "Ignorar el comentario",
+    "Trabajar sin registrar el cambio"
+   ],
+   "e": "Alinear expectativas evita malentendidos y crecimiento no controlado del alcance.",
+   "w": [
+    "No satisface el requisito principal: aceptar el alcance sin cambiar el plan.",
+    "No es la opción adecuada porque ignorar el comentario.",
+    "No resuelve el escenario descrito: trabajar sin registrar el cambio."
+   ],
+   "df": "m",
+   "t": "people-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-005-4",
+   "d": "people",
+   "r": [
+    "eco-people-t05"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las expectativas del patrocinador superen el alcance aprobado. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Revisar el alcance y alinear expectativas con el patrocinador",
+    "Aceptar el alcance sin cambiar el plan",
+    "Ignorar el comentario",
+    "Trabajar sin registrar el cambio"
+   ],
+   "e": "Alinear expectativas evita malentendidos y crecimiento no controlado del alcance.",
+   "w": [
+    "No satisface el requisito principal: aceptar el alcance sin cambiar el plan.",
+    "No es la opción adecuada porque ignorar el comentario.",
+    "No resuelve el escenario descrito: trabajar sin registrar el cambio."
+   ],
+   "df": "m",
+   "t": "people-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-006-1",
+   "d": "people",
+   "r": [
+    "eco-people-t06"
+   ],
+   "q": "Una organización necesita que un usuario clave resista una solución por temor a perder capacidad de decisión. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Escuchar la preocupación e involucrarlo en la solución",
+    "Excluirlo de las reuniones",
+    "Imponer la solución sin explicación",
+    "Aplazar la conversación al cierre"
+   ],
+   "e": "La participación temprana permite tratar las causas de la resistencia.",
+   "w": [
+    "No satisface el requisito principal: excluirlo de las reuniones.",
+    "No es la opción adecuada porque imponer la solución sin explicación.",
+    "No resuelve el escenario descrito: aplazar la conversación al cierre."
+   ],
+   "df": "m",
+   "t": "people-t06",
+   "a": "a"
+  },
+  {
+   "id": "mass-006-2",
+   "d": "people",
+   "r": [
+    "eco-people-t06"
+   ],
+   "q": "Durante el diseño de una solución se establece que un usuario clave resista una solución por temor a perder capacidad de decisión. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Escuchar la preocupación e involucrarlo en la solución",
+    "Excluirlo de las reuniones",
+    "Imponer la solución sin explicación",
+    "Aplazar la conversación al cierre"
+   ],
+   "e": "La participación temprana permite tratar las causas de la resistencia.",
+   "w": [
+    "No satisface el requisito principal: excluirlo de las reuniones.",
+    "No es la opción adecuada porque imponer la solución sin explicación.",
+    "No resuelve el escenario descrito: aplazar la conversación al cierre."
+   ],
+   "df": "m",
+   "t": "people-t06",
+   "a": "a"
+  },
+  {
+   "id": "mass-006-3",
+   "d": "people",
+   "r": [
+    "eco-people-t06"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un usuario clave resista una solución por temor a perder capacidad de decisión. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Escuchar la preocupación e involucrarlo en la solución",
+    "Excluirlo de las reuniones",
+    "Imponer la solución sin explicación",
+    "Aplazar la conversación al cierre"
+   ],
+   "e": "La participación temprana permite tratar las causas de la resistencia.",
+   "w": [
+    "No satisface el requisito principal: excluirlo de las reuniones.",
+    "No es la opción adecuada porque imponer la solución sin explicación.",
+    "No resuelve el escenario descrito: aplazar la conversación al cierre."
+   ],
+   "df": "m",
+   "t": "people-t06",
+   "a": "a"
+  },
+  {
+   "id": "mass-006-4",
+   "d": "people",
+   "r": [
+    "eco-people-t06"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un usuario clave resista una solución por temor a perder capacidad de decisión. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Escuchar la preocupación e involucrarlo en la solución",
+    "Excluirlo de las reuniones",
+    "Imponer la solución sin explicación",
+    "Aplazar la conversación al cierre"
+   ],
+   "e": "La participación temprana permite tratar las causas de la resistencia.",
+   "w": [
+    "No satisface el requisito principal: excluirlo de las reuniones.",
+    "No es la opción adecuada porque imponer la solución sin explicación.",
+    "No resuelve el escenario descrito: aplazar la conversación al cierre."
+   ],
+   "df": "m",
+   "t": "people-t06",
+   "a": "a"
+  },
+  {
+   "id": "mass-007-1",
+   "d": "people",
+   "r": [
+    "eco-people-t07"
+   ],
+   "q": "Una organización necesita que un experto vaya a salir del proyecto y exista conocimiento crítico no documentado. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Planificar transferencia de conocimiento y documentación",
+    "Esperar hasta el último día",
+    "Sustituirlo sin transferencia",
+    "Guardar el conocimiento solo en su equipo"
+   ],
+   "e": "La transferencia planificada reduce la dependencia de una persona.",
+   "w": [
+    "No satisface el requisito principal: esperar hasta el último día.",
+    "No es la opción adecuada porque sustituirlo sin transferencia.",
+    "No resuelve el escenario descrito: guardar el conocimiento solo en su equipo."
+   ],
+   "df": "m",
+   "t": "people-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-007-2",
+   "d": "people",
+   "r": [
+    "eco-people-t07"
+   ],
+   "q": "Durante el diseño de una solución se establece que un experto vaya a salir del proyecto y exista conocimiento crítico no documentado. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Planificar transferencia de conocimiento y documentación",
+    "Esperar hasta el último día",
+    "Sustituirlo sin transferencia",
+    "Guardar el conocimiento solo en su equipo"
+   ],
+   "e": "La transferencia planificada reduce la dependencia de una persona.",
+   "w": [
+    "No satisface el requisito principal: esperar hasta el último día.",
+    "No es la opción adecuada porque sustituirlo sin transferencia.",
+    "No resuelve el escenario descrito: guardar el conocimiento solo en su equipo."
+   ],
+   "df": "m",
+   "t": "people-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-007-3",
+   "d": "people",
+   "r": [
+    "eco-people-t07"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un experto vaya a salir del proyecto y exista conocimiento crítico no documentado. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Planificar transferencia de conocimiento y documentación",
+    "Esperar hasta el último día",
+    "Sustituirlo sin transferencia",
+    "Guardar el conocimiento solo en su equipo"
+   ],
+   "e": "La transferencia planificada reduce la dependencia de una persona.",
+   "w": [
+    "No satisface el requisito principal: esperar hasta el último día.",
+    "No es la opción adecuada porque sustituirlo sin transferencia.",
+    "No resuelve el escenario descrito: guardar el conocimiento solo en su equipo."
+   ],
+   "df": "m",
+   "t": "people-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-007-4",
+   "d": "people",
+   "r": [
+    "eco-people-t07"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un experto vaya a salir del proyecto y exista conocimiento crítico no documentado. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Planificar transferencia de conocimiento y documentación",
+    "Esperar hasta el último día",
+    "Sustituirlo sin transferencia",
+    "Guardar el conocimiento solo en su equipo"
+   ],
+   "e": "La transferencia planificada reduce la dependencia de una persona.",
+   "w": [
+    "No satisface el requisito principal: esperar hasta el último día.",
+    "No es la opción adecuada porque sustituirlo sin transferencia.",
+    "No resuelve el escenario descrito: guardar el conocimiento solo en su equipo."
+   ],
+   "df": "m",
+   "t": "people-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-008-1",
+   "d": "people",
+   "r": [
+    "eco-people-t08"
+   ],
+   "q": "Una organización necesita que un equipo distribuido necesite coordinación sin depender de conversaciones informales. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Acordar un plan de comunicación con canales, frecuencia y responsables",
+    "Usar cualquier canal sin reglas",
+    "Cancelar todas las reuniones",
+    "Comunicar solo cuando haya problemas"
+   ],
+   "e": "Un plan de comunicación define cómo fluye la información relevante.",
+   "w": [
+    "No satisface el requisito principal: usar cualquier canal sin reglas.",
+    "No es la opción adecuada porque cancelar todas las reuniones.",
+    "No resuelve el escenario descrito: comunicar solo cuando haya problemas."
+   ],
+   "df": "m",
+   "t": "people-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-008-2",
+   "d": "people",
+   "r": [
+    "eco-people-t08"
+   ],
+   "q": "Durante el diseño de una solución se establece que un equipo distribuido necesite coordinación sin depender de conversaciones informales. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Acordar un plan de comunicación con canales, frecuencia y responsables",
+    "Usar cualquier canal sin reglas",
+    "Cancelar todas las reuniones",
+    "Comunicar solo cuando haya problemas"
+   ],
+   "e": "Un plan de comunicación define cómo fluye la información relevante.",
+   "w": [
+    "No satisface el requisito principal: usar cualquier canal sin reglas.",
+    "No es la opción adecuada porque cancelar todas las reuniones.",
+    "No resuelve el escenario descrito: comunicar solo cuando haya problemas."
+   ],
+   "df": "m",
+   "t": "people-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-008-3",
+   "d": "people",
+   "r": [
+    "eco-people-t08"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un equipo distribuido necesite coordinación sin depender de conversaciones informales. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Acordar un plan de comunicación con canales, frecuencia y responsables",
+    "Usar cualquier canal sin reglas",
+    "Cancelar todas las reuniones",
+    "Comunicar solo cuando haya problemas"
+   ],
+   "e": "Un plan de comunicación define cómo fluye la información relevante.",
+   "w": [
+    "No satisface el requisito principal: usar cualquier canal sin reglas.",
+    "No es la opción adecuada porque cancelar todas las reuniones.",
+    "No resuelve el escenario descrito: comunicar solo cuando haya problemas."
+   ],
+   "df": "m",
+   "t": "people-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-008-4",
+   "d": "people",
+   "r": [
+    "eco-people-t08"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un equipo distribuido necesite coordinación sin depender de conversaciones informales. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Acordar un plan de comunicación con canales, frecuencia y responsables",
+    "Usar cualquier canal sin reglas",
+    "Cancelar todas las reuniones",
+    "Comunicar solo cuando haya problemas"
+   ],
+   "e": "Un plan de comunicación define cómo fluye la información relevante.",
+   "w": [
+    "No satisface el requisito principal: usar cualquier canal sin reglas.",
+    "No es la opción adecuada porque cancelar todas las reuniones.",
+    "No resuelve el escenario descrito: comunicar solo cuando haya problemas."
+   ],
+   "df": "m",
+   "t": "people-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-009-1",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Una organización necesita que los miembros de un equipo nuevo compitan por prioridades y roles. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Facilitar acuerdos sobre roles, normas y objetivos",
+    "Asignar culpas individuales",
+    "Dejar que el conflicto crezca",
+    "Cambiar el alcance sin consultar"
+   ],
+   "e": "Las normas y los objetivos compartidos ayudan al equipo a desarrollarse.",
+   "w": [
+    "No satisface el requisito principal: asignar culpas individuales.",
+    "No es la opción adecuada porque dejar que el conflicto crezca.",
+    "No resuelve el escenario descrito: cambiar el alcance sin consultar."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "p"
+  },
+  {
+   "id": "mass-009-2",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Durante el diseño de una solución se establece que los miembros de un equipo nuevo compitan por prioridades y roles. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Facilitar acuerdos sobre roles, normas y objetivos",
+    "Asignar culpas individuales",
+    "Dejar que el conflicto crezca",
+    "Cambiar el alcance sin consultar"
+   ],
+   "e": "Las normas y los objetivos compartidos ayudan al equipo a desarrollarse.",
+   "w": [
+    "No satisface el requisito principal: asignar culpas individuales.",
+    "No es la opción adecuada porque dejar que el conflicto crezca.",
+    "No resuelve el escenario descrito: cambiar el alcance sin consultar."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "p"
+  },
+  {
+   "id": "mass-009-3",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los miembros de un equipo nuevo compitan por prioridades y roles. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Facilitar acuerdos sobre roles, normas y objetivos",
+    "Asignar culpas individuales",
+    "Dejar que el conflicto crezca",
+    "Cambiar el alcance sin consultar"
+   ],
+   "e": "Las normas y los objetivos compartidos ayudan al equipo a desarrollarse.",
+   "w": [
+    "No satisface el requisito principal: asignar culpas individuales.",
+    "No es la opción adecuada porque dejar que el conflicto crezca.",
+    "No resuelve el escenario descrito: cambiar el alcance sin consultar."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "p"
+  },
+  {
+   "id": "mass-009-4",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los miembros de un equipo nuevo compitan por prioridades y roles. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Facilitar acuerdos sobre roles, normas y objetivos",
+    "Asignar culpas individuales",
+    "Dejar que el conflicto crezca",
+    "Cambiar el alcance sin consultar"
+   ],
+   "e": "Las normas y los objetivos compartidos ayudan al equipo a desarrollarse.",
+   "w": [
+    "No satisface el requisito principal: asignar culpas individuales.",
+    "No es la opción adecuada porque dejar que el conflicto crezca.",
+    "No resuelve el escenario descrito: cambiar el alcance sin consultar."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "p"
+  },
+  {
+   "id": "mass-010-1",
+   "d": "people",
+   "r": [
+    "eco-people-t02"
+   ],
+   "q": "Una organización necesita que una negociación tenga dos soluciones posibles y ambas partes quieran proteger sus intereses. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Buscar una solución ganar-ganar mediante negociación colaborativa",
+    "Amenazar con terminar la relación",
+    "Ocultar información clave",
+    "Aceptar la primera propuesta sin analizarla"
+   ],
+   "e": "La negociación colaborativa busca valor y aceptación para ambas partes.",
+   "w": [
+    "No satisface el requisito principal: amenazar con terminar la relación.",
+    "No es la opción adecuada porque ocultar información clave.",
+    "No resuelve el escenario descrito: aceptar la primera propuesta sin analizarla."
+   ],
+   "df": "m",
+   "t": "people-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-010-2",
+   "d": "people",
+   "r": [
+    "eco-people-t02"
+   ],
+   "q": "Durante el diseño de una solución se establece que una negociación tenga dos soluciones posibles y ambas partes quieran proteger sus intereses. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Buscar una solución ganar-ganar mediante negociación colaborativa",
+    "Amenazar con terminar la relación",
+    "Ocultar información clave",
+    "Aceptar la primera propuesta sin analizarla"
+   ],
+   "e": "La negociación colaborativa busca valor y aceptación para ambas partes.",
+   "w": [
+    "No satisface el requisito principal: amenazar con terminar la relación.",
+    "No es la opción adecuada porque ocultar información clave.",
+    "No resuelve el escenario descrito: aceptar la primera propuesta sin analizarla."
+   ],
+   "df": "m",
+   "t": "people-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-010-3",
+   "d": "people",
+   "r": [
+    "eco-people-t02"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una negociación tenga dos soluciones posibles y ambas partes quieran proteger sus intereses. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Buscar una solución ganar-ganar mediante negociación colaborativa",
+    "Amenazar con terminar la relación",
+    "Ocultar información clave",
+    "Aceptar la primera propuesta sin analizarla"
+   ],
+   "e": "La negociación colaborativa busca valor y aceptación para ambas partes.",
+   "w": [
+    "No satisface el requisito principal: amenazar con terminar la relación.",
+    "No es la opción adecuada porque ocultar información clave.",
+    "No resuelve el escenario descrito: aceptar la primera propuesta sin analizarla."
+   ],
+   "df": "m",
+   "t": "people-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-010-4",
+   "d": "people",
+   "r": [
+    "eco-people-t02"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una negociación tenga dos soluciones posibles y ambas partes quieran proteger sus intereses. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Buscar una solución ganar-ganar mediante negociación colaborativa",
+    "Amenazar con terminar la relación",
+    "Ocultar información clave",
+    "Aceptar la primera propuesta sin analizarla"
+   ],
+   "e": "La negociación colaborativa busca valor y aceptación para ambas partes.",
+   "w": [
+    "No satisface el requisito principal: amenazar con terminar la relación.",
+    "No es la opción adecuada porque ocultar información clave.",
+    "No resuelve el escenario descrito: aceptar la primera propuesta sin analizarla."
+   ],
+   "df": "m",
+   "t": "people-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-011-1",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Una organización necesita que un miembro tenga una brecha de habilidad que pueda cerrarse durante el proyecto. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Acordar capacitación, mentoría y seguimiento",
+    "Asignarle tareas críticas sin apoyo",
+    "Ocultar la brecha",
+    "Reemplazarlo inmediatamente sin evaluar"
+   ],
+   "e": "El desarrollo de habilidades fortalece al equipo y reduce riesgo.",
+   "w": [
+    "No satisface el requisito principal: asignarle tareas críticas sin apoyo.",
+    "No es la opción adecuada porque ocultar la brecha.",
+    "No resuelve el escenario descrito: reemplazarlo inmediatamente sin evaluar."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-011-2",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Durante el diseño de una solución se establece que un miembro tenga una brecha de habilidad que pueda cerrarse durante el proyecto. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Acordar capacitación, mentoría y seguimiento",
+    "Asignarle tareas críticas sin apoyo",
+    "Ocultar la brecha",
+    "Reemplazarlo inmediatamente sin evaluar"
+   ],
+   "e": "El desarrollo de habilidades fortalece al equipo y reduce riesgo.",
+   "w": [
+    "No satisface el requisito principal: asignarle tareas críticas sin apoyo.",
+    "No es la opción adecuada porque ocultar la brecha.",
+    "No resuelve el escenario descrito: reemplazarlo inmediatamente sin evaluar."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-011-3",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un miembro tenga una brecha de habilidad que pueda cerrarse durante el proyecto. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Acordar capacitación, mentoría y seguimiento",
+    "Asignarle tareas críticas sin apoyo",
+    "Ocultar la brecha",
+    "Reemplazarlo inmediatamente sin evaluar"
+   ],
+   "e": "El desarrollo de habilidades fortalece al equipo y reduce riesgo.",
+   "w": [
+    "No satisface el requisito principal: asignarle tareas críticas sin apoyo.",
+    "No es la opción adecuada porque ocultar la brecha.",
+    "No resuelve el escenario descrito: reemplazarlo inmediatamente sin evaluar."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-011-4",
+   "d": "people",
+   "r": [
+    "eco-people-t03"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un miembro tenga una brecha de habilidad que pueda cerrarse durante el proyecto. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Acordar capacitación, mentoría y seguimiento",
+    "Asignarle tareas críticas sin apoyo",
+    "Ocultar la brecha",
+    "Reemplazarlo inmediatamente sin evaluar"
+   ],
+   "e": "El desarrollo de habilidades fortalece al equipo y reduce riesgo.",
+   "w": [
+    "No satisface el requisito principal: asignarle tareas críticas sin apoyo.",
+    "No es la opción adecuada porque ocultar la brecha.",
+    "No resuelve el escenario descrito: reemplazarlo inmediatamente sin evaluar."
+   ],
+   "df": "m",
+   "t": "people-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-012-1",
+   "d": "people",
+   "r": [
+    "eco-people-t04"
+   ],
+   "q": "Una organización necesita que un interesado clave deje de asistir y sus decisiones bloqueen la entrega. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Contactarlo para entender la causa y ajustar el involucramiento",
+    "Eliminarlo del registro",
+    "Tomar todas sus decisiones sin autorización",
+    "Esperar hasta el cierre"
+   ],
+   "e": "La falta de involucramiento requiere analizar la causa y adaptar la estrategia.",
+   "w": [
+    "No satisface el requisito principal: eliminarlo del registro.",
+    "No es la opción adecuada porque tomar todas sus decisiones sin autorización.",
+    "No resuelve el escenario descrito: esperar hasta el cierre."
+   ],
+   "df": "m",
+   "t": "people-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-012-2",
+   "d": "people",
+   "r": [
+    "eco-people-t04"
+   ],
+   "q": "Durante el diseño de una solución se establece que un interesado clave deje de asistir y sus decisiones bloqueen la entrega. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Contactarlo para entender la causa y ajustar el involucramiento",
+    "Eliminarlo del registro",
+    "Tomar todas sus decisiones sin autorización",
+    "Esperar hasta el cierre"
+   ],
+   "e": "La falta de involucramiento requiere analizar la causa y adaptar la estrategia.",
+   "w": [
+    "No satisface el requisito principal: eliminarlo del registro.",
+    "No es la opción adecuada porque tomar todas sus decisiones sin autorización.",
+    "No resuelve el escenario descrito: esperar hasta el cierre."
+   ],
+   "df": "m",
+   "t": "people-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-012-3",
+   "d": "people",
+   "r": [
+    "eco-people-t04"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un interesado clave deje de asistir y sus decisiones bloqueen la entrega. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Contactarlo para entender la causa y ajustar el involucramiento",
+    "Eliminarlo del registro",
+    "Tomar todas sus decisiones sin autorización",
+    "Esperar hasta el cierre"
+   ],
+   "e": "La falta de involucramiento requiere analizar la causa y adaptar la estrategia.",
+   "w": [
+    "No satisface el requisito principal: eliminarlo del registro.",
+    "No es la opción adecuada porque tomar todas sus decisiones sin autorización.",
+    "No resuelve el escenario descrito: esperar hasta el cierre."
+   ],
+   "df": "m",
+   "t": "people-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-012-4",
+   "d": "people",
+   "r": [
+    "eco-people-t04"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un interesado clave deje de asistir y sus decisiones bloqueen la entrega. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Contactarlo para entender la causa y ajustar el involucramiento",
+    "Eliminarlo del registro",
+    "Tomar todas sus decisiones sin autorización",
+    "Esperar hasta el cierre"
+   ],
+   "e": "La falta de involucramiento requiere analizar la causa y adaptar la estrategia.",
+   "w": [
+    "No satisface el requisito principal: eliminarlo del registro.",
+    "No es la opción adecuada porque tomar todas sus decisiones sin autorización.",
+    "No resuelve el escenario descrito: esperar hasta el cierre."
+   ],
+   "df": "m",
+   "t": "people-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-013-1",
+   "d": "people",
+   "r": [
+    "eco-people-t05"
+   ],
+   "q": "Una organización necesita que un equipo multicultural interprete de manera distinta una instrucción crítica. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Confirmar comprensión y adaptar la comunicación al contexto del equipo",
+    "Suponer que todos interpretan igual",
+    "Enviar más mensajes ambiguos",
+    "Evitar toda conversación"
+   ],
+   "e": "La comunicación inclusiva verifica entendimiento y respeta diferencias de contexto.",
+   "w": [
+    "No satisface el requisito principal: suponer que todos interpretan igual.",
+    "No es la opción adecuada porque enviar más mensajes ambiguos.",
+    "No resuelve el escenario descrito: evitar toda conversación."
+   ],
+   "df": "m",
+   "t": "people-t05",
+   "a": "a"
+  },
+  {
+   "id": "mass-013-2",
+   "d": "people",
+   "r": [
+    "eco-people-t05"
+   ],
+   "q": "Durante el diseño de una solución se establece que un equipo multicultural interprete de manera distinta una instrucción crítica. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Confirmar comprensión y adaptar la comunicación al contexto del equipo",
+    "Suponer que todos interpretan igual",
+    "Enviar más mensajes ambiguos",
+    "Evitar toda conversación"
+   ],
+   "e": "La comunicación inclusiva verifica entendimiento y respeta diferencias de contexto.",
+   "w": [
+    "No satisface el requisito principal: suponer que todos interpretan igual.",
+    "No es la opción adecuada porque enviar más mensajes ambiguos.",
+    "No resuelve el escenario descrito: evitar toda conversación."
+   ],
+   "df": "m",
+   "t": "people-t05",
+   "a": "a"
+  },
+  {
+   "id": "mass-013-3",
+   "d": "people",
+   "r": [
+    "eco-people-t05"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un equipo multicultural interprete de manera distinta una instrucción crítica. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Confirmar comprensión y adaptar la comunicación al contexto del equipo",
+    "Suponer que todos interpretan igual",
+    "Enviar más mensajes ambiguos",
+    "Evitar toda conversación"
+   ],
+   "e": "La comunicación inclusiva verifica entendimiento y respeta diferencias de contexto.",
+   "w": [
+    "No satisface el requisito principal: suponer que todos interpretan igual.",
+    "No es la opción adecuada porque enviar más mensajes ambiguos.",
+    "No resuelve el escenario descrito: evitar toda conversación."
+   ],
+   "df": "m",
+   "t": "people-t05",
+   "a": "a"
+  },
+  {
+   "id": "mass-013-4",
+   "d": "people",
+   "r": [
+    "eco-people-t05"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un equipo multicultural interprete de manera distinta una instrucción crítica. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Confirmar comprensión y adaptar la comunicación al contexto del equipo",
+    "Suponer que todos interpretan igual",
+    "Enviar más mensajes ambiguos",
+    "Evitar toda conversación"
+   ],
+   "e": "La comunicación inclusiva verifica entendimiento y respeta diferencias de contexto.",
+   "w": [
+    "No satisface el requisito principal: suponer que todos interpretan igual.",
+    "No es la opción adecuada porque enviar más mensajes ambiguos.",
+    "No resuelve el escenario descrito: evitar toda conversación."
+   ],
+   "df": "m",
+   "t": "people-t05",
+   "a": "a"
+  },
+  {
+   "id": "mass-014-1",
+   "d": "people",
+   "r": [
+    "eco-people-t08"
+   ],
+   "q": "Una organización necesita que una decisión importante deba quedar disponible para miembros que trabajan en horarios distintos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Registrar la decisión, su razón y las acciones en un repositorio accesible",
+    "Dejarla solo en una llamada",
+    "Confiar en la memoria",
+    "Compartirla únicamente de manera verbal"
+   ],
+   "e": "La información registrada y accesible mantiene la coordinación del equipo.",
+   "w": [
+    "No satisface el requisito principal: dejarla solo en una llamada.",
+    "No es la opción adecuada porque confiar en la memoria.",
+    "No resuelve el escenario descrito: compartirla únicamente de manera verbal."
+   ],
+   "df": "m",
+   "t": "people-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-014-2",
+   "d": "people",
+   "r": [
+    "eco-people-t08"
+   ],
+   "q": "Durante el diseño de una solución se establece que una decisión importante deba quedar disponible para miembros que trabajan en horarios distintos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Registrar la decisión, su razón y las acciones en un repositorio accesible",
+    "Dejarla solo en una llamada",
+    "Confiar en la memoria",
+    "Compartirla únicamente de manera verbal"
+   ],
+   "e": "La información registrada y accesible mantiene la coordinación del equipo.",
+   "w": [
+    "No satisface el requisito principal: dejarla solo en una llamada.",
+    "No es la opción adecuada porque confiar en la memoria.",
+    "No resuelve el escenario descrito: compartirla únicamente de manera verbal."
+   ],
+   "df": "m",
+   "t": "people-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-014-3",
+   "d": "people",
+   "r": [
+    "eco-people-t08"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una decisión importante deba quedar disponible para miembros que trabajan en horarios distintos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Registrar la decisión, su razón y las acciones en un repositorio accesible",
+    "Dejarla solo en una llamada",
+    "Confiar en la memoria",
+    "Compartirla únicamente de manera verbal"
+   ],
+   "e": "La información registrada y accesible mantiene la coordinación del equipo.",
+   "w": [
+    "No satisface el requisito principal: dejarla solo en una llamada.",
+    "No es la opción adecuada porque confiar en la memoria.",
+    "No resuelve el escenario descrito: compartirla únicamente de manera verbal."
+   ],
+   "df": "m",
+   "t": "people-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-014-4",
+   "d": "people",
+   "r": [
+    "eco-people-t08"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una decisión importante deba quedar disponible para miembros que trabajan en horarios distintos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Registrar la decisión, su razón y las acciones en un repositorio accesible",
+    "Dejarla solo en una llamada",
+    "Confiar en la memoria",
+    "Compartirla únicamente de manera verbal"
+   ],
+   "e": "La información registrada y accesible mantiene la coordinación del equipo.",
+   "w": [
+    "No satisface el requisito principal: dejarla solo en una llamada.",
+    "No es la opción adecuada porque confiar en la memoria.",
+    "No resuelve el escenario descrito: compartirla únicamente de manera verbal."
+   ],
+   "df": "m",
+   "t": "people-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-015-1",
+   "d": "process",
+   "r": [
+    "eco-process-t01"
+   ],
+   "q": "Una organización necesita que se necesite integrar alcance, cronograma, costos, riesgos y calidad en una referencia común. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Desarrollar un plan integrado de dirección del proyecto",
+    "Crear planes aislados que no se conecten",
+    "Empezar a ejecutar sin planificación",
+    "Delegar la integración al cliente"
+   ],
+   "e": "El plan integrado coordina las áreas de gestión y guía la ejecución.",
+   "w": [
+    "No satisface el requisito principal: crear planes aislados que no se conecten.",
+    "No es la opción adecuada porque empezar a ejecutar sin planificación.",
+    "No resuelve el escenario descrito: delegar la integración al cliente."
+   ],
+   "df": "m",
+   "t": "process-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-015-2",
+   "d": "process",
+   "r": [
+    "eco-process-t01"
+   ],
+   "q": "Durante el diseño de una solución se establece que se necesite integrar alcance, cronograma, costos, riesgos y calidad en una referencia común. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Desarrollar un plan integrado de dirección del proyecto",
+    "Crear planes aislados que no se conecten",
+    "Empezar a ejecutar sin planificación",
+    "Delegar la integración al cliente"
+   ],
+   "e": "El plan integrado coordina las áreas de gestión y guía la ejecución.",
+   "w": [
+    "No satisface el requisito principal: crear planes aislados que no se conecten.",
+    "No es la opción adecuada porque empezar a ejecutar sin planificación.",
+    "No resuelve el escenario descrito: delegar la integración al cliente."
+   ],
+   "df": "m",
+   "t": "process-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-015-3",
+   "d": "process",
+   "r": [
+    "eco-process-t01"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se necesite integrar alcance, cronograma, costos, riesgos y calidad en una referencia común. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Desarrollar un plan integrado de dirección del proyecto",
+    "Crear planes aislados que no se conecten",
+    "Empezar a ejecutar sin planificación",
+    "Delegar la integración al cliente"
+   ],
+   "e": "El plan integrado coordina las áreas de gestión y guía la ejecución.",
+   "w": [
+    "No satisface el requisito principal: crear planes aislados que no se conecten.",
+    "No es la opción adecuada porque empezar a ejecutar sin planificación.",
+    "No resuelve el escenario descrito: delegar la integración al cliente."
+   ],
+   "df": "m",
+   "t": "process-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-015-4",
+   "d": "process",
+   "r": [
+    "eco-process-t01"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se necesite integrar alcance, cronograma, costos, riesgos y calidad en una referencia común. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Desarrollar un plan integrado de dirección del proyecto",
+    "Crear planes aislados que no se conecten",
+    "Empezar a ejecutar sin planificación",
+    "Delegar la integración al cliente"
+   ],
+   "e": "El plan integrado coordina las áreas de gestión y guía la ejecución.",
+   "w": [
+    "No satisface el requisito principal: crear planes aislados que no se conecten.",
+    "No es la opción adecuada porque empezar a ejecutar sin planificación.",
+    "No resuelve el escenario descrito: delegar la integración al cliente."
+   ],
+   "df": "m",
+   "t": "process-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-016-1",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Una organización necesita que el producto tenga requisitos ambiguos y distintas interpretaciones entre interesados. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Facilitar elicitación y documentar requisitos verificables",
+    "Congelar la ambigüedad",
+    "Dejar que cada desarrollador interprete",
+    "Empezar a construir sin validar"
+   ],
+   "e": "La elicitación y validación convierten necesidades en requisitos entendibles.",
+   "w": [
+    "No satisface el requisito principal: congelar la ambigüedad.",
+    "No es la opción adecuada porque dejar que cada desarrollador interprete.",
+    "No resuelve el escenario descrito: empezar a construir sin validar."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-016-2",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Durante el diseño de una solución se establece que el producto tenga requisitos ambiguos y distintas interpretaciones entre interesados. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Facilitar elicitación y documentar requisitos verificables",
+    "Congelar la ambigüedad",
+    "Dejar que cada desarrollador interprete",
+    "Empezar a construir sin validar"
+   ],
+   "e": "La elicitación y validación convierten necesidades en requisitos entendibles.",
+   "w": [
+    "No satisface el requisito principal: congelar la ambigüedad.",
+    "No es la opción adecuada porque dejar que cada desarrollador interprete.",
+    "No resuelve el escenario descrito: empezar a construir sin validar."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-016-3",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el producto tenga requisitos ambiguos y distintas interpretaciones entre interesados. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Facilitar elicitación y documentar requisitos verificables",
+    "Congelar la ambigüedad",
+    "Dejar que cada desarrollador interprete",
+    "Empezar a construir sin validar"
+   ],
+   "e": "La elicitación y validación convierten necesidades en requisitos entendibles.",
+   "w": [
+    "No satisface el requisito principal: congelar la ambigüedad.",
+    "No es la opción adecuada porque dejar que cada desarrollador interprete.",
+    "No resuelve el escenario descrito: empezar a construir sin validar."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-016-4",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el producto tenga requisitos ambiguos y distintas interpretaciones entre interesados. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Facilitar elicitación y documentar requisitos verificables",
+    "Congelar la ambigüedad",
+    "Dejar que cada desarrollador interprete",
+    "Empezar a construir sin validar"
+   ],
+   "e": "La elicitación y validación convierten necesidades en requisitos entendibles.",
+   "w": [
+    "No satisface el requisito principal: congelar la ambigüedad.",
+    "No es la opción adecuada porque dejar que cada desarrollador interprete.",
+    "No resuelve el escenario descrito: empezar a construir sin validar."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-017-1",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Una organización necesita que se solicite trabajo fuera del alcance aprobado. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Evaluar y procesar la solicitud mediante control de cambios",
+    "Añadirlo inmediatamente",
+    "Rechazarlo sin analizar",
+    "Pedir al equipo que lo haga sin registro"
+   ],
+   "e": "Los cambios se analizan por impacto antes de aprobarse o rechazarse.",
+   "w": [
+    "No satisface el requisito principal: añadirlo inmediatamente.",
+    "No es la opción adecuada porque rechazarlo sin analizar.",
+    "No resuelve el escenario descrito: pedir al equipo que lo haga sin registro."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-017-2",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Durante el diseño de una solución se establece que se solicite trabajo fuera del alcance aprobado. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Evaluar y procesar la solicitud mediante control de cambios",
+    "Añadirlo inmediatamente",
+    "Rechazarlo sin analizar",
+    "Pedir al equipo que lo haga sin registro"
+   ],
+   "e": "Los cambios se analizan por impacto antes de aprobarse o rechazarse.",
+   "w": [
+    "No satisface el requisito principal: añadirlo inmediatamente.",
+    "No es la opción adecuada porque rechazarlo sin analizar.",
+    "No resuelve el escenario descrito: pedir al equipo que lo haga sin registro."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-017-3",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se solicite trabajo fuera del alcance aprobado. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Evaluar y procesar la solicitud mediante control de cambios",
+    "Añadirlo inmediatamente",
+    "Rechazarlo sin analizar",
+    "Pedir al equipo que lo haga sin registro"
+   ],
+   "e": "Los cambios se analizan por impacto antes de aprobarse o rechazarse.",
+   "w": [
+    "No satisface el requisito principal: añadirlo inmediatamente.",
+    "No es la opción adecuada porque rechazarlo sin analizar.",
+    "No resuelve el escenario descrito: pedir al equipo que lo haga sin registro."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-017-4",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se solicite trabajo fuera del alcance aprobado. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Evaluar y procesar la solicitud mediante control de cambios",
+    "Añadirlo inmediatamente",
+    "Rechazarlo sin analizar",
+    "Pedir al equipo que lo haga sin registro"
+   ],
+   "e": "Los cambios se analizan por impacto antes de aprobarse o rechazarse.",
+   "w": [
+    "No satisface el requisito principal: añadirlo inmediatamente.",
+    "No es la opción adecuada porque rechazarlo sin analizar.",
+    "No resuelve el escenario descrito: pedir al equipo que lo haga sin registro."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-018-1",
+   "d": "process",
+   "r": [
+    "eco-process-t03"
+   ],
+   "q": "Una organización necesita que el equipo deba entregar primero la funcionalidad que genera mayor valor. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Priorizar el trabajo por valor para el negocio",
+    "Priorizar siempre lo más fácil",
+    "Priorizar por orden alfabético",
+    "Priorizar lo que ocupa más horas"
+   ],
+   "e": "La priorización por valor orienta la entrega hacia los resultados importantes.",
+   "w": [
+    "No satisface el requisito principal: priorizar siempre lo más fácil.",
+    "No es la opción adecuada porque priorizar por orden alfabético.",
+    "No resuelve el escenario descrito: priorizar lo que ocupa más horas."
+   ],
+   "df": "m",
+   "t": "process-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-018-2",
+   "d": "process",
+   "r": [
+    "eco-process-t03"
+   ],
+   "q": "Durante el diseño de una solución se establece que el equipo deba entregar primero la funcionalidad que genera mayor valor. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Priorizar el trabajo por valor para el negocio",
+    "Priorizar siempre lo más fácil",
+    "Priorizar por orden alfabético",
+    "Priorizar lo que ocupa más horas"
+   ],
+   "e": "La priorización por valor orienta la entrega hacia los resultados importantes.",
+   "w": [
+    "No satisface el requisito principal: priorizar siempre lo más fácil.",
+    "No es la opción adecuada porque priorizar por orden alfabético.",
+    "No resuelve el escenario descrito: priorizar lo que ocupa más horas."
+   ],
+   "df": "m",
+   "t": "process-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-018-3",
+   "d": "process",
+   "r": [
+    "eco-process-t03"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el equipo deba entregar primero la funcionalidad que genera mayor valor. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Priorizar el trabajo por valor para el negocio",
+    "Priorizar siempre lo más fácil",
+    "Priorizar por orden alfabético",
+    "Priorizar lo que ocupa más horas"
+   ],
+   "e": "La priorización por valor orienta la entrega hacia los resultados importantes.",
+   "w": [
+    "No satisface el requisito principal: priorizar siempre lo más fácil.",
+    "No es la opción adecuada porque priorizar por orden alfabético.",
+    "No resuelve el escenario descrito: priorizar lo que ocupa más horas."
+   ],
+   "df": "m",
+   "t": "process-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-018-4",
+   "d": "process",
+   "r": [
+    "eco-process-t03"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el equipo deba entregar primero la funcionalidad que genera mayor valor. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Priorizar el trabajo por valor para el negocio",
+    "Priorizar siempre lo más fácil",
+    "Priorizar por orden alfabético",
+    "Priorizar lo que ocupa más horas"
+   ],
+   "e": "La priorización por valor orienta la entrega hacia los resultados importantes.",
+   "w": [
+    "No satisface el requisito principal: priorizar siempre lo más fácil.",
+    "No es la opción adecuada porque priorizar por orden alfabético.",
+    "No resuelve el escenario descrito: priorizar lo que ocupa más horas."
+   ],
+   "df": "m",
+   "t": "process-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-019-1",
+   "d": "process",
+   "r": [
+    "eco-process-t04"
+   ],
+   "q": "Una organización necesita que una persona esté asignada simultáneamente a actividades incompatibles. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Nivelar recursos y ajustar el cronograma",
+    "Añadir trabajo a la misma persona",
+    "Ignorar la sobreasignación",
+    "Eliminar la calidad"
+   ],
+   "e": "La nivelación adapta el cronograma a la disponibilidad real.",
+   "w": [
+    "No satisface el requisito principal: añadir trabajo a la misma persona.",
+    "No es la opción adecuada porque ignorar la sobreasignación.",
+    "No resuelve el escenario descrito: eliminar la calidad."
+   ],
+   "df": "m",
+   "t": "process-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-019-2",
+   "d": "process",
+   "r": [
+    "eco-process-t04"
+   ],
+   "q": "Durante el diseño de una solución se establece que una persona esté asignada simultáneamente a actividades incompatibles. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Nivelar recursos y ajustar el cronograma",
+    "Añadir trabajo a la misma persona",
+    "Ignorar la sobreasignación",
+    "Eliminar la calidad"
+   ],
+   "e": "La nivelación adapta el cronograma a la disponibilidad real.",
+   "w": [
+    "No satisface el requisito principal: añadir trabajo a la misma persona.",
+    "No es la opción adecuada porque ignorar la sobreasignación.",
+    "No resuelve el escenario descrito: eliminar la calidad."
+   ],
+   "df": "m",
+   "t": "process-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-019-3",
+   "d": "process",
+   "r": [
+    "eco-process-t04"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una persona esté asignada simultáneamente a actividades incompatibles. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Nivelar recursos y ajustar el cronograma",
+    "Añadir trabajo a la misma persona",
+    "Ignorar la sobreasignación",
+    "Eliminar la calidad"
+   ],
+   "e": "La nivelación adapta el cronograma a la disponibilidad real.",
+   "w": [
+    "No satisface el requisito principal: añadir trabajo a la misma persona.",
+    "No es la opción adecuada porque ignorar la sobreasignación.",
+    "No resuelve el escenario descrito: eliminar la calidad."
+   ],
+   "df": "m",
+   "t": "process-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-019-4",
+   "d": "process",
+   "r": [
+    "eco-process-t04"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una persona esté asignada simultáneamente a actividades incompatibles. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Nivelar recursos y ajustar el cronograma",
+    "Añadir trabajo a la misma persona",
+    "Ignorar la sobreasignación",
+    "Eliminar la calidad"
+   ],
+   "e": "La nivelación adapta el cronograma a la disponibilidad real.",
+   "w": [
+    "No satisface el requisito principal: añadir trabajo a la misma persona.",
+    "No es la opción adecuada porque ignorar la sobreasignación.",
+    "No resuelve el escenario descrito: eliminar la calidad."
+   ],
+   "df": "m",
+   "t": "process-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-020-1",
+   "d": "process",
+   "r": [
+    "eco-process-t05"
+   ],
+   "q": "Una organización necesita que un alcance definido permita trasladar al vendedor el riesgo de sobrecosto. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Usar un contrato de precio fijo cerrado",
+    "Usar costo más honorarios sin tope",
+    "Usar tiempo y materiales sin control",
+    "No documentar el acuerdo"
+   ],
+   "e": "El precio fijo cerrado traslada al vendedor mayor riesgo de costo cuando el alcance está definido.",
+   "w": [
+    "No satisface el requisito principal: usar costo más honorarios sin tope.",
+    "No es la opción adecuada porque usar tiempo y materiales sin control.",
+    "No resuelve el escenario descrito: no documentar el acuerdo."
+   ],
+   "df": "m",
+   "t": "process-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-020-2",
+   "d": "process",
+   "r": [
+    "eco-process-t05"
+   ],
+   "q": "Durante el diseño de una solución se establece que un alcance definido permita trasladar al vendedor el riesgo de sobrecosto. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Usar un contrato de precio fijo cerrado",
+    "Usar costo más honorarios sin tope",
+    "Usar tiempo y materiales sin control",
+    "No documentar el acuerdo"
+   ],
+   "e": "El precio fijo cerrado traslada al vendedor mayor riesgo de costo cuando el alcance está definido.",
+   "w": [
+    "No satisface el requisito principal: usar costo más honorarios sin tope.",
+    "No es la opción adecuada porque usar tiempo y materiales sin control.",
+    "No resuelve el escenario descrito: no documentar el acuerdo."
+   ],
+   "df": "m",
+   "t": "process-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-020-3",
+   "d": "process",
+   "r": [
+    "eco-process-t05"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un alcance definido permita trasladar al vendedor el riesgo de sobrecosto. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Usar un contrato de precio fijo cerrado",
+    "Usar costo más honorarios sin tope",
+    "Usar tiempo y materiales sin control",
+    "No documentar el acuerdo"
+   ],
+   "e": "El precio fijo cerrado traslada al vendedor mayor riesgo de costo cuando el alcance está definido.",
+   "w": [
+    "No satisface el requisito principal: usar costo más honorarios sin tope.",
+    "No es la opción adecuada porque usar tiempo y materiales sin control.",
+    "No resuelve el escenario descrito: no documentar el acuerdo."
+   ],
+   "df": "m",
+   "t": "process-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-020-4",
+   "d": "process",
+   "r": [
+    "eco-process-t05"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un alcance definido permita trasladar al vendedor el riesgo de sobrecosto. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Usar un contrato de precio fijo cerrado",
+    "Usar costo más honorarios sin tope",
+    "Usar tiempo y materiales sin control",
+    "No documentar el acuerdo"
+   ],
+   "e": "El precio fijo cerrado traslada al vendedor mayor riesgo de costo cuando el alcance está definido.",
+   "w": [
+    "No satisface el requisito principal: usar costo más honorarios sin tope.",
+    "No es la opción adecuada porque usar tiempo y materiales sin control.",
+    "No resuelve el escenario descrito: no documentar el acuerdo."
+   ],
+   "df": "m",
+   "t": "process-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-021-1",
+   "d": "process",
+   "r": [
+    "eco-process-t05"
+   ],
+   "q": "Una organización necesita que el alcance sea incierto y cambie durante la ejecución. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Usar un contrato de tiempo y materiales con controles",
+    "Precio fijo sin mecanismo de cambio",
+    "Contrato verbal",
+    "Eliminar los entregables"
+   ],
+   "e": "Tiempo y materiales ofrece flexibilidad, aunque requiere controlar costos y trabajo autorizado.",
+   "w": [
+    "No satisface el requisito principal: precio fijo sin mecanismo de cambio.",
+    "No es la opción adecuada porque contrato verbal.",
+    "No resuelve el escenario descrito: eliminar los entregables."
+   ],
+   "df": "m",
+   "t": "process-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-021-2",
+   "d": "process",
+   "r": [
+    "eco-process-t05"
+   ],
+   "q": "Durante el diseño de una solución se establece que el alcance sea incierto y cambie durante la ejecución. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Usar un contrato de tiempo y materiales con controles",
+    "Precio fijo sin mecanismo de cambio",
+    "Contrato verbal",
+    "Eliminar los entregables"
+   ],
+   "e": "Tiempo y materiales ofrece flexibilidad, aunque requiere controlar costos y trabajo autorizado.",
+   "w": [
+    "No satisface el requisito principal: precio fijo sin mecanismo de cambio.",
+    "No es la opción adecuada porque contrato verbal.",
+    "No resuelve el escenario descrito: eliminar los entregables."
+   ],
+   "df": "m",
+   "t": "process-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-021-3",
+   "d": "process",
+   "r": [
+    "eco-process-t05"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el alcance sea incierto y cambie durante la ejecución. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Usar un contrato de tiempo y materiales con controles",
+    "Precio fijo sin mecanismo de cambio",
+    "Contrato verbal",
+    "Eliminar los entregables"
+   ],
+   "e": "Tiempo y materiales ofrece flexibilidad, aunque requiere controlar costos y trabajo autorizado.",
+   "w": [
+    "No satisface el requisito principal: precio fijo sin mecanismo de cambio.",
+    "No es la opción adecuada porque contrato verbal.",
+    "No resuelve el escenario descrito: eliminar los entregables."
+   ],
+   "df": "m",
+   "t": "process-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-021-4",
+   "d": "process",
+   "r": [
+    "eco-process-t05"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el alcance sea incierto y cambie durante la ejecución. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Usar un contrato de tiempo y materiales con controles",
+    "Precio fijo sin mecanismo de cambio",
+    "Contrato verbal",
+    "Eliminar los entregables"
+   ],
+   "e": "Tiempo y materiales ofrece flexibilidad, aunque requiere controlar costos y trabajo autorizado.",
+   "w": [
+    "No satisface el requisito principal: precio fijo sin mecanismo de cambio.",
+    "No es la opción adecuada porque contrato verbal.",
+    "No resuelve el escenario descrito: eliminar los entregables."
+   ],
+   "df": "m",
+   "t": "process-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-022-1",
+   "d": "process",
+   "r": [
+    "eco-process-t06"
+   ],
+   "q": "Una organización necesita que el costo real supere al valor del trabajo completado. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Analizar el CPI y tomar acciones correctivas",
+    "Declarar el proyecto saludable sin medir",
+    "Cambiar el alcance sin aprobación",
+    "Eliminar los costos del registro"
+   ],
+   "e": "Un CPI menor que uno indica ineficiencia de costo y requiere análisis.",
+   "w": [
+    "No satisface el requisito principal: declarar el proyecto saludable sin medir.",
+    "No es la opción adecuada porque cambiar el alcance sin aprobación.",
+    "No resuelve el escenario descrito: eliminar los costos del registro."
+   ],
+   "df": "m",
+   "t": "process-t06",
+   "a": "p"
+  },
+  {
+   "id": "mass-022-2",
+   "d": "process",
+   "r": [
+    "eco-process-t06"
+   ],
+   "q": "Durante el diseño de una solución se establece que el costo real supere al valor del trabajo completado. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Analizar el CPI y tomar acciones correctivas",
+    "Declarar el proyecto saludable sin medir",
+    "Cambiar el alcance sin aprobación",
+    "Eliminar los costos del registro"
+   ],
+   "e": "Un CPI menor que uno indica ineficiencia de costo y requiere análisis.",
+   "w": [
+    "No satisface el requisito principal: declarar el proyecto saludable sin medir.",
+    "No es la opción adecuada porque cambiar el alcance sin aprobación.",
+    "No resuelve el escenario descrito: eliminar los costos del registro."
+   ],
+   "df": "m",
+   "t": "process-t06",
+   "a": "p"
+  },
+  {
+   "id": "mass-022-3",
+   "d": "process",
+   "r": [
+    "eco-process-t06"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el costo real supere al valor del trabajo completado. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Analizar el CPI y tomar acciones correctivas",
+    "Declarar el proyecto saludable sin medir",
+    "Cambiar el alcance sin aprobación",
+    "Eliminar los costos del registro"
+   ],
+   "e": "Un CPI menor que uno indica ineficiencia de costo y requiere análisis.",
+   "w": [
+    "No satisface el requisito principal: declarar el proyecto saludable sin medir.",
+    "No es la opción adecuada porque cambiar el alcance sin aprobación.",
+    "No resuelve el escenario descrito: eliminar los costos del registro."
+   ],
+   "df": "m",
+   "t": "process-t06",
+   "a": "p"
+  },
+  {
+   "id": "mass-022-4",
+   "d": "process",
+   "r": [
+    "eco-process-t06"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el costo real supere al valor del trabajo completado. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Analizar el CPI y tomar acciones correctivas",
+    "Declarar el proyecto saludable sin medir",
+    "Cambiar el alcance sin aprobación",
+    "Eliminar los costos del registro"
+   ],
+   "e": "Un CPI menor que uno indica ineficiencia de costo y requiere análisis.",
+   "w": [
+    "No satisface el requisito principal: declarar el proyecto saludable sin medir.",
+    "No es la opción adecuada porque cambiar el alcance sin aprobación.",
+    "No resuelve el escenario descrito: eliminar los costos del registro."
+   ],
+   "df": "m",
+   "t": "process-t06",
+   "a": "p"
+  },
+  {
+   "id": "mass-023-1",
+   "d": "process",
+   "r": [
+    "eco-process-t07"
+   ],
+   "q": "Una organización necesita que se quiera evitar defectos en lugar de detectarlos al final. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Invertir en prevención y procesos de calidad",
+    "Probar solo al final",
+    "Aceptar defectos sin análisis",
+    "Eliminar criterios de aceptación"
+   ],
+   "e": "La prevención reduce la probabilidad de que aparezcan defectos.",
+   "w": [
+    "No satisface el requisito principal: probar solo al final.",
+    "No es la opción adecuada porque aceptar defectos sin análisis.",
+    "No resuelve el escenario descrito: eliminar criterios de aceptación."
+   ],
+   "df": "m",
+   "t": "process-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-023-2",
+   "d": "process",
+   "r": [
+    "eco-process-t07"
+   ],
+   "q": "Durante el diseño de una solución se establece que se quiera evitar defectos en lugar de detectarlos al final. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Invertir en prevención y procesos de calidad",
+    "Probar solo al final",
+    "Aceptar defectos sin análisis",
+    "Eliminar criterios de aceptación"
+   ],
+   "e": "La prevención reduce la probabilidad de que aparezcan defectos.",
+   "w": [
+    "No satisface el requisito principal: probar solo al final.",
+    "No es la opción adecuada porque aceptar defectos sin análisis.",
+    "No resuelve el escenario descrito: eliminar criterios de aceptación."
+   ],
+   "df": "m",
+   "t": "process-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-023-3",
+   "d": "process",
+   "r": [
+    "eco-process-t07"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que se quiera evitar defectos en lugar de detectarlos al final. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Invertir en prevención y procesos de calidad",
+    "Probar solo al final",
+    "Aceptar defectos sin análisis",
+    "Eliminar criterios de aceptación"
+   ],
+   "e": "La prevención reduce la probabilidad de que aparezcan defectos.",
+   "w": [
+    "No satisface el requisito principal: probar solo al final.",
+    "No es la opción adecuada porque aceptar defectos sin análisis.",
+    "No resuelve el escenario descrito: eliminar criterios de aceptación."
+   ],
+   "df": "m",
+   "t": "process-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-023-4",
+   "d": "process",
+   "r": [
+    "eco-process-t07"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que se quiera evitar defectos en lugar de detectarlos al final. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Invertir en prevención y procesos de calidad",
+    "Probar solo al final",
+    "Aceptar defectos sin análisis",
+    "Eliminar criterios de aceptación"
+   ],
+   "e": "La prevención reduce la probabilidad de que aparezcan defectos.",
+   "w": [
+    "No satisface el requisito principal: probar solo al final.",
+    "No es la opción adecuada porque aceptar defectos sin análisis.",
+    "No resuelve el escenario descrito: eliminar criterios de aceptación."
+   ],
+   "df": "m",
+   "t": "process-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-024-1",
+   "d": "process",
+   "r": [
+    "eco-process-t08"
+   ],
+   "q": "Una organización necesita que una actividad sin holgura se retrase. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Analizar el impacto en la ruta crítica y actualizar la previsión",
+    "Suponer que no afecta al fin",
+    "Eliminar la actividad sin análisis",
+    "Cambiar el presupuesto únicamente"
+   ],
+   "e": "Un retraso en la ruta crítica puede retrasar la fecha final.",
+   "w": [
+    "No satisface el requisito principal: suponer que no afecta al fin.",
+    "No es la opción adecuada porque eliminar la actividad sin análisis.",
+    "No resuelve el escenario descrito: cambiar el presupuesto únicamente."
+   ],
+   "df": "m",
+   "t": "process-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-024-2",
+   "d": "process",
+   "r": [
+    "eco-process-t08"
+   ],
+   "q": "Durante el diseño de una solución se establece que una actividad sin holgura se retrase. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Analizar el impacto en la ruta crítica y actualizar la previsión",
+    "Suponer que no afecta al fin",
+    "Eliminar la actividad sin análisis",
+    "Cambiar el presupuesto únicamente"
+   ],
+   "e": "Un retraso en la ruta crítica puede retrasar la fecha final.",
+   "w": [
+    "No satisface el requisito principal: suponer que no afecta al fin.",
+    "No es la opción adecuada porque eliminar la actividad sin análisis.",
+    "No resuelve el escenario descrito: cambiar el presupuesto únicamente."
+   ],
+   "df": "m",
+   "t": "process-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-024-3",
+   "d": "process",
+   "r": [
+    "eco-process-t08"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una actividad sin holgura se retrase. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Analizar el impacto en la ruta crítica y actualizar la previsión",
+    "Suponer que no afecta al fin",
+    "Eliminar la actividad sin análisis",
+    "Cambiar el presupuesto únicamente"
+   ],
+   "e": "Un retraso en la ruta crítica puede retrasar la fecha final.",
+   "w": [
+    "No satisface el requisito principal: suponer que no afecta al fin.",
+    "No es la opción adecuada porque eliminar la actividad sin análisis.",
+    "No resuelve el escenario descrito: cambiar el presupuesto únicamente."
+   ],
+   "df": "m",
+   "t": "process-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-024-4",
+   "d": "process",
+   "r": [
+    "eco-process-t08"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una actividad sin holgura se retrase. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Analizar el impacto en la ruta crítica y actualizar la previsión",
+    "Suponer que no afecta al fin",
+    "Eliminar la actividad sin análisis",
+    "Cambiar el presupuesto únicamente"
+   ],
+   "e": "Un retraso en la ruta crítica puede retrasar la fecha final.",
+   "w": [
+    "No satisface el requisito principal: suponer que no afecta al fin.",
+    "No es la opción adecuada porque eliminar la actividad sin análisis.",
+    "No resuelve el escenario descrito: cambiar el presupuesto únicamente."
+   ],
+   "df": "m",
+   "t": "process-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-025-1",
+   "d": "process",
+   "r": [
+    "eco-process-t09"
+   ],
+   "q": "Una organización necesita que el desempeño real se aparte de las líneas base. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Analizar la causa y actualizar las previsiones con datos",
+    "Ocultar la desviación",
+    "Reiniciar todos los planes",
+    "Cambiar la línea base sin aprobación"
+   ],
+   "e": "Las previsiones deben reflejar datos y las líneas base solo cambian mediante control.",
+   "w": [
+    "No satisface el requisito principal: ocultar la desviación.",
+    "No es la opción adecuada porque reiniciar todos los planes.",
+    "No resuelve el escenario descrito: cambiar la línea base sin aprobación."
+   ],
+   "df": "m",
+   "t": "process-t09",
+   "a": "p"
+  },
+  {
+   "id": "mass-025-2",
+   "d": "process",
+   "r": [
+    "eco-process-t09"
+   ],
+   "q": "Durante el diseño de una solución se establece que el desempeño real se aparte de las líneas base. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Analizar la causa y actualizar las previsiones con datos",
+    "Ocultar la desviación",
+    "Reiniciar todos los planes",
+    "Cambiar la línea base sin aprobación"
+   ],
+   "e": "Las previsiones deben reflejar datos y las líneas base solo cambian mediante control.",
+   "w": [
+    "No satisface el requisito principal: ocultar la desviación.",
+    "No es la opción adecuada porque reiniciar todos los planes.",
+    "No resuelve el escenario descrito: cambiar la línea base sin aprobación."
+   ],
+   "df": "m",
+   "t": "process-t09",
+   "a": "p"
+  },
+  {
+   "id": "mass-025-3",
+   "d": "process",
+   "r": [
+    "eco-process-t09"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el desempeño real se aparte de las líneas base. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Analizar la causa y actualizar las previsiones con datos",
+    "Ocultar la desviación",
+    "Reiniciar todos los planes",
+    "Cambiar la línea base sin aprobación"
+   ],
+   "e": "Las previsiones deben reflejar datos y las líneas base solo cambian mediante control.",
+   "w": [
+    "No satisface el requisito principal: ocultar la desviación.",
+    "No es la opción adecuada porque reiniciar todos los planes.",
+    "No resuelve el escenario descrito: cambiar la línea base sin aprobación."
+   ],
+   "df": "m",
+   "t": "process-t09",
+   "a": "p"
+  },
+  {
+   "id": "mass-025-4",
+   "d": "process",
+   "r": [
+    "eco-process-t09"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el desempeño real se aparte de las líneas base. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Analizar la causa y actualizar las previsiones con datos",
+    "Ocultar la desviación",
+    "Reiniciar todos los planes",
+    "Cambiar la línea base sin aprobación"
+   ],
+   "e": "Las previsiones deben reflejar datos y las líneas base solo cambian mediante control.",
+   "w": [
+    "No satisface el requisito principal: ocultar la desviación.",
+    "No es la opción adecuada porque reiniciar todos los planes.",
+    "No resuelve el escenario descrito: cambiar la línea base sin aprobación."
+   ],
+   "df": "m",
+   "t": "process-t09",
+   "a": "p"
+  },
+  {
+   "id": "mass-026-1",
+   "d": "process",
+   "r": [
+    "eco-process-t10"
+   ],
+   "q": "Una organización necesita que los entregables hayan sido aceptados formalmente. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Cerrar el proyecto, archivar registros y capturar lecciones",
+    "Iniciar trabajo no autorizado",
+    "Eliminar el registro de riesgos",
+    "Liberar recursos sin documentar"
+   ],
+   "e": "El cierre confirma aceptación, conserva conocimiento y libera recursos.",
+   "w": [
+    "No satisface el requisito principal: iniciar trabajo no autorizado.",
+    "No es la opción adecuada porque eliminar el registro de riesgos.",
+    "No resuelve el escenario descrito: liberar recursos sin documentar."
+   ],
+   "df": "m",
+   "t": "process-t10",
+   "a": "p"
+  },
+  {
+   "id": "mass-026-2",
+   "d": "process",
+   "r": [
+    "eco-process-t10"
+   ],
+   "q": "Durante el diseño de una solución se establece que los entregables hayan sido aceptados formalmente. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Cerrar el proyecto, archivar registros y capturar lecciones",
+    "Iniciar trabajo no autorizado",
+    "Eliminar el registro de riesgos",
+    "Liberar recursos sin documentar"
+   ],
+   "e": "El cierre confirma aceptación, conserva conocimiento y libera recursos.",
+   "w": [
+    "No satisface el requisito principal: iniciar trabajo no autorizado.",
+    "No es la opción adecuada porque eliminar el registro de riesgos.",
+    "No resuelve el escenario descrito: liberar recursos sin documentar."
+   ],
+   "df": "m",
+   "t": "process-t10",
+   "a": "p"
+  },
+  {
+   "id": "mass-026-3",
+   "d": "process",
+   "r": [
+    "eco-process-t10"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los entregables hayan sido aceptados formalmente. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Cerrar el proyecto, archivar registros y capturar lecciones",
+    "Iniciar trabajo no autorizado",
+    "Eliminar el registro de riesgos",
+    "Liberar recursos sin documentar"
+   ],
+   "e": "El cierre confirma aceptación, conserva conocimiento y libera recursos.",
+   "w": [
+    "No satisface el requisito principal: iniciar trabajo no autorizado.",
+    "No es la opción adecuada porque eliminar el registro de riesgos.",
+    "No resuelve el escenario descrito: liberar recursos sin documentar."
+   ],
+   "df": "m",
+   "t": "process-t10",
+   "a": "p"
+  },
+  {
+   "id": "mass-026-4",
+   "d": "process",
+   "r": [
+    "eco-process-t10"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que los entregables hayan sido aceptados formalmente. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Cerrar el proyecto, archivar registros y capturar lecciones",
+    "Iniciar trabajo no autorizado",
+    "Eliminar el registro de riesgos",
+    "Liberar recursos sin documentar"
+   ],
+   "e": "El cierre confirma aceptación, conserva conocimiento y libera recursos.",
+   "w": [
+    "No satisface el requisito principal: iniciar trabajo no autorizado.",
+    "No es la opción adecuada porque eliminar el registro de riesgos.",
+    "No resuelve el escenario descrito: liberar recursos sin documentar."
+   ],
+   "df": "m",
+   "t": "process-t10",
+   "a": "p"
+  },
+  {
+   "id": "mass-027-1",
+   "d": "process",
+   "r": [
+    "eco-process-t03"
+   ],
+   "q": "Una organización necesita que el producto necesite validación frecuente de usuarios para reducir riesgo de construir lo incorrecto. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Entregar incrementos y obtener retroalimentación temprana",
+    "Esperar hasta el final para mostrar el producto",
+    "Evitar demostraciones",
+    "Congelar toda retroalimentación"
+   ],
+   "e": "Los incrementos y la retroalimentación reducen el riesgo de desalineación.",
+   "w": [
+    "No satisface el requisito principal: esperar hasta el final para mostrar el producto.",
+    "No es la opción adecuada porque evitar demostraciones.",
+    "No resuelve el escenario descrito: congelar toda retroalimentación."
+   ],
+   "df": "m",
+   "t": "process-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-027-2",
+   "d": "process",
+   "r": [
+    "eco-process-t03"
+   ],
+   "q": "Durante el diseño de una solución se establece que el producto necesite validación frecuente de usuarios para reducir riesgo de construir lo incorrecto. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Entregar incrementos y obtener retroalimentación temprana",
+    "Esperar hasta el final para mostrar el producto",
+    "Evitar demostraciones",
+    "Congelar toda retroalimentación"
+   ],
+   "e": "Los incrementos y la retroalimentación reducen el riesgo de desalineación.",
+   "w": [
+    "No satisface el requisito principal: esperar hasta el final para mostrar el producto.",
+    "No es la opción adecuada porque evitar demostraciones.",
+    "No resuelve el escenario descrito: congelar toda retroalimentación."
+   ],
+   "df": "m",
+   "t": "process-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-027-3",
+   "d": "process",
+   "r": [
+    "eco-process-t03"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el producto necesite validación frecuente de usuarios para reducir riesgo de construir lo incorrecto. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Entregar incrementos y obtener retroalimentación temprana",
+    "Esperar hasta el final para mostrar el producto",
+    "Evitar demostraciones",
+    "Congelar toda retroalimentación"
+   ],
+   "e": "Los incrementos y la retroalimentación reducen el riesgo de desalineación.",
+   "w": [
+    "No satisface el requisito principal: esperar hasta el final para mostrar el producto.",
+    "No es la opción adecuada porque evitar demostraciones.",
+    "No resuelve el escenario descrito: congelar toda retroalimentación."
+   ],
+   "df": "m",
+   "t": "process-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-027-4",
+   "d": "process",
+   "r": [
+    "eco-process-t03"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el producto necesite validación frecuente de usuarios para reducir riesgo de construir lo incorrecto. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Entregar incrementos y obtener retroalimentación temprana",
+    "Esperar hasta el final para mostrar el producto",
+    "Evitar demostraciones",
+    "Congelar toda retroalimentación"
+   ],
+   "e": "Los incrementos y la retroalimentación reducen el riesgo de desalineación.",
+   "w": [
+    "No satisface el requisito principal: esperar hasta el final para mostrar el producto.",
+    "No es la opción adecuada porque evitar demostraciones.",
+    "No resuelve el escenario descrito: congelar toda retroalimentación."
+   ],
+   "df": "m",
+   "t": "process-t03",
+   "a": "a"
+  },
+  {
+   "id": "mass-028-1",
+   "d": "process",
+   "r": [
+    "eco-process-t04"
+   ],
+   "q": "Una organización necesita que la capacidad del equipo sea menor que la demanda planificada. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Repriorizar el trabajo y ajustar el compromiso",
+    "Comprometer todo sin revisar capacidad",
+    "Añadir horas indefinidamente",
+    "Eliminar la planificación"
+   ],
+   "e": "El compromiso debe reflejar capacidad y prioridades reales.",
+   "w": [
+    "No satisface el requisito principal: comprometer todo sin revisar capacidad.",
+    "No es la opción adecuada porque añadir horas indefinidamente.",
+    "No resuelve el escenario descrito: eliminar la planificación."
+   ],
+   "df": "m",
+   "t": "process-t04",
+   "a": "a"
+  },
+  {
+   "id": "mass-028-2",
+   "d": "process",
+   "r": [
+    "eco-process-t04"
+   ],
+   "q": "Durante el diseño de una solución se establece que la capacidad del equipo sea menor que la demanda planificada. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Repriorizar el trabajo y ajustar el compromiso",
+    "Comprometer todo sin revisar capacidad",
+    "Añadir horas indefinidamente",
+    "Eliminar la planificación"
+   ],
+   "e": "El compromiso debe reflejar capacidad y prioridades reales.",
+   "w": [
+    "No satisface el requisito principal: comprometer todo sin revisar capacidad.",
+    "No es la opción adecuada porque añadir horas indefinidamente.",
+    "No resuelve el escenario descrito: eliminar la planificación."
+   ],
+   "df": "m",
+   "t": "process-t04",
+   "a": "a"
+  },
+  {
+   "id": "mass-028-3",
+   "d": "process",
+   "r": [
+    "eco-process-t04"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que la capacidad del equipo sea menor que la demanda planificada. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Repriorizar el trabajo y ajustar el compromiso",
+    "Comprometer todo sin revisar capacidad",
+    "Añadir horas indefinidamente",
+    "Eliminar la planificación"
+   ],
+   "e": "El compromiso debe reflejar capacidad y prioridades reales.",
+   "w": [
+    "No satisface el requisito principal: comprometer todo sin revisar capacidad.",
+    "No es la opción adecuada porque añadir horas indefinidamente.",
+    "No resuelve el escenario descrito: eliminar la planificación."
+   ],
+   "df": "m",
+   "t": "process-t04",
+   "a": "a"
+  },
+  {
+   "id": "mass-028-4",
+   "d": "process",
+   "r": [
+    "eco-process-t04"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que la capacidad del equipo sea menor que la demanda planificada. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Repriorizar el trabajo y ajustar el compromiso",
+    "Comprometer todo sin revisar capacidad",
+    "Añadir horas indefinidamente",
+    "Eliminar la planificación"
+   ],
+   "e": "El compromiso debe reflejar capacidad y prioridades reales.",
+   "w": [
+    "No satisface el requisito principal: comprometer todo sin revisar capacidad.",
+    "No es la opción adecuada porque añadir horas indefinidamente.",
+    "No resuelve el escenario descrito: eliminar la planificación."
+   ],
+   "df": "m",
+   "t": "process-t04",
+   "a": "a"
+  },
+  {
+   "id": "mass-029-1",
+   "d": "process",
+   "r": [
+    "eco-process-t07"
+   ],
+   "q": "Una organización necesita que una prueba automatizada falle después de un cambio. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Analizar la causa, corregir y confirmar el impacto antes de aceptar",
+    "Ignorarla si el cambio parece pequeño",
+    "Borrar la prueba",
+    "Aprobar sin investigar"
+   ],
+   "e": "La calidad exige entender el fallo y verificar que el cambio no rompe requisitos.",
+   "w": [
+    "No satisface el requisito principal: ignorarla si el cambio parece pequeño.",
+    "No es la opción adecuada porque borrar la prueba.",
+    "No resuelve el escenario descrito: aprobar sin investigar."
+   ],
+   "df": "m",
+   "t": "process-t07",
+   "a": "a"
+  },
+  {
+   "id": "mass-029-2",
+   "d": "process",
+   "r": [
+    "eco-process-t07"
+   ],
+   "q": "Durante el diseño de una solución se establece que una prueba automatizada falle después de un cambio. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Analizar la causa, corregir y confirmar el impacto antes de aceptar",
+    "Ignorarla si el cambio parece pequeño",
+    "Borrar la prueba",
+    "Aprobar sin investigar"
+   ],
+   "e": "La calidad exige entender el fallo y verificar que el cambio no rompe requisitos.",
+   "w": [
+    "No satisface el requisito principal: ignorarla si el cambio parece pequeño.",
+    "No es la opción adecuada porque borrar la prueba.",
+    "No resuelve el escenario descrito: aprobar sin investigar."
+   ],
+   "df": "m",
+   "t": "process-t07",
+   "a": "a"
+  },
+  {
+   "id": "mass-029-3",
+   "d": "process",
+   "r": [
+    "eco-process-t07"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una prueba automatizada falle después de un cambio. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Analizar la causa, corregir y confirmar el impacto antes de aceptar",
+    "Ignorarla si el cambio parece pequeño",
+    "Borrar la prueba",
+    "Aprobar sin investigar"
+   ],
+   "e": "La calidad exige entender el fallo y verificar que el cambio no rompe requisitos.",
+   "w": [
+    "No satisface el requisito principal: ignorarla si el cambio parece pequeño.",
+    "No es la opción adecuada porque borrar la prueba.",
+    "No resuelve el escenario descrito: aprobar sin investigar."
+   ],
+   "df": "m",
+   "t": "process-t07",
+   "a": "a"
+  },
+  {
+   "id": "mass-029-4",
+   "d": "process",
+   "r": [
+    "eco-process-t07"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una prueba automatizada falle después de un cambio. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Analizar la causa, corregir y confirmar el impacto antes de aceptar",
+    "Ignorarla si el cambio parece pequeño",
+    "Borrar la prueba",
+    "Aprobar sin investigar"
+   ],
+   "e": "La calidad exige entender el fallo y verificar que el cambio no rompe requisitos.",
+   "w": [
+    "No satisface el requisito principal: ignorarla si el cambio parece pequeño.",
+    "No es la opción adecuada porque borrar la prueba.",
+    "No resuelve el escenario descrito: aprobar sin investigar."
+   ],
+   "df": "m",
+   "t": "process-t07",
+   "a": "a"
+  },
+  {
+   "id": "mass-030-1",
+   "d": "process",
+   "r": [
+    "eco-process-t08"
+   ],
+   "q": "Una organización necesita que varias actividades puedan solaparse para reducir duración con riesgo aceptado. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Evaluar fast tracking y sus riesgos antes de aprobarlo",
+    "Solaparlas siempre sin análisis",
+    "Aumentar el alcance",
+    "Eliminar dependencias del cronograma"
+   ],
+   "e": "Fast tracking puede reducir duración, pero aumenta riesgos y debe evaluarse.",
+   "w": [
+    "No satisface el requisito principal: solaparlas siempre sin análisis.",
+    "No es la opción adecuada porque aumentar el alcance.",
+    "No resuelve el escenario descrito: eliminar dependencias del cronograma."
+   ],
+   "df": "m",
+   "t": "process-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-030-2",
+   "d": "process",
+   "r": [
+    "eco-process-t08"
+   ],
+   "q": "Durante el diseño de una solución se establece que varias actividades puedan solaparse para reducir duración con riesgo aceptado. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Evaluar fast tracking y sus riesgos antes de aprobarlo",
+    "Solaparlas siempre sin análisis",
+    "Aumentar el alcance",
+    "Eliminar dependencias del cronograma"
+   ],
+   "e": "Fast tracking puede reducir duración, pero aumenta riesgos y debe evaluarse.",
+   "w": [
+    "No satisface el requisito principal: solaparlas siempre sin análisis.",
+    "No es la opción adecuada porque aumentar el alcance.",
+    "No resuelve el escenario descrito: eliminar dependencias del cronograma."
+   ],
+   "df": "m",
+   "t": "process-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-030-3",
+   "d": "process",
+   "r": [
+    "eco-process-t08"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que varias actividades puedan solaparse para reducir duración con riesgo aceptado. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Evaluar fast tracking y sus riesgos antes de aprobarlo",
+    "Solaparlas siempre sin análisis",
+    "Aumentar el alcance",
+    "Eliminar dependencias del cronograma"
+   ],
+   "e": "Fast tracking puede reducir duración, pero aumenta riesgos y debe evaluarse.",
+   "w": [
+    "No satisface el requisito principal: solaparlas siempre sin análisis.",
+    "No es la opción adecuada porque aumentar el alcance.",
+    "No resuelve el escenario descrito: eliminar dependencias del cronograma."
+   ],
+   "df": "m",
+   "t": "process-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-030-4",
+   "d": "process",
+   "r": [
+    "eco-process-t08"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que varias actividades puedan solaparse para reducir duración con riesgo aceptado. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Evaluar fast tracking y sus riesgos antes de aprobarlo",
+    "Solaparlas siempre sin análisis",
+    "Aumentar el alcance",
+    "Eliminar dependencias del cronograma"
+   ],
+   "e": "Fast tracking puede reducir duración, pero aumenta riesgos y debe evaluarse.",
+   "w": [
+    "No satisface el requisito principal: solaparlas siempre sin análisis.",
+    "No es la opción adecuada porque aumentar el alcance.",
+    "No resuelve el escenario descrito: eliminar dependencias del cronograma."
+   ],
+   "df": "m",
+   "t": "process-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-031-1",
+   "d": "process",
+   "r": [
+    "eco-process-t09"
+   ],
+   "q": "Una organización necesita que un indicador muestre una tendencia negativa durante varias mediciones. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Investigar la tendencia y actuar antes de que afecte al resultado",
+    "Esperar a que incumpla al final",
+    "Cambiar el indicador",
+    "Ignorar la tendencia"
+   ],
+   "e": "Las tendencias permiten actuar preventivamente antes de un incumplimiento.",
+   "w": [
+    "No satisface el requisito principal: esperar a que incumpla al final.",
+    "No es la opción adecuada porque cambiar el indicador.",
+    "No resuelve el escenario descrito: ignorar la tendencia."
+   ],
+   "df": "m",
+   "t": "process-t09",
+   "a": "p"
+  },
+  {
+   "id": "mass-031-2",
+   "d": "process",
+   "r": [
+    "eco-process-t09"
+   ],
+   "q": "Durante el diseño de una solución se establece que un indicador muestre una tendencia negativa durante varias mediciones. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Investigar la tendencia y actuar antes de que afecte al resultado",
+    "Esperar a que incumpla al final",
+    "Cambiar el indicador",
+    "Ignorar la tendencia"
+   ],
+   "e": "Las tendencias permiten actuar preventivamente antes de un incumplimiento.",
+   "w": [
+    "No satisface el requisito principal: esperar a que incumpla al final.",
+    "No es la opción adecuada porque cambiar el indicador.",
+    "No resuelve el escenario descrito: ignorar la tendencia."
+   ],
+   "df": "m",
+   "t": "process-t09",
+   "a": "p"
+  },
+  {
+   "id": "mass-031-3",
+   "d": "process",
+   "r": [
+    "eco-process-t09"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un indicador muestre una tendencia negativa durante varias mediciones. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Investigar la tendencia y actuar antes de que afecte al resultado",
+    "Esperar a que incumpla al final",
+    "Cambiar el indicador",
+    "Ignorar la tendencia"
+   ],
+   "e": "Las tendencias permiten actuar preventivamente antes de un incumplimiento.",
+   "w": [
+    "No satisface el requisito principal: esperar a que incumpla al final.",
+    "No es la opción adecuada porque cambiar el indicador.",
+    "No resuelve el escenario descrito: ignorar la tendencia."
+   ],
+   "df": "m",
+   "t": "process-t09",
+   "a": "p"
+  },
+  {
+   "id": "mass-031-4",
+   "d": "process",
+   "r": [
+    "eco-process-t09"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un indicador muestre una tendencia negativa durante varias mediciones. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Investigar la tendencia y actuar antes de que afecte al resultado",
+    "Esperar a que incumpla al final",
+    "Cambiar el indicador",
+    "Ignorar la tendencia"
+   ],
+   "e": "Las tendencias permiten actuar preventivamente antes de un incumplimiento.",
+   "w": [
+    "No satisface el requisito principal: esperar a que incumpla al final.",
+    "No es la opción adecuada porque cambiar el indicador.",
+    "No resuelve el escenario descrito: ignorar la tendencia."
+   ],
+   "df": "m",
+   "t": "process-t09",
+   "a": "p"
+  },
+  {
+   "id": "mass-032-1",
+   "d": "process",
+   "r": [
+    "eco-process-t01"
+   ],
+   "q": "Una organización necesita que un proyecto híbrido necesite combinar planificación predictiva con entregas iterativas. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Definir interfaces, responsabilidades y cadencias de ambos enfoques",
+    "Usar solo ceremonias sin plan",
+    "Eliminar la gobernanza predictiva",
+    "Dejar que cada grupo trabaje sin integración"
+   ],
+   "e": "Un enfoque híbrido requiere integrar prácticas y responsabilidades de ambos modelos.",
+   "w": [
+    "No satisface el requisito principal: usar solo ceremonias sin plan.",
+    "No es la opción adecuada porque eliminar la gobernanza predictiva.",
+    "No resuelve el escenario descrito: dejar que cada grupo trabaje sin integración."
+   ],
+   "df": "m",
+   "t": "process-t01",
+   "a": "h"
+  },
+  {
+   "id": "mass-032-2",
+   "d": "process",
+   "r": [
+    "eco-process-t01"
+   ],
+   "q": "Durante el diseño de una solución se establece que un proyecto híbrido necesite combinar planificación predictiva con entregas iterativas. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Definir interfaces, responsabilidades y cadencias de ambos enfoques",
+    "Usar solo ceremonias sin plan",
+    "Eliminar la gobernanza predictiva",
+    "Dejar que cada grupo trabaje sin integración"
+   ],
+   "e": "Un enfoque híbrido requiere integrar prácticas y responsabilidades de ambos modelos.",
+   "w": [
+    "No satisface el requisito principal: usar solo ceremonias sin plan.",
+    "No es la opción adecuada porque eliminar la gobernanza predictiva.",
+    "No resuelve el escenario descrito: dejar que cada grupo trabaje sin integración."
+   ],
+   "df": "m",
+   "t": "process-t01",
+   "a": "h"
+  },
+  {
+   "id": "mass-032-3",
+   "d": "process",
+   "r": [
+    "eco-process-t01"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un proyecto híbrido necesite combinar planificación predictiva con entregas iterativas. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Definir interfaces, responsabilidades y cadencias de ambos enfoques",
+    "Usar solo ceremonias sin plan",
+    "Eliminar la gobernanza predictiva",
+    "Dejar que cada grupo trabaje sin integración"
+   ],
+   "e": "Un enfoque híbrido requiere integrar prácticas y responsabilidades de ambos modelos.",
+   "w": [
+    "No satisface el requisito principal: usar solo ceremonias sin plan.",
+    "No es la opción adecuada porque eliminar la gobernanza predictiva.",
+    "No resuelve el escenario descrito: dejar que cada grupo trabaje sin integración."
+   ],
+   "df": "m",
+   "t": "process-t01",
+   "a": "h"
+  },
+  {
+   "id": "mass-032-4",
+   "d": "process",
+   "r": [
+    "eco-process-t01"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un proyecto híbrido necesite combinar planificación predictiva con entregas iterativas. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Definir interfaces, responsabilidades y cadencias de ambos enfoques",
+    "Usar solo ceremonias sin plan",
+    "Eliminar la gobernanza predictiva",
+    "Dejar que cada grupo trabaje sin integración"
+   ],
+   "e": "Un enfoque híbrido requiere integrar prácticas y responsabilidades de ambos modelos.",
+   "w": [
+    "No satisface el requisito principal: usar solo ceremonias sin plan.",
+    "No es la opción adecuada porque eliminar la gobernanza predictiva.",
+    "No resuelve el escenario descrito: dejar que cada grupo trabaje sin integración."
+   ],
+   "df": "m",
+   "t": "process-t01",
+   "a": "h"
+  },
+  {
+   "id": "mass-033-1",
+   "d": "process",
+   "r": [
+    "eco-process-t06"
+   ],
+   "q": "Una organización necesita que una estimación inicial tenga incertidumbre y el equipo necesite explicitar supuestos. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Documentar supuestos, rangos y reservas de contingencia",
+    "Presentar una cifra exacta sin supuestos",
+    "Ocultar la incertidumbre",
+    "Eliminar la reserva"
+   ],
+   "e": "Explicitar incertidumbre mejora la calidad de la estimación y de la decisión.",
+   "w": [
+    "No satisface el requisito principal: presentar una cifra exacta sin supuestos.",
+    "No es la opción adecuada porque ocultar la incertidumbre.",
+    "No resuelve el escenario descrito: eliminar la reserva."
+   ],
+   "df": "m",
+   "t": "process-t06",
+   "a": "p"
+  },
+  {
+   "id": "mass-033-2",
+   "d": "process",
+   "r": [
+    "eco-process-t06"
+   ],
+   "q": "Durante el diseño de una solución se establece que una estimación inicial tenga incertidumbre y el equipo necesite explicitar supuestos. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Documentar supuestos, rangos y reservas de contingencia",
+    "Presentar una cifra exacta sin supuestos",
+    "Ocultar la incertidumbre",
+    "Eliminar la reserva"
+   ],
+   "e": "Explicitar incertidumbre mejora la calidad de la estimación y de la decisión.",
+   "w": [
+    "No satisface el requisito principal: presentar una cifra exacta sin supuestos.",
+    "No es la opción adecuada porque ocultar la incertidumbre.",
+    "No resuelve el escenario descrito: eliminar la reserva."
+   ],
+   "df": "m",
+   "t": "process-t06",
+   "a": "p"
+  },
+  {
+   "id": "mass-033-3",
+   "d": "process",
+   "r": [
+    "eco-process-t06"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una estimación inicial tenga incertidumbre y el equipo necesite explicitar supuestos. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Documentar supuestos, rangos y reservas de contingencia",
+    "Presentar una cifra exacta sin supuestos",
+    "Ocultar la incertidumbre",
+    "Eliminar la reserva"
+   ],
+   "e": "Explicitar incertidumbre mejora la calidad de la estimación y de la decisión.",
+   "w": [
+    "No satisface el requisito principal: presentar una cifra exacta sin supuestos.",
+    "No es la opción adecuada porque ocultar la incertidumbre.",
+    "No resuelve el escenario descrito: eliminar la reserva."
+   ],
+   "df": "m",
+   "t": "process-t06",
+   "a": "p"
+  },
+  {
+   "id": "mass-033-4",
+   "d": "process",
+   "r": [
+    "eco-process-t06"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una estimación inicial tenga incertidumbre y el equipo necesite explicitar supuestos. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Documentar supuestos, rangos y reservas de contingencia",
+    "Presentar una cifra exacta sin supuestos",
+    "Ocultar la incertidumbre",
+    "Eliminar la reserva"
+   ],
+   "e": "Explicitar incertidumbre mejora la calidad de la estimación y de la decisión.",
+   "w": [
+    "No satisface el requisito principal: presentar una cifra exacta sin supuestos.",
+    "No es la opción adecuada porque ocultar la incertidumbre.",
+    "No resuelve el escenario descrito: eliminar la reserva."
+   ],
+   "df": "m",
+   "t": "process-t06",
+   "a": "p"
+  },
+  {
+   "id": "mass-034-1",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Una organización necesita que un criterio de aceptación no pueda comprobarse objetivamente. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Reescribirlo para que sea observable y verificable",
+    "Mantenerlo ambiguo",
+    "Aprobarlo por intuición",
+    "Eliminar la aceptación"
+   ],
+   "e": "Un criterio verificable permite determinar si el entregable cumple.",
+   "w": [
+    "No satisface el requisito principal: mantenerlo ambiguo.",
+    "No es la opción adecuada porque aprobarlo por intuición.",
+    "No resuelve el escenario descrito: eliminar la aceptación."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-034-2",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Durante el diseño de una solución se establece que un criterio de aceptación no pueda comprobarse objetivamente. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Reescribirlo para que sea observable y verificable",
+    "Mantenerlo ambiguo",
+    "Aprobarlo por intuición",
+    "Eliminar la aceptación"
+   ],
+   "e": "Un criterio verificable permite determinar si el entregable cumple.",
+   "w": [
+    "No satisface el requisito principal: mantenerlo ambiguo.",
+    "No es la opción adecuada porque aprobarlo por intuición.",
+    "No resuelve el escenario descrito: eliminar la aceptación."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-034-3",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un criterio de aceptación no pueda comprobarse objetivamente. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Reescribirlo para que sea observable y verificable",
+    "Mantenerlo ambiguo",
+    "Aprobarlo por intuición",
+    "Eliminar la aceptación"
+   ],
+   "e": "Un criterio verificable permite determinar si el entregable cumple.",
+   "w": [
+    "No satisface el requisito principal: mantenerlo ambiguo.",
+    "No es la opción adecuada porque aprobarlo por intuición.",
+    "No resuelve el escenario descrito: eliminar la aceptación."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-034-4",
+   "d": "process",
+   "r": [
+    "eco-process-t02"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un criterio de aceptación no pueda comprobarse objetivamente. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Reescribirlo para que sea observable y verificable",
+    "Mantenerlo ambiguo",
+    "Aprobarlo por intuición",
+    "Eliminar la aceptación"
+   ],
+   "e": "Un criterio verificable permite determinar si el entregable cumple.",
+   "w": [
+    "No satisface el requisito principal: mantenerlo ambiguo.",
+    "No es la opción adecuada porque aprobarlo por intuición.",
+    "No resuelve el escenario descrito: eliminar la aceptación."
+   ],
+   "df": "m",
+   "t": "process-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-035-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t01"
+   ],
+   "q": "Una organización necesita que las decisiones del proyecto deban seguir límites, escalaciones y responsabilidades claros. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Definir una estructura de gobernanza",
+    "Dejar todas las decisiones sin dueño",
+    "Cambiar reglas en cada reunión",
+    "Eliminar escalaciones"
+   ],
+   "e": "La gobernanza define cómo se toman decisiones y se gestionan escalaciones.",
+   "w": [
+    "No satisface el requisito principal: dejar todas las decisiones sin dueño.",
+    "No es la opción adecuada porque cambiar reglas en cada reunión.",
+    "No resuelve el escenario descrito: eliminar escalaciones."
+   ],
+   "df": "m",
+   "t": "business-environment-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-035-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t01"
+   ],
+   "q": "Durante el diseño de una solución se establece que las decisiones del proyecto deban seguir límites, escalaciones y responsabilidades claros. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Definir una estructura de gobernanza",
+    "Dejar todas las decisiones sin dueño",
+    "Cambiar reglas en cada reunión",
+    "Eliminar escalaciones"
+   ],
+   "e": "La gobernanza define cómo se toman decisiones y se gestionan escalaciones.",
+   "w": [
+    "No satisface el requisito principal: dejar todas las decisiones sin dueño.",
+    "No es la opción adecuada porque cambiar reglas en cada reunión.",
+    "No resuelve el escenario descrito: eliminar escalaciones."
+   ],
+   "df": "m",
+   "t": "business-environment-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-035-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t01"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que las decisiones del proyecto deban seguir límites, escalaciones y responsabilidades claros. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Definir una estructura de gobernanza",
+    "Dejar todas las decisiones sin dueño",
+    "Cambiar reglas en cada reunión",
+    "Eliminar escalaciones"
+   ],
+   "e": "La gobernanza define cómo se toman decisiones y se gestionan escalaciones.",
+   "w": [
+    "No satisface el requisito principal: dejar todas las decisiones sin dueño.",
+    "No es la opción adecuada porque cambiar reglas en cada reunión.",
+    "No resuelve el escenario descrito: eliminar escalaciones."
+   ],
+   "df": "m",
+   "t": "business-environment-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-035-4",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t01"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que las decisiones del proyecto deban seguir límites, escalaciones y responsabilidades claros. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Definir una estructura de gobernanza",
+    "Dejar todas las decisiones sin dueño",
+    "Cambiar reglas en cada reunión",
+    "Eliminar escalaciones"
+   ],
+   "e": "La gobernanza define cómo se toman decisiones y se gestionan escalaciones.",
+   "w": [
+    "No satisface el requisito principal: dejar todas las decisiones sin dueño.",
+    "No es la opción adecuada porque cambiar reglas en cada reunión.",
+    "No resuelve el escenario descrito: eliminar escalaciones."
+   ],
+   "df": "m",
+   "t": "business-environment-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-036-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t02"
+   ],
+   "q": "Una organización necesita que una regulación nueva afecte un entregable en ejecución. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Evaluar el impacto y actualizar requisitos y plan de cumplimiento",
+    "Ignorarla hasta la auditoría",
+    "Eliminar el entregable sin análisis",
+    "Pedir cumplimiento informal"
+   ],
+   "e": "El cumplimiento se gestiona evaluando impacto y controlando los cambios necesarios.",
+   "w": [
+    "No satisface el requisito principal: ignorarla hasta la auditoría.",
+    "No es la opción adecuada porque eliminar el entregable sin análisis.",
+    "No resuelve el escenario descrito: pedir cumplimiento informal."
+   ],
+   "df": "m",
+   "t": "business-environment-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-036-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t02"
+   ],
+   "q": "Durante el diseño de una solución se establece que una regulación nueva afecte un entregable en ejecución. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Evaluar el impacto y actualizar requisitos y plan de cumplimiento",
+    "Ignorarla hasta la auditoría",
+    "Eliminar el entregable sin análisis",
+    "Pedir cumplimiento informal"
+   ],
+   "e": "El cumplimiento se gestiona evaluando impacto y controlando los cambios necesarios.",
+   "w": [
+    "No satisface el requisito principal: ignorarla hasta la auditoría.",
+    "No es la opción adecuada porque eliminar el entregable sin análisis.",
+    "No resuelve el escenario descrito: pedir cumplimiento informal."
+   ],
+   "df": "m",
+   "t": "business-environment-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-036-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t02"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una regulación nueva afecte un entregable en ejecución. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Evaluar el impacto y actualizar requisitos y plan de cumplimiento",
+    "Ignorarla hasta la auditoría",
+    "Eliminar el entregable sin análisis",
+    "Pedir cumplimiento informal"
+   ],
+   "e": "El cumplimiento se gestiona evaluando impacto y controlando los cambios necesarios.",
+   "w": [
+    "No satisface el requisito principal: ignorarla hasta la auditoría.",
+    "No es la opción adecuada porque eliminar el entregable sin análisis.",
+    "No resuelve el escenario descrito: pedir cumplimiento informal."
+   ],
+   "df": "m",
+   "t": "business-environment-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-036-4",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t02"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una regulación nueva afecte un entregable en ejecución. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Evaluar el impacto y actualizar requisitos y plan de cumplimiento",
+    "Ignorarla hasta la auditoría",
+    "Eliminar el entregable sin análisis",
+    "Pedir cumplimiento informal"
+   ],
+   "e": "El cumplimiento se gestiona evaluando impacto y controlando los cambios necesarios.",
+   "w": [
+    "No satisface el requisito principal: ignorarla hasta la auditoría.",
+    "No es la opción adecuada porque eliminar el entregable sin análisis.",
+    "No resuelve el escenario descrito: pedir cumplimiento informal."
+   ],
+   "df": "m",
+   "t": "business-environment-t02",
+   "a": "p"
+  },
+  {
+   "id": "mass-037-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t03"
+   ],
+   "q": "Una organización necesita que el entorno externo cambie el caso de negocio. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Reevaluar viabilidad y valor con el patrocinador",
+    "Continuar sin informar",
+    "Ocultar el cambio",
+    "Reducir el equipo sin análisis"
+   ],
+   "e": "Los cambios externos pueden requerir una decisión sobre el rumbo y el valor del proyecto.",
+   "w": [
+    "No satisface el requisito principal: continuar sin informar.",
+    "No es la opción adecuada porque ocultar el cambio.",
+    "No resuelve el escenario descrito: reducir el equipo sin análisis."
+   ],
+   "df": "m",
+   "t": "business-environment-t03",
+   "a": "p"
+  },
+  {
+   "id": "mass-037-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t03"
+   ],
+   "q": "Durante el diseño de una solución se establece que el entorno externo cambie el caso de negocio. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Reevaluar viabilidad y valor con el patrocinador",
+    "Continuar sin informar",
+    "Ocultar el cambio",
+    "Reducir el equipo sin análisis"
+   ],
+   "e": "Los cambios externos pueden requerir una decisión sobre el rumbo y el valor del proyecto.",
+   "w": [
+    "No satisface el requisito principal: continuar sin informar.",
+    "No es la opción adecuada porque ocultar el cambio.",
+    "No resuelve el escenario descrito: reducir el equipo sin análisis."
+   ],
+   "df": "m",
+   "t": "business-environment-t03",
+   "a": "p"
+  },
+  {
+   "id": "mass-037-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t03"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el entorno externo cambie el caso de negocio. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Reevaluar viabilidad y valor con el patrocinador",
+    "Continuar sin informar",
+    "Ocultar el cambio",
+    "Reducir el equipo sin análisis"
+   ],
+   "e": "Los cambios externos pueden requerir una decisión sobre el rumbo y el valor del proyecto.",
+   "w": [
+    "No satisface el requisito principal: continuar sin informar.",
+    "No es la opción adecuada porque ocultar el cambio.",
+    "No resuelve el escenario descrito: reducir el equipo sin análisis."
+   ],
+   "df": "m",
+   "t": "business-environment-t03",
+   "a": "p"
+  },
+  {
+   "id": "mass-037-4",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t03"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que el entorno externo cambie el caso de negocio. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Reevaluar viabilidad y valor con el patrocinador",
+    "Continuar sin informar",
+    "Ocultar el cambio",
+    "Reducir el equipo sin análisis"
+   ],
+   "e": "Los cambios externos pueden requerir una decisión sobre el rumbo y el valor del proyecto.",
+   "w": [
+    "No satisface el requisito principal: continuar sin informar.",
+    "No es la opción adecuada porque ocultar el cambio.",
+    "No resuelve el escenario descrito: reducir el equipo sin análisis."
+   ],
+   "df": "m",
+   "t": "business-environment-t03",
+   "a": "p"
+  },
+  {
+   "id": "mass-038-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t04"
+   ],
+   "q": "Una organización necesita que un impedimento no pueda resolverse dentro de la autoridad del director. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Escalarlo por la ruta de gobierno definida",
+    "Ignorarlo",
+    "Resolverlo sin autorización",
+    "Cancelar el proyecto automáticamente"
+   ],
+   "e": "La escalación adecuada permite resolver problemas fuera de la autoridad asignada.",
+   "w": [
+    "No satisface el requisito principal: ignorarlo.",
+    "No es la opción adecuada porque resolverlo sin autorización.",
+    "No resuelve el escenario descrito: cancelar el proyecto automáticamente."
+   ],
+   "df": "m",
+   "t": "business-environment-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-038-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t04"
+   ],
+   "q": "Durante el diseño de una solución se establece que un impedimento no pueda resolverse dentro de la autoridad del director. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Escalarlo por la ruta de gobierno definida",
+    "Ignorarlo",
+    "Resolverlo sin autorización",
+    "Cancelar el proyecto automáticamente"
+   ],
+   "e": "La escalación adecuada permite resolver problemas fuera de la autoridad asignada.",
+   "w": [
+    "No satisface el requisito principal: ignorarlo.",
+    "No es la opción adecuada porque resolverlo sin autorización.",
+    "No resuelve el escenario descrito: cancelar el proyecto automáticamente."
+   ],
+   "df": "m",
+   "t": "business-environment-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-038-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t04"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un impedimento no pueda resolverse dentro de la autoridad del director. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Escalarlo por la ruta de gobierno definida",
+    "Ignorarlo",
+    "Resolverlo sin autorización",
+    "Cancelar el proyecto automáticamente"
+   ],
+   "e": "La escalación adecuada permite resolver problemas fuera de la autoridad asignada.",
+   "w": [
+    "No satisface el requisito principal: ignorarlo.",
+    "No es la opción adecuada porque resolverlo sin autorización.",
+    "No resuelve el escenario descrito: cancelar el proyecto automáticamente."
+   ],
+   "df": "m",
+   "t": "business-environment-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-038-4",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t04"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que un impedimento no pueda resolverse dentro de la autoridad del director. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Escalarlo por la ruta de gobierno definida",
+    "Ignorarlo",
+    "Resolverlo sin autorización",
+    "Cancelar el proyecto automáticamente"
+   ],
+   "e": "La escalación adecuada permite resolver problemas fuera de la autoridad asignada.",
+   "w": [
+    "No satisface el requisito principal: ignorarlo.",
+    "No es la opción adecuada porque resolverlo sin autorización.",
+    "No resuelve el escenario descrito: cancelar el proyecto automáticamente."
+   ],
+   "df": "m",
+   "t": "business-environment-t04",
+   "a": "p"
+  },
+  {
+   "id": "mass-039-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t05"
+   ],
+   "q": "Una organización necesita que una oportunidad tenga alta probabilidad y alto beneficio potencial. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Explotarla con acciones para asegurar que ocurra",
+    "Aceptar pasivamente",
+    "Transferirla a un tercero",
+    "Evitarla"
+   ],
+   "e": "Explotar una oportunidad busca garantizar su materialización.",
+   "w": [
+    "No satisface el requisito principal: aceptar pasivamente.",
+    "No es la opción adecuada porque transferirla a un tercero.",
+    "No resuelve el escenario descrito: evitarla."
+   ],
+   "df": "m",
+   "t": "business-environment-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-039-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t05"
+   ],
+   "q": "Durante el diseño de una solución se establece que una oportunidad tenga alta probabilidad y alto beneficio potencial. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Explotarla con acciones para asegurar que ocurra",
+    "Aceptar pasivamente",
+    "Transferirla a un tercero",
+    "Evitarla"
+   ],
+   "e": "Explotar una oportunidad busca garantizar su materialización.",
+   "w": [
+    "No satisface el requisito principal: aceptar pasivamente.",
+    "No es la opción adecuada porque transferirla a un tercero.",
+    "No resuelve el escenario descrito: evitarla."
+   ],
+   "df": "m",
+   "t": "business-environment-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-039-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t05"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una oportunidad tenga alta probabilidad y alto beneficio potencial. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Explotarla con acciones para asegurar que ocurra",
+    "Aceptar pasivamente",
+    "Transferirla a un tercero",
+    "Evitarla"
+   ],
+   "e": "Explotar una oportunidad busca garantizar su materialización.",
+   "w": [
+    "No satisface el requisito principal: aceptar pasivamente.",
+    "No es la opción adecuada porque transferirla a un tercero.",
+    "No resuelve el escenario descrito: evitarla."
+   ],
+   "df": "m",
+   "t": "business-environment-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-039-4",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t05"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una oportunidad tenga alta probabilidad y alto beneficio potencial. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Explotarla con acciones para asegurar que ocurra",
+    "Aceptar pasivamente",
+    "Transferirla a un tercero",
+    "Evitarla"
+   ],
+   "e": "Explotar una oportunidad busca garantizar su materialización.",
+   "w": [
+    "No satisface el requisito principal: aceptar pasivamente.",
+    "No es la opción adecuada porque transferirla a un tercero.",
+    "No resuelve el escenario descrito: evitarla."
+   ],
+   "df": "m",
+   "t": "business-environment-t05",
+   "a": "p"
+  },
+  {
+   "id": "mass-040-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t06"
+   ],
+   "q": "Una organización necesita que una lección de una iteración pueda mejorar el proceso siguiente. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Aplicarla como experimento y verificar el resultado",
+    "Archivarla sin acción",
+    "Esperar al cierre",
+    "Aplicarla sin comunicarla"
+   ],
+   "e": "La mejora continua convierte aprendizaje en acción y comprueba el efecto.",
+   "w": [
+    "No satisface el requisito principal: archivarla sin acción.",
+    "No es la opción adecuada porque esperar al cierre.",
+    "No resuelve el escenario descrito: aplicarla sin comunicarla."
+   ],
+   "df": "m",
+   "t": "business-environment-t06",
+   "a": "a"
+  },
+  {
+   "id": "mass-040-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t06"
+   ],
+   "q": "Durante el diseño de una solución se establece que una lección de una iteración pueda mejorar el proceso siguiente. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Aplicarla como experimento y verificar el resultado",
+    "Archivarla sin acción",
+    "Esperar al cierre",
+    "Aplicarla sin comunicarla"
+   ],
+   "e": "La mejora continua convierte aprendizaje en acción y comprueba el efecto.",
+   "w": [
+    "No satisface el requisito principal: archivarla sin acción.",
+    "No es la opción adecuada porque esperar al cierre.",
+    "No resuelve el escenario descrito: aplicarla sin comunicarla."
+   ],
+   "df": "m",
+   "t": "business-environment-t06",
+   "a": "a"
+  },
+  {
+   "id": "mass-040-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t06"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que una lección de una iteración pueda mejorar el proceso siguiente. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Aplicarla como experimento y verificar el resultado",
+    "Archivarla sin acción",
+    "Esperar al cierre",
+    "Aplicarla sin comunicarla"
+   ],
+   "e": "La mejora continua convierte aprendizaje en acción y comprueba el efecto.",
+   "w": [
+    "No satisface el requisito principal: archivarla sin acción.",
+    "No es la opción adecuada porque esperar al cierre.",
+    "No resuelve el escenario descrito: aplicarla sin comunicarla."
+   ],
+   "df": "m",
+   "t": "business-environment-t06",
+   "a": "a"
+  },
+  {
+   "id": "mass-040-4",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t06"
+   ],
+   "q": "Para cumplir un objetivo operativo, el equipo debe asegurar que una lección de una iteración pueda mejorar el proceso siguiente. ¿Qué opción es la más adecuada?",
+   "o": [
+    "Aplicarla como experimento y verificar el resultado",
+    "Archivarla sin acción",
+    "Esperar al cierre",
+    "Aplicarla sin comunicarla"
+   ],
+   "e": "La mejora continua convierte aprendizaje en acción y comprueba el efecto.",
+   "w": [
+    "No satisface el requisito principal: archivarla sin acción.",
+    "No es la opción adecuada porque esperar al cierre.",
+    "No resuelve el escenario descrito: aplicarla sin comunicarla."
+   ],
+   "df": "m",
+   "t": "business-environment-t06",
+   "a": "a"
+  },
+  {
+   "id": "mass-041-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t07"
+   ],
+   "q": "Una organización necesita que los usuarios resistan el nuevo proceso por falta de comprensión. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Involucrarlos temprano, comunicar beneficios y atender preocupaciones",
+    "Imponerlo sin comunicación",
+    "Culpar a los usuarios",
+    "Esperar al lanzamiento"
+   ],
+   "e": "La gestión del cambio necesita participación y comunicación tempranas.",
+   "w": [
+    "No satisface el requisito principal: imponerlo sin comunicación.",
+    "No es la opción adecuada porque culpar a los usuarios.",
+    "No resuelve el escenario descrito: esperar al lanzamiento."
+   ],
+   "df": "m",
+   "t": "business-environment-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-041-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t07"
+   ],
+   "q": "Durante el diseño de una solución se establece que los usuarios resistan el nuevo proceso por falta de comprensión. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Involucrarlos temprano, comunicar beneficios y atender preocupaciones",
+    "Imponerlo sin comunicación",
+    "Culpar a los usuarios",
+    "Esperar al lanzamiento"
+   ],
+   "e": "La gestión del cambio necesita participación y comunicación tempranas.",
+   "w": [
+    "No satisface el requisito principal: imponerlo sin comunicación.",
+    "No es la opción adecuada porque culpar a los usuarios.",
+    "No resuelve el escenario descrito: esperar al lanzamiento."
+   ],
+   "df": "m",
+   "t": "business-environment-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-041-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t07"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que los usuarios resistan el nuevo proceso por falta de comprensión. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Involucrarlos temprano, comunicar beneficios y atender preocupaciones",
+    "Imponerlo sin comunicación",
+    "Culpar a los usuarios",
+    "Esperar al lanzamiento"
+   ],
+   "e": "La gestión del cambio necesita participación y comunicación tempranas.",
+   "w": [
+    "No satisface el requisito principal: imponerlo sin comunicación.",
+    "No es la opción adecuada porque culpar a los usuarios.",
+    "No resuelve el escenario descrito: esperar al lanzamiento."
+   ],
+   "df": "m",
+   "t": "business-environment-t07",
+   "a": "p"
+  },
+  {
+   "id": "mass-042-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t08"
+   ],
+   "q": "Una organización necesita que el proyecto tenga impactos ambientales que puedan reducirse. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Incorporar criterios de sostenibilidad en decisiones y entregables",
+    "Ignorarlos porque no están en el cronograma",
+    "Eliminar controles ambientales",
+    "Trasladar la decisión al cierre"
+   ],
+   "e": "La sostenibilidad debe considerarse durante la planificación y la entrega.",
+   "w": [
+    "No satisface el requisito principal: ignorarlos porque no están en el cronograma.",
+    "No es la opción adecuada porque eliminar controles ambientales.",
+    "No resuelve el escenario descrito: trasladar la decisión al cierre."
+   ],
+   "df": "m",
+   "t": "business-environment-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-042-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t08"
+   ],
+   "q": "Durante el diseño de una solución se establece que el proyecto tenga impactos ambientales que puedan reducirse. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Incorporar criterios de sostenibilidad en decisiones y entregables",
+    "Ignorarlos porque no están en el cronograma",
+    "Eliminar controles ambientales",
+    "Trasladar la decisión al cierre"
+   ],
+   "e": "La sostenibilidad debe considerarse durante la planificación y la entrega.",
+   "w": [
+    "No satisface el requisito principal: ignorarlos porque no están en el cronograma.",
+    "No es la opción adecuada porque eliminar controles ambientales.",
+    "No resuelve el escenario descrito: trasladar la decisión al cierre."
+   ],
+   "df": "m",
+   "t": "business-environment-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-042-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t08"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que el proyecto tenga impactos ambientales que puedan reducirse. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Incorporar criterios de sostenibilidad en decisiones y entregables",
+    "Ignorarlos porque no están en el cronograma",
+    "Eliminar controles ambientales",
+    "Trasladar la decisión al cierre"
+   ],
+   "e": "La sostenibilidad debe considerarse durante la planificación y la entrega.",
+   "w": [
+    "No satisface el requisito principal: ignorarlos porque no están en el cronograma.",
+    "No es la opción adecuada porque eliminar controles ambientales.",
+    "No resuelve el escenario descrito: trasladar la decisión al cierre."
+   ],
+   "df": "m",
+   "t": "business-environment-t08",
+   "a": "p"
+  },
+  {
+   "id": "mass-043-1",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t01"
+   ],
+   "q": "Una organización necesita que un comité necesite revisar decisiones que superan los umbrales del proyecto. ¿Qué opción responde mejor a este requisito?",
+   "o": [
+    "Definir umbrales y un mecanismo formal de escalación",
+    "Escalar todos los asuntos sin criterio",
+    "No escalar nunca",
+    "Permitir que cada persona decida"
+   ],
+   "e": "Los umbrales permiten escalar de forma consistente y proporcional.",
+   "w": [
+    "No satisface el requisito principal: escalar todos los asuntos sin criterio.",
+    "No es la opción adecuada porque no escalar nunca.",
+    "No resuelve el escenario descrito: permitir que cada persona decida."
+   ],
+   "df": "m",
+   "t": "business-environment-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-043-2",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t01"
+   ],
+   "q": "Durante el diseño de una solución se establece que un comité necesite revisar decisiones que superan los umbrales del proyecto. ¿Cuál alternativa debería recomendar el profesional?",
+   "o": [
+    "Definir umbrales y un mecanismo formal de escalación",
+    "Escalar todos los asuntos sin criterio",
+    "No escalar nunca",
+    "Permitir que cada persona decida"
+   ],
+   "e": "Los umbrales permiten escalar de forma consistente y proporcional.",
+   "w": [
+    "No satisface el requisito principal: escalar todos los asuntos sin criterio.",
+    "No es la opción adecuada porque no escalar nunca.",
+    "No resuelve el escenario descrito: permitir que cada persona decida."
+   ],
+   "df": "m",
+   "t": "business-environment-t01",
+   "a": "p"
+  },
+  {
+   "id": "mass-043-3",
+   "d": "business-environment",
+   "r": [
+    "eco-business-environment-t01"
+   ],
+   "q": "En una revisión del servicio o del proyecto se observa que un comité necesite revisar decisiones que superan los umbrales del proyecto. ¿Qué concepto o herramienta corresponde?",
+   "o": [
+    "Definir umbrales y un mecanismo formal de escalación",
+    "Escalar todos los asuntos sin criterio",
+    "No escalar nunca",
+    "Permitir que cada persona decida"
+   ],
+   "e": "Los umbrales permiten escalar de forma consistente y proporcional.",
+   "w": [
+    "No satisface el requisito principal: escalar todos los asuntos sin criterio.",
+    "No es la opción adecuada porque no escalar nunca.",
+    "No resuelve el escenario descrito: permitir que cada persona decida."
+   ],
+   "df": "m",
+   "t": "business-environment-t01",
+   "a": "p"
+  }
+ ]
+}

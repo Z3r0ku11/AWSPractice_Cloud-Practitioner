@@ -1,0 +1,552 @@
+{"questions": [
+{
+"id": "bu04-001",
+"d": "business-environment",
+"t": "business-environment-t05",
+"a": "p",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En la planificación de un puente carretero ubicado en una zona sísmica, el director del proyecto convoca a doce especialistas para identificar riesgos. En la primera sesión, los ingenieros jóvenes callan y repiten lo que dice el ingeniero jefe, por lo que el registro sale con muy pocos riesgos distintos. ¿Qué técnica debería aplicar el director para obtener riesgos sin la influencia de la jerarquía?",
+"o": [
+"Aplicar la técnica Delphi, con rondas de aportes anónimos que un facilitador consolida y devuelve al grupo",
+"Pedir al ingeniero jefe que elabore la lista final de riesgos y que el resto la revise por correo electrónico",
+"Repetir la sesión de lluvia de ideas en la misma sala, con un límite de tiempo más corto para cada participante",
+"Reemplazar la sesión por un análisis FODA preparado solo por el director del proyecto, sin consultar a los especialistas"
+],
+"m": 1,
+"w": [
+"Delegar la lista en el ingeniero jefe refuerza justamente el sesgo jerárquico y descarta las perspectivas de los especialistas más jóvenes.",
+"Repetir la misma dinámica presencial mantiene la presión social; acortar el tiempo no elimina la influencia del cargo sobre lo que cada persona dice.",
+"Un análisis hecho solo por el director pierde el conocimiento técnico del equipo y no corrige el problema de fondo, que es la falta de aportes independientes."
+],
+"e": "La técnica Delphi recopila opiniones de expertos mediante cuestionarios anónimos en varias rondas, con un facilitador que resume los resultados. Al ocultar la autoría, reduce la influencia de la jerarquía y del sesgo de grupo, y favorece una identificación de riesgos más completa y menos sesgada."
+},
+{
+"id": "bu04-002",
+"d": "business-environment",
+"t": "business-environment-t05",
+"a": "a",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Durante el refinamiento del backlog del producto, un equipo ágil que desarrolla una aplicación de pagos detecta que una historia de usuario depende de una interfaz de programación de un tercero, cuyo comportamiento ante fallos no está documentado. El propietario del producto quiere comprometer la historia en la próxima iteración. ¿Cuál es la MEJOR acción del director del proyecto?",
+"o": [
+"Registrar el riesgo y plantear una historia de investigación de duración fija antes de comprometer la historia",
+"Estimar la historia con el valor más alto posible y comprometerla sin más análisis, para cubrir con holgura el desconocimiento",
+"Retirar la historia del backlog del producto hasta que el tercero publique la documentación completa de su interfaz",
+"Esperar a la retrospectiva para tratar el tema, porque los riesgos solo se revisan al final de cada iteración completa"
+],
+"m": 1,
+"w": [
+"Inflar la estimación no reduce la incertidumbre; el equipo seguiría sin conocer el comportamiento real de la interfaz y el riesgo permanecería sin tratar.",
+"Sacar la historia del backlog elimina valor planificado y deja el riesgo sin gestionar; conviene reducir la incertidumbre de forma activa en lugar de esperar al tercero.",
+"Los riesgos se identifican y gestionan de manera continua, incluso durante el refinamiento; esperar a la retrospectiva retrasa la respuesta cuando el problema ya se conoce."
+],
+"e": "En entornos ágiles la incertidumbre se gestiona de forma continua y se hace visible en el backlog. Una historia de investigación de duración fija permite obtener información real, reducir la incertidumbre y decidir con datos antes de comprometer el trabajo, sin detener el flujo de valor."
+},
+{
+"id": "bu04-003",
+"d": "business-environment",
+"t": "business-environment-t05",
+"a": "p",
+"df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Al elaborar el análisis cuantitativo de una obra civil, el director del proyecto tiene tres elementos: una amenaza con 30 % de probabilidad y un impacto de 60 000 UM, otra amenaza con 10 % de probabilidad y un impacto de 150 000 UM, y una oportunidad con 20 % de probabilidad y un beneficio de 40 000 UM. ¿Cuál es el valor monetario esperado neto del conjunto, que servirá de base para dimensionar la reserva para contingencias?",
+"o": [
+"Una exposición neta de 25 000 UM: 33 000 de amenazas, compensadas por 8 000 de la oportunidad",
+"Una exposición de 33 000 UM, porque las oportunidades se excluyen del valor monetario esperado",
+"Una exposición de 41 000 UM, porque se suman en valor absoluto las tres exposiciones ponderadas",
+"Una exposición de 170 000 UM, porque se suman los impactos sin ponderar y se resta el beneficio"
+],
+"m": 1,
+"w": [
+"Excluir la oportunidad es un error: el valor monetario esperado incluye los valores positivos de las oportunidades junto con los negativos de las amenazas.",
+"Sumar la oportunidad como si fuera un costo usa el signo equivocado; su valor esperado de 8 000 UM reduce la exposición neta, no la aumenta.",
+"Sumar impactos sin multiplicar por la probabilidad ignora la incertidumbre; eso da el peor caso, no el valor esperado."
+],
+"e": "El valor monetario esperado es el producto de la probabilidad por el impacto de cada riesgo; las amenazas se expresan como valores negativos y las oportunidades como positivos. Aquí resultan -18 000, -15 000 y +8 000, para un neto de -25 000 UM, útil para estimar la reserva para contingencias."
+},
+{
+"id": "bu04-004",
+"d": "business-environment",
+"t": "business-environment-t05",
+"a": "h",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Un programa híbrido de modernización bancaria combina una obra de adecuación de sucursales, gestionada con enfoque predictivo, y una aplicación móvil desarrollada por equipos ágiles. Cada componente califica sus riesgos con escalas distintas de probabilidad e impacto, y el patrocinador no puede comparar cuáles son los más críticos del programa. ¿Qué debe hacer el director del proyecto que integra ambos componentes?",
+"o": [
+"Acordar con ambos equipos definiciones comunes de probabilidad e impacto y una matriz única para priorizar los riesgos del conjunto",
+"Exigir que el componente ágil adopte la escala del componente predictivo y deje de revisar sus riesgos en cada iteración",
+"Mantener las escalas separadas y presentar al patrocinador dos informes independientes, uno por cada componente del programa",
+"Descartar las calificaciones de probabilidad e impacto y ordenar los riesgos según la fecha en que fueron registrados en cada herramienta"
+],
+"m": 1,
+"w": [
+"Imponer una escala y eliminar el análisis por iteración ignora la forma de trabajo ágil; lo adecuado es consensuar definiciones comunes sin perder la revisión frecuente.",
+"Dos informes independientes mantienen el problema: el patrocinador seguiría sin poder comparar la criticidad de los riesgos entre componentes.",
+"Ordenar por fecha de registro no refleja la importancia del riesgo; la priorización exige evaluar probabilidad e impacto con criterios comunes."
+],
+"e": "La definición de escalas de probabilidad e impacto y de la matriz forma parte del plan de gestión de riesgos y debe ser coherente para que los riesgos sean comparables. En un entorno híbrido, una matriz única permite priorizar de forma integrada y conservar la cadencia de revisión propia de cada equipo."
+},
+{
+"id": "bu04-005",
+"d": "business-environment",
+"t": "business-environment-t05",
+"a": "p",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "En un proyecto de construcción de una planta industrial, con la línea base del cronograma y del costo aprobada, el informe de seguimiento muestra que se consumió el 70 % de la reserva para contingencias cuando solo se completó el 40 % del trabajo, tras materializarse tres riesgos. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Hacer un análisis de reservas que compare la reserva restante con el riesgo pendiente e informar al patrocinador si no alcanza",
+"Cubrir los desvíos futuros con la reserva de gestión sin informar a nadie, porque está bajo la autoridad directa del director del proyecto",
+"Reducir la calidad de los entregables restantes para conservar la reserva que todavía no se ha utilizado en el proyecto",
+"Eliminar del registro los eventos ya ocurridos y esperar a que aparezcan nuevos riesgos para volver a revisar las reservas"
+],
+"m": 1,
+"w": [
+"La reserva de gestión no queda a discreción del director del proyecto; usarla exige una aprobación formal mediante el control integrado de cambios.",
+"Sacrificar la calidad para ahorrar reserva viola los requisitos del proyecto y genera nuevos riesgos; no es una respuesta aceptable al consumo acelerado.",
+"Cerrar los riesgos ocurridos es adecuado, pero esperar nuevos riesgos para revisar las reservas es reactivo; la reserva debe contrastarse ya con el riesgo remanente."
+],
+"e": "El análisis de reservas, parte del monitoreo de riesgos, compara el monto de la reserva para contingencias restante con la exposición al riesgo pendiente para determinar si sigue siendo adecuada. Si no lo es, el director informa al patrocinador y gestiona el ajuste mediante los procesos de control de cambios."
+},
+{
+"id": "bu04-006",
+"d": "business-environment",
+"t": "business-environment-t05",
+"a": "a",
+"df": "h",
+"r": ["eco-url", "eco-business-environment-t05"],
+"q": "Un equipo ágil lleva cinco iteraciones de un producto de comercio electrónico. El gráfico de reducción de exposición al riesgo, que se actualiza en cada iteración, permanece casi plano aunque la velocidad es estable y se entregaron muchas historias. El director del proyecto observa que se tomaron primero las historias más sencillas y quedan para el final las integraciones con mayor incertidumbre. ¿Qué acción es la MEJOR?",
+"o": [
+"Proponer al propietario del producto reordenar el backlog para abordar antes las historias que más reducen la exposición",
+"Mantener el orden actual del backlog, porque la velocidad estable demuestra que el riesgo del producto está bajo control",
+"Retirar el gráfico de exposición al riesgo, porque no mide el progreso del producto y podría confundir al patrocinador",
+"Asignar todas las integraciones inciertas a la última iteración para concentrar en un solo momento todo el esfuerzo"
+],
+"m": 1,
+"w": [
+"La velocidad mide cuánto trabajo se completa, no cuánta incertidumbre se elimina; con la exposición plana, el riesgo sigue concentrado al final.",
+"Eliminar el indicador oculta la tendencia que justamente alerta del problema; el monitoreo del riesgo debe ser visible, no suprimido.",
+"Dejar todo lo incierto para el final concentra el riesgo y reduce el tiempo disponible para reaccionar si las integraciones fallan."
+],
+"e": "En ágil, abordar primero los elementos de mayor riesgo permite aprender y corregir pronto, cuando hacerlo es más barato. Una exposición al riesgo que no baja pese a una velocidad estable indica que el trabajo elegido no reduce la incertidumbre; el propietario del producto puede reordenar el backlog para corregirlo."
+},
+{
+"id": "bu04-007",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "p",
+"df": "e",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "El patrocinador de un proyecto de construcción de un hospital, de tres años de duración, pide que las lecciones aprendidas se recopilen una sola vez, en la reunión de cierre, para ahorrar tiempo del equipo. Usted es el director del proyecto. ¿Qué enfoque es el más conveniente?",
+"o": [
+"Registrar las lecciones de forma continua y revisarlas al terminar cada fase, para aplicarlas mientras aún sirven",
+"Aceptar la propuesta, porque el cierre es el único momento en que el equipo dispone de toda la información y de una visión completa",
+"Delegar la recopilación en la PMO, que la hará al final a partir de los informes de estado y de las actas del proyecto",
+"Recopilarlas únicamente cuando ocurra un incidente grave, para no distraer al equipo de las entregas comprometidas"
+],
+"m": 1,
+"w": [
+"Esperar al cierre de tres años hace que se olviden detalles y que las lecciones lleguen cuando ya no pueden mejorar este proyecto.",
+"Reconstruir lecciones solo desde informes de estado pierde el contexto y la experiencia directa del equipo, y tampoco las aplica durante la ejecución.",
+"Limitarse a los incidentes graves omite los éxitos y las pequeñas mejoras; la recopilación debe ser sistemática y no depender de una crisis."
+],
+"e": "Las lecciones aprendidas se identifican y registran a lo largo de todo el ciclo de vida, no solo al cierre. Revisarlas al final de cada fase permite aplicarlas al trabajo restante, mejorar el desempeño del propio proyecto y dejar un repositorio más completo y preciso para proyectos futuros."
+},
+{
+"id": "bu04-008",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "a",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "Una empresa de seguros forma un nuevo equipo ágil para desarrollar un portal de autoservicio. La directora del proyecto sabe que un portal similar, hace dos años, sufrió retrasos por revisiones de seguridad tardías, pero el equipo arranca la primera iteración sin haber consultado el repositorio de lecciones aprendidas. ¿Qué debe hacer primero?",
+"o": [
+"Revisar con el equipo las lecciones del portal anterior y adelantar las revisiones de seguridad",
+"Esperar a que el retraso de seguridad se repita y tratarlo en la primera retrospectiva que realice el equipo nuevo",
+"Dejar que el equipo descubra sus propias prácticas, porque en ágil la experiencia de otros proyectos no se aplica",
+"Asignar a la PMO la revisión de seguridad al final del proyecto, para no interrumpir el flujo de las iteraciones"
+],
+"m": 1,
+"w": [
+"Aguardar a que el retraso ocurra desperdicia la información que ya existe; las lecciones sirven precisamente para prevenir problemas conocidos.",
+"Es falso que en ágil se ignore la experiencia previa; los equipos inspeccionan y adaptan, y eso incluye aprender de productos anteriores.",
+"Concentrar la revisión de seguridad al final repite el patrón que causó los retrasos anteriores y acumula el riesgo en la última etapa."
+],
+"e": "Utilizar las lecciones aprendidas implica consultarlas al iniciar el trabajo y convertirlas en acciones concretas. Integrar la seguridad desde el inicio, por ejemplo en la definición de terminado, evita repetir un problema documentado y es coherente con el principio ágil de inspeccionar y adaptar."
+},
+{
+"id": "bu04-009",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "p",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "El repositorio de lecciones aprendidas de una empresa de ingeniería contiene cientos de registros con frases como «mala comunicación» o «el proveedor falló», sin contexto ni recomendaciones. Al planificar un nuevo proyecto de infraestructura, el director del proyecto no logra extraer nada aplicable. ¿Qué debe promover para que las lecciones sean realmente útiles?",
+"o": [
+"Registrar cada lección con su contexto, causa, impacto y recomendación, clasificada por área de proceso",
+"Reducir el repositorio a una sola página con las diez lecciones más frecuentes de todos los proyectos de la empresa",
+"Limitar el acceso a los registros a la PMO, para que solo ella decida qué lecciones se aplican en cada proyecto",
+"Pedir a cada equipo que describa solo los problemas, sin recomendaciones, para evitar que se perciban como críticas"
+],
+"m": 1,
+"w": [
+"Condensar todo en diez frases generales pierde el contexto específico de cada situación y no permite saber cuándo aplicar cada lección.",
+"Restringir el acceso impide que los directores de proyecto consulten la experiencia previa; el valor del repositorio está en que sea accesible.",
+"Sin recomendaciones, el registro describe problemas pero no orienta acciones; una lección útil indica qué hacer distinto la próxima vez."
+],
+"e": "Una lección aprendida es útil cuando incluye contexto, causa, impacto y recomendación, y se clasifica de modo que otros puedan encontrarla y aplicarla. Los registros vagos no permiten reutilizar el conocimiento, que es el propósito de capturar lecciones aprendidas."
+},
+{
+"id": "bu04-010",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "h",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "En un proyecto híbrido de implementación de un sistema de facturación, el diseño se gestiona con compuertas de fase y el desarrollo con iteraciones de dos semanas. Las retrospectivas generan acciones útiles, pero se archivan en una herramienta del equipo, mientras que la revisión de lecciones de cada compuerta la lee otro grupo. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Consolidar los resultados de las retrospectivas y de las compuertas en un único registro de lecciones aprendidas, accesible para todos",
+"Mantener ambos registros separados, porque cada enfoque tiene su propio ritmo y no conviene mezclar la información",
+"Suspender las retrospectivas y recopilar lecciones solo en las compuertas, que son las revisiones formales del proyecto",
+"Pedir al equipo ágil que traduzca sus acciones a un informe mensual de la PMO y conservar su herramienta como respaldo"
+],
+"m": 1,
+"w": [
+"Separar los registros reproduce el aislamiento: lo aprendido en las iteraciones no llega a quienes deciden en las compuertas, y viceversa.",
+"Eliminar las retrospectivas descarta una fuente frecuente de mejora; las compuertas son menos frecuentes y no sustituyen la reflexión por iteración.",
+"Un informe mensual traducido añade carga y retrasa la información; el problema es la fragmentación de los registros, no la falta de reportes."
+],
+"e": "En enfoques híbridos conviene integrar los mecanismos de aprendizaje de ambos enfoques. Un registro único permite que las lecciones de las retrospectivas y de las compuertas se compartan, se consulten y se apliquen en todo el proyecto, sin eliminar los eventos propios de cada enfoque."
+},
+{
+"id": "bu04-011",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "a",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "En la retrospectiva de una iteración, el equipo ágil de una aplicación de logística identifica once ideas de mejora y todos votan por comprometerse con las once en la siguiente iteración. La persona que facilita teme que el equipo no pueda cumplirlas. ¿Qué es lo MÁS recomendable para que las lecciones se apliquen de verdad?",
+"o": [
+"Elegir una o dos mejoras de mayor impacto, asignarles responsable y criterio de éxito, e incluirlas en el backlog de la iteración",
+"Aceptar las once mejoras, porque rechazar ideas desmotiva al equipo y reduce su participación en las próximas retrospectivas",
+"Registrar las once ideas en el acta y revisarlas al final del trimestre, cuando haya más información sobre cuáles importan",
+"Delegar en el director del proyecto la decisión de cuáles aplicar, ya que el equipo no puede priorizar sus propias mejoras"
+],
+"m": 1,
+"w": [
+"Comprometerse con once cambios a la vez diluye la capacidad del equipo y suele terminar sin ninguna mejora implementada.",
+"Aplazar la revisión un trimestre pierde el impulso; las acciones de mejora deben convertirse en trabajo visible en la iteración siguiente.",
+"El equipo autoorganizado es quien mejor prioriza su propio proceso; delegarlo en el director resta responsabilidad y compromiso."
+],
+"e": "Las retrospectivas solo generan mejora continua cuando las acciones elegidas son pocas, tienen responsable y criterio de éxito, y entran al backlog como trabajo visible. Limitar el trabajo en curso también aplica a las mejoras: pocas acciones bien hechas superan muchas intenciones no cumplidas."
+},
+{
+"id": "bu04-012",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "a",
+"df": "h",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "Durante tres retrospectivas seguidas, un equipo ágil señaló que las pruebas de regresión manuales retrasan los lanzamientos. Cada vez se acordó investigar una solución, pero en la cuarta retrospectiva el problema sigue igual y nadie recuerda quién debía actuar. ¿Cuál es la causa MÁS probable y la mejor acción correctiva?",
+"o": [
+"Las lecciones no se volvieron acciones con dueño y seguimiento; hay que llevarlas al backlog y revisar su avance",
+"El equipo carece de motivación; hay que reemplazar a los integrantes que no cumplieron los acuerdos anteriores",
+"Las retrospectivas son innecesarias cuando el problema es técnico; hay que escalar el asunto al comité directivo para que lo resuelva",
+"El problema depende de factores externos fuera del control del equipo; conviene dejar de tratarlo y concentrarse en otros temas"
+],
+"m": 1,
+"w": [
+"Cambiar personas sin diagnóstico culpa a individuos por una falla de proceso; el hallazgo apunta a falta de seguimiento, no de motivación.",
+"Las pruebas de regresión manuales son un asunto que el propio equipo puede mejorar, por ejemplo automatizándolas; escalar sin intentarlo le resta autonomía.",
+"Abandonar un problema recurrente que afecta los lanzamientos deja sin tratar una causa de retraso que el propio equipo puede abordar."
+],
+"e": "Cuando una mejora identificada se repite sin resolverse, suele faltar un mecanismo que convierta la lección en acción: responsable, trabajo visible en el backlog y revisión de avances. Aplicar lecciones aprendidas significa cerrar el ciclo de aprendizaje, no solo registrarlas."
+},
+{
+"id": "bu04-013",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "p",
+"df": "h",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "En un proyecto de fabricación de equipos médicos, la auditoría de calidad muestra que el 15 % de los lotes requiere retrabajo, a pesar de que se inspeccionan todos al final de la línea. La dirección pide al director del proyecto que actualice los procesos de mejora continua. ¿Cuál es el MEJOR enfoque?",
+"o": [
+"Aplicar un análisis de procesos y de causa raíz para hallar los pasos que generan los defectos y mejorar el proceso",
+"Agregar una segunda inspección al final de la línea para detectar los defectos que aún se escapan a la primera",
+"Aumentar la tolerancia de aceptación de los lotes para que menos piezas se clasifiquen como defectuosas en la auditoría",
+"Capacitar a los inspectores durante una semana y mantener sin cambios los pasos del proceso productivo actual"
+],
+"m": 1,
+"w": [
+"Más inspección detecta los defectos tarde, pero no elimina su origen; el retrabajo y el costo de la mala calidad seguirían igual.",
+"Ampliar la tolerancia oculta el problema y puede incumplir requisitos de un producto de salud, sin mejorar el proceso.",
+"Capacitar a los inspectores mejora la detección, no la causa; sin revisar los pasos del proceso, los defectos se seguirán produciendo."
+],
+"e": "La mejora continua busca eliminar las causas de los defectos y no solo detectarlos. El análisis de procesos y de causa raíz, por ejemplo con diagramas de causa y efecto o los cinco porqués, identifica las actividades que generan variación y permite actualizar el proceso, de modo que la calidad se construya y no se inspeccione."
+},
+{
+"id": "bu04-014",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "a",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "Un equipo ágil lleva ocho meses haciendo las retrospectivas con el mismo formato de tres preguntas. Los participantes se quedan callados, repiten los mismos comentarios y casi no salen acciones nuevas. El director del proyecto quiere mantener actualizado el proceso de mejora. ¿Qué debe hacer?",
+"o": [
+"Variar el formato y las técnicas de las retrospectivas, y verificar en cada una si las acciones anteriores se cumplieron",
+"Eliminar las retrospectivas durante un trimestre, ya que el equipo parece haber alcanzado su nivel máximo de madurez",
+"Pedir a la gerencia funcional que dirija las retrospectivas para imprimirles mayor formalidad y seriedad en el equipo",
+"Reemplazar las retrospectivas por un cuestionario individual anual, que resulte más completo y objetivo para todos"
+],
+"m": 1,
+"w": [
+"Un silencio repetido no indica madurez; suspender el espacio de reflexión elimina la principal fuente de mejora continua del equipo.",
+"La presencia de la gerencia funcional inhibe la franqueza; las retrospectivas son del equipo y funcionan mejor en un entorno seguro.",
+"Un cuestionario anual es demasiado espaciado; la mejora continua se apoya en ciclos cortos de inspección y adaptación."
+],
+"e": "Una retrospectiva repetitiva pierde eficacia. Cambiar el formato, usar técnicas distintas y revisar el cumplimiento y el efecto de las acciones previas mantiene vigente el proceso de mejora y conserva el ciclo corto de inspección y adaptación propio de los equipos ágiles."
+},
+{
+"id": "bu04-015",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "p",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "Al cerrar un proyecto de obras de transmisión eléctrica, el director del proyecto elaboró una plantilla de estimación de costos que redujo la desviación de 18 % a 4 % respecto de lo previsto. Otros directores de la empresa estiman con plantillas propias y la PMO mantiene un repositorio de plantillas aprobadas. ¿Qué debe hacer?",
+"o": [
+"Presentar la plantilla y la evidencia de sus resultados a la PMO para que la evalúe e incorpore a los activos de procesos",
+"Enviar la plantilla por correo a los demás directores de proyecto, para que cada uno la adopte si le parece útil",
+"Archivarla en la carpeta del proyecto cerrado, porque modificar las plantillas corporativas no es responsabilidad del director",
+"Reemplazar por su cuenta la plantilla oficial del repositorio, ya que sus resultados demuestran que es superior a la anterior"
+],
+"m": 1,
+"w": [
+"Un envío informal no deja la plantilla en el repositorio oficial ni la somete a validación; su uso dependería de la voluntad de cada persona.",
+"Guardarla solo en el proyecto cerrado pierde el beneficio para la organización; aportar mejoras a los activos de procesos sí es una responsabilidad del director.",
+"Sustituir una plantilla oficial sin pasar por la PMO ignora la gobernanza; los activos corporativos se actualizan mediante un proceso aprobado."
+],
+"e": "Las plantillas, los procedimientos y los repositorios son activos de los procesos de la organización. Al cierre, el director aporta las mejoras que obtuvo y las canaliza por el proceso de gobernanza de la PMO, que las valida e incorpora para beneficiar a futuros proyectos."
+},
+{
+"id": "bu04-016",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "a",
+"df": "e",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "Un equipo ágil de una aseguradora redactó una definición de terminado y acuerdos de trabajo que redujeron a la mitad los defectos en producción. Otros dos equipos de la empresa tienen problemas parecidos y la organización cuenta con un repositorio de buenas prácticas. ¿Cuál es la MEJOR acción de la directora del proyecto?",
+"o": [
+"Documentar esos acuerdos con la evidencia de sus resultados y proponer su incorporación al repositorio de buenas prácticas",
+"Ordenar a los otros dos equipos que adopten esos acuerdos de inmediato, sin importar el contexto en que trabajan",
+"Mantener los acuerdos solo dentro del equipo, para que la ventaja que lograron no se diluya con otros grupos",
+"Esperar a que los otros equipos descubran sus propias soluciones y pedirles luego que las compartan con todos"
+],
+"m": 1,
+"w": [
+"Imponer prácticas sin considerar el contexto de cada equipo va contra la autoorganización; compartir y ofrecer es distinto de ordenar.",
+"Guardar la práctica en un solo equipo desperdicia un aprendizaje valioso y contradice el objetivo de mejorar a la organización.",
+"Esperar a que otros reinventen la solución genera retrabajo; aportar lo ya probado acelera su mejora."
+],
+"e": "Actualizar los activos de los procesos de la organización incluye incorporar prácticas probadas por los equipos, como definiciones de terminado y acuerdos de trabajo, al repositorio común. Así otros equipos pueden adaptarlas voluntariamente a su propio contexto."
+},
+{
+"id": "bu04-017",
+"d": "business-environment",
+"t": "business-environment-t06",
+"a": "a",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t06"],
+"q": "Un equipo ágil de banca digital comprueba que la política corporativa exige una revisión de seguridad manual de cinco días antes de cada lanzamiento, lo que impide entregar en cada iteración. Con datos de las últimas seis entregas, el equipo propone automatizar la mayor parte de esa revisión. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Presentar los datos y la propuesta al área responsable de la política, para evaluar el cambio y actualizar el procedimiento",
+"Saltarse la revisión manual en los lanzamientos de bajo riesgo, hasta que alguien objete el procedimiento vigente",
+"Aceptar la política tal como está y reducir la frecuencia de lanzamientos a uno por trimestre en todo el producto",
+"Modificar por su cuenta el documento de la política en el repositorio, ya que el equipo cuenta con evidencia suficiente"
+],
+"m": 1,
+"w": [
+"Omitir un control obligatorio es un incumplimiento y expone a la organización a riesgos de seguridad, aunque el riesgo parezca bajo.",
+"Reducir la frecuencia a un lanzamiento por trimestre sacrifica la entrega continua de valor y no corrige la política que genera el cuello de botella.",
+"Editar la política por cuenta propia carece de autoridad; los cambios en los activos de procesos requieren la aprobación de su propietario."
+],
+"e": "Las políticas y los procedimientos son activos de los procesos de la organización y tienen un propietario. La mejora se logra aportando evidencia y propuestas por el cauce de gobernanza, de modo que el cambio sea aprobado, comunicado y adoptado por todos."
+},
+{
+"id": "bu04-018",
+"d": "business-environment",
+"t": "business-environment-t08",
+"a": "p",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t08"],
+"q": "Una empresa de telecomunicaciones ejecuta, con enfoque predictivo, el despliegue de una red de fibra óptica en tres países. El gobierno de uno de ellos anuncia un proyecto de ley que cambiaría los requisitos de permisos para instalar infraestructura en vías públicas. ¿Qué debe hacer primero el director del proyecto?",
+"o": [
+"Analizar con los asesores legales el alcance y el calendario del proyecto de ley, y registrar su posible efecto",
+"Esperar a que la ley sea promulgada para empezar a evaluar sus consecuencias sobre el alcance y el cronograma",
+"Modificar de inmediato la EDT y el cronograma de ese país para adelantarse a los nuevos requisitos de permisos",
+"Pedir al patrocinador que suspenda el proyecto en ese país hasta que la normativa quede definida por completo"
+],
+"m": 1,
+"w": [
+"Esperar a la promulgación deja sin tiempo para anticipar respuestas; el entorno debe vigilarse mientras los cambios aún son propuestas.",
+"Cambiar la EDT y el cronograma sin conocer el contenido final de la norma es prematuro y puede generar retrabajo y costos innecesarios.",
+"Suspender el proyecto sin evaluar el efecto real es una medida desproporcionada; primero hay que entender el impacto y las alternativas."
+],
+"e": "Inspeccionar los cambios del entorno externo, como la regulación, implica detectarlos temprano y comprender su alcance con los expertos adecuados. Con esa información se registra el riesgo o la oportunidad y se decide si corresponde iniciar una solicitud de cambio, sin reaccionar de forma precipitada."
+},
+{
+"id": "bu04-019",
+"d": "business-environment",
+"t": "business-environment-t08",
+"a": "p",
+"df": "h",
+"r": ["eco-url", "eco-business-environment-t08"],
+"q": "Una constructora ejecuta una obra con línea base aprobada y contratos de suministro de acero con un proveedor extranjero. Una tensión geopolítica genera la amenaza de nuevos aranceles a las importaciones de ese país, y el director del proyecto lo detecta en la prensa especializada. ¿Cuál es la MEJOR acción inicial?",
+"o": [
+"Evaluar con compras y asesoría legal la exposición contractual y de suministro, y actualizar el registro de riesgos",
+"Cancelar el contrato vigente y buscar de inmediato un proveedor local, antes de que se concreten los aranceles anunciados",
+"Informar al patrocinador que el costo aumentará en el porcentaje del arancel y solicitar la ampliación del presupuesto",
+"Esperar a que el proveedor comunique el nuevo precio para comprobar si el cambio llega a afectar realmente al proyecto"
+],
+"m": 1,
+"w": [
+"Cancelar un contrato vigente sin analizar penalidades y alternativas puede generar costos y demoras mayores que el arancel.",
+"Pedir más presupuesto con un dato no confirmado carece de fundamento; aún no se conocen la medida, su alcance ni la cláusula contractual aplicable.",
+"Esperar al proveedor reduce el tiempo de reacción; el director debe analizar con anticipación su exposición antes de que el efecto se materialice."
+],
+"e": "Los cambios geopolíticos forman parte del entorno externo del negocio. El director primero comprende la exposición real del proyecto (contratos, cadena de suministro, penalidades) y registra el escenario como riesgo para planificar respuestas, antes de proponer cambios formales o de actuar de manera drástica."
+},
+{
+"id": "bu04-020",
+"d": "business-environment",
+"t": "business-environment-t08",
+"a": "a",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t08"],
+"q": "El equipo ágil de una aplicación de banca móvil entrega valor cada dos semanas. Un competidor lanza una función de asistente conversacional que los clientes comentan mucho en redes sociales, y el propietario del producto no sabe si la tecnología es madura. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Facilitar una investigación acotada sobre la tecnología y la reacción de los clientes, para que el propietario decida",
+"Incorporar de inmediato la misma función al backlog, con prioridad máxima, para igualar cuanto antes al competidor en el mercado",
+"Ignorar el lanzamiento, ya que el equipo debe concentrarse en el backlog del producto que ya fue acordado",
+"Encargar a cada desarrollador que elija por su cuenta la tecnología de asistente que considere más adecuada"
+],
+"m": 1,
+"w": [
+"Copiar al competidor sin evidencia puede invertir en algo que los clientes propios no valoran o que es técnicamente inmaduro.",
+"Ignorar un cambio tecnológico y de mercado visible deja al producto expuesto; el backlog debe adaptarse a la información nueva.",
+"Elegir tecnología por preferencias individuales no es una decisión de producto y fragmenta el rumbo; el propietario del producto decide con datos."
+],
+"e": "Inspeccionar cambios tecnológicos y de mercado implica reunir información fiable, como la viabilidad técnica y la reacción de los clientes, antes de actuar. Con esos datos, el propietario del producto puede decidir si conviene modificar el backlog y cuánta prioridad dar, en lugar de reaccionar por imitación."
+},
+{
+"id": "bu04-021",
+"d": "business-environment",
+"t": "business-environment-t08",
+"a": "p",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t08"],
+"q": "Un proyecto predictivo de renovación de una planta química tiene su alcance y su línea base aprobados. Un organismo regulador emite una norma de emisiones que se aplicará dentro de ocho meses y obligaría a incorporar un equipo de filtrado que no estaba considerado. ¿Qué debe hacer el director del proyecto?",
+"o": [
+"Analizar el impacto en alcance, cronograma y costo, y presentar una solicitud de cambio al control integrado de cambios",
+"Agregar el equipo de filtrado al alcance y ajustar la línea base directamente, porque es una obligación legal",
+"Continuar con el alcance aprobado y tratar la norma cuando el organismo regulador realice su primera inspección",
+"Pedir al cliente que acepte una exención y no realizar el análisis, ya que el cambio no estaba previsto en el contrato"
+],
+"m": 1,
+"w": [
+"Aun siendo obligatorio, el cambio debe pasar por el control integrado de cambios; modificar la línea base de forma directa evade la gobernanza.",
+"Postergar el tratamiento hasta una inspección expone al proyecto al incumplimiento y a un cambio tardío, más caro y desordenado.",
+"Pedir una exención sin analizar el impacto ni su viabilidad deja al proyecto sin base, y es posible que esa exención ni siquiera exista."
+],
+"e": "Un cambio regulatorio puede requerir modificar el alcance. El director evalúa el impacto en alcance, cronograma, costo y riesgos, y lo presenta como solicitud de cambio para que el control integrado de cambios lo evalúe y apruebe antes de actualizar la línea base."
+},
+{
+"id": "bu04-022",
+"d": "business-environment",
+"t": "business-environment-t08",
+"a": "a",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t08"],
+"q": "Un equipo ágil desarrolla una plataforma de pagos. El regulador publica una norma con fecha de cumplimiento obligatoria dentro de tres meses, y el propietario del producto tiene además otras tres funciones solicitadas por el negocio. ¿Qué enfoque ayuda MEJOR a decidir la prioridad en el backlog?",
+"o": [
+"Estimar con el equipo el esfuerzo del cumplimiento y priorizarlo con el propietario según su fecha límite y su costo de retraso",
+"Priorizar siempre las funciones con mayor ingreso esperado, porque los cumplimientos pueden negociarse con el regulador",
+"Posponer el trabajo regulatorio hasta el último mes, para aprovechar el tiempo restante en funciones que generan valor al cliente",
+"Pedir al director del proyecto que decida solo la prioridad, sin consultar al propietario del producto ni al equipo"
+],
+"m": 1,
+"w": [
+"Una fecha legal obligatoria no es negociable; ignorar el costo de incumplir puede traer multas o la suspensión del servicio.",
+"Dejar el trabajo regulatorio para el final concentra el riesgo y puede no caber en el tiempo restante si surgen imprevistos.",
+"El propietario del producto es quien prioriza el backlog; el director del proyecto facilita, pero no decide solo."
+],
+"e": "Priorizar frente a cambios externos requiere comparar valor, urgencia y costo de la demora. Un requisito regulatorio con fecha límite tiene un costo de retraso alto y definido; el propietario del producto, junto con el equipo, lo estima y lo ordena en el backlog con los demás elementos."
+},
+{
+"id": "bu04-023",
+"d": "business-environment",
+"t": "business-environment-t08",
+"a": "a",
+"df": "e",
+"r": ["eco-url", "eco-business-environment-t08"],
+"q": "Al inicio de una iteración, el propietario del producto de una tienda en línea informa que una nueva ley obliga a mostrar el precio final con impuestos incluidos en todas las pantallas. La ley entra en vigor dentro de dos iteraciones y el backlog ya tiene el trabajo planificado. ¿Qué debe hacer el equipo?",
+"o": [
+"Refinar el cambio como historias, estimarlas y que el propietario las priorice, sin interrumpir la iteración en curso",
+"Cancelar la iteración actual y reiniciar la planificación con el cambio de ley como único objetivo del equipo",
+"Ignorar la ley hasta que entre en vigor y asumir el costo de cualquier multa que llegue a aparecer después",
+"Pedir que se congele el backlog hasta terminar el análisis legal completo de la nueva norma por parte de abogados externos"
+],
+"m": 1,
+"w": [
+"Cancelar la iteración es una medida drástica; con dos iteraciones de margen basta con incorporar el cambio al backlog.",
+"Incumplir deliberadamente una ley expone a la organización a sanciones y daña su reputación, aunque se asuma la multa.",
+"Congelar el backlog detiene la entrega de valor; el análisis legal puede avanzar mientras se refina lo que ya se conoce."
+],
+"e": "El backlog del producto es dinámico y se ajusta a los cambios externos. Con un margen de dos iteraciones, el equipo refina el requisito en historias, las estima y el propietario del producto las ordena, protegiendo la meta de la iteración en curso."
+},
+{
+"id": "bu04-024",
+"d": "business-environment",
+"t": "business-environment-t08",
+"a": "p",
+"df": "m",
+"r": ["eco-url", "eco-business-environment-t08"],
+"q": "Un proyecto predictivo de ampliación de un puerto marítimo durará cuatro años y está dividido en fases con compuertas. El director del proyecto analizó el entorno externo solo al elaborar el acta de constitución y, en la tercera fase, descubre que un cambio tecnológico en el equipamiento portuario afecta el alcance. ¿Qué debe hacer para evitar que se repita?",
+"o": [
+"Establecer revisiones periódicas del entorno externo, por ejemplo en cada compuerta, y actualizar riesgos e interesados",
+"Realizar una única revisión adicional al inicio de la cuarta fase, porque es la última antes del cierre formal del proyecto",
+"Delegar la vigilancia del entorno en el patrocinador, que tiene mayor visión estratégica del negocio y de su mercado",
+"Congelar el alcance hasta el cierre del proyecto para impedir que los cambios externos lo sigan afectando"
+],
+"m": 1,
+"w": [
+"Una sola revisión adicional sigue dejando intervalos largos sin observar el entorno; la vigilancia debe ser periódica, no puntual.",
+"El patrocinador aporta visión, pero el director es responsable de monitorear el entorno que afecta al proyecto y de involucrarlo.",
+"Congelar el alcance no detiene los cambios del entorno; solo provoca que el producto final quede obsoleto o incumpla requisitos."
+],
+"e": "El entorno externo cambia durante la vida del proyecto, por lo que debe revisarse de forma recurrente. Incluir la revisión en cada compuerta de fase y actualizar el registro de riesgos y el análisis de interesados asegura que los cambios se detecten a tiempo y se evalúen formalmente."
+},
+{
+"id": "bu04-025",
+"d": "business-environment",
+"t": "business-environment-t08",
+"a": "a",
+"df": "h",
+"r": ["eco-url", "eco-business-environment-t08"],
+"q": "Un producto digital de movilidad urbana se desarrolla con una hoja de ruta trimestral. El mercado cambia con rapidez por nuevas regulaciones locales y por la entrada de competidores, y el equipo se entera de ellos por azar. El director del proyecto quiere un mecanismo sostenido y de bajo costo para revisar el entorno. ¿Qué propuesta es la más adecuada?",
+"o": [
+"Incluir un punto fijo de análisis de cambios del entorno en la revisión de la hoja de ruta y en la planificación",
+"Contratar a una consultora que entregue un informe anual del mercado y dejarlo como único insumo de la hoja de ruta",
+"Dejar que cada integrante comparta lo que lea cuando lo considere oportuno, para no sobrecargar la agenda del equipo",
+"Revisar el entorno solo cuando un cliente importante reclame que el producto ya no responde a sus necesidades"
+],
+"m": 1,
+"w": [
+"Un informe anual es demasiado espaciado para un mercado que cambia con rapidez; la revisión debe integrarse en la cadencia del producto.",
+"Depender de comentarios espontáneos reproduce el problema actual: la información llega por azar y sin garantía de análisis.",
+"Esperar un reclamo es reactivo; cuando un cliente se queja, el cambio ya erosionó el valor del producto."
+],
+"e": "La revisión continua del entorno es efectiva cuando forma parte de la cadencia ágil: la hoja de ruta, la planificación de lanzamientos y las revisiones. Un espacio fijo para analizar los cambios y alguien que reúna los datos permiten ajustar el backlog con rapidez y poco esfuerzo."
+}
+]}

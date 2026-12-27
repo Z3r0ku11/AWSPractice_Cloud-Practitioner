@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "description": "Lifecycle of every question bank. Only ACTIVE banks are published. Legacy banks stay on disk for traceability and are excluded from new exams, flashcards, counts and exercises.",
+  "banks": [
+    {
+      "bankId": "clf-c02",
+      "certificationId": "clf-c02",
+      "language": "en",
+      "version": "1.0.0",
+      "lifecycle": "INACTIVE",
+      "reason": "legacy-bank-deactivated-sprint03-spanish-first",
+      "deactivatedAt": "2026-12-08",
+      "questionCount": 1438,
+      "path": "question-bank/aws/clf-c02/bank.json"
+    },
+    {
+      "bankId": "aif-c01",
+      "certificationId": "aif-c01",
+      "language": "en",
+      "version": "1.0.0",
+      "lifecycle": "INACTIVE",
+      "reason": "legacy-bank-deactivated-sprint03-spanish-first",
+      "deactivatedAt": "2026-12-08",
+      "questionCount": 409,
+      "path": "question-bank/aws/aif-c01/bank.json"
+    },
+    {
+      "bankId": "saa-c03",
+      "certificationId": "saa-c03",
+      "language": "en",
+      "version": "1.0.0",
+      "lifecycle": "INACTIVE",
+      "reason": "legacy-bank-deactivated-sprint03-spanish-first",
+      "deactivatedAt": "2026-12-08",
+      "questionCount": 520,
+      "path": "question-bank/aws/saa-c03/bank.json"
+    },
+    {
+      "bankId": "pmp-2026",
+      "certificationId": "pmp-2026",
+      "language": "en",
+      "version": "1.0.0",
+      "lifecycle": "INACTIVE",
+      "reason": "legacy-bank-deactivated-sprint03-spanish-first",
+      "deactivatedAt": "2026-12-08",
+      "questionCount": 500,
+      "path": "question-bank/pmi/pmp-2026/bank.json"
+    },
+    {
+      "bankId": "pmp-2026-es-419-catalog",
+      "certificationId": "pmp-2026",
+      "language": "es-419",
+      "version": null,
+      "lifecycle": "ARCHIVED",
+      "reason": "machine-translation-strategy-cancelled-sprint03-spanish-first",
+      "deactivatedAt": "2026-12-08",
+      "questionCount": 125,
+      "path": "question-bank/i18n/es-419/pmp-2026"
+    },
+    {
+      "bankId": "clf-c02-es-1.0.0",
+      "certificationId": "clf-c02",
+      "language": "es",
+      "version": "1.0.0",
+      "lifecycle": "ACTIVE",
+      "reason": "spanish-first-original-bank",
+      "deactivatedAt": null,
+      "questionCount": 236,
+      "path": "question-bank/aws/clf-c02/es/1.0.0/bank.json"
+    },
+    {
+      "bankId": "aif-c01-es-1.0.0",
+      "certificationId": "aif-c01",
+      "language": "es",
+      "version": "1.0.0",
+      "lifecycle": "ACTIVE",
+      "reason": "spanish-first-original-bank",
+      "deactivatedAt": null,
+      "questionCount": 180,
+      "path": "question-bank/aws/aif-c01/es/1.0.0/bank.json"
+    },
+    {
+      "bankId": "saa-c03-es-1.0.0",
+      "certificationId": "saa-c03",
+      "language": "es",
+      "version": "1.0.0",
+      "lifecycle": "ACTIVE",
+      "reason": "spanish-first-original-bank",
+      "deactivatedAt": null,
+      "questionCount": 237,
+      "path": "question-bank/aws/saa-c03/es/1.0.0/bank.json"
+    },
+    {
+      "bankId": "pmp-2026-es-1.0.0",
+      "certificationId": "pmp-2026",
+      "language": "es",
+      "version": "1.0.0",
+      "lifecycle": "ACTIVE",
+      "reason": "spanish-first-original-bank",
+      "deactivatedAt": null,
+      "questionCount": 912,
+      "path": "question-bank/pmi/pmp-2026/es/1.0.0/bank.json"
+    }
+  ]
+}
