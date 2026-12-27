@@ -173,7 +173,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               </ol>
             )}
           </section>
-          {course && <GuideReferences lessons={course.modules.flatMap((m) => m.lessons)} />}
+          {course && <GuideReferences outline={outline} lessons={course.modules.flatMap((m) => m.lessons)} />}
           <Simulator questions={mockExam.questions} minutes={mockExam.minutes}>
             <p>
               Ensayas con reloj, como el día del examen, y al terminar ves la explicación de cada pregunta.
@@ -235,6 +235,13 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               <Link to={`/certificaciones/${outline.certificationId}`}>Quiero solo las pruebas de práctica</Link>
             </p>
           )}
+          {outline.practiceSold && (
+            <p className={common.small}>
+              <Link to={`/certificaciones/${outline.practiceSold}`}>
+                Pruebas de práctica {getCertification(outline.practiceSold)?.code}: se compran aparte
+              </Link>
+            </p>
+          )}
           {course?.contentNotice && <p className={`muted ${common.small}`}>{course.contentNotice}</p>}
         </aside>
       </div>
@@ -243,12 +250,24 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
 }
 
 const GUIDES = [
-  { field: 'pmbok8', name: 'el PMBOK 8', note: 'de la edición en inglés. El libro no se incluye' },
-  { field: 'scrumGuide', name: 'la Guía de Scrum', note: 'de la versión en español de 2020, que es gratuita' },
-  { field: 'references', name: 'la bibliografía oficial', note: '(PMBOK 8 en inglés, los demás documentos en español). Los libros no se incluyen' },
+  { field: 'pmbok8', name: 'el PMBOK 8', note: 'con la sección y la página exactas de la edición en inglés. El libro no se incluye' },
+  { field: 'scrumGuide', name: 'la Guía de Scrum', note: 'con la sección y la página exactas de la versión en español de 2020, que es gratuita' },
+  {
+    field: 'references',
+    name: 'la bibliografía oficial',
+    note: 'con la sección y la página exactas (PMBOK 8 en inglés, los demás documentos en español). Los libros no se incluyen',
+  },
 ] as const
 
+/** The documents of AWS are public web pages, most of them without page numbers. */
+const AWS_GUIDE = {
+  field: 'references',
+  name: 'la guía del examen y la documentación de AWS',
+  note: 'con enlaces a páginas gratuitas de AWS',
+} as const
+
 const DOCUMENTS: Record<string, string> = {
+  'guia-saa-c03': 'Guía del examen SAA-C03',
   'temario-2023': 'Temario CAPM',
   'pmbok7-estandar': 'PMBOK 7, El Estándar',
   'pmbok7-guia': 'PMBOK 7, La Guía',
@@ -257,20 +276,24 @@ const DOCUMENTS: Record<string, string> = {
   'guia-practica-agil-2017': 'Guía práctica de Ágil',
 }
 
-/** The PMBOK numbers its appendixes X1, X2…, and the Agile guide its annexes A1, A2… */
-const sectionKind = (section: string) => (/^\d/.test(section) ? 'sección' : section.startsWith('X') ? 'apéndice' : 'anexo')
+/** The PMBOK numbers its appendixes X1, X2…, the Agile guide its annexes A1, A2…, and the guides of AWS their tasks. */
+function sectionText(section: string, document?: string): string {
+  if (/^\d/.test(section)) return `${document?.startsWith('guia-saa') ? 'tarea' : 'sección'} ${section}`
+  if (/^[XA]\d/.test(section)) return `${section.startsWith('X') ? 'apéndice' : 'anexo'} ${section}`
+  return section
+}
 
 function referenceText({ name, part, document, section, page }: GuideReference): string {
   const book = document ? (DOCUMENTS[document] ?? document) : part && (part === 'guia' ? 'La Guía' : 'El Estándar')
   // The sections of the exam outline are its domains and tasks, and the Scrum Guide has no numbers: the name may say it already.
-  const place = !section || section === name || document?.startsWith('temario') ? '' : !book ? section : `${sectionKind(section)} ${section}`
+  const place = !section || section === name || document?.startsWith('temario') ? '' : !book ? section : sectionText(section, document)
   const where = [book, place, page && `p. ${page}`].filter(Boolean).join(', ')
   return where ? `${name}: ${where}` : name
 }
 
 /** The course says where the official guide covers each topic: the total, and those of one topic as an example. */
-function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
-  const guide = GUIDES.find((g) => lessons.some((l) => l[g.field]?.length))
+function GuideReferences({ outline, lessons }: { outline: CourseOutline; lessons: readonly Lesson[] }) {
+  const guide = (outline.accent === 'aws' ? [AWS_GUIDE] : GUIDES).find((g) => lessons.some((l) => l[g.field]?.length))
   if (!guide) return null
   const lesson = lessons.find((l) => l[guide.field]?.length)
   const references = lesson?.[guide.field] ?? []
@@ -279,8 +302,7 @@ function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
     <section aria-labelledby="referencias">
       <h2 id="referencias">Sabes dónde profundizar en {guide.name}</h2>
       <p>
-        Las clases traen {plural(total, 'referencia', 'referencias')} con la sección y la página exactas {guide.note}. Así se ve un
-        tema de la clase «{lessonTitle(lesson?.title ?? '')}»:
+        Las clases traen {plural(total, 'referencia', 'referencias')} {guide.note}. Así se ve un tema de la clase «{lessonTitle(lesson?.title ?? '')}»:
       </p>
       <aside className={common.reference} aria-label={`En ${guide.name}`}>
         <p>
@@ -290,7 +312,16 @@ function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
           {references
             .filter((r) => r.topic === references[0].topic)
             .map((r) => (
-              <li key={referenceText(r)}>{referenceText(r)}</li>
+              <li key={referenceText(r)}>
+                {r.url?.startsWith('https://') ? (
+                  <a href={r.url} target="_blank" rel="noopener noreferrer">
+                    {referenceText(r)}
+                    <span className="visually-hidden"> (se abre en otra pestaña)</span>
+                  </a>
+                ) : (
+                  referenceText(r)
+                )}
+              </li>
             ))}
         </ul>
       </aside>
@@ -315,6 +346,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
   const access = useAccess()
   const text = certBrochures[cert.id]
   const course = outlines.find((o) => o.certificationId === cert.id)
+  const separate = outlines.find((o) => o.practiceSold === cert.id)
   const product =
     catalog.status === 'ready' ? catalog.data.practice?.find((p) => p.certificationId === cert.id)?.product : undefined
   const questions = cert.exam?.questionCount ?? null
@@ -391,6 +423,11 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
           {course && (
             <p>
               <Link to={`/cursos/${course.courseId}`}>El curso {course.exam} ya incluye estas pruebas</Link>
+            </p>
+          )}
+          {separate && (
+            <p>
+              ¿Prefieres clases? <Link to={`/cursos/${separate.courseId}`}>Conoce el curso {separate.exam}</Link>. Se compra aparte.
             </p>
           )}
         </aside>

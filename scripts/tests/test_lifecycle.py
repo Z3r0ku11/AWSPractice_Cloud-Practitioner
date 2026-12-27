@@ -93,6 +93,15 @@ def test_public_build_excludes_inactive_and_counts_only_active(tmp_path):
     assert empty["total"] == 0 and empty["byDomain"] == {} and empty["banks"] == []
 
 
+def test_public_build_announces_what_the_api_serves(tmp_path):
+    active = _active_bank(tmp_path, "clf-es", "clf-c02", [_q("n1"), _q("n2", "d2")])
+    build = lambda served: build_public_bank.build_counts([{**active, "servedCount": served}], tmp_path, tmp_path / "no-quarantine")["certifications"]["clf-c02"]  # noqa: E731
+    clf = build(1)
+    assert clf["total"] == 1 and clf["banks"][0]["total"] == 1 and clf["byDomain"] == {}
+    with pytest.raises(AssertionError):
+        build(3)
+
+
 def test_public_build_rejects_non_authorized_records_in_active_bank(tmp_path):
     bad = _q("n1")
     bad["publicationStatus"] = "pending"
@@ -107,7 +116,7 @@ def test_repository_public_data_has_only_the_counts():
     active = lifecycle.active_banks()
     assert names == ["catalog-counts.json"]
     counts = json.loads((public / "catalog-counts.json").read_text(encoding="utf-8"))["certifications"]
-    expected = {c: sum(e["questionCount"] for e in active if e["certificationId"] == c) for c in ("aif-c01", "clf-c02", "pmp-2026", "saa-c03")}
+    expected = {c: sum(e.get("servedCount", e["questionCount"]) for e in active if e["certificationId"] == c) for c in ("aif-c01", "clf-c02", "pmp-2026", "saa-c03")}
     assert {k: v["total"] for k, v in counts.items()} == expected
 
 

@@ -1,4 +1,5 @@
 import { cleanup, render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
@@ -8,6 +9,7 @@ import { makeBank } from '../test/fixtures'
 import { buildSignInUrl, completeSignIn } from './auth'
 import { isPaymentUrl } from './checkout'
 import { coursesConfig, readConfig } from './config'
+import CoursePractice from './CoursePractice'
 import { getToken, safeReturnPath, setToken } from './session'
 
 // The course pages load on demand. Loading them here keeps their first import, slow when every test file runs at once,
@@ -155,5 +157,44 @@ describe('prices', () => {
     renderAt('/certificaciones/clf-c02')
     expect(await screen.findByText(/12\.345/)).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Comprar pruebas' })).toBeEnabled()
+  })
+})
+
+describe('AWS courses', () => {
+  const reference = { topic: 1, name: 'Tema de ejemplo', document: 'guia-saa-c03', section: '1.1', url: 'https://docs.aws.amazon.com/ejemplo.html' }
+  const lesson = { lessonId: 'saa-101-c01', title: 'Clase 1. Ejemplo', estimatedMinutes: 30, body: '', references: [reference] }
+  const course = { courseId: 'saa-101', title: 'Ejemplo', modules: [{ moduleId: 'm1', title: 'Módulo de ejemplo', summary: '', lessons: [lesson] }], product: null }
+
+  it('say what they include, link the documents of AWS, and have no price yet', async () => {
+    stubBanks({}, { access: [] })
+    const base = globalThis.fetch as unknown as (url: string) => Promise<Response>
+    vi.stubGlobal('fetch', vi.fn(async (url: string) => (url.endsWith('/api/catalog') ? { ok: true, status: 200, json: async () => ({ courses: [course] }) } : base(url))))
+    renderAt('/cursos/saa-101')
+    expect(await screen.findByRole('link', { name: /Tema de ejemplo: Guía del examen SAA-C03, tarea 1\.1/ })).toHaveAttribute('href', reference.url)
+    expect(screen.getAllByText(/15 sesiones de hasta 2 horas, más un simulador de 130 minutos/).length).toBeGreaterThan(0)
+    expect(screen.getByRole('heading', { name: /simulador de 65 preguntas en 130 minutos/ })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Pruebas de práctica SAA-C03: se compran aparte' })).toHaveAttribute('href', '/certificaciones/saa-c03')
+    expect(screen.queryByText(/365 días|preguntas para practicar/)).toBeNull()
+    expect(screen.queryByText(/PMBOK/)).toBeNull()
+    expect(screen.queryByText(/\$/)).toBeNull()
+  })
+})
+
+describe('a question with two right answers', () => {
+  const question = {
+    questionId: 'q', type: 'multiple' as const, stem: '¿Qué números son pares? (Elige dos)', domain: 'General', answer: null, explanation: 'Explicación inventada.',
+    choices: [['a', 'Dos', true], ['b', 'Tres', false], ['c', 'Seis', true]].map(([id, text, correct]) => ({ id, text, correct }) as { id: string; text: string; correct: boolean }),
+  }
+  it.each([
+    [['Dos'], 'Incorrecto'],
+    [['Dos', 'Tres'], 'Incorrecto'],
+    [['Dos', 'Seis'], 'Correcto'],
+  ])('with %j is %s', async (picked, result) => {
+    localStorage.clear()
+    const user = userEvent.setup()
+    render(<CoursePractice courseId="saa-101" blockId="b" questions={[question]} />)
+    for (const name of picked) await user.click(screen.getByRole('checkbox', { name }))
+    await user.click(screen.getByRole('button', { name: 'Comprobar respuesta' }))
+    expect(screen.getByText(result, { exact: true })).toBeInTheDocument()
   })
 })

@@ -1,3 +1,5 @@
+import { outlineOf } from '../courses/outlines'
+
 /**
  * The free demo: three questions for each course and each certification. They are the only questions the published
  * site carries; everything else comes from the API, after the purchase. The ones with a bank are copied from it, and
@@ -14,7 +16,7 @@ export interface DemoQuestion {
 
 export const DEMO_SIZE = 3
 
-/** Keys: course ids and certification ids. The PMP course shows the demo of its question bank. */
+/** Keys: course ids and certification ids. A course with a question bank shows the demo of that bank. */
 const demos: Record<string, readonly DemoQuestion[]> = {
   'pmp-2026': [
     {
@@ -264,4 +266,10 @@ const demos: Record<string, readonly DemoQuestion[]> = {
   ],
 }
 
-export const demoFor = (offerId: string): readonly DemoQuestion[] => demos[offerId === 'pmp-201' ? 'pmp-2026' : offerId] ?? []
+const bankOf = (courseId: string) => {
+  const course = outlineOf(courseId)
+  return course?.certificationId ?? course?.practiceSold
+}
+
+export const demoFor = (offerId: string): readonly DemoQuestion[] =>
+  demos[bankOf(offerId) ?? offerId] ?? []

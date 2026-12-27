@@ -73,7 +73,7 @@
 /* Room for the longest course, so that changing course does not move the page. */
 @media (min-width: 60rem) {
   .sheet {
-    min-height: 37rem;
+    min-height: 38rem;
   }
 
   .modules {

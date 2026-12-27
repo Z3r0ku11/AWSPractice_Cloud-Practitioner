@@ -80,8 +80,13 @@ const DRAWINGS: Record<string, Shape> = {
   },
 }
 
-/** The PMP certification and its course share the emblem. */
-const SAME_AS: Record<string, string> = { 'pmp-2026': 'pmp-201' }
+/** A certification and its course share the emblem. */
+const SAME_AS: Record<string, string> = {
+  'pmp-2026': 'pmp-201',
+  'clf-101': 'clf-c02',
+  'aif-101': 'aif-c01',
+  'saa-101': 'saa-c03',
+}
 
 export default function Emblem({ id }: { id: string }) {
   const name = SAME_AS[id] ?? id

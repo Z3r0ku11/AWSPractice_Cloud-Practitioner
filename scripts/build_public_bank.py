@@ -85,20 +85,26 @@ def build_counts(entries: list[dict], repo_root: Path, quarantine_root: Path) ->
         # New Spanish-first certifications may have no quarantine file yet; then there is nothing to compare against.
         checked = assert_no_quarantined_content(e["certificationId"], text, qs, quarantine_root) \
             if (quarantine_root / e["certificationId"] / "quarantine.json").exists() else 0
+        # The API may hold back questions under review: the site announces what the learner gets.
+        served = e.get("servedCount", len(qs))
+        if served > len(qs):
+            raise AssertionError(f"{e['bankId']}: servedCount is larger than the bank")
         questions[e["certificationId"]] += qs
         banks[e["certificationId"]].append({
             "bankId": e["bankId"], "language": e["language"], "version": e["version"],
-            "lifecycle": e["lifecycle"], "total": len(qs),
+            "lifecycle": e["lifecycle"], "total": served,
         })
         print(f"{e['bankId']}: {len(qs)} questions counted; {checked} quarantined records checked, no leak")
     counts: dict = {"certifications": {}}
     for cert in certs:
         qs = questions[cert]
+        total = sum(b["total"] for b in banks[cert])
         by_domain = Counter(q["domainId"] or "null" for q in qs)
         counts["certifications"][cert] = {
-            "total": len(qs),
-            "byDomain": dict(sorted(by_domain.items())),
-            "byType": dict(sorted(Counter(q["questionType"] for q in qs).items())),
+            "total": total,
+            # Which questions are held back is not recorded here, so the split is left out instead of being wrong.
+            "byDomain": dict(sorted(by_domain.items())) if total == len(qs) else {},
+            "byType": dict(sorted(Counter(q["questionType"] for q in qs).items())) if total == len(qs) else {},
             "banks": banks[cert],
         }
         if cert == PMP_CERT:

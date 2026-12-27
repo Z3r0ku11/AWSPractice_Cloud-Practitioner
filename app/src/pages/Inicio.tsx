@@ -6,14 +6,11 @@ import CourseCards from '../courses/CourseCards'
 import { outlines } from '../courses/outlines'
 import styles from './Inicio.module.css'
 
-const DEMOS: readonly DemoOffer[] = [
-  ...outlines.map((o) => ({
-    id: o.courseId,
-    label: o.exam,
-    next: { to: `/cursos/${o.courseId}`, label: `Conocer el curso ${o.exam}` },
-  })),
-  { id: 'clf-c02', label: 'AWS', next: { to: '/certificaciones/clf-c02', label: 'Ver las pruebas CLF-C02' } },
-]
+const DEMOS: readonly DemoOffer[] = outlines.map((o) => ({
+  id: o.courseId,
+  label: o.exam,
+  next: { to: `/cursos/${o.courseId}`, label: `Conocer el curso ${o.exam}` },
+}))
 
 const STEPS = [
   {
@@ -44,8 +41,8 @@ export default function Inicio() {
           <div>
             <h1>El curso que te prepara para certificarte</h1>
             <p className={styles.heroText}>
-              PMP, CAPM y Scrum Master en español, clase a clase y a tu ritmo. Cada curso termina con un simulador para
-              que llegues al examen con práctica.
+              PMP, CAPM, Scrum Master y AWS en español, clase a clase y a tu ritmo. Cada curso termina con un simulador
+              para que llegues al examen con práctica.
             </p>
             <div className="row">
               <Link className="btn btn-primary" to="/cursos">

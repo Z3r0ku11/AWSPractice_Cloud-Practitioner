@@ -20,7 +20,8 @@ for (const [certId, cert] of active) {
   test.describe(`banco real ${certId}`, () => {
     test('the active bank is Spanish, has no historical question and is not public', async ({ request }) => {
       const data = bankFile(bank.bankId) as { questions: { questionId: string; language: string; options: unknown[]; correctAnswers: string[]; explanation: string | null; sourceReferences: { source: string }[] }[] }
-      expect(data.questions).toHaveLength(bank.total)
+      // The site announces what the API serves, which may hold back questions under review.
+      expect(data.questions.length).toBeGreaterThanOrEqual(bank.total)
       for (const q of data.questions) {
         expect(q.language).toBe('es')
         expect(q.correctAnswers.length).toBeGreaterThan(0)

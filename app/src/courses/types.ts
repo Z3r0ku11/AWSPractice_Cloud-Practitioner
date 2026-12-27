@@ -26,6 +26,8 @@ export interface GuideReference {
   document?: string
   section: string
   page?: number
+  /** AWS documents are web pages. */
+  url?: string
 }
 
 export interface CourseModule {

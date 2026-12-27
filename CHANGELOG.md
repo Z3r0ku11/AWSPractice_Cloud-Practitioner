@@ -1,4 +1,10 @@
 # Changelog
+## Unreleased - Cursos de AWS
+- Tres cursos nuevos en portada, catálogo, fichas, demo y contacto: Cloud Practitioner (`clf-101`), AI Practitioner (`aif-101`) y Solutions Architect (`saa-101`). Las pruebas de práctica de AWS se venden aparte. El precio llega de la API.
+- Las fichas de AWS citan la guía del examen y la documentación, con enlaces.
+- Cifras de práctica según lo que recibe el alumno: CLF-C02 235, AIF-C01 163 y SAA-C03 227 (`servedCount` en `lifecycle.json`).
+- Duración oficial de CLF-C02 (90 minutos) y SAA-C03 (130 minutos): sus simulacros ahora tienen cuenta regresiva.
+
 ## Unreleased - El sitio vende el curso
 - Portada centrada en hacer el curso: temario de cada curso, tamaño de su simulador y demo de 3 preguntas.
 - Ficha de cada curso y certificación: qué se aprende o evalúa, preguntas del simulador, demo y compra. El precio llega de la API solo con sesión.

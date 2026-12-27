@@ -20,10 +20,13 @@
   outline: none;
 }
 
+/* Six courses in rows of the same size. The lines between them are the background showing through. */
 .switch {
-  display: flex;
-  align-self: flex-start;
-  max-width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  width: 100%;
+  background: var(--color-border-strong);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius);
   overflow: hidden;
@@ -31,10 +34,17 @@
 
 .switch button {
   min-height: 2.5rem;
-  padding: 0 clamp(0.5rem, 2.5vw, 1rem);
+  padding: var(--space-1) var(--space-2);
   border: 0;
-  background: transparent;
+  background: var(--color-surface);
+  line-height: 1.25;
   cursor: pointer;
+}
+
+@media (min-width: 30rem) {
+  .switch {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 .switch button:focus-visible {

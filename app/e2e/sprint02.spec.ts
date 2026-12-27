@@ -18,8 +18,8 @@ async function noHorizontalScroll(page: Page) {
 test.describe('simulador de examen', () => {
   test('full flow: weighted exam, mark for review, navigator, finish, results and history', async ({ page }) => {
     await startExam(page, 'clf-c02', 6)
-    // CLF-C02 duration is unverified: elapsed timer, no countdown.
-    await expect(page.getByRole('timer')).toContainText('Tiempo transcurrido')
+    // 6 of the 65 questions of an exam of 90 minutes.
+    await expect(page.getByRole('timer')).toContainText(/Tiempo restante 08:\d\d/)
     await expect(page.getByRole('status').filter({ hasText: /Correcto|Incorrecto/ })).toHaveCount(0)
     await answerCurrent(page)
     await page.getByRole('button', { name: 'Marcar para revisar' }).click()
