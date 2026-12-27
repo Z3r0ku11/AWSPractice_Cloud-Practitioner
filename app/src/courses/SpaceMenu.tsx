@@ -1,5 +1,5 @@
 import { Award, BookOpen, ChartColumn, ChevronDown, CircleHelp, LayoutDashboard, LogOut, Receipt, Target, UserRound, type LucideIcon } from 'lucide-react'
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { SPACE_PAGES, type SpacePage } from '../components/navigation'
 import { signOut } from './auth'
@@ -28,9 +28,17 @@ interface Props {
 /** Menu of the private area. Large screens: a column that stays in view. Small ones: a button that says where you are and unfolds it. */
 export default function SpaceMenu({ user, current }: Props) {
   const [open, setOpen] = useState(false)
+  const toggle = useRef<HTMLButtonElement>(null)
   const close = () => setOpen(false)
   return (
-    <div className={`ink ${styles.menu}`}>
+    <div
+      className={`ink ${styles.menu}`}
+      onKeyDown={(e) => {
+        if (e.key !== 'Escape' || !open) return
+        close()
+        toggle.current?.focus()
+      }}
+    >
       {user && (
         <div className={styles.user}>
           <span className={styles.avatar} aria-hidden="true">
@@ -42,7 +50,7 @@ export default function SpaceMenu({ user, current }: Props) {
           </div>
         </div>
       )}
-      <button type="button" className={styles.toggle} aria-expanded={open} aria-controls="menu-espacio" onClick={() => setOpen(!open)}>
+      <button ref={toggle} type="button" className={styles.toggle} aria-expanded={open} aria-controls="menu-espacio" onClick={() => setOpen(!open)}>
         <span>
           <span className={styles.where}>Menú: </span>
           {current.label}
