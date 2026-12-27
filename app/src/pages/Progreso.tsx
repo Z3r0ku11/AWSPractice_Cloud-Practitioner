@@ -23,7 +23,7 @@ export default function Progreso() {
   }
   if (available.length === 0) {
     return (
-      <div className="stack">
+      <div className="stack narrow">
         <h1>Mi progreso</h1>
         <BankInPreparation action="Exportar progreso" />
         <p className="muted">Los resultados de los bancos anteriores (inactivos) están en Historial.</p>
@@ -76,7 +76,7 @@ function ProgresoView({ available }: { available: ResolvedCert[] }) {
   }
 
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Mi progreso</h1>
       <div className="field">
         <label htmlFor="cert">Certificación</label>

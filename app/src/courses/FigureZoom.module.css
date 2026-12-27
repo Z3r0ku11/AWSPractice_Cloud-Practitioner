@@ -1,0 +1,48 @@
+.open {
+  margin-top: var(--space-2);
+}
+
+.dialog {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.bar {
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.bar > :last-child {
+  margin-left: auto;
+}
+
+/* Figures are drawn for a white background, in every theme. */
+.view {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-3);
+  background: #fff;
+}
+
+.view img {
+  display: block;
+  max-width: none;
+  height: auto;
+  margin-inline: auto;
+}

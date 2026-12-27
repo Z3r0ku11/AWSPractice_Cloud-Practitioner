@@ -33,7 +33,7 @@ const randomSeed = () => Math.floor(Math.random() * 2 ** 31)
 export default function Simulacro() {
   const { status, message, retry, cert, list, setCert } = useCertParam()
   return (
-    <div className="stack">
+    <div className="stack narrow">
       <h1>Simulacro</h1>
       {status === 'loading' && <p role="status">Cargando catálogo…</p>}
       {status === 'error' && (
@@ -452,7 +452,7 @@ function ExamRunner({ cert, state, questions, persist, locale }: RunnerProps) {
         </button>
         <button
           type="button"
-          className="btn"
+          className={index === questions.length - 1 ? 'btn' : 'btn btn-primary'}
           disabled={index === questions.length - 1}
           onClick={() => update(goTo(session, index + 1))}
         >
@@ -466,7 +466,11 @@ function ExamRunner({ cert, state, questions, persist, locale }: RunnerProps) {
         >
           {session.marked.includes(id) ? 'Quitar marca de revisión' : 'Marcar para revisar'}
         </button>
-        <button type="button" className="btn btn-primary" onClick={() => setConfirming(true)}>
+        <button
+          type="button"
+          className={index === questions.length - 1 ? 'btn btn-primary' : 'btn'}
+          onClick={() => setConfirming(true)}
+        >
           Finalizar simulacro
         </button>
       </div>
@@ -493,7 +497,7 @@ function ExamRunner({ cert, state, questions, persist, locale }: RunnerProps) {
           })}
         </ul>
         <p className={`muted ${styles.legend}`}>
-          <span>Borde sólido verde: respondida.</span>
+          <span>Círculo relleno: respondida.</span>
           <span>Borde punteado: marcada para revisar.</span>
         </p>
       </nav>
@@ -621,7 +625,7 @@ function ExamResults({ cert, session, questions, locale, source, onNew }: Result
               <p>
                 <strong>Respuesta correcta:</strong> {text(locale.view(r.question), r.question.correctAnswers).join(' | ')}
               </p>
-              <p className="muted">{locale.view(r.question).explanation ?? 'Sin explicación disponible.'}</p>
+              <p className="muted explanation">{locale.view(r.question).explanation ?? 'Sin explicación disponible.'}</p>
             </li>
           ))}
         </ol>

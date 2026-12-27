@@ -1,9 +1,10 @@
 import { vi } from 'vitest'
 import { getCertification } from '../certifications'
+import { setToken } from '../courses/session'
 import type { Question } from '../types/question'
 import { makeQuestion } from './fixtures'
 
-/** Test-only helpers: serve in-memory ACTIVE banks through a stubbed fetch. No bank file is committed under public/data. */
+/** Test-only helpers: serve in-memory ACTIVE banks through a stubbed fetch. Banks are never part of the site. */
 export const TEST_BANK_VERSION = '1.0.0'
 export const CERT_IDS = ['clf-c02', 'aif-c01', 'saa-c03', 'pmp-2026'] as const
 
@@ -14,6 +15,8 @@ export const scopeOf = (certId: string) => `${bankIdOf(certId)}@${TEST_BANK_VERS
 export interface BankStubOptions {
   /** Certifications whose bank file answers with this HTTP status instead of the bank. */
   failBank?: Record<string, number>
+  /** Certifications the signed-in person bought (default: all of them). null: nobody is signed in. */
+  access?: readonly string[] | null
   /** Status of catalog-counts.json (default 200). */
   countsStatus?: number
   /** Extra catalog entries (for example an INACTIVE legacy bank) merged into the counts of a certification. */
@@ -42,16 +45,22 @@ export function countsFor(banks: Record<string, Question[]>, extraBanks: Record<
 
 /**
  * Stubs global fetch: catalog-counts.json lists an ACTIVE bank for every certification given in `banks`;
- * data/<certId>-es.json serves that bank. Certifications not given have no active bank.
+ * the API serves that bank to a signed-in person. Certifications not given have no active bank.
  */
 export function stubBanks(banks: Record<string, Question[]>, opts: BankStubOptions = {}) {
+  const access = opts.access === undefined ? CERT_IDS : opts.access
+  setToken(access ? 'test-token' : null)
   const fetchMock = vi.fn(async (url: string) => {
+    if (url.endsWith('/api/me/access')) {
+      const practice = (access ?? []).map((certificationId) => ({ certificationId, expiresAt: null }))
+      return { ok: true, status: 200, json: async () => ({ courses: [], practice }) }
+    }
     if (url.endsWith('catalog-counts.json')) {
       const status = opts.countsStatus ?? 200
       return { ok: status === 200, status, json: async () => countsFor(banks, opts.extraBanks) }
     }
     for (const [certId, questions] of Object.entries(banks)) {
-      if (url.endsWith(`/${bankIdOf(certId)}.json`)) {
+      if (url.endsWith(`/api/practice/${certId}/bank`)) {
         const status = opts.failBank?.[certId]
         if (status) return { ok: false, status, json: async () => ({}) }
         return {

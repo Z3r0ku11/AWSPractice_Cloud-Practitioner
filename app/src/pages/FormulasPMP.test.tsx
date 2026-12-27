@@ -1,21 +1,30 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
-import { describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
 import { formatAnswer, generateScenario } from '../engines/formulas'
+import { clearDataCache } from '../hooks/useData'
+import { stubBanks } from '../test/data'
 
-function renderPage() {
-  return render(
+async function renderPage() {
+  stubBanks({})
+  render(
     <MemoryRouter initialEntries={['/formulas-pmp']}>
       <App />
     </MemoryRouter>,
   )
+  await screen.findByRole('heading', { level: 1, name: 'Fórmulas PMP' })
 }
 
+afterEach(() => {
+  clearDataCache()
+  vi.unstubAllGlobals()
+})
+
 describe('Fórmulas PMP', () => {
-  it('shows a reproducible scenario and the formula summary in Spanish', () => {
-    renderPage()
+  it('shows a reproducible scenario and the formula summary in Spanish', async () => {
+    await renderPage()
     const s = generateScenario('CPI', 1)
     expect(screen.getByRole('heading', { level: 1, name: 'Fórmulas PMP' })).toBeInTheDocument()
     expect(screen.getByText(s.statement)).toBeInTheDocument()
@@ -25,7 +34,7 @@ describe('Fórmulas PMP', () => {
 
   it('accepts the right answer (also with a decimal comma) and rejects a wrong one', async () => {
     const user = userEvent.setup()
-    renderPage()
+    await renderPage()
     const s = generateScenario('CPI', 1)
     const box = screen.getByLabelText(/Tu respuesta/)
     await user.type(box, String(s.answer + 0.5))
@@ -40,7 +49,7 @@ describe('Fórmulas PMP', () => {
 
   it('asks for a number when the answer is not numeric', async () => {
     const user = userEvent.setup()
-    renderPage()
+    await renderPage()
     await user.type(screen.getByLabelText(/Tu respuesta/), 'abc')
     await user.click(screen.getByRole('button', { name: 'Comprobar' }))
     expect(screen.getByRole('alert')).toHaveTextContent(/Escribe un número/)
@@ -48,7 +57,7 @@ describe('Fórmulas PMP', () => {
 
   it('shows the worked solution', async () => {
     const user = userEvent.setup()
-    renderPage()
+    await renderPage()
     expect(screen.queryByRole('heading', { name: 'Solución' })).toBeNull()
     await user.click(screen.getByRole('button', { name: 'Ver solución' }))
     expect(screen.getByRole('heading', { name: 'Solución' })).toBeInTheDocument()
@@ -57,7 +66,7 @@ describe('Fórmulas PMP', () => {
 
   it('switches formula and reproduces a scenario from its seed', async () => {
     const user = userEvent.setup()
-    renderPage()
+    await renderPage()
     await user.selectOptions(screen.getByLabelText('Fórmula'), 'RUTA_CRITICA')
     const first = generateScenario('RUTA_CRITICA', 1)
     expect(screen.getByText(first.question)).toBeInTheDocument()
@@ -69,8 +78,9 @@ describe('Fórmulas PMP', () => {
     expect(screen.getByText(generateScenario('RUTA_CRITICA', 77).statement)).toBeInTheDocument()
   })
 
-  it('is listed in the navigation', () => {
-    renderPage()
-    expect(screen.getByRole('link', { name: 'Fórmulas PMP' })).toHaveAttribute('href', '/formulas-pmp')
+  it('is listed in the navigation', async () => {
+    await renderPage()
+    const nav = within(screen.getByRole('navigation', { name: 'Principal' }))
+    expect(nav.getByRole('link', { name: 'Fórmulas PMP' })).toHaveAttribute('href', '/formulas-pmp')
   })
 })

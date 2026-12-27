@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { makeMulti, makeQuestion } from '../test/fixtures'
@@ -82,33 +82,24 @@ describe('parseBank lifecycle and metadata', () => {
 })
 
 describe('loadBank / loadCatalogCounts', () => {
-  it('fetches data/<bankId>.json and validates it', async () => {
-    const urls: string[] = []
-    const fetchFn = async (u: string) => {
-      urls.push(u)
-      return {
-        ok: true,
-        status: 200,
-        json: async () => ({ certificationId: 'saa-c03', contentVersion: '1.0.0', bankId: 'saa-c03-es', count: 1, questions: [makeQuestion('a', { certificationId: 'saa-c03' })] }),
-      }
+  it('asks the API for the bank of the certification and validates it', async () => {
+    const paths: string[] = []
+    const get = async (path: string) => {
+      paths.push(path)
+      return { certificationId: 'saa-c03', contentVersion: '1.0.0', bankId: 'saa-c03-es', count: 1, questions: [makeQuestion('a', { certificationId: 'saa-c03' })] }
     }
-    const bank = await loadBank('saa-c03-es', fetchFn, 'saa-c03')
-    expect(urls[0]).toMatch(/data\/saa-c03-es\.json$/)
+    const bank = await loadBank('saa-c03-es', 'saa-c03', get)
+    expect(paths).toEqual(['/api/practice/saa-c03/bank'])
     expect(bank.questions).toHaveLength(1)
     expect(bank.skipped).toBe(0)
   })
   it('rejects a file whose bankId or certification differs from the request', async () => {
-    const fetchFn = async () => ({
-      ok: true,
-      status: 200,
-      json: async () => ({ certificationId: 'saa-c03', contentVersion: '1', bankId: 'other', count: 0, questions: [] }),
-    })
-    await expect(loadBank('saa-c03-es', fetchFn)).rejects.toThrow(/identificador/)
-    await expect(loadBank('saa-c03-es', fetchFn, 'clf-c02')).rejects.toThrow(/certificación/)
+    const get = async () => ({ certificationId: 'saa-c03', contentVersion: '1', bankId: 'other', count: 0, questions: [] })
+    await expect(loadBank('saa-c03-es', 'saa-c03', get)).rejects.toThrow(/identificador/)
+    await expect(loadBank('saa-c03-es', 'clf-c02', get)).rejects.toThrow(/certificación/)
   })
   it('rejects on HTTP errors', async () => {
     const fetchFn = async () => ({ ok: false, status: 404, json: async () => ({}) })
-    await expect(loadBank('clf-c02', fetchFn)).rejects.toThrow(/404/)
     await expect(loadCatalogCounts(fetchFn)).rejects.toThrow(/404/)
   })
 })
@@ -159,10 +150,7 @@ describe('generated public data (active Spanish banks only)', () => {
       expect(b.bankId).not.toBe(id)
     }
   })
-  it('does not publish legacy bank files', () => {
-    for (const id of ['clf-c02', 'aif-c01', 'saa-c03', 'pmp-2026']) {
-      expect(existsSync(resolve(dataDir, `${id}.json`))).toBe(false)
-    }
-    expect(existsSync(resolve(dataDir, 'i18n'))).toBe(false)
+  it('publishes the counts and no bank', () => {
+    expect(readdirSync(dataDir)).toEqual(['catalog-counts.json'])
   })
 })

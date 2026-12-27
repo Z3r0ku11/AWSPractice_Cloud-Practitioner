@@ -13,6 +13,7 @@ export interface CreateSessionInput {
   seed: number
   now: Date
   timeLimitSec?: number | null
+  returnTo?: string
 }
 
 /** Builds a session with a per-question shuffled option order (ids untouched, no repeated question). */
@@ -41,6 +42,7 @@ export function createSession(input: CreateSessionInput): QuizSession {
     marked: [],
     currentIndex: 0,
     finishedAt: null,
+    ...(input.returnTo ? { returnTo: input.returnTo } : {}),
   }
 }
 

@@ -1,10 +1,10 @@
 """Reproducible deployable-content check of app/dist.
 
 Verifies that the built site contains only authorized data and no private material:
-- dist/data holds catalog-counts.json plus exactly the ACTIVE banks of question-bank/governance/lifecycle.json;
-- no INACTIVE, ARCHIVED or QUARANTINE bank file, no legacy file name and no es-419 catalog in dist/data;
-- every published question is authorized, from an authorized source, matches its bank.json and is not a legacy question;
-- no quarantined questionId, no undocumented source reference;
+- dist/data holds catalog-counts.json and no question bank, whatever its lifecycle, nor the es-419 catalog;
+- questions are paid content: the whole site carries at most DEMO_LIMIT questions of each ACTIVE bank, the free demo;
+- every demo question is authorized, from an authorized source and is not a legacy question;
+- no quarantined and no legacy questionId anywhere;
 - no PMI documents, PDFs, keys, .env, private-docs or quarantine paths;
 - no credentials (secret_scan rules) in any text file.
 
@@ -28,6 +28,7 @@ COUNTS_FILE = "catalog-counts.json"
 # Legacy sources whose records the publication rules can authorize. Spanish-first sources are added from the
 # registry only when it marks them authorized.
 LEGACY_AUTHORIZED_SOURCES = {"cloudcertprep", "aws-ccp-trainer", "ai-original"}
+DEMO_LIMIT = 3  # questions of each certification shown for free; same as DEMO_SIZE in app/src/content/demoQuestions.ts
 FORBIDDEN_SUFFIXES = (".pdf", ".pem", ".key", ".p12", ".pfx", ".env", ".docx", ".xlsx", ".zip")
 FORBIDDEN_PARTS = {"quarantine", "private-docs", ".git"}
 
@@ -68,6 +69,11 @@ def verify_manifest(dist: Path) -> list[str]:
     return problems
 
 
+def _mentions(blob: str, question_id: str) -> bool:
+    """The id as a whole string literal, with any of the quotes a minifier may choose."""
+    return any(f"{q}{question_id}{q}" in blob for q in "\"'`")
+
+
 def check(
     dist: Path,
     repo_root: Path,
@@ -81,8 +87,7 @@ def check(
     sources = source_registry.load_registry() if sources is None else sources
     active = lifecycle.active_banks(entries)
     allowed_sources = LEGACY_AUTHORIZED_SOURCES | source_registry.authorized_sources(sources)
-    required_data = {COUNTS_FILE} | {f"{e['bankId']}.json" for e in active}
-    inactive_files = {f"{e['bankId']}.json": e["lifecycle"] for e in entries if e["lifecycle"] != "ACTIVE"}
+    bank_files = {f"{e['bankId']}.json": e["lifecycle"] for e in entries}
     problems: list[str] = []
     stats = {"files": 0, "questions": 0, "quarantinedIds": 0}
     files = [p for p in dist.rglob("*") if p.is_file()] if dist.exists() else []
@@ -104,17 +109,15 @@ def check(
         if rel.parts[0] == "data":
             if len(rel.parts) >= 3 and rel.parts[1] == "i18n":
                 problems.append(f"es-419 or translated catalog in dist: {rel.as_posix()}")
-            elif len(rel.parts) == 2 and rel.name in inactive_files:
-                problems.append(f"{inactive_files[rel.name]} bank in dist: {rel.as_posix()}")
-            elif len(rel.parts) != 2 or rel.name not in required_data:
+            elif len(rel.parts) == 2 and rel.name in bank_files:
+                problems.append(f"{bank_files[rel.name]} bank in dist: {rel.as_posix()}")
+            elif len(rel.parts) != 2 or rel.name != COUNTS_FILE:
                 problems.append(f"unexpected data file: {rel.as_posix()}")
         for line, rule in secret_scan.scan_file(f):
             problems.append(f"credential pattern {rule} at {rel.as_posix()}:{line}")
-    present = {f.name for f in files if f.relative_to(dist).parts[0] == "data" and len(f.relative_to(dist).parts) == 2}
-    for missing in sorted(required_data - present):
-        problems.append(f"missing data file: {missing}")
+    if not (dist / "data" / COUNTS_FILE).is_file():
+        problems.append(f"missing data file: {COUNTS_FILE}")
 
-    # Questions of non-active banks must not be offered through an active bank either.
     legacy_ids: set[str] = set()
     for e in entries:
         src = repo_root / e["path"]
@@ -132,43 +135,27 @@ def check(
             quarantined[entry["record"]["questionId"]] = cert
     stats["quarantinedIds"] = len(quarantined)
 
+    blob = "\n".join(f.read_text(encoding="utf-8", errors="ignore") for f in files if f.suffix in {".js", ".json", ".html", ".css"})
     for e in active:
-        cert = e["bankId"]
-        pub = dist / "data" / f"{cert}.json"
+        bank = e["bankId"]
         src = repo_root / e["path"]
-        if not pub.exists() or not src.exists():
+        if not src.exists():
+            problems.append(f"{bank}: source bank missing")
             continue
-        text = pub.read_text(encoding="utf-8")
-        compact = text.replace(" ", "")
-        for source in ("awsPractice", "original"):
-            if f'"source":"{source}"' in compact:
-                problems.append(f"{cert}: undocumented source {source} in dist")
-        questions = json.loads(text)["questions"]
-        stats["questions"] += len(questions)
-        authorized_ids = {q["questionId"] for q in json.loads(src.read_text(encoding="utf-8"))["questions"]}
-        ids = [q["questionId"] for q in questions]
-        if len(ids) != len(set(ids)):
-            problems.append(f"{cert}: duplicate questionId in dist")
-        if set(ids) != authorized_ids:
-            problems.append(
-                f"{cert}: dist ids differ from bank.json "
-                f"(extra {len(set(ids) - authorized_ids)}, missing {len(authorized_ids - set(ids))})"
-            )
-        for q in questions:
-            if q["questionId"] in quarantined:
-                problems.append(f"{cert}: quarantined questionId {q['questionId']} in dist")
-            if q["questionId"] in legacy_ids:
-                problems.append(f"{cert}: legacy questionId {q['questionId']} in dist")
+        questions = json.loads(src.read_text(encoding="utf-8"))["questions"]
+        # By id or by wording: a copy without its id is still a leaked question.
+        published = [q for q in questions if _mentions(blob, q["questionId"]) or (q.get("question") and q["question"] in blob)]
+        stats["questions"] += len(published)
+        if len(published) > DEMO_LIMIT:
+            problems.append(f"{bank}: {len(published)} questions in dist; the free demo allows {DEMO_LIMIT}")
+        for q in published:
             if q.get("publicationStatus") != "authorized":
-                problems.append(f"{cert}: {q['questionId']} not authorized")
+                problems.append(f"{bank}: {q['questionId']} not authorized")
             for ref in q.get("sourceReferences", []):
                 if ref.get("source") not in allowed_sources:
-                    problems.append(f"{cert}: {q['questionId']} unauthorized source {ref.get('source')}")
-    # quarantined ids must not appear anywhere in dist, not only in data files
-    blob = "\n".join(f.read_text(encoding="utf-8", errors="ignore") for f in files if f.suffix in {".js", ".json", ".html", ".css"})
-    leaked = sum(1 for qid in quarantined if f'"{qid}"' in blob)
-    if leaked:
-        problems.append(f"{leaked} quarantined questionId(s) found in dist content")
+                    problems.append(f"{bank}: {q['questionId']} unauthorized source {ref.get('source')}")
+    problems += [f"legacy questionId {qid} in dist" for qid in sorted(legacy_ids) if _mentions(blob, qid)]
+    problems += [f"quarantined questionId {qid} in dist" for qid in sorted(quarantined) if _mentions(blob, qid)]
     return problems, stats
 
 
@@ -184,7 +171,7 @@ def main(argv: list[str] | None = None) -> int:
         print("check_dist: quarantine folder not available (CI); quarantined-id checks are covered locally")
     if "--verify-manifest" in args:
         problems += verify_manifest(DIST)
-    print(f"check_dist: {stats['files']} files, {stats['questions']} published questions, "
+    print(f"check_dist: {stats['files']} files, {stats['questions']} demo questions, "
           f"{stats['quarantinedIds']} quarantined ids checked")
     for p in problems:
         print(f"PROBLEM {p}")

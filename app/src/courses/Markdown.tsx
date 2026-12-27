@@ -1,6 +1,21 @@
-import ReactMarkdown, { type Components } from 'react-markdown'
+import ReactMarkdown, { type Components, type ExtraProps } from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import styles from './courses.module.css'
+import Figure from './Figure'
+
+type HastNode = NonNullable<ExtraProps['node']>
+
+/**
+ * "> **En el PMBOK 8**" on its own line, then a list: where the official guide of the exam covers the topic. Returns
+ * that label, or null for any other quote.
+ */
+function referenceLabel(quote: HastNode | undefined): string | null {
+  const [first, second] = (quote?.children ?? []).filter((c) => c.type === 'element')
+  if (first?.tagName !== 'p' || second?.tagName !== 'ul' || first.children.length !== 1) return null
+  const strong = first.children[0]
+  const text = strong.type === 'element' && strong.tagName === 'strong' ? strong.children[0] : undefined
+  return text?.type === 'text' && /^En (el|la) /.test(text.value) ? text.value : null
+}
 
 // The page already has its h1, so lesson headings move one level down. Raw HTML in the source is not rendered.
 const components: Components = {
@@ -8,10 +23,21 @@ const components: Components = {
   h2: ({ children }) => <h2>{children}</h2>,
   h3: ({ children }) => <h3>{children}</h3>,
   table: ({ children }) => (
-    <div className="table-wrap" tabIndex={0} role="region" aria-label="Tabla de la lección">
+    <div className="table-wrap" tabIndex={0} role="region" aria-label="Tabla de la clase">
       <table>{children}</table>
     </div>
   ),
+  blockquote: ({ node, children }) => {
+    const label = referenceLabel(node)
+    return label ? (
+      <aside className={styles.reference} aria-label={label}>
+        {children}
+      </aside>
+    ) : (
+      <blockquote>{children}</blockquote>
+    )
+  },
+  img: ({ src, alt }) => <Figure src={typeof src === 'string' ? src : undefined} alt={alt} />,
   a: ({ href, children }) => (
     <a href={href} target="_blank" rel="noopener noreferrer">
       {children}

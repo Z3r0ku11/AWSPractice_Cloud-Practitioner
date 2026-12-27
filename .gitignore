@@ -11,6 +11,8 @@ dist
 !.env.example
 *.pdf
 private-docs/
+# Official certification logos: local review only, never published.
+app/logos-locales/
 question-bank/_quarantine/
 reports/raw/
 __pycache__/

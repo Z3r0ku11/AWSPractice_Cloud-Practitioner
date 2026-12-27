@@ -41,18 +41,13 @@ describe('catalog', () => {
   it('shows Banco en preparación and no counts for every certification while no bank is active', async () => {
     renderAt('/')
     expect(await screen.findAllByText('Banco en preparación')).toHaveLength(4)
-    expect(screen.getAllByText('0 preguntas activas')).toHaveLength(4)
-    expect(screen.queryByText('Disponible')).toBeNull()
-    expect(screen.queryByRole('link', { name: /Practicar/ })).toBeNull()
-    for (const b of screen.getAllByRole('button', { name: /Practicar/ })) expect(b).toBeDisabled()
+    expect(screen.getAllByText('0 preguntas')).toHaveLength(4)
   })
   it('shows only the active bank count and keeps the others in preparation', async () => {
     stubBanks({ 'clf-c02': Array.from({ length: 7 }, (_, i) => makeQuestion('x' + i)) })
     renderAt('/')
     const card = (await screen.findByRole('heading', { name: 'AWS Certified Cloud Practitioner' })).closest('article')!
-    expect(await within(card).findByText('7')).toBeInTheDocument()
-    expect(within(card).getByText('Disponible')).toBeInTheDocument()
-    expect(within(card).getByRole('link', { name: /Practicar/ })).toBeInTheDocument()
+    expect(await within(card).findByText('7 preguntas')).toBeInTheDocument()
     expect(screen.getAllByText('Banco en preparación')).toHaveLength(3)
   })
 

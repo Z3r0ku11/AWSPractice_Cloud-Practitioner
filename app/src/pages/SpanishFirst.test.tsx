@@ -44,7 +44,7 @@ describe('no active bank: every activity says "Banco en preparación" and cannot
   it('Dashboard of a certification shows Banco en preparación, no metrics and a disabled start', async () => {
     stubBanks({})
     await import('./Dashboard')
-    renderAt('/certificaciones/clf-c02')
+    renderAt('/panel/clf-c02')
     expect(await screen.findByText('Banco en preparación')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Practicar' })).toBeDisabled()
     expect(screen.queryByText('Cobertura')).toBeNull()
@@ -123,7 +123,7 @@ describe('active bank: dynamic counts and scoped statistics', () => {
     legacy.stats = { q1: { attempts: 5, correct: 5, consecutiveCorrect: 5, lastCorrect: true, lastAnsweredAt: '2026-01-01T10:00:00.000Z' } }
     saveProgress(legacy)
     await import('./Dashboard')
-    renderAt('/certificaciones/clf-c02')
+    renderAt('/panel/clf-c02')
     await screen.findByRole('heading', { name: /panel/ })
     const card = screen.getByText('Cobertura', { selector: 'p' }).closest('.card') as HTMLElement
     expect(within(card).getAllByText(/./)[0]).toHaveTextContent('Sin datos')
@@ -136,7 +136,7 @@ describe('active bank: dynamic counts and scoped statistics', () => {
     p.stats = { q1: { attempts: 1, correct: 1, consecutiveCorrect: 1, lastCorrect: true, lastAnsweredAt: '2026-01-01T10:00:00.000Z' } }
     saveProgress(p, undefined, scopeOf('clf-c02'))
     await import('./Dashboard')
-    renderAt('/certificaciones/clf-c02')
+    renderAt('/panel/clf-c02')
     await screen.findByRole('heading', { name: /panel/ })
     const card = screen.getByText('Cobertura', { selector: 'p' }).closest('.card') as HTMLElement
     expect(within(card).getAllByText(/./)[0]).toHaveTextContent('25 %')
@@ -149,7 +149,7 @@ describe('active bank: dynamic counts and scoped statistics', () => {
       'fetch',
       vi.fn(async (url: string) => {
         const res = await original(url)
-        if (!url.endsWith('clf-c02-es.json')) return res
+        if (!url.endsWith('/api/practice/clf-c02/bank')) return res
         const body = await res.json()
         return { ok: true, status: 200, json: async () => ({ ...body, lifecycle: 'INACTIVE' }) }
       }),

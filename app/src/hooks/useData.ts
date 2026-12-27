@@ -1,4 +1,5 @@
 import { useCallback, useState } from 'react'
+import { useToken } from '../courses/session'
 import { loadBank, loadCatalogCounts, type LoadedBank } from '../services/bankService'
 import type { CatalogCounts } from '../types/question'
 import { usePromise, type Async } from './usePromise'
@@ -9,14 +10,14 @@ import { usePromise, type Async } from './usePromise'
 const banks = new Map<string, Promise<LoadedBank>>()
 let counts: Promise<CatalogCounts> | null = null
 
-/** Banks are keyed by bank id + version, so two versions of a bank never share a cache entry. */
-const bankKey = (bankId: string, version: string | null) => `${bankId}@${version ?? ''}`
+/** Banks are keyed by session + bank id + version: two versions, or two accounts, never share a cache entry. */
+const bankKey = (token: string | null, bankId: string, version: string | null) =>
+  `${token ?? ''}|${bankId}@${version ?? ''}`
 
-function getBank(bankId: string, version: string | null, certId?: string): Promise<LoadedBank> {
-  const key = bankKey(bankId, version)
+function getBank(key: string, bankId: string, certId: string): Promise<LoadedBank> {
   let p = banks.get(key)
   if (!p) {
-    p = loadBank(bankId, undefined, certId)
+    p = loadBank(bankId, certId)
     // The consumer (usePromise) attaches its handlers after render; mark the rejection as handled meanwhile.
     p.catch(() => undefined)
     banks.set(key, p)
@@ -43,11 +44,13 @@ export function useBank(
   certId?: string,
 ): Retryable<LoadedBank> {
   const [, setAttempt] = useState(0)
-  const promise = bankId ? getBank(bankId, version, certId) : null
+  const token = useToken()
+  const key = bankId ? bankKey(token, bankId, version) : ''
+  const promise = bankId && certId ? getBank(key, bankId, certId) : null
   const retry = useCallback(() => {
-    if (bankId) banks.delete(bankKey(bankId, version))
+    banks.delete(key)
     setAttempt((n) => n + 1)
-  }, [bankId, version])
+  }, [key])
   return { ...usePromise(promise), retry }
 }
 
@@ -59,4 +62,11 @@ export function useCatalogCounts(): Retryable<CatalogCounts> {
     setAttempt((n) => n + 1)
   }, [])
   return { ...usePromise(promise), retry }
+}
+
+/** ACTIVE questions of a certification; null while unknown or when there are none. */
+export function useBankTotal(certId: string | undefined): number | null {
+  const counts = useCatalogCounts()
+  if (!certId || counts.status !== 'ready') return null
+  return counts.data.certifications[certId]?.total || null
 }

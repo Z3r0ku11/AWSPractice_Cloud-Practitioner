@@ -1,7 +1,12 @@
 import { useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import DomainChart from '../components/DomainChart'
+import Emblem from '../components/Emblem'
+import PagePanel from '../components/PagePanel'
 import PmpInsights from '../components/PmpInsights'
+import SegmentBand from '../components/SegmentBand'
+import { useAccess } from '../courses/access'
+import { formatDate } from '../courses/format'
 import { computeDomainMetrics, computeMetrics, weakestDomains } from '../engines/analytics'
 import { planExam } from '../engines/exam'
 import { useBank } from '../hooks/useData'
@@ -34,7 +39,9 @@ export default function Dashboard() {
 
 function CertDashboard({ cert }: { cert: ResolvedCert }) {
   const certId = cert.id
+  const [params] = useSearchParams()
   const bank = useBank(cert.bankId, cert.bankVersion, cert.id)
+  const access = useAccess()
   // Statistics come only from the active bank scope; legacy results are shown in Historial.
   const [progress] = useState(() => loadProgress(certId, undefined, cert.scope))
   const [exams] = useState(() => loadExams(certId, undefined, cert.scope))
@@ -86,6 +93,7 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
   const plan = examSize === null ? null : planExam(questions, cert.domains, examSize)
   const lastExam = exams.history.at(-1)
   const query = `?cert=${cert.id}`
+  const until = access.status === 'ready' ? access.practiceUntil[cert.id] : undefined
 
   const tiles: { label: string; value: string }[] = [
     { label: 'Cobertura', value: formatPercent(metrics.coverage) },
@@ -98,18 +106,32 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
 
   return (
     <div className="stack">
-      <section>
-        <h1>
-          {cert.code}: panel
-        </h1>
+      {params.get('compra') === 'ok' && (
+        <p role="status" className="notice notice-ok">
+          Tu compra quedó confirmada. Ya puedes practicar.
+        </p>
+      )}
+      <PagePanel
+        title={`${cert.code}: panel`}
+        emblem={<Emblem id={cert.id} />}
+      >
         <p className="muted">
           {cert.name}. {bank.data.questions.length} preguntas disponibles. Los porcentajes son un{' '}
           {PERCENT_DISCLAIMER}.
         </p>
-        <Link className="btn btn-primary" to={`/practica?cert=${cert.id}`}>
-          Practicar
-        </Link>
-      </section>
+        {until && <p>Disponibles hasta el {formatDate(until)}.</p>}
+        <p>
+          <Link className="btn btn-primary" to={`/practica?cert=${cert.id}`}>
+            Practicar
+          </Link>
+        </p>
+        <SegmentBand
+          label="Peso de cada dominio en el examen"
+          unit="%"
+          accent={cert.accent}
+          segments={cert.domains.map((d) => ({ name: d.name, value: d.weightPercent }))}
+        />
+      </PagePanel>
 
       <section aria-labelledby="simulacro-estado">
         <h2 id="simulacro-estado">Simulacro</h2>

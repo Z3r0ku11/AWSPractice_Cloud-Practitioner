@@ -30,3 +30,23 @@ export function formatDuration(totalSeconds: number): string {
   const ss = String(s % 60).padStart(2, '0')
   return `${mm}:${ss}`
 }
+
+/** Largest hundred below a big bank ("más de 900" for 912), so the claim stays true as it changes; null for small banks. */
+export function roundHundreds(total: number): number | null {
+  return total > 500 ? Math.floor((total - 1) / 100) * 100 : null
+}
+
+/** "+900" for a big bank, the exact number otherwise. */
+export function bankFigure(total: number): string {
+  const hundreds = roundHundreds(total)
+  return hundreds === null ? total.toLocaleString('es-CL') : `+${hundreds.toLocaleString('es-CL')}`
+}
+
+/** "más de 900 preguntas para practicar", or the exact number for a small bank. */
+export function bankPhrase(total: number): string {
+  const hundreds = roundHundreds(total)
+  const amount = hundreds === null ? total.toLocaleString('es-CL') : `más de ${hundreds.toLocaleString('es-CL')}`
+  return `${amount} preguntas para practicar`
+}
+
+export const capitalize = (text: string): string => text.charAt(0).toUpperCase() + text.slice(1)

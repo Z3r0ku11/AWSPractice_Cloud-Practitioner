@@ -42,3 +42,4 @@ The app uses shortened English names for some domains (for example "Security & C
 - Previous config values of 90 minutes (CLF-C02) and 130 minutes (SAA-C03) came from unverified memory and were replaced with `null`. Secondary sites report those figures, but they are not official sources.
 - The PMP page says "PMP 2026" content is People/Process/Business Environment. The ECO PDF was not downloaded; task-level content is out of scope for this sprint.
 - Percent results in the app are "porcentaje de aciertos, no es una puntuación oficial".
+- Checked again on 2026-12-27: CLF-C02, AIF-C01 and SAA-C03 are still the exams on the AWS pages above, and https://aws.amazon.com/certification/coming-soon/ announces no replacement for them. The guides had minor revisions on 2026-10-29 (CLF 1.3, SAA 1.1) that only drop retired services.

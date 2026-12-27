@@ -19,7 +19,7 @@ function stubBank(certId: string, questions: Question[], ok = true) {
 async function open(certId: string) {
   await import('./Dashboard')
   render(
-    <MemoryRouter initialEntries={[`/certificaciones/${certId}`]}>
+    <MemoryRouter initialEntries={[`/panel/${certId}`]}>
       <App />
     </MemoryRouter>,
   )

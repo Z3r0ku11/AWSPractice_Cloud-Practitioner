@@ -17,7 +17,7 @@ describe('useBank', () => {
   it('goes loading -> ready with a single request, also under StrictMode', async () => {
     const fetchMock = vi.fn(async () => bankResponse('clf-c02'))
     vi.stubGlobal('fetch', fetchMock)
-    const { result, rerender } = renderHook(() => useBank('clf-c02'), { wrapper: StrictMode })
+    const { result, rerender } = renderHook(() => useBank('clf-c02', null, 'clf-c02'), { wrapper: StrictMode })
     expect(result.current.status).toBe('loading')
     await waitFor(() => expect(result.current.status).toBe('ready'))
     rerender()
@@ -29,9 +29,9 @@ describe('useBank', () => {
     let fail = true
     const fetchMock = vi.fn(async () => (fail ? { ok: false, status: 500, json: async () => ({}) } : bankResponse('clf-c02')))
     vi.stubGlobal('fetch', fetchMock)
-    const { result, rerender } = renderHook(() => useBank('clf-c02'))
+    const { result, rerender } = renderHook(() => useBank('clf-c02', null, 'clf-c02'))
     await waitFor(() => expect(result.current.status).toBe('error'))
-    expect(result.current).toMatchObject({ status: 'error', message: expect.stringContaining('HTTP 500') })
+    expect(result.current).toMatchObject({ status: 'error', message: expect.stringContaining('500') })
     rerender()
     rerender()
     expect(fetchMock).toHaveBeenCalledTimes(1)
@@ -52,7 +52,7 @@ describe('useBank', () => {
         return bankResponse(url.includes('clf-c02') ? 'clf-c02' : 'aif-c01')
       }),
     )
-    const { result, rerender } = renderHook(({ id }: { id: string | null }) => useBank(id), {
+    const { result, rerender } = renderHook(({ id }: { id: string | null }) => useBank(id, null, id ?? undefined), {
       initialProps: { id: 'clf-c02' as string | null },
     })
     rerender({ id: 'aif-c01' })

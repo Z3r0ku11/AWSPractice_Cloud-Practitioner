@@ -1,0 +1,6 @@
+.emblem {
+  flex-shrink: 0;
+  width: 5rem;
+  height: 5rem;
+  object-fit: contain;
+}

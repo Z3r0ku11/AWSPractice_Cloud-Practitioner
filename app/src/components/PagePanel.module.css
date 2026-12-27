@@ -1,0 +1,21 @@
+.panel {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border-radius: var(--radius-lg);
+}
+
+.panel > :last-child {
+  margin-bottom: 0;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.heading h1 {
+  flex: 1 1 14rem;
+  margin: 0;
+}

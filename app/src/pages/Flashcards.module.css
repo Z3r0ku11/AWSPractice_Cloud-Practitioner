@@ -20,7 +20,8 @@
 }
 
 .front {
-  font-size: 1.1rem;
+  font-size: 1.25rem;
+  line-height: 1.45;
   font-weight: 600;
   white-space: pre-wrap;
   margin: 0;

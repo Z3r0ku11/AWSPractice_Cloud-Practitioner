@@ -19,7 +19,7 @@ async function renderDashboard() {
   // worker can exceed findBy's 1 s default, so resolve the module before rendering.
   await import('./Dashboard')
   render(
-    <MemoryRouter initialEntries={['/certificaciones/clf-c02']}>
+    <MemoryRouter initialEntries={['/panel/clf-c02']}>
       <App />
     </MemoryRouter>,
   )
@@ -86,7 +86,7 @@ describe('per-domain bars and weakest-domain recommendations (requirement 3)', (
     saveProgress(progress, undefined, scopeOf('clf-c02'))
     await renderDashboard()
 
-    const chart = screen.getByRole('img')
+    const chart = screen.getByRole('img', { name: /aciertos por dominio/ })
     expect(chart.getAttribute('aria-label')).toBe(
       'Porcentaje de aciertos por dominio: D1 100 %, D2 0 %, D3 50 %',
     ) // D4 has no data and is not drawn
@@ -132,7 +132,7 @@ describe('"Sin datos" instead of 0 (requirement 2)', () => {
     expect(screen.getByText(/Sin datos: aún no hay respuestas para recomendar/)).toBeTruthy()
     expect(screen.getByText(/Sin datos: todavía no hay sesiones/)).toBeTruthy()
     expect(screen.queryByText('0 %')).toBeNull()
-    expect(screen.queryByRole('img')).toBeNull() // no chart without data
+    expect(screen.queryByRole('img', { name: /aciertos por dominio/ })).toBeNull() // no chart without data
   })
 
   it('shows a real 0 once data exists and every answer is wrong', async () => {
@@ -163,19 +163,19 @@ describe('Reintentar tras un fallo de carga (DT-05)', () => {
     const fetchMock = stubBanks({ 'clf-c02': questions }, { failBank })
     await import('./Dashboard')
     render(
-      <MemoryRouter initialEntries={['/certificaciones/clf-c02']}>
+      <MemoryRouter initialEntries={['/panel/clf-c02']}>
         <App />
       </MemoryRouter>,
     )
     const alert = await screen.findByRole('alert')
     expect(alert).toHaveTextContent('No se pudo cargar el banco')
     expect(alert).toHaveTextContent('HTTP 503')
-    expect(fetchMock).toHaveBeenCalledTimes(2) // counts + bank
+    expect(fetchMock).toHaveBeenCalledTimes(3) // access + counts + bank
     delete failBank['clf-c02']
     await userEvent.click(within(alert).getByRole('button', { name: 'Reintentar' }))
 
     await screen.findByRole('heading', { name: /panel/ })
     expect(screen.queryByRole('alert')).toBeNull()
-    expect(fetchMock).toHaveBeenCalledTimes(3)
+    expect(fetchMock).toHaveBeenCalledTimes(4)
   })
 })
