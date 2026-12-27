@@ -19,6 +19,24 @@ export const NAV_LINKS: readonly NavItem[] = [
   { to: '/contacto', label: 'Contacto' },
 ]
 
+/** Private area of the person who signed in. */
+export const SPACE = '/mi-espacio'
+
+export interface SpacePage extends NavItem {
+  /** Last part of its address; empty for the summary. */
+  section: string
+}
+
+export const SPACE_PAGES: readonly SpacePage[] = [
+  ['', 'Resumen'],
+  ['cursos', 'Mis cursos'],
+  ['pruebas', 'Pruebas de práctica'],
+  ['calificaciones', 'Mis calificaciones'],
+  ['certificados', 'Mis certificados'],
+  ['compras', 'Compras y pagos'],
+  ['cuenta', 'Mi cuenta'],
+].map(([section, label]) => ({ section, label, to: section ? `${SPACE}/${section}` : SPACE }))
+
 const PRACTICE: readonly NavItem[] = [
   { to: '/practica', label: 'Práctica' },
   { to: '/simulacro', label: 'Simulacro' },
@@ -26,7 +44,7 @@ const PRACTICE: readonly NavItem[] = [
   { to: '/flashcards', label: 'Flashcards' },
 ]
 const FORMULAS: NavItem = { to: '/formulas-pmp', label: 'Fórmulas PMP' }
-const GRADES: NavItem = { to: '/calificaciones', label: 'Mis calificaciones' }
+const GRADES: NavItem = { to: `${SPACE}/calificaciones`, label: 'Mis calificaciones' }
 const RESULTS: readonly NavItem[] = [
   { to: '/progreso', label: 'Mi progreso' },
   { to: '/historial', label: 'Historial' },
@@ -67,7 +85,8 @@ const SITE = 'Certification Practice Hub'
 const OTHER_PAGES: readonly NavItem[] = [
   { to: '/quiz', label: 'Práctica' },
   { to: '/panel', label: 'Mi panel' },
-  { to: '/campus', label: 'Mi espacio' },
+  { to: '/campus', label: 'Mi curso' },
+  { to: SPACE, label: 'Mi espacio' },
   { to: '/ingresar', label: 'Iniciar sesión' },
   { to: '/compra', label: 'Resultado de la compra' },
   { to: '/certificado', label: 'Certificado del curso' },
@@ -75,7 +94,7 @@ const OTHER_PAGES: readonly NavItem[] = [
 
 /** Browser tab title of an address, so tabs, history and bookmarks can be told apart. */
 export function pageTitle(pathname: string): string {
-  const all = [...NAV_LINKS, ...PRACTICE, FORMULAS, ...RESULTS, GRADES, SETTINGS, ...OTHER_PAGES]
+  const all = [...NAV_LINKS, ...PRACTICE, FORMULAS, ...RESULTS, ...SPACE_PAGES.filter((p) => p.section), SETTINGS, ...OTHER_PAGES]
   const page = all.find((i) => pathname === i.to || pathname.startsWith(`${i.to}/`))
   return page ? `${page.label} | ${SITE}` : `${SITE}: cursos y simuladores para certificarte`
 }

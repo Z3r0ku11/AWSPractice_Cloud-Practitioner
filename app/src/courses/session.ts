@@ -35,5 +35,5 @@ export function useToken(): string | null {
 
 /** Only internal routes are accepted as a return target, never another site. */
 export function safeReturnPath(raw: string | null | undefined): string {
-  return raw && /^\/(?![/\\])/.test(raw) ? raw : '/campus'
+  return raw && /^\/(?![/\\])/.test(raw) ? raw : '/mi-espacio'
 }

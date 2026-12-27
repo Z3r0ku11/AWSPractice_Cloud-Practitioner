@@ -2,7 +2,19 @@ import { getCertification } from '../certifications'
 import { lessonTitle, quizzesAfterPlan } from './courseItems'
 import { outlineOf } from './outlines'
 import { blockDone, courseBlocks, linkOf, type BlockContext } from './planBlocks'
-import type { Grade, Order } from './types'
+import type { Access } from './access'
+import type { DashboardResponse, Grade, GradesResponse, MeResponse, Order } from './types'
+import type { useApi } from './useApi'
+
+type Loaded<T> = ReturnType<typeof useApi<T>>
+
+/** What the sections of the private area share. Each part loads, and fails, on its own. */
+export interface SpaceData {
+  access: Access
+  me: Loaded<MeResponse>
+  board: Loaded<DashboardResponse>
+  grades: Loaded<GradesResponse>
+}
 
 /** Practice tests that end within this many days are worth a notice. */
 export const EXPIRY_NOTICE_DAYS = 30
@@ -85,3 +97,5 @@ export function orderName({ productName, courseId, certificationId, productId }:
 /** Unconfirmed purchases of the last day. An older one is a payment that somebody left halfway. */
 export const recentPending = (orders: readonly Order[], now: number) =>
   orders.filter((o) => o.status === 'PENDING' && now - Date.parse(o.createdAt) < DAY)
+
+export const newestFirst = (orders: readonly Order[]) => [...orders].sort((a, b) => b.createdAt.localeCompare(a.createdAt))

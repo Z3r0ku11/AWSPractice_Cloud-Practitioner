@@ -15,6 +15,7 @@
 - Las figuras de las clases se pueden ampliar a pantalla completa.
 - El curso no vence. Las pruebas de práctica duran 365 días desde el pago, solas o incluidas en un curso; al vencer, el curso sigue abierto y se pueden comprar otra vez.
 - Plan personal: cada persona elige inicio, días y tiempo, y el sitio reparte el curso en un calendario de 3 meses como máximo. Avisa si hay atraso y reacomoda lo pendiente. Se activa cuando la API guarda planes.
+- «Mi espacio» tiene menú propio y una pantalla por sección (`/mi-espacio/…`): resumen, cursos, pruebas de práctica, calificaciones, certificados, compras y pagos, y cuenta. En teléfono el menú se despliega. `/campus` y `/calificaciones` llevan a las direcciones nuevas.
 - «Mi espacio» reemplaza a «Mis cursos»: página privada con lo que sigue en cada curso, vencimientos, resultados y temas para reforzar, certificados, y compras y pagos con fecha, monto, estado y número de orden.
 - Las referencias a la guía oficial (PMBOK 8, Guía de Scrum) se ven en un recuadro propio dentro de la clase. La ficha del curso dice cuántas hay y muestra un ejemplo.
 - PMP anuncia aparte sus más de 900 preguntas para practicar.

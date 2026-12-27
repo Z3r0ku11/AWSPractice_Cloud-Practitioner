@@ -20,7 +20,7 @@ export function Cursos() {
       <p className="lead">Clases con ejemplos y casos para avanzar a tu ritmo, con cuestionarios y un simulador del examen.</p>
       {token && (
         <p>
-          <Link className="btn" to="/campus">
+          <Link className="btn" to="/mi-espacio">
             Ir a mis cursos
           </Link>
         </p>
@@ -157,7 +157,7 @@ export function CompraResultado() {
             {back.label}
           </Link>
         )}
-        <Link className={state.retry ? 'btn' : 'btn btn-primary'} to="/campus">
+        <Link className={state.retry ? 'btn' : 'btn btn-primary'} to="/mi-espacio">
           Ver mis cursos
         </Link>
       </div>

@@ -54,10 +54,9 @@ const COURSE_ROUTES = [
   { path: 'cursos/:courseId', element: coursePage('CursoFicha') },
   { path: 'certificaciones/:certId', element: coursePage('CertificacionFicha') },
   { path: 'contacto', element: coursePage('Contacto') },
-  { path: 'calificaciones', element: coursePage('Calificaciones') },
   { path: 'ingresar', element: coursePage('Ingresar') },
   { path: 'compra/resultado', element: coursePage('CompraResultado') },
-  { path: 'campus', element: coursePage('Campus') },
+  { path: 'mi-espacio/:section?', element: coursePage('MiEspacio') },
   { path: 'campus/:courseId', element: coursePage('CampusCurso') },
   { path: 'campus/:courseId/leccion/:lessonId', element: coursePage('CampusLeccion') },
   { path: 'campus/:courseId/bloque/:blockId', element: coursePage('CampusBloque') },
@@ -77,6 +76,8 @@ export default function App() {
               <Route key={r.path} path={r.path} element={<RequirePractice only={r.only}>{r.element}</RequirePractice>} />
             ))}
             <Route path="mi-estudio" element={<Navigate to="/centro-estudio" replace />} />
+            <Route path="campus" element={<Navigate to="/mi-espacio" replace />} />
+            <Route path="calificaciones" element={<Navigate to="/mi-espacio/calificaciones" replace />} />
             <Route path="configuracion" element={<Configuracion />} />
             {COURSE_ROUTES.map((r) => (
               <Route key={r.path} path={r.path} element={r.element} />

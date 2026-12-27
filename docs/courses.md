@@ -59,7 +59,7 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 - `/api/practice/:id/bank` rechaza las pruebas vencidas. Las rutas del curso no dependen de esa fecha.
 
 ## Mi espacio
-`/campus` es la página privada de cada persona: qué sigue en cada curso y para cuándo, pruebas de práctica con su vencimiento, resultados, certificados y compras. Cada parte carga y falla por separado. Avisa si unas pruebas vencen en 30 días o menos y si una compra de las últimas 24 horas sigue sin confirmar.
+`/mi-espacio` es el área privada de cada persona, con un menú y una pantalla por sección (`/mi-espacio/cursos`, `pruebas`, `calificaciones`, `certificados`, `compras` y `cuenta`); `/campus` y `/calificaciones` llevan ahí. El resumen muestra qué sigue en cada curso y para cuándo, pruebas de práctica con su vencimiento, resultados, certificados y compras. Cada parte carga y falla por separado. Avisa si unas pruebas vencen en 30 días o menos y si una compra de las últimas 24 horas sigue sin confirmar.
 
 Usa lo que la API ya entrega: `/api/me`, `/api/me/access`, `/api/me/grades`, `/api/campus/dashboard` y `/api/campus/courses/:id`. Con estos campos opcionales muestra más:
 - `GET /api/me`, en cada `orders[]`: `productName` (sin él, el sitio lo nombra por `courseId` o `certificationId`) y `simulated: true` si se pagó con la pasarela de prueba. No debe incluir datos de la tarjeta; el sitio no los muestra.

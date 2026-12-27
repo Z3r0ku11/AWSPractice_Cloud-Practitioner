@@ -9,6 +9,12 @@ const signIn = async (page: Page) => {
   await page.getByLabel('Correo electrónico').fill('persona@example.com')
   await page.getByRole('button', { name: 'Ingresar' }).click()
 }
+const SECTIONS = ['', 'cursos', 'pruebas', 'calificaciones', 'certificados', 'compras', 'cuenta']
+const spaceMenu = (page: Page) => page.getByRole('navigation', { name: 'Mi espacio' })
+const openSection = async (page: Page, name: string) => {
+  await spaceMenu(page).getByRole('link', { name }).click()
+  await expect(page.getByRole('heading', { level: 1, name })).toBeFocused()
+}
 const openEnrolled = async (page: Page, route: string) => {
   await page.goto('/')
   await page.evaluate(() => sessionStorage.setItem('cph:v1:courses:token', 'test-token'))
@@ -34,7 +40,7 @@ test('buy a course: sign in, pay, enter the campus', async ({ page }) => {
 
 test('the menu grows with the purchase, only with what was paid', async ({ page }) => {
   const api = await fakeCoursesApi(page)
-  await openEnrolled(page, '/#/campus')
+  await openEnrolled(page, '/#/mi-espacio')
   const nav = page.getByRole('navigation', { name: 'Principal' })
   await expect(page.getByText(/Todavía no tienes cursos ni pruebas/)).toBeVisible()
   await expect(nav.getByRole('button')).toHaveCount(0)
@@ -46,7 +52,7 @@ test('the menu grows with the purchase, only with what was paid', async ({ page 
   await openFromNav(page, 'Mis calificaciones')
   await expect(page.getByRole('row', { name: /Simulacro de ejemplo.*82 %.*70 %.*Aprobado/ })).toBeVisible()
   await expect(page.getByRole('row', { name: /Cuestionario de ejemplo.*50 %.*Por mejorar/ })).toBeVisible()
-  await page.getByRole('button', { name: 'Cerrar sesión' }).click()
+  await page.getByRole('main').getByRole('button', { name: 'Cerrar sesión' }).click()
   await expect(nav.getByRole('button')).toHaveCount(0)
 })
 
@@ -268,7 +274,8 @@ test('a course without a bank in this site practices with its own questions', as
 
 test('the panel of the practice tests says until when they are open', async ({ page }) => {
   await fakeCoursesApi(page, { enrolled: true })
-  await openEnrolled(page, '/#/campus')
+  await openEnrolled(page, '/#/mi-espacio')
+  await openSection(page, 'Pruebas de práctica')
   await expect(page.getByText('Disponibles hasta el 24 de diciembre de 2027')).toBeVisible()
   await page.getByRole('link', { name: 'Ver panel de PMP 2026' }).click()
   await expect(page.getByText('Disponibles hasta el 24 de diciembre de 2027.')).toBeVisible()
@@ -310,8 +317,10 @@ test('a full class shows a topic per screen, its figures and the answer when ask
 
 test('practice tests that are over do not close the course', async ({ page }) => {
   await fakeCoursesApi(page, { enrolled: true, plans: true, practiceOver: true })
-  await openEnrolled(page, '/#/campus')
+  await openEnrolled(page, '/#/mi-espacio')
+  await openSection(page, 'Mis cursos')
   await expect(page.getByText('Disponible para siempre')).toBeVisible()
+  await openSection(page, 'Pruebas de práctica')
   await expect(page.getByText('Vencieron el 24 de diciembre de 2025')).toBeVisible()
   await page.goto('/#/campus/pmp-201')
   await expect(page.getByText(/Tus pruebas de práctica PMP 2026 vencieron el 24 de diciembre de 2025/)).toBeVisible()
@@ -376,7 +385,7 @@ test('accessibility (axe, both themes) and no horizontal scroll at 375px', async
   await openEnrolled(page, '/#/cursos')
   for (const scheme of ['light', 'dark'] as const) {
     await page.emulateMedia({ colorScheme: scheme })
-    for (const route of ['cursos', 'cursos/pmp-201', 'certificaciones/clf-c02', 'contacto', 'calificaciones', 'ingresar', 'campus', 'campus/pmp-201', 'campus/pmp-201/leccion/l1', 'campus/pmp-201/evaluacion/final', 'compra/resultado?estado=aborted', 'certificado/PLA-1']) {
+    for (const route of ['cursos', 'cursos/pmp-201', 'certificaciones/clf-c02', 'contacto', 'ingresar', ...SECTIONS.map((s) => `mi-espacio/${s}`), 'campus/pmp-201', 'campus/pmp-201/leccion/l1', 'campus/pmp-201/evaluacion/final', 'compra/resultado?estado=aborted', 'certificado/PLA-1']) {
       await page.goto(`/#/${route}`)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
       await expect(page.getByText(/^(Cargando|Buscando)/)).toHaveCount(0)
@@ -412,7 +421,7 @@ test('the private page sums up what comes next, results, certificates and purcha
       order(3, { certificationId: 'saa-c03', status: 'PENDING', createdAt: '2027-12-01T14:00:00Z' }),
     ],
   })
-  await openEnrolled(page, '/#/campus')
+  await openEnrolled(page, '/#/mi-espacio')
   await expect(page.getByRole('heading', { level: 1, name: 'Mi espacio' })).toBeVisible()
   await expect(page.getByText('Hola, Persona Ejemplo.')).toBeVisible()
 
@@ -420,36 +429,73 @@ test('the private page sums up what comes next, results, certificates and purcha
   await expect(notices.getByText(/Tus pruebas de PMP 2026 vencen el 24 de diciembre de 2027/)).toBeVisible()
   await expect(notices.getByText(/Tu compra de Pruebas de práctica SAA-C03 sigue sin confirmar/)).toBeVisible()
 
-  const courses = page.getByRole('region', { name: 'Mis cursos' })
-  await expect(courses.getByText('Estaba en tu plan para el lunes 29 de noviembre')).toBeVisible()
-  await expect(courses.getByText(/Tienes 2 bloques atrasados/)).toBeVisible()
-  await expect(courses.getByRole('link', { name: /^Empezar/ })).toHaveAttribute('href', '#/campus/pmp-201/leccion/l1')
+  await expect(page.getByText('Estaba en tu plan para el lunes 29 de noviembre')).toBeVisible()
+  await expect(page.getByRole('link', { name: /^Empezar/ })).toHaveAttribute('href', '#/campus/pmp-201/leccion/l1')
+  const glance = page.getByRole('region', { name: 'De un vistazo' })
+  await expect(glance.getByRole('link', { name: /^Pruebas de práctica 1 disponible/ })).toBeVisible()
+  await expect(glance.getByRole('link', { name: /^Compras y pagos Sin confirmar Pruebas de práctica SAA-C03/ })).toBeVisible()
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
 
-  const results = page.getByRole('region', { name: 'Mis resultados' })
-  await expect(results.getByText('Tema de ejemplo')).toBeVisible()
-  await expect(results.getByRole('link', { name: 'Cuestionario de ejemplo' })).toHaveAttribute('href', '#/campus/pmp-201/evaluacion/m1-practica')
+  await openSection(page, 'Mis cursos')
+  await expect(page.getByText(/Tienes 2 bloques atrasados/)).toBeVisible()
+
+  await openSection(page, 'Mis calificaciones')
+  await expect(page.getByText('Tema de ejemplo')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Cuestionario de ejemplo' })).toHaveAttribute('href', '#/campus/pmp-201/evaluacion/m1-practica')
+
+  await openSection(page, 'Mis certificados')
   await expect(page.getByRole('link', { name: /Ver certificado de Preparación/ })).toHaveAttribute('href', '#/certificado/PLA-1')
 
-  const rows = page.getByRole('region', { name: 'Mis compras y pagos' }).getByRole('listitem')
+  await openSection(page, 'Compras y pagos')
+  const rows = page.getByRole('main').getByRole('listitem').filter({ hasText: 'Orden ' })
   await expect(rows.nth(0)).toContainText(/Pruebas de práctica SAA-C03.*Sin confirmar/)
   await expect(rows.nth(1)).toContainText(/Pruebas de práctica CLF-C02.*Rechazado/)
   await expect(rows.nth(2)).toContainText(/ORDEN-1.*Pagado.*79\.990/)
   await expect(page.getByText(/simulados: no se cobró dinero/)).toBeVisible()
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
-  await page.setViewportSize({ width: 375, height: 800 })
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375)
+
+  await openSection(page, 'Mi cuenta')
+  await expect(page.getByRole('region', { name: 'Mis datos' })).toContainText('persona@example.com')
+  await page.goBack()
+  await expect(page.getByRole('heading', { level: 1, name: 'Compras y pagos' })).toBeVisible()
 })
 
-test('a part of the private page that fails does not hide the rest', async ({ page }) => {
-  const api = await fakeCoursesApi(page, { enrolled: true, orders: [order(1, { courseId: 'pmp-201' })], broken: ['/api/me/grades', '/api/campus/courses/pmp-201'] })
+test('on a phone the menu of the private area says where you are and unfolds', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 800 })
+  await fakeCoursesApi(page, { enrolled: true, orders: [order(1, { courseId: 'pmp-201' })] })
+  await openEnrolled(page, '/#/mi-espacio')
+  await expect(spaceMenu(page)).toBeHidden()
+  await page.getByRole('button', { name: 'Menú: Resumen' }).click()
+  await expect(spaceMenu(page).getByRole('link', { name: 'Resumen' })).toHaveAttribute('aria-current', 'page')
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  await openSection(page, 'Compras y pagos')
+  await expect(spaceMenu(page)).toBeHidden()
+  await expect(page.getByRole('button', { name: 'Menú: Compras y pagos' })).toHaveAttribute('aria-expanded', 'false')
+})
+
+test('old and unknown addresses of the private area still lead somewhere', async ({ page }) => {
+  await fakeCoursesApi(page, { enrolled: true })
   await openEnrolled(page, '/#/campus')
-  await expect(page.getByRole('region', { name: 'Mis resultados' }).getByRole('alert')).toBeVisible()
+  await expect(page).toHaveURL(/#\/mi-espacio$/)
+  await page.goto('/#/calificaciones')
+  await expect(page).toHaveURL(/#\/mi-espacio\/calificaciones$/)
+  await page.goto('/#/mi-espacio/no-existe')
+  await expect(page).toHaveURL(/#\/mi-espacio$/)
+})
+
+test('a part of the private area that fails does not hide the rest', async ({ page }) => {
+  const api = await fakeCoursesApi(page, { enrolled: true, orders: [order(1, { courseId: 'pmp-201' })], broken: ['/api/me/grades', '/api/campus/courses/pmp-201'] })
+  await openEnrolled(page, '/#/mi-espacio')
+  await expect(page.getByRole('link', { name: /^Mis calificaciones Sin datos/ })).toBeVisible()
   await expect(page.getByRole('link', { name: /^Ver el curso/ })).toHaveAttribute('href', '#/campus/pmp-201')
+  await openSection(page, 'Compras y pagos')
   await expect(page.getByText(/Orden ORDEN-1/)).toBeVisible()
+  await openSection(page, 'Mis calificaciones')
   api.broken = ['/api/me']
+  await page.getByRole('button', { name: 'Reintentar' }).click()
+  await expect(page.getByRole('row', { name: /Simulacro de ejemplo/ })).toBeVisible()
   await page.reload()
-  await expect(page.getByRole('link', { name: /^Empezar/ })).toBeVisible()
-  await expect(page.getByRole('heading', { name: 'Mis compras y pagos' })).toHaveCount(0)
+  await openSection(page, 'Compras y pagos')
   await expect(page.getByRole('alert')).toHaveCount(1)
 })
 

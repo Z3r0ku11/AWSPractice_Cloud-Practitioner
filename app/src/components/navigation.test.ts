@@ -27,14 +27,14 @@ test('visitors, and accounts without a purchase, only get the public links', () 
 
 test('the menu only lists what the person paid for', () => {
   const pmp = routes(member(['pmp-201'], ['pmp-2026']))
-  expect(pmp).toEqual(expect.arrayContaining(['/campus/pmp-201', '/practica', '/simulacro', '/formulas-pmp', '/panel/pmp-2026', '/calificaciones']))
+  expect(pmp).toEqual(expect.arrayContaining(['/campus/pmp-201', '/practica', '/simulacro', '/formulas-pmp', '/panel/pmp-2026', '/mi-espacio/calificaciones']))
   expect(pmp).not.toContain('/campus/capm-101')
 
   const capm = routes(member(['capm-101'], []))
-  expect(capm).toEqual(['/campus/capm-101', '/calificaciones', '/configuracion'])
+  expect(capm).toEqual(['/campus/capm-101', '/mi-espacio/calificaciones', '/configuracion'])
 
   const tests = routes(member([], ['clf-c02']))
   expect(tests).toEqual(expect.arrayContaining(['/practica', '/panel/clf-c02', '/progreso']))
   expect(tests).not.toContain('/formulas-pmp')
-  expect(tests).not.toContain('/calificaciones')
+  expect(tests).not.toContain('/mi-espacio/calificaciones')
 })

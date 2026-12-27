@@ -10,7 +10,7 @@ import { certifications } from '../certifications'
 import { useTheme } from '../state/theme'
 import { BrandMark } from './Brand'
 import styles from './Layout.module.css'
-import { memberGroups, NAV_LINKS, pageTitle, type NavGroup, type NavItem } from './navigation'
+import { memberGroups, NAV_LINKS, pageTitle, SPACE, type NavGroup, type NavItem } from './navigation'
 
 const linkClass = ({ isActive }: { isActive: boolean }) => (isActive ? `${styles.link} ${styles.active}` : styles.link)
 
@@ -112,7 +112,7 @@ function Header() {
         </nav>
         <div className={styles.actions}>
           {coursesConfig.apiUrl && (
-            <Link className={`btn ${styles.account}`} to={token ? '/campus' : '/ingresar?volver=%2Fcampus'} onClick={close}>
+            <Link className={`btn ${styles.account}`} to={token ? SPACE : `/ingresar?volver=${encodeURIComponent(SPACE)}`} onClick={close}>
               {token ? 'Mi espacio' : 'Ingresar'}
             </Link>
           )}

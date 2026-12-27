@@ -41,7 +41,7 @@ describe('configuration', () => {
 describe('redirect safety', () => {
   it('only returns to internal routes', () => {
     expect(safeReturnPath('/cursos/pmp-201')).toBe('/cursos/pmp-201')
-    for (const bad of ['//evil.example', '/\\evil.example', 'https://evil.example', '', null]) expect(safeReturnPath(bad)).toBe('/campus')
+    for (const bad of ['//evil.example', '/\\evil.example', 'https://evil.example', '', null]) expect(safeReturnPath(bad)).toBe('/mi-espacio')
   })
   it('only sends the payment to Transbank or to the configured API', () => {
     expect(isPaymentUrl('https://webpay3g.transbank.cl/webpayserver/initTransaction', null)).toBe(true)

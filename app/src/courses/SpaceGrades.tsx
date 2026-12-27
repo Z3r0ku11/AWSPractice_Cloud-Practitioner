@@ -1,36 +1,48 @@
 import { Link } from 'react-router-dom'
 import styles from './courses.module.css'
 import { formatDate, formatRatio } from './format'
-import type { GradesResponse } from './types'
-import { ErrorNotice, RequireSession } from './ui'
-import { useApi } from './useApi'
+import space from './MySpace.module.css'
+import { toReview, weakTopics, type SpaceData } from './spaceData'
+import { ErrorNotice } from './ui'
 
-export function Calificaciones() {
-  return (
-    <RequireSession title="Mis calificaciones">
-      <Grades />
-    </RequireSession>
-  )
-}
-
-/** Submitted quizzes and mock exams, grouped by course and newest first, as the API sends them. */
-function Grades() {
-  const state = useApi<GradesResponse>('/api/me/grades')
-  const grades = state.status === 'ready' ? state.data.grades : []
+/** What to go over again, and every submitted quiz and mock exam: by course and newest first, as the API sends them. */
+export function Grades({ grades: state }: Pick<SpaceData, 'grades'>) {
+  if (state.status === 'error') return <ErrorNotice error={state.error} onRetry={state.retry} />
+  if (state.status !== 'ready') return <p role="status">Cargando tus calificaciones…</p>
+  const { grades } = state.data
+  if (grades.length === 0) return <p>Aquí verás tus cuestionarios y simuladores cuando entregues el primero.</p>
+  const topics = weakTopics(grades)
+  const review = toReview(grades)
   const courses = [...new Map(grades.map((g) => [g.courseId, g.courseTitle]))]
   return (
-    <div className="stack">
-      <h1>Mis calificaciones</h1>
-      <p className="lead">Tus cuestionarios y simuladores entregados en los cursos.</p>
-      {state.status === 'loading' && <p role="status">Cargando tus calificaciones…</p>}
-      {state.status === 'error' && <ErrorNotice error={state.error} onRetry={state.retry} />}
-      {state.status === 'ready' && grades.length === 0 && (
-        <>
-          <p>Todavía no has entregado un cuestionario ni un simulador.</p>
-          <Link className="btn btn-primary" to="/campus">
-            Ir a mi espacio
-          </Link>
-        </>
+    <>
+      {topics.length + review.length > 0 && (
+        <div className={`card ${space.review}`}>
+          {topics.length > 0 && (
+            <div>
+              <h2>Temas para reforzar</h2>
+              <ul className={space.weak}>
+                {topics.map((t) => (
+                  <li key={`${t.courseId}|${t.topic}`}>
+                    <span>{t.topic}</span> <strong>{formatRatio(t.correct / t.total)}</strong>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {review.length > 0 && (
+            <div>
+              <h2>Evaluaciones por repetir</h2>
+              <ul className={space.weak}>
+                {review.map((g) => (
+                  <li key={g.assessmentId}>
+                    <Link to={`/campus/${g.courseId}/evaluacion/${g.assessmentId}`}>{g.title}</Link> <strong>{formatRatio(g.score)}</strong>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
       )}
       {courses.map(([courseId, title]) => (
         <section key={courseId} aria-labelledby={`notas-${courseId}`}>
@@ -72,6 +84,6 @@ function Grades() {
       <p className={`muted ${styles.small}`}>
         Son porcentajes de aciertos en este curso, no puntuaciones oficiales de una certificación.
       </p>
-    </div>
+    </>
   )
 }
