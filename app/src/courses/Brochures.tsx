@@ -253,13 +253,11 @@ const DOCUMENTS: Record<string, string> = {
 }
 
 function referenceText({ name, part, document, section, page }: GuideReference): string {
-  if (document) {
-    // The sections of the exam outline are its domains and tasks, which the name already says. An annex starts with a letter.
-    const place = !section || document.startsWith('temario') ? '' : `${/^\d/.test(section) ? 'sección' : 'anexo'} ${section}, `
-    return `${name}: ${DOCUMENTS[document] ?? document}, ${place}p. ${page}`
-  }
-  if (part) return `${name}: ${part === 'guia' ? 'La Guía' : 'El Estándar'}, ${section && `sección ${section}, `}p. ${page}`
-  return section && section !== name ? `${name}: ${section}, p. ${page}` : `${name}: p. ${page}`
+  const book = document ? (DOCUMENTS[document] ?? document) : part && (part === 'guia' ? 'La Guía' : 'El Estándar')
+  // The sections of the exam outline are its domains and tasks, and the Scrum Guide has no numbers: the name may say it already.
+  const place = !section || section === name || document?.startsWith('temario') ? '' : !book ? section : `${/^\d/.test(section) ? 'sección' : 'anexo'} ${section}`
+  const where = [book, place, page && `p. ${page}`].filter(Boolean).join(', ')
+  return where ? `${name}: ${where}` : name
 }
 
 /** The course says where the official guide covers each topic: the total, and those of one topic as an example. */

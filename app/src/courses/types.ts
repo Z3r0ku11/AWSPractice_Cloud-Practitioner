@@ -25,7 +25,7 @@ export interface GuideReference {
   /** `references` only: code of the document. */
   document?: string
   section: string
-  page: number
+  page?: number
 }
 
 export interface CourseModule {

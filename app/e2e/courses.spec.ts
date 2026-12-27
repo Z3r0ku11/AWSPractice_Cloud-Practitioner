@@ -458,6 +458,6 @@ test('the brochure shows where the official guide covers the course', async ({ p
   await page.goto('/#/cursos/pmp-201')
   const guide = page.getByRole('region', { name: 'Sabes dónde profundizar en el PMBOK 8' })
   await expect(guide).toContainText('2 referencias')
-  await expect(guide.getByRole('listitem')).toHaveText(['Tema inventado: El Estándar, sección 0.0, p. 0'])
+  await expect(guide.getByRole('listitem')).toHaveText(['Tema inventado: El Estándar, sección 0.0, p. 7'])
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
 })
