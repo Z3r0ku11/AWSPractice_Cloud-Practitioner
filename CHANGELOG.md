@@ -11,6 +11,7 @@
 - PMP como curso de 15 clases en 4 módulos: cada clase se lee por temas, con figuras servidas por la API y pautas plegadas; la ficha muestra el programa y los cuestionarios van al final.
 - Scrum Master como curso de 10 clases en 4 módulos, con la misma lectura por temas: 10 sesiones de menos de 1 hora, 5 semanas y unas 8 horas.
 - CAPM como curso de 12 clases en 4 módulos, con la misma lectura por temas: 12 sesiones, 4 semanas y unas 15 horas.
+- Alineación a 2026-2027: cada ficha dice qué temario o guía vigente sigue el curso y cuándo se revisó. CAPM cita también el PMBOK 8.
 - Las figuras de las clases se pueden ampliar a pantalla completa.
 - El curso no vence. Las pruebas de práctica duran 365 días desde el pago, solas o incluidas en un curso; al vencer, el curso sigue abierto y se pueden comprar otra vez.
 - Plan personal: cada persona elige inicio, días y tiempo, y el sitio reparte el curso en un calendario de 3 meses como máximo. Avisa si hay atraso y reacomoda lo pendiente. Se activa cuando la API guarda planes.

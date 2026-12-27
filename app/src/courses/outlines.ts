@@ -13,6 +13,8 @@ export interface CourseOutline {
   exam: string
   accent: 'pmp' | 'scrum'
   summary: string
+  /** Exam or guide in force that the content follows, checked on its official page. */
+  basis: string
   /** What the person will be able to do, in a few lines. */
   learn: readonly string[]
   modules: readonly { title: string; lessons: number; minutes: number }[]
@@ -37,6 +39,9 @@ export interface CourseOutline {
 
 /** Practice tests, bought alone or with a course, stay open this many days from the payment. The course itself never expires. */
 export const PRACTICE_DAYS = 365
+
+/** Last time that the three courses were checked against the exams in force. */
+export const REVIEWED = 'diciembre de 2026'
 
 export const INDEPENDENCE = 'Cursos independientes, sin afiliación con PMI ni con Scrum.org.'
 export const PMI_MARKS = 'PMP, CAPM, PMBOK y PMI son marcas registradas de Project Management Institute, Inc.'
@@ -289,6 +294,7 @@ const SM_TOPICS: CourseOutline['topics'] = {
     'Calidad, deuda técnica y arquitectura',
     'PMO, contratos y jefes de proyecto',
     'Reglas, prácticas y mitos',
+    'Scrum en 2026 y 2027',
   ],
   'sm-101-c10': [
     'El curso en una mirada',
@@ -306,6 +312,7 @@ export const outlines: readonly CourseOutline[] = [
     exam: 'PMP',
     accent: 'pmp',
     summary: 'Para quienes ya dirigen proyectos y van a rendir el examen vigente desde julio de 2026.',
+    basis: 'el temario del examen PMP vigente desde julio de 2026 y el PMBOK 8',
     learn: [
       'Resolver preguntas situacionales: qué hacer primero y por qué.',
       'Dirigir equipos, conflictos e interesados según el dominio Personas.',
@@ -314,8 +321,8 @@ export const outlines: readonly CourseOutline[] = [
       'Relacionar el proyecto con el valor, el cumplimiento y el cambio en la organización.',
     ],
     modules: [
-      { title: 'Principios de la gestión de proyectos', lessons: 3, minutes: 127 },
-      { title: 'Fundamentos de la dirección de proyectos', lessons: 9, minutes: 317 },
+      { title: 'Principios de la gestión de proyectos', lessons: 3, minutes: 129 },
+      { title: 'Fundamentos de la dirección de proyectos', lessons: 9, minutes: 318 },
       { title: 'Herramientas y riesgos', lessons: 2, minutes: 71 },
       { title: 'Preparación práctica del examen', lessons: 1, minutes: 42 },
     ],
@@ -347,6 +354,7 @@ export const outlines: readonly CourseOutline[] = [
     exam: 'CAPM',
     accent: 'pmp',
     summary: 'Para quienes comienzan en gestión de proyectos y buscan su primera certificación de PMI.',
+    basis: 'el temario vigente del examen CAPM, publicado en 2023, con el PMBOK 8 como complemento',
     learn: [
       'Usar con seguridad el vocabulario de la dirección de proyectos.',
       'Armar un plan predictivo: alcance, cronograma, ruta crítica y costos.',
@@ -354,16 +362,16 @@ export const outlines: readonly CourseOutline[] = [
       'Levantar requisitos y seguirlos con técnicas de análisis del negocio.',
     ],
     modules: [
-      { title: 'Principios de la gestión de proyectos', lessons: 3, minutes: 111 },
+      { title: 'Principios de la gestión de proyectos', lessons: 3, minutes: 114 },
       { title: 'Fundamentos de la dirección de proyectos', lessons: 5, minutes: 162 },
       { title: 'Métodos ágiles y análisis del negocio', lessons: 3, minutes: 91 },
-      { title: 'Preparación práctica del examen', lessons: 1, minutes: 33 },
+      { title: 'Preparación práctica del examen', lessons: 1, minutes: 34 },
     ],
     topics: CAPM_TOPICS,
     method: 'Cada clase explica sus temas con ejemplos, figuras y actividades. Varias sesiones suman un caso o un taller. Al final están los cuestionarios y el simulador.',
     quizzes: 'cuestionarios al final del curso',
-    hours: 14.7,
-    lessonMinutes: [29, 39],
+    hours: 14.8,
+    lessonMinutes: [29, 40],
     plan: { sessions: 12, weeks: 4, perWeek: 3 },
     mockExam: { questions: 150, minutes: 180 },
     notices: [
@@ -380,6 +388,7 @@ export const outlines: readonly CourseOutline[] = [
     exam: 'Scrum Master',
     accent: 'scrum',
     summary: 'Para quienes comienzan como Scrum Master o preparan la evaluación PSM I. No exige experiencia previa.',
+    basis: 'la versión vigente de la Guía de Scrum, publicada en noviembre de 2020',
     learn: [
       'Explicar Scrum con precisión: responsabilidades, eventos y artefactos.',
       'Facilitar los eventos para que cumplan su propósito.',
@@ -390,14 +399,14 @@ export const outlines: readonly CourseOutline[] = [
     modules: [
       { title: 'Principios', lessons: 2, minutes: 62 },
       { title: 'Fundamentos', lessons: 3, minutes: 94 },
-      { title: 'Herramientas', lessons: 4, minutes: 125 },
+      { title: 'Herramientas', lessons: 4, minutes: 132 },
       { title: 'Preparación práctica', lessons: 1, minutes: 29 },
     ],
     topics: SM_TOPICS,
     method: 'Cada clase explica sus temas con ejemplos, figuras y actividades. Ocho sesiones suman un caso. Al final están los cuestionarios, uno de ellos en inglés, y el simulador.',
     quizzes: 'cuestionarios al final del curso',
-    hours: 8.2,
-    lessonMinutes: [28, 33],
+    hours: 8.3,
+    lessonMinutes: [28, 38],
     plan: { sessions: 10, weeks: 5, perWeek: 2, sessionLength: 'menos de 1 hora' },
     mockExam: { questions: 80, minutes: 60 },
     notices: [

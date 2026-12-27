@@ -28,6 +28,7 @@ import {
   paceText,
   PMI_MARKS,
   PRACTICE_DAYS,
+  REVIEWED,
   rhythmText,
   sessionsText,
   studyText,
@@ -110,6 +111,9 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
           <strong>{sessionsText(outline)}.</strong> {studyText(outline)}.
         </p>
         <p>{outline.method}</p>
+        <p>
+          Contenido revisado en {REVIEWED}. Sigue {outline.basis}.
+        </p>
         <p className={styles.pace}>A tu ritmo. {paceText(outline)}: entras cuando puedes y sigues donde quedaste.</p>
         <Facts facts={facts} />
       </PagePanel>
@@ -241,21 +245,25 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
 const GUIDES = [
   { field: 'pmbok8', name: 'el PMBOK 8', note: 'de la edición en inglés. El libro no se incluye' },
   { field: 'scrumGuide', name: 'la Guía de Scrum', note: 'de la versión en español de 2020, que es gratuita' },
-  { field: 'references', name: 'la bibliografía oficial', note: 'de las ediciones en español. Los libros no se incluyen' },
+  { field: 'references', name: 'la bibliografía oficial', note: '(PMBOK 8 en inglés, los demás documentos en español). Los libros no se incluyen' },
 ] as const
 
 const DOCUMENTS: Record<string, string> = {
   'temario-2023': 'Temario CAPM',
   'pmbok7-estandar': 'PMBOK 7, El Estándar',
   'pmbok7-guia': 'PMBOK 7, La Guía',
-  pmbok6: 'PMBOK 6',
+  'pmbok8-estandar': 'PMBOK 8, El Estándar',
+  'pmbok8-guia': 'PMBOK 8, La Guía',
   'guia-practica-agil-2017': 'Guía práctica de Ágil',
 }
+
+/** The PMBOK numbers its appendixes X1, X2…, and the Agile guide its annexes A1, A2… */
+const sectionKind = (section: string) => (/^\d/.test(section) ? 'sección' : section.startsWith('X') ? 'apéndice' : 'anexo')
 
 function referenceText({ name, part, document, section, page }: GuideReference): string {
   const book = document ? (DOCUMENTS[document] ?? document) : part && (part === 'guia' ? 'La Guía' : 'El Estándar')
   // The sections of the exam outline are its domains and tasks, and the Scrum Guide has no numbers: the name may say it already.
-  const place = !section || section === name || document?.startsWith('temario') ? '' : !book ? section : `${/^\d/.test(section) ? 'sección' : 'anexo'} ${section}`
+  const place = !section || section === name || document?.startsWith('temario') ? '' : !book ? section : `${sectionKind(section)} ${section}`
   const where = [book, place, page && `p. ${page}`].filter(Boolean).join(', ')
   return where ? `${name}: ${where}` : name
 }
