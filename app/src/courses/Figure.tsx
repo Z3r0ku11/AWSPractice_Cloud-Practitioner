@@ -1,6 +1,7 @@
 import { useContext, useEffect, useState } from 'react'
 import styles from './courses.module.css'
 import { figureFile, FigureFolder } from './figures'
+import FigureZoom from './FigureZoom'
 import { requestBlob } from './http'
 
 type State = { path: string; url: string | null }
@@ -56,8 +57,11 @@ export default function Figure({ src, alt = '' }: { src?: string; alt?: string }
     )
   }
   return (
-    <span className={styles.figure} tabIndex={0} role="group" aria-label="Figura de la clase">
-      <img src={state.url} alt={alt} />
-    </span>
+    <>
+      <span className={styles.figure} tabIndex={0} role="group" aria-label="Figura de la clase">
+        <img src={state.url} alt={alt} />
+      </span>
+      <FigureZoom url={state.url} alt={alt} />
+    </>
   )
 }

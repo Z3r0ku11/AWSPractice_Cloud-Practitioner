@@ -12,6 +12,8 @@ export interface Lesson {
   pmbok8?: GuideReference[]
   /** The same for the Scrum Guide. */
   scrumGuide?: GuideReference[]
+  /** The same for a course with several official documents. */
+  references?: GuideReference[]
 }
 
 export interface GuideReference {
@@ -20,6 +22,8 @@ export interface GuideReference {
   name: string
   /** PMBOK 8 only: the book has two documents, each with its own page numbers. */
   part?: 'estandar' | 'guia'
+  /** `references` only: code of the document. */
+  document?: string
   section: string
   page: number
 }

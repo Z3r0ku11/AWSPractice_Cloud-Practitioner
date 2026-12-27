@@ -45,9 +45,10 @@ Una clase completa se muestra por temas, uno por pantalla, con un índice para s
 - `GET /api/campus/courses/:id/figures/:archivo` entrega el archivo con matrícula vigente y el mismo encabezado `Authorization` de una clase. Tipo: `image/svg+xml`, `image/png`, `image/jpeg` o `image/webp`.
 - `GET /api/courses/:id/figures/:archivo`, sin sesión, entrega solo las figuras que aparecen en el texto de la clase de muestra; las demás, 404.
 - `:archivo` es un nombre simple (letras, números, `-`, `_` y extensión). La API debe rechazar cualquier ruta.
+- «Ampliar figura» la abre a pantalla completa, para acercarla y recorrerla en el teléfono.
 - El sitio ignora las imágenes de otras direcciones. Si una figura falla, la clase se puede seguir leyendo.
 
-**Referencia a la guía oficial.** Una cita cuya primera línea es solo `> **En el PMBOK 8**` (o `> **En la Guía de Scrum**`), seguida de una lista, se muestra como recuadro con un libro. Las demás citas no cambian. Cada clase puede traer además `pmbok8: [{ topic, name, part: "estandar" | "guia", section, page }]`, o `scrumGuide: [{ topic, name, section, page }]`, también en el catálogo público: con eso la ficha del curso anuncia cuántas referencias hay y muestra las de un tema.
+**Referencia a la guía oficial.** Una cita cuya primera línea es solo `> **En el PMBOK 8**` (o `En la Guía de Scrum`, `En la bibliografía oficial`: cualquier etiqueta que empiece con «En el» o «En la»), seguida de una lista, se muestra como recuadro con un libro. Las demás citas no cambian. Cada clase puede traer además `pmbok8: [{ topic, name, part: "estandar" | "guia", section, page }]`, `scrumGuide: [{ topic, name, section, page }]` o `references: [{ topic, name, document, section, page }]` (CAPM, con los códigos de documento de su `curso.json`), también en el catálogo público: con eso la ficha del curso anuncia cuántas referencias hay y muestra las de un tema.
 
 El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.
 

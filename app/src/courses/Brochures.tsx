@@ -241,9 +241,23 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
 const GUIDES = [
   { field: 'pmbok8', name: 'el PMBOK 8', note: 'de la edición en inglés. El libro no se incluye' },
   { field: 'scrumGuide', name: 'la Guía de Scrum', note: 'de la versión en español de 2020, que es gratuita' },
+  { field: 'references', name: 'la bibliografía oficial', note: 'de las ediciones en español. Los libros no se incluyen' },
 ] as const
 
-function referenceText({ name, part, section, page }: GuideReference): string {
+const DOCUMENTS: Record<string, string> = {
+  'temario-2023': 'Temario CAPM',
+  'pmbok7-estandar': 'PMBOK 7, El Estándar',
+  'pmbok7-guia': 'PMBOK 7, La Guía',
+  pmbok6: 'PMBOK 6',
+  'guia-practica-agil-2017': 'Guía práctica de Ágil',
+}
+
+function referenceText({ name, part, document, section, page }: GuideReference): string {
+  if (document) {
+    // The sections of the exam outline are its domains and tasks, which the name already says. An annex starts with a letter.
+    const place = !section || document.startsWith('temario') ? '' : `${/^\d/.test(section) ? 'sección' : 'anexo'} ${section}, `
+    return `${name}: ${DOCUMENTS[document] ?? document}, ${place}p. ${page}`
+  }
   if (part) return `${name}: ${part === 'guia' ? 'La Guía' : 'El Estándar'}, ${section && `sección ${section}, `}p. ${page}`
   return section && section !== name ? `${name}: ${section}, p. ${page}` : `${name}: p. ${page}`
 }
@@ -270,7 +284,7 @@ function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
           {references
             .filter((r) => r.topic === references[0].topic)
             .map((r) => (
-              <li key={`${r.part}-${r.section}-${r.name}`}>{referenceText(r)}</li>
+              <li key={referenceText(r)}>{referenceText(r)}</li>
             ))}
         </ul>
       </aside>

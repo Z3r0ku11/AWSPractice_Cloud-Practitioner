@@ -41,8 +41,6 @@ export const PRACTICE_DAYS = 365
 export const INDEPENDENCE = 'Cursos independientes, sin afiliación con PMI ni con Scrum.org.'
 export const PMI_MARKS = 'PMP, CAPM, PMBOK y PMI son marcas registradas de Project Management Institute, Inc.'
 
-const SHORT_METHOD = 'Cada sesión sigue el mismo orden: clases breves, un caso o taller, preguntas, revisión de errores y repaso.'
-
 /** What each class covers, by its id in the API. */
 const PMP_TOPICS: CourseOutline['topics'] = {
   'pmp-201-c01': [
@@ -147,6 +145,92 @@ const PMP_TOPICS: CourseOutline['topics'] = {
     'Un caso para integrar',
     'Estrategia para el examen',
     'Las pruebas de práctica',
+  ],
+}
+
+const CAPM_TOPICS: CourseOutline['topics'] = {
+  'capm-101-c01': [
+    'Qué es un proyecto y para qué existe',
+    'Proyectos, programas y portafolios',
+    'Ciclo de vida, procesos y principios',
+    'El vocabulario de la incertidumbre',
+    'La ética profesional',
+  ],
+  'capm-101-c02': [
+    'El enfoque tradicional o predictivo',
+    'La respuesta ágil',
+    'Scrum, Kanban y otros marcos',
+    'El enfoque híbrido y cómo elegir',
+    'La organización que rodea al proyecto',
+  ],
+  'capm-101-c03': [
+    'La certificación y sus requisitos',
+    'Del registro a la credencial',
+    'El examen por dentro',
+    'Cómo pensar una pregunta',
+    'Tu plan de estudio',
+  ],
+  'capm-101-c04': [
+    'Por qué conviene hacerlo',
+    'El acta que autoriza',
+    'Quién hace qué',
+    'Los interesados',
+  ],
+  'capm-101-c05': [
+    'Gestionar y liderar',
+    'Inteligencia emocional',
+    'Equipos que maduran y conflictos',
+    'Pensar en grupo',
+    'Reuniones que sirven',
+  ],
+  'capm-101-c06': [
+    'El plan y su orden lógico',
+    'El alcance y la EDT',
+    'Las dependencias',
+    'La ruta crítica y la holgura',
+    'Cuando falta tiempo',
+  ],
+  'capm-101-c07': [
+    'Estimar sin adivinar',
+    'Personas, materiales y compras',
+    'El presupuesto y sus reservas',
+    'La calidad se planifica',
+    'Los riesgos',
+  ],
+  'capm-101-c08': [
+    'El plan en acción',
+    'Integrar y controlar los cambios',
+    '¿Está bien? ¿Se acepta?',
+    'El valor ganado',
+    'Decidir, informar y cerrar',
+  ],
+  'capm-101-c09': [
+    'Planificar por niveles',
+    'Historias listas y terminadas',
+    'Decidir qué va primero',
+    'Estimar y pronosticar',
+    'Ver el avance',
+  ],
+  'capm-101-c10': [
+    'El analista y su aporte',
+    'Quién es quién',
+    'Comunicar para entenderse',
+    'Descubrir los requisitos',
+    'Clasificar y escribir requisitos',
+  ],
+  'capm-101-c11': [
+    'Dar forma a los requisitos',
+    'Seguir la pista',
+    'La hoja de ruta y las versiones',
+    'El mismo oficio con distinto ritmo',
+    'Comprobar y entregar',
+  ],
+  'capm-101-c12': [
+    'El curso en una mirada',
+    'Fórmulas de memoria',
+    'Conceptos que se confunden',
+    'Las pruebas de práctica',
+    'El día del examen',
   ],
 }
 
@@ -270,17 +354,16 @@ export const outlines: readonly CourseOutline[] = [
       'Levantar requisitos y seguirlos con técnicas de análisis del negocio.',
     ],
     modules: [
-      { title: 'Bienvenida', lessons: 1, minutes: 7 },
-      { title: 'Fundamentos y conceptos principales', lessons: 12, minutes: 81 },
-      { title: 'Metodologías predictivas basadas en planes', lessons: 7, minutes: 53 },
-      { title: 'Marcos y metodologías ágiles', lessons: 6, minutes: 45 },
-      { title: 'Marcos del análisis del negocio', lessons: 7, minutes: 49 },
-      { title: 'Repaso y simulacro', lessons: 1, minutes: 7 },
+      { title: 'Principios de la gestión de proyectos', lessons: 3, minutes: 111 },
+      { title: 'Fundamentos de la dirección de proyectos', lessons: 5, minutes: 162 },
+      { title: 'Métodos ágiles y análisis del negocio', lessons: 3, minutes: 91 },
+      { title: 'Preparación práctica del examen', lessons: 1, minutes: 33 },
     ],
-    method: SHORT_METHOD,
-    quizzes: 'cuestionarios por módulo',
-    hours: 19.6,
-    lessonMinutes: [4, 11],
+    topics: CAPM_TOPICS,
+    method: 'Cada clase explica sus temas con ejemplos, figuras y actividades. Varias sesiones suman un caso o un taller. Al final están los cuestionarios y el simulador.',
+    quizzes: 'cuestionarios al final del curso',
+    hours: 14.7,
+    lessonMinutes: [29, 39],
     plan: { sessions: 12, weeks: 4, perWeek: 3 },
     mockExam: { questions: 150, minutes: 180 },
     notices: [
