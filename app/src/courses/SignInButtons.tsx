@@ -1,4 +1,4 @@
-import google from '../assets/sign-in/google.svg'
+import google from '../assets/sign-in/google.png'
 import microsoft from '../assets/sign-in/microsoft.svg'
 import type { IdentityProvider } from './auth'
 import styles from './SignInButtons.module.css'

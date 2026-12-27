@@ -18,8 +18,9 @@
   cursor: pointer;
 }
 
+/* The background stays white: the logo of Google has to be on white. */
 .provider:hover:not(:disabled) {
-  background: #f2f2f2;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 30%);
 }
 
 .provider:disabled {
