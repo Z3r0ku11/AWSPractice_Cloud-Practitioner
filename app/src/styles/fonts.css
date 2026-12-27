@@ -15,3 +15,12 @@
   font-display: swap;
   src: url('@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2') format('woff2');
 }
+
+/* Only for the Google button of the sign-in page: its brand rules ask for this font. */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('@fontsource/google-sans/files/google-sans-latin-500-normal.woff2') format('woff2');
+}

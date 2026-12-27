@@ -1,4 +1,7 @@
 # Changelog
+## Unreleased - Ingreso con Google, Microsoft y administración
+- Un botón para Google y otro para Microsoft, que van directo a cada proveedor, y un enlace aparte para administración.
+
 ## Unreleased - Cursos de AWS
 - Tres cursos nuevos en portada, catálogo, fichas, demo y contacto: Cloud Practitioner (`clf-101`), AI Practitioner (`aif-101`) y Solutions Architect (`saa-101`). Las pruebas de práctica de AWS se venden aparte. El precio llega de la API.
 - Las fichas de AWS citan la guía del examen y la documentación, con enlaces.

@@ -5,6 +5,9 @@ import { safeReturnPath, setToken } from './session'
 /** Cognito Hosted UI with authorization code + PKCE (public client, no secret). The API verifies the ID token. */
 const PENDING_KEY = 'cph:v1:courses:signin'
 
+/** Names of the identity providers in the Cognito user pool. */
+export type IdentityProvider = 'Google' | 'Microsoft'
+
 interface Pending {
   state: string
   verifier: string
@@ -18,7 +21,12 @@ const random = () => base64Url(crypto.getRandomValues(new Uint8Array(32)))
 
 const redirectUri = () => window.location.origin + window.location.pathname
 
-export async function buildSignInUrl(cognito: NonNullable<CoursesConfig['cognito']>, returnTo: string): Promise<string> {
+/** With a provider, Cognito goes straight to it. Without one it shows its own page, for the local administrators. */
+export async function buildSignInUrl(
+  cognito: NonNullable<CoursesConfig['cognito']>,
+  returnTo: string,
+  provider?: IdentityProvider,
+): Promise<string> {
   const pending: Pending = { state: random(), verifier: random(), returnTo: safeReturnPath(returnTo) }
   sessionStorage.setItem(PENDING_KEY, JSON.stringify(pending))
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(pending.verifier))
@@ -30,6 +38,7 @@ export async function buildSignInUrl(cognito: NonNullable<CoursesConfig['cognito
     state: pending.state,
     code_challenge: base64Url(new Uint8Array(digest)),
     code_challenge_method: 'S256',
+    ...(provider ? { identity_provider: provider } : {}),
   })
   return `${cognito.domain}/oauth2/authorize?${query}`
 }

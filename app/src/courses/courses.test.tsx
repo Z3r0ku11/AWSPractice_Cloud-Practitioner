@@ -60,6 +60,7 @@ describe('Cognito sign-in', () => {
   it('exchanges the code with PKCE and goes back to the page', async () => {
     const url = new URL(await buildSignInUrl(cognito, '/cursos/pmp-201'))
     expect(url.searchParams.get('code_challenge_method')).toBe('S256')
+    expect(url.searchParams.has('identity_provider')).toBe(false)
     const fetchMock = vi.fn(async () => ({ ok: true, json: async () => ({ id_token: 'id' }) }))
     vi.stubGlobal('fetch', fetchMock)
     window.history.replaceState(null, '', `/?code=abc&state=${url.searchParams.get('state')}`)
@@ -67,6 +68,28 @@ describe('Cognito sign-in', () => {
     expect(getToken()).toBe('id')
     expect(window.location.search).toBe('')
     expect(window.location.hash).toBe('#/cursos/pmp-201')
+  })
+  it.each([
+    ['Iniciar sesión con Google', 'Google'],
+    ['Iniciar sesión con Microsoft', 'Microsoft'],
+    ['Ingreso de administración', null],
+  ])('"%s" opens the page of %s', async (name, provider) => {
+    const before = coursesConfig.cognito
+    coursesConfig.cognito = cognito
+    const assign = vi.fn()
+    vi.stubGlobal('location', { origin: 'https://site.example.com', pathname: '/', hostname: 'site.example.com', assign })
+    stubBanks({}, { access: null })
+    try {
+      renderAt('/ingresar?volver=/cursos/pmp-201')
+      await userEvent.setup().click(await screen.findByRole('button', { name }))
+      await vi.waitFor(() => expect(assign).toHaveBeenCalledOnce())
+    } finally {
+      coursesConfig.cognito = before
+    }
+    const url = new URL(assign.mock.calls[0][0] as string)
+    expect(url.origin + url.pathname).toBe('https://login.example.com/oauth2/authorize')
+    expect(url.searchParams.get('identity_provider')).toBe(provider)
+    expect(url.searchParams.get('redirect_uri')).toBe('https://site.example.com/')
   })
   it('rejects a response that this browser did not start', async () => {
     await buildSignInUrl(cognito, '/campus')
