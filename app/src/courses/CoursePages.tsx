@@ -2,11 +2,12 @@ import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { getCertification } from '../certifications'
 import { buildSignInUrl, simulatedSignIn } from './auth'
+import { bundlePath, parseCourses } from './bundles'
 import { coursesConfig } from './config'
 import CourseCards from './CourseCards'
 import styles from './courses.module.css'
 import { formatDate } from './format'
-import { outlineOf } from './outlines'
+import { outlineOf, outlines } from './outlines'
 import { safeReturnPath, useToken } from './session'
 import SignInButtons from './SignInButtons'
 import type { VerifyResponse } from './types'
@@ -146,11 +147,14 @@ export function CompraResultado() {
   const state = Object.hasOwn(PAYMENT_STATES, estado) ? PAYMENT_STATES[estado] : UNKNOWN_PAYMENT
   const outline = outlineOf(params.get('curso') ?? '')
   const cert = getCertification(params.get('certificacion') ?? '')
+  const bundle = parseCourses(params.get('paquete'), outlines.map((o) => o.courseId))
   const back = outline
     ? { to: `/cursos/${outline.courseId}`, label: 'Volver al curso' }
     : cert
       ? { to: `/certificaciones/${cert.id}`, label: 'Volver a las pruebas' }
-      : { to: '/cursos', label: 'Ver los cursos' }
+      : bundle.length > 0
+        ? { to: bundlePath(bundle), label: 'Volver al paquete' }
+        : { to: '/cursos', label: 'Ver los cursos' }
   return (
     <div className="stack narrow">
       <h1>{state.title}</h1>

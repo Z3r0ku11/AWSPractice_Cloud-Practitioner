@@ -51,6 +51,31 @@ const FULL_CLASS = '# Clase 2. Segunda lección\n\n## Resultados de aprendizaje\
 
 const allBlocks = studyPlan.calendar.flatMap((w) => w.sessions).flatMap(sessionBlocks)
 
+/** Prices for the tests. The site has none: they come from the API. */
+const PRICES: Record<string, [title: string, priceClp: number]> = {
+  'pmp-201': ['Preparación para el examen PMP', 55990],
+  'capm-101': ['Preparación para el examen CAPM', 34990],
+  'sm-101': ['Scrum Master: fundamentos y práctica', 31490],
+  'clf-101': ['AWS Cloud Practitioner', 20990],
+  'aif-101': ['AWS AI Practitioner', 20990],
+  'saa-101': ['AWS Solutions Architect Associate', 20990],
+}
+const TIERS = [[2, 10], [4, 12]].map(([minCourses, discountPercent]) => ({ minCourses, discountPercent }))
+const PACKAGES = [
+  { packageId: 'ruta-proyectos', name: 'Ruta Gestión de Proyectos', courseIds: ['capm-101', 'sm-101', 'pmp-201'], fixed: 109990 },
+  { packageId: 'ruta-aws', name: 'Ruta AWS', courseIds: ['clf-101', 'aif-101', 'saa-101'], fixed: 55990 },
+  { packageId: 'todos', name: 'Colección completa', courseIds: Object.keys(PRICES), fixed: 159990 },
+]
+/** The rule of the contract: the discount of the scale, down to a price that ends in 90, or the price of the package. */
+function quoteOf(courseIds: string[]) {
+  const listClp = courseIds.reduce((sum, id) => sum + PRICES[id][1], 0)
+  const percent = TIERS.filter((t) => t.minCourses <= courseIds.length).at(-1)?.discountPercent ?? 0
+  const exact = Math.floor((listClp * (100 - percent)) / 100)
+  const scale = Math.floor((exact + 10) / 100) * 100 - 10
+  const fixed = PACKAGES.find((p) => p.courseIds.length === courseIds.length && p.courseIds.every((id) => courseIds.includes(id)))?.fixed
+  return { courseIds, listClp, totalClp: Math.min(scale, fixed ?? scale) }
+}
+
 export interface FakeApi {
   /** The API has study plans and saves the personal one. */
   plans: boolean
@@ -58,6 +83,12 @@ export interface FakeApi {
   fullClass: boolean
   plan: PersonalPlan | null
   enrolled: boolean
+  /** The API sells bundles, and the six courses. */
+  bundles: boolean
+  /** Other courses that the person has. */
+  courses: string[]
+  /** The price is another one when the person pays. */
+  priceChanges: boolean
   /** Certifications whose practice tests were bought on their own. */
   practice: string[]
   /** The tests that came with the course are over. */
@@ -74,13 +105,15 @@ export interface FakeApi {
 }
 
 export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): Promise<FakeApi> {
-  const api: FakeApi = { plans: false, fullClass: false, plan: null, enrolled: false, practice: [], practiceOver: false, payment: 'approved', orders: [], certified: false, broken: [], failNextAnswer: false, timeLimit: null, calls: [], ...init }
+  const api: FakeApi = { plans: false, fullClass: false, plan: null, enrolled: false, bundles: false, courses: [], priceChanges: false, practice: [], practiceOver: false, payment: 'approved', orders: [], certified: false, broken: [], failNextAnswer: false, timeLimit: null, calls: [], ...init }
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
   const ticked = new Set<string>()
   let submitted = false
   let visited: string | null = null
   let buying = ''
+  let bundle: string[] = []
+  const owned = () => [...(api.enrolled ? [COURSE] : []), ...api.courses]
 
   const attempt = () => {
     const correct = questions.filter((q) => [...(answers.get(q.questionId)?.choiceIds ?? [])].sort().join() === q.right.join()).length
@@ -110,6 +143,15 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     if (path === '/api/sim-webpay/pay') {
       const cert = /^prod-practica-(.+)$/.exec(buying)?.[1]
       const approved = api.payment === 'approved'
+      if (bundle.length > 0) {
+        api.orders.push({ orderId: 'b1', buyOrder: 'ORDEN-B1', productId: '', courseId: '', ...quoteOf(bundle), status: approved ? 'PAID' : 'FAILED', createdAt: '2026-12-28T12:00:00Z' })
+        if (approved) {
+          api.enrolled ||= bundle.includes(COURSE)
+          api.courses.push(...bundle.filter((id) => id !== COURSE))
+        }
+        const to = approved ? 'mi-espacio/cursos?compra=ok' : `compra/resultado?estado=rejected&paquete=${bundle.join(',')}`
+        return route.fulfill({ contentType: 'text/html', body: `<script>location.replace('http://127.0.0.1:4173/#/${to}')</script>` })
+      }
       if (approved && cert) api.practice.push(cert)
       else if (approved) api.enrolled = true
       const back = approved
@@ -126,7 +168,19 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
       const product = (productId: string, priceClp: number) => ({ productId, active: true, ...(signedIn ? { priceClp } : {}) })
       return json({
         categories: [],
-        courses: [{ ...course, product: product('prod-pmp-201', 79990) }],
+        courses: [
+          { ...course, product: product('prod-pmp-201', api.bundles ? PRICES[COURSE][1] : 79990) },
+          ...(api.bundles ? Object.entries(PRICES).slice(1).map(([courseId, [title, price]]) => ({ ...course, courseId, title, modules: [], product: product(`prod-${courseId}`, price) })) : []),
+        ],
+        ...(api.bundles && {
+          bundles: {
+            tiers: TIERS,
+            packages: PACKAGES.map(({ packageId, name, courseIds }) => {
+              const missing = courseIds.filter((id) => !signedIn || !owned().includes(id))
+              return { packageId, name, courseIds, ...(signedIn && { offer: missing.length >= 2 ? quoteOf(missing) : null }) }
+            }),
+          },
+        }),
         practice: [{ certificationId: 'clf-c02', product: product('prod-practica-clf-c02', 14990) }],
       })
     }
@@ -148,7 +202,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     if (path === '/api/me/access') {
       return json({
-        courses: api.enrolled ? [{ courseId: COURSE, title: course.title, expiresAt: null }] : [],
+        courses: owned().map((courseId) => ({ courseId, title: PRICES[courseId][0], expiresAt: null })),
         practice: [...api.practice, ...(api.enrolled && !api.practiceOver ? ['pmp-2026'] : [])].map((certificationId) => ({ certificationId, expiresAt: '2027-12-24T12:00:00Z' })),
         expiredPractice: api.practiceOver ? [{ certificationId: 'pmp-2026', expiresAt: '2025-12-24T12:00:00Z' }] : [],
       })
@@ -170,6 +224,15 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
       const questions = mockQuestions(certId as CertId, 20)
       return json({ certificationId: certId, contentVersion: '1.0.0', bankId: `${certId}-es-1.0.0`, bankVersion: '1.0.0', language: 'es', lifecycle: 'ACTIVE', count: questions.length, questions })
     }
+    if (path === '/api/bundles/quote') return json(quoteOf((new URL(req.url()).searchParams.get('courses') ?? '').split(',')))
+    if (path === '/api/checkout' && (body as { courseIds?: string[] }).courseIds) {
+      bundle = (body as { courseIds: string[] }).courseIds
+      if (api.priceChanges) {
+        api.priceChanges = false
+        return fail(409, 'PRICE_CHANGED', 'El precio cambió. No se cobró nada. Revisa el nuevo total.')
+      }
+      return json({ kind: 'redirect', orderId: 'b1', url: `${API}/api/sim-webpay/pay`, token: 'SIM1', simulated: true })
+    }
     if (path === '/api/checkout') {
       buying = (body as { productId: string }).productId
       return api.enrolled
@@ -178,7 +241,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     const progress = { total: 2, completed: completed.size, ratio: completed.size / 2, completedIds: [...completed], lastLessonId: visited }
     if (path === '/api/campus/dashboard') {
-      return json({ courses: api.enrolled ? [{ courseId: COURSE, title: course.title, enrollment: { expiresAt: null, daysLeft: null, expiringSoon: false }, progress, continue: null, certificateId: null }] : [] })
+      return json({ courses: owned().map((courseId) => ({ courseId, title: PRICES[courseId][0], enrollment: { expiresAt: null, daysLeft: null, expiringSoon: false }, progress, continue: null, certificateId: null })) })
     }
     if (!api.enrolled) return fail(403, 'NO_ACCESS', 'No tienes una matrícula vigente en este curso')
     // A course without a question bank in the site: its practice questions come with the block.

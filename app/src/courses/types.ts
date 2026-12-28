@@ -47,6 +47,30 @@ export interface Product {
   priceClp?: number
 }
 
+/** Discount for buying that many courses, or more, in one payment. */
+export interface BundleTier {
+  minCourses: number
+  discountPercent: number
+}
+
+/** Price of several courses together, set by the API. */
+export interface BundleQuote {
+  courseIds: string[]
+  /** Sum of their normal prices. */
+  listClp: number
+  /** What is charged. */
+  totalClp: number
+}
+
+/** Courses that go well together, sold by name. */
+export interface BundlePackage {
+  packageId: string
+  name: string
+  courseIds: string[]
+  /** Price of the courses that this person does not have. Only sent with a session. */
+  offer?: BundleQuote | null
+}
+
 export interface Course {
   courseId: string
   title: string
@@ -68,6 +92,8 @@ export interface CatalogResponse {
   courses: (Course & { product: Product | null })[]
   /** Practice tests sold without a course. */
   practice?: { certificationId: string; product: Product | null }[]
+  /** Missing or null: this API does not sell bundles, and the site does not mention them. */
+  bundles?: { tiers: BundleTier[]; packages: BundlePackage[] } | null
 }
 
 export interface AccessResponse {
@@ -113,7 +139,11 @@ export interface Order {
   /** Empty when only practice tests were bought. */
   courseId: string
   certificationId?: string
+  /** Several courses in one payment. `courseId` is empty. */
+  courseIds?: string[]
   totalClp: number
+  /** Sum of the normal prices, when it was a bundle. */
+  listClp?: number
   status: 'PENDING' | 'PAID' | 'FAILED' | 'CANCELLED' | 'REFUNDED'
   /** Paid with the test gateway: nobody was charged. */
   simulated?: boolean

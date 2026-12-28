@@ -60,6 +60,23 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 - Al vencer, la certificación sale de `practice` y pasa a `expiredPractice: [{ certificationId, expiresAt }]`. Con eso el sitio explica qué venció y ofrece comprar de nuevo. Quien tiene el curso puede comprar las pruebas aparte: `/api/checkout` responde `ALREADY_ENROLLED` solo si siguen vigentes.
 - `/api/practice/:id/bank` rechaza las pruebas vencidas. Las rutas del curso no dependen de esa fecha.
 
+## Paquetes de cursos
+Varios cursos completos en un solo pago. Todo es opcional: si `GET /api/catalog` no trae `bundles`, el sitio no los menciona. Porcentajes, paquetes y precios se configuran en la API; el sitio no calcula ningún monto.
+
+```json
+"bundles": {
+  "tiers": [{ "minCourses": 2, "discountPercent": 10 }],
+  "packages": [{ "packageId": "ruta-aws", "name": "Ruta AWS", "courseIds": ["clf-101", "aif-101", "saa-101"],
+    "offer": { "courseIds": ["clf-101", "saa-101"], "listClp": 0, "totalClp": 0 } }]
+}
+```
+- `tiers` y los nombres son públicos. `offer` solo llega con sesión y cubre los cursos que la persona no tiene; es `null` si le falta menos que el mínimo.
+- `listClp` es la suma de los precios vigentes de esos cursos por separado. Es el único precio que el sitio muestra tachado.
+- `GET /api/bundles/quote?courses=a,b`, con sesión, responde `{ courseIds, listClp, totalClp }`.
+- `POST /api/checkout` con `{ courseIds, clientAmount }`. Si el precio ya no es `clientAmount`, 409 `PRICE_CHANGED` sin crear el pago; vale también para `productId`. Si ya tiene alguno de los cursos, 409 `ALREADY_ENROLLED`.
+- Retorno aprobado: `/#/mi-espacio/cursos?compra=ok`. Fallido: `/#/compra/resultado?estado={estado}&paquete={courseIds separados por coma}`.
+- En `orders[]` de `/api/me`: `courseIds`, `listClp` y `totalClp`.
+
 ## Mi espacio
 `/mi-espacio` es el área privada de cada persona, con un menú y una pantalla por sección (`/mi-espacio/cursos`, `pruebas`, `calificaciones`, `certificados`, `compras` y `cuenta`); `/campus` y `/calificaciones` llevan ahí. El resumen muestra qué sigue en cada curso y para cuándo, pruebas de práctica con su vencimiento, resultados, certificados y compras. Cada parte carga y falla por separado. Avisa si unas pruebas vencen en 30 días o menos y si una compra de las últimas 24 horas sigue sin confirmar.
 

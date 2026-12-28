@@ -11,6 +11,7 @@ import { bankFigure, bankPhrase, capitalize } from '../lib/format'
 import NotFound from '../pages/NotFound'
 import { useAccess } from './access'
 import styles from './Brochures.module.css'
+import { PackageHint } from './BundleCards'
 import { coursesConfig } from './config'
 import { lessonNumbers, lessonTitle, moduleMinutes } from './courseItems'
 import CourseIncludes from './CourseIncludes'
@@ -93,6 +94,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const access = useAccess()
   const bank = useBankTotal(outline.certificationId)
   const { courseId, mockExam } = outline
+  const owned = access.status === 'ready' && access.courses.some((c) => c.courseId === courseId)
   const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
   const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
   const numbers = lessonNumbers(course?.modules ?? [])
@@ -207,11 +209,12 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             product={course?.product}
             page={`/cursos/${courseId}`}
             home={`/campus/${courseId}`}
-            owned={access.status === 'ready' && access.courses.some((c) => c.courseId === courseId)}
+            owned={owned}
             buyLabel="Comprar curso"
             ownedText="Ya estás inscrito en este curso."
             term={`El curso queda disponible para siempre${outline.certificationId ? `. Sus pruebas de práctica, ${PRACTICE_DAYS} días desde el pago` : ''}.`}
           />
+          {!owned && course?.product?.active && <PackageHint sale={catalog.status === 'ready' ? catalog.data.bundles : null} courseId={courseId} />}
           <ul className={common.small}>
             <li>
               <strong>{rhythmText(outline)}</strong>

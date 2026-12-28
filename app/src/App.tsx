@@ -53,6 +53,7 @@ const COURSE_ROUTES = [
   { path: 'cursos', element: coursePage('Cursos') },
   { path: 'cursos/:courseId', element: coursePage('CursoFicha') },
   { path: 'certificaciones/:certId', element: coursePage('CertificacionFicha') },
+  { path: 'paquetes', element: coursePage('Paquetes') },
   { path: 'contacto', element: coursePage('Contacto') },
   { path: 'ingresar', element: coursePage('Ingresar') },
   { path: 'compra/resultado', element: coursePage('CompraResultado') },

@@ -1,4 +1,5 @@
 import { getCertification } from '../certifications'
+import { listText } from './bundles'
 import { lessonTitle, quizzesAfterPlan } from './courseItems'
 import { outlineOf } from './outlines'
 import { blockDone, courseBlocks, linkOf, type BlockContext } from './planBlocks'
@@ -88,8 +89,9 @@ export const ORDER_STATUS: Record<Order['status'], { label: string; badge: strin
   REFUNDED: { label: 'Devuelto', badge: 'badge' },
 }
 
-export function orderName({ productName, courseId, certificationId, productId }: Order): string {
+export function orderName({ productName, courseId, courseIds, certificationId, productId }: Order): string {
   if (productName) return productName
+  if (courseIds && courseIds.length > 0) return `Paquete: ${listText(courseIds.map((id) => outlineOf(id)?.exam ?? id))}`
   if (certificationId) return `Pruebas de práctica ${getCertification(certificationId)?.code ?? certificationId}`
   return outlineOf(courseId)?.title ?? (courseId || productId)
 }

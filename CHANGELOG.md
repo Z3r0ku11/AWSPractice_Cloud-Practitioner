@@ -1,4 +1,9 @@
 # Changelog
+## Unreleased - Paquetes de cursos
+- Varios cursos en un solo pago y con descuento: paquetes con nombre y «Arma tu paquete» en `/paquetes`, sección en portada y Cursos, y aviso en la ficha de cada curso. Los porcentajes y precios llegan de la API; sin ellos, el sitio no muestra nada de esto.
+- Los cursos que la persona ya tiene no se cobran ni cuentan para el descuento.
+- Si el precio cambia antes de pagar, el sitio lo dice y muestra el nuevo.
+
 ## Unreleased - Detalles visuales
 - Cada ficha de curso dice qué incluye, con íconos: clases, horas, descargables, cuestionarios, simulador y acceso (`CourseIncludes.tsx`). La cantidad de descargables está en `outlines.ts` (`downloads`) y se cambia a mano.
 - Pie de página en dos columnas en teléfono, códigos internos fuera del panel de PMP, pagos rechazados en rojo, lista de clases sin filas cortadas y separaciones parejas en fichas, plan y contacto.

@@ -84,6 +84,7 @@ export function memberGroups(access: Access): NavGroup[] {
 const SITE = 'Certification Practice Hub'
 const OTHER_PAGES: readonly NavItem[] = [
   { to: '/quiz', label: 'Práctica' },
+  { to: '/paquetes', label: 'Paquetes de cursos' },
   { to: '/panel', label: 'Mi panel' },
   { to: '/campus', label: 'Mi curso' },
   { to: SPACE, label: 'Mi espacio' },

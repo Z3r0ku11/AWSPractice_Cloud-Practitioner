@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { Link, Navigate, useParams } from 'react-router-dom'
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import { getCertification } from '../certifications'
 import { SPACE, SPACE_PAGES } from '../components/navigation'
 import { useAccess } from './access'
@@ -35,6 +35,7 @@ const SECTIONS: Record<string, { lead: string; content: (data: SpaceData) => Rea
 /** The private area of each person: a menu and one screen per section. The data is asked for once and shared by all of them. */
 function MySpace() {
   const { section = '' } = useParams()
+  const [params] = useSearchParams()
   const access = useAccess()
   const me = useApi<MeResponse>('/api/me')
   const board = useApi<DashboardResponse>('/api/campus/dashboard')
@@ -52,6 +53,8 @@ function MySpace() {
   const page = SPACE_PAGES.find((p) => p.section === section)
   if (!page) return <Navigate to={SPACE} replace />
   const { lead, content } = SECTIONS[section]
+  // The address alone proves nothing: the latest order has to be paid.
+  const bought = params.get('compra') === 'ok' && me.status === 'ready' && newestFirst(me.data.orders)[0]?.status === 'PAID'
   return (
     <div className={space.portal}>
       <SpaceMenu user={me.status === 'ready' ? me.data.user : null} current={page} />
@@ -65,6 +68,11 @@ function MySpace() {
             {lead}
           </p>
         </header>
+        {bought && (
+          <p role="status" className="notice notice-ok">
+            Tu compra quedó confirmada. Ya puedes empezar tus cursos.
+          </p>
+        )}
         {content({ access, me, board, grades })}
       </div>
     </div>

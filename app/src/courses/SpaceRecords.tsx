@@ -45,6 +45,9 @@ export function Orders({ me }: Pick<SpaceData, 'me'>) {
               <p className="muted">
                 {formatDate(o.createdAt)} · Orden <span className={space.order}>{o.buyOrder}</span>
               </p>
+              {o.listClp !== undefined && o.listClp > o.totalClp && (
+                <p className="muted">Por separado {formatClp(o.listClp)}: ahorraste {formatClp(o.listClp - o.totalClp)}</p>
+              )}
             </div>
             <span className={ORDER_STATUS[o.status]?.badge ?? 'badge'}>{ORDER_STATUS[o.status]?.label ?? o.status}</span>
             <strong className={space.figure}>{formatClp(o.totalClp)}</strong>

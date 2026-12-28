@@ -3,6 +3,7 @@ import Emblem from '../components/Emblem'
 import SegmentBand from '../components/SegmentBand'
 import { useBankTotal } from '../hooks/useData'
 import { bankPhrase, capitalize } from '../lib/format'
+import { PackageSection } from './BundleCards'
 import { coursesConfig } from './config'
 import styles from './courses.module.css'
 import { formatClp } from './format'
@@ -22,16 +23,16 @@ function BankLine({ certId }: { certId: string }) {
   )
 }
 
-/** The certification courses. Titles are public; the price is asked for, and shown, only with a session. */
+/** The certification courses. Titles are public; the price is shown only with a session. */
 export default function CourseCards() {
   const token = useToken()
-  const catalog = useApi<CatalogResponse>(coursesConfig.apiUrl && token ? '/api/catalog' : null)
+  const catalog = useApi<CatalogResponse>(coursesConfig.apiUrl ? '/api/catalog' : null)
   return (
     <>
       <div className="grid grid-fit">
         {outlines.map((o) => {
           const product =
-            catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === o.courseId)?.product : null
+            token && catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === o.courseId)?.product : null
           return (
             <article key={o.courseId} className={`card ${styles.cardTop}`}>
               <p className={styles.identity}>
@@ -66,6 +67,7 @@ export default function CourseCards() {
           )
         })}
       </div>
+      <PackageSection sale={catalog.status === 'ready' ? catalog.data.bundles : null} />
       <p className={`muted ${styles.small} ${styles.marks}`}>
         {INDEPENDENCE} {PMI_MARKS} {AWS_MARKS}
       </p>
