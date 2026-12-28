@@ -1,4 +1,9 @@
 # Changelog
+## Unreleased - Portada
+- Portada con imágenes propias por curso, áreas, cifras del sitio, catálogo con filtro, qué trae cada curso, cómo funciona, por cuál empezar y preguntas frecuentes. Las respuestas y textos están en `pages/Inicio.tsx`.
+- El filtro va en la dirección (`/cursos?area=ia`). El nivel de cada curso está en `outlines.ts` (`level`).
+- Se quita `CoursePicker`: lo reemplaza el catálogo.
+
 ## Unreleased - Cursos de inteligencia artificial
 - Fichas de «IA en la práctica», niveles 1 a 3 (`ia-n1`, `ia-n2`, `ia-n3`), con emblema, demo de tres preguntas propias y «Qué necesitas» (`needs`). El precio viene de la API.
 - No preparan para una certificación oficial: con `ownFinal` en `outlines.ts`, el sitio dice «evaluación final» en vez de «simulador» o «examen». Dentro del curso, todos dicen «evaluación final».

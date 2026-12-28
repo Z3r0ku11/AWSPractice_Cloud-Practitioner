@@ -74,7 +74,7 @@
   padding: 0;
   display: grid;
   gap: var(--space-6);
-  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
 }
 
 .steps li {
@@ -105,19 +105,164 @@
   max-width: calc(52rem + 2 * var(--space-5));
 }
 
-.contact {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-4) var(--space-6);
+/* Areas of the catalog: a picture with its name, side by side only when they have room. */
+.areas {
+  display: grid;
+  gap: var(--space-3);
 }
 
-.contact h2 {
-  font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem);
+.areas a {
+  display: grid;
+  grid-template-columns: minmax(7rem, 40%) 1fr;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.areas a:hover {
+  border-color: var(--color-mark);
+}
+
+.areas img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 7rem;
+  object-fit: cover;
+}
+
+.areas span {
+  padding: var(--space-3) var(--space-4);
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+.areas strong {
+  display: block;
+  margin-bottom: var(--space-1);
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+.figures {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.figures dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: var(--space-4) var(--space-5);
+  margin-block: 0;
+  padding-block: var(--space-5);
+}
+
+.figures div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+
+.figures dt {
+  color: var(--color-text-muted);
+}
+
+.figures dd {
+  margin: 0;
+  color: var(--color-mark);
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 1.5rem + 1.5vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.section:focus {
+  outline: none;
+}
+
+.includes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+  gap: var(--space-6) var(--space-5);
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+}
+
+.includes svg {
+  width: 2.25rem;
+  height: 2.25rem;
   margin-bottom: var(--space-2);
 }
 
-.contact p {
+.includes h3,
+.steps h3 {
+  margin-bottom: var(--space-1);
+}
+
+.includes p,
+.steps p {
   margin: 0;
+}
+
+.split {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 60rem) {
+  .split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  }
+}
+
+.split h2 {
+  font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem);
+}
+
+.paths {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--color-border-strong);
+}
+
+.paths li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-5);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.paths a {
+  font-weight: 600;
+}
+
+.faq {
+  border-top: 1px solid var(--color-border-strong);
+}
+
+.faq details {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.faq summary {
+  padding: var(--space-4) 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.faq p {
+  max-width: 42rem;
 }

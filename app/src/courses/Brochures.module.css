@@ -64,18 +64,6 @@
   gap: var(--space-3);
 }
 
-.includes svg {
-  flex-shrink: 0;
-  width: 1.4rem;
-  height: 1.4rem;
-  margin-top: 0.1rem;
-  fill: none;
-  stroke: var(--color-info-fg);
-  stroke-width: 1.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
 /* A marked bubble for each goal, like an answered sheet. */
 .learn li {
   position: relative;
