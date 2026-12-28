@@ -102,7 +102,7 @@ export default function CourseContents({ courseId, data, openAt }: Props) {
             <section aria-labelledby="cuestionarios" className="stack">
               <div>
                 <h3 id="cuestionarios">Cuestionarios del curso</h3>
-                <p className="muted">Al terminar las clases, comprueba lo aprendido antes del simulacro.</p>
+                <p className="muted">Al terminar las clases, comprueba lo aprendido antes de la evaluación final.</p>
               </div>
               <div className={index.index}>
                 <ul className={index.items}>

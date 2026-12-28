@@ -97,10 +97,11 @@ test.describe('catalog and navigation', () => {
 
   test('the home shows what each course contains and leads to it', async ({ page }) => {
     await page.goto('/')
-    const picker = page.getByRole('region', { name: 'Preparación para el examen PMP' })
-    await expect(picker.getByText('180 preguntas')).toBeVisible()
-    await picker.getByRole('button', { name: 'Scrum Master' }).click()
-    await page.getByRole('link', { name: 'Conocer el curso Scrum Master' }).click()
+    await page.getByRole('button', { name: 'Elegir mi curso' }).click()
+    const courses = page.getByRole('region', { name: 'Cursos', exact: true })
+    await expect(courses).toBeFocused()
+    await expect(courses.getByText('Simulador de 180 preguntas')).toBeVisible()
+    await courses.getByRole('link', { name: /Ver curso.*Scrum Master/ }).click()
     await expect(page.getByRole('heading', { level: 1, name: 'Scrum Master: fundamentos y práctica' })).toBeVisible()
     await expect(page.getByRole('heading', { name: 'Incluye un simulador de 80 preguntas en 60 minutos' })).toBeVisible()
   })
@@ -151,9 +152,8 @@ test.describe('quiz', () => {
     await answerCurrent(page)
     await expect(page.getByRole('status')).toHaveCount(0)
     await expect(page.getByText('Correcta', { exact: true })).toHaveCount(0)
-    // CLF-C02 duration is unverified (null), so no countdown: the elapsed timer is shown instead.
-    await expect(page.getByText(/Tiempo \d/)).toBeVisible()
-    await expect(page.getByText(/Tiempo restante/)).toHaveCount(0)
+    // 3 of the 65 questions of an exam of 90 minutes.
+    await expect(page.getByText(/Tiempo restante 0[34]:\d\d/)).toBeVisible()
     await page.getByRole('button', { name: 'Finalizar' }).click()
     await page.getByRole('button', { name: 'Confirmar y finalizar' }).click()
     await expect(page.getByRole('heading', { name: /Resultados/ })).toBeVisible()

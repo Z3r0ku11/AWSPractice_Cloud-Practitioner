@@ -1,4 +1,5 @@
 import { cleanup, render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
@@ -8,6 +9,7 @@ import { makeBank } from '../test/fixtures'
 import { buildSignInUrl, completeSignIn } from './auth'
 import { isPaymentUrl } from './checkout'
 import { coursesConfig, readConfig } from './config'
+import CoursePractice from './CoursePractice'
 import { getToken, safeReturnPath, setToken } from './session'
 
 // The course pages load on demand. Loading them here keeps their first import, slow when every test file runs at once,
@@ -58,6 +60,7 @@ describe('Cognito sign-in', () => {
   it('exchanges the code with PKCE and goes back to the page', async () => {
     const url = new URL(await buildSignInUrl(cognito, '/cursos/pmp-201'))
     expect(url.searchParams.get('code_challenge_method')).toBe('S256')
+    expect(url.searchParams.has('identity_provider')).toBe(false)
     const fetchMock = vi.fn(async () => ({ ok: true, json: async () => ({ id_token: 'id' }) }))
     vi.stubGlobal('fetch', fetchMock)
     window.history.replaceState(null, '', `/?code=abc&state=${url.searchParams.get('state')}`)
@@ -65,6 +68,28 @@ describe('Cognito sign-in', () => {
     expect(getToken()).toBe('id')
     expect(window.location.search).toBe('')
     expect(window.location.hash).toBe('#/cursos/pmp-201')
+  })
+  it.each([
+    ['Iniciar sesión con Google', 'Google'],
+    ['Iniciar sesión con Microsoft', 'Microsoft'],
+    ['Ingreso de administración', null],
+  ])('"%s" opens the page of %s', async (name, provider) => {
+    const before = coursesConfig.cognito
+    coursesConfig.cognito = cognito
+    const assign = vi.fn()
+    vi.stubGlobal('location', { origin: 'https://site.example.com', pathname: '/', hostname: 'site.example.com', assign })
+    stubBanks({}, { access: null })
+    try {
+      renderAt('/ingresar?volver=/cursos/pmp-201')
+      await userEvent.setup().click(await screen.findByRole('button', { name }))
+      await vi.waitFor(() => expect(assign).toHaveBeenCalledOnce())
+    } finally {
+      coursesConfig.cognito = before
+    }
+    const url = new URL(assign.mock.calls[0][0] as string)
+    expect(url.origin + url.pathname).toBe('https://login.example.com/oauth2/authorize')
+    expect(url.searchParams.get('identity_provider')).toBe(provider)
+    expect(url.searchParams.get('redirect_uri')).toBe('https://site.example.com/')
   })
   it('rejects a response that this browser did not start', async () => {
     await buildSignInUrl(cognito, '/campus')
@@ -155,5 +180,60 @@ describe('prices', () => {
     renderAt('/certificaciones/clf-c02')
     expect(await screen.findByText(/12\.345/)).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Comprar pruebas' })).toBeEnabled()
+  })
+})
+
+describe('AWS courses', () => {
+  const reference = { topic: 1, name: 'Tema de ejemplo', document: 'guia-saa-c03', section: '1.1', url: 'https://docs.aws.amazon.com/ejemplo.html' }
+  const lesson = { lessonId: 'saa-101-c01', title: 'Clase 1. Ejemplo', estimatedMinutes: 30, body: '', references: [reference] }
+  const course = { courseId: 'saa-101', title: 'Ejemplo', modules: [{ moduleId: 'm1', title: 'Módulo de ejemplo', summary: '', lessons: [lesson] }], product: null }
+
+  it('say what they include, link the documents of AWS, and have no price yet', async () => {
+    stubBanks({}, { access: [] })
+    const base = globalThis.fetch as unknown as (url: string) => Promise<Response>
+    vi.stubGlobal('fetch', vi.fn(async (url: string) => (url.endsWith('/api/catalog') ? { ok: true, status: 200, json: async () => ({ courses: [course] }) } : base(url))))
+    renderAt('/cursos/saa-101')
+    expect(await screen.findByRole('link', { name: /Tema de ejemplo: Guía del examen SAA-C03, tarea 1\.1/ })).toHaveAttribute('href', reference.url)
+    expect(screen.getAllByText(/15 sesiones de hasta 2 horas, más un simulador de 130 minutos/).length).toBeGreaterThan(0)
+    expect(screen.getByRole('heading', { name: /simulador de 65 preguntas en 130 minutos/ })).toBeInTheDocument()
+    expect(screen.getByRole('region', { name: 'Este curso incluye' })).toHaveTextContent(/15 clases de 28 a 41 minutos.*17 recursos descargables.*Simulador de 65 preguntas.*Certificado del curso \(no oficial\)/)
+    expect(screen.getByRole('link', { name: 'Pruebas de práctica SAA-C03: se compran aparte' })).toHaveAttribute('href', '/certificaciones/saa-c03')
+    expect(screen.queryByText(/365 días|preguntas para practicar/)).toBeNull()
+    expect(screen.queryByText(/PMBOK/)).toBeNull()
+    expect(screen.queryByText(/\$/)).toBeNull()
+  })
+})
+
+describe('artificial intelligence courses', () => {
+  it('say what they include and never call their final test an exam', async () => {
+    stubBanks({}, { access: null })
+    renderAt('/cursos/ia-n3')
+    expect(await screen.findByRole('heading', { level: 1, name: 'IA en la práctica 3: Construir' })).toBeInTheDocument()
+    expect(screen.getByRole('region', { name: 'Este curso incluye' })).toHaveTextContent(
+      /9 clases de 26 a 35 minutos.*Unas 6 horas.*12 recursos descargables.*Evaluación final de 20 preguntas.*Certificado del curso \(no oficial\)/,
+    )
+    expect(screen.getByText(/9 sesiones de menos de 1 hora, más una evaluación final de 30 minutos/)).toBeInTheDocument()
+    expect(screen.getByRole('region', { name: 'Qué necesitas' })).toHaveTextContent(/Python/)
+    expect(screen.getByText(/no preparan para una certificación oficial/)).toBeInTheDocument()
+    expect(screen.getByRole('main')).not.toHaveTextContent(/simulador|examen|\$/i)
+  })
+})
+
+describe('a question with two right answers', () => {
+  const question = {
+    questionId: 'q', type: 'multiple' as const, stem: '¿Qué números son pares? (Elige dos)', domain: 'General', answer: null, explanation: 'Explicación inventada.',
+    choices: [['a', 'Dos', true], ['b', 'Tres', false], ['c', 'Seis', true]].map(([id, text, correct]) => ({ id, text, correct }) as { id: string; text: string; correct: boolean }),
+  }
+  it.each([
+    [['Dos'], 'Incorrecto'],
+    [['Dos', 'Tres'], 'Incorrecto'],
+    [['Dos', 'Seis'], 'Correcto'],
+  ])('with %j is %s', async (picked, result) => {
+    localStorage.clear()
+    const user = userEvent.setup()
+    render(<CoursePractice courseId="saa-101" blockId="b" questions={[question]} />)
+    for (const name of picked) await user.click(screen.getByRole('checkbox', { name }))
+    await user.click(screen.getByRole('button', { name: 'Comprobar respuesta' }))
+    expect(screen.getByText(result, { exact: true })).toBeInTheDocument()
   })
 })

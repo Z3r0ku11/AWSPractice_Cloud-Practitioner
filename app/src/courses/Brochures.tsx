@@ -13,6 +13,7 @@ import { useAccess } from './access'
 import styles from './Brochures.module.css'
 import { coursesConfig } from './config'
 import { lessonNumbers, lessonTitle, moduleMinutes } from './courseItems'
+import CourseIncludes from './CourseIncludes'
 import common from './courses.module.css'
 import EnrolBox from './EnrolBox'
 import { formatDate } from './format'
@@ -56,7 +57,14 @@ function Facts({ facts }: { facts: readonly Fact[] }) {
   )
 }
 
-function Simulator({ questions, minutes, children }: { questions: number; minutes: number | null; children: ReactNode }) {
+interface SimulatorProps {
+  questions: number
+  minutes: number | null
+  name?: string
+  children: ReactNode
+}
+
+function Simulator({ questions, minutes, name = 'un simulador', children }: SimulatorProps) {
   return (
     <section aria-labelledby="simulador" className={`ink ${styles.simulator}`}>
       <p className={styles.big} aria-hidden="true">
@@ -64,7 +72,7 @@ function Simulator({ questions, minutes, children }: { questions: number; minute
       </p>
       <div>
         <h2 id="simulador">
-          Incluye un simulador de {questions} preguntas{minutes === null ? '' : ` en ${minutes} minutos`}
+          Incluye {name} de {questions} preguntas{minutes === null ? '' : ` en ${minutes} minutos`}
         </h2>
         {children}
       </div>
@@ -91,14 +99,14 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const catalog = useCatalog(true)
   const access = useAccess()
   const bank = useBankTotal(outline.certificationId)
-  const { courseId, mockExam } = outline
+  const { courseId, mockExam, ownFinal } = outline
   const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
   const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
   const numbers = lessonNumbers(course?.modules ?? [])
   const facts: Fact[] = [
     { value: outline.plan.sessions, label: 'sesiones' },
     { value: lessonCount(outline), label: 'clases' },
-    { value: mockExam.questions, label: 'preguntas en el simulador' },
+    { value: mockExam.questions, label: `preguntas en ${ownFinal ? 'la evaluación final' : 'el simulador'}` },
     ...(bank ? [{ value: bankFigure(bank), label: 'preguntas para practicar' }] : []),
   ]
 
@@ -127,6 +135,13 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               ))}
             </ul>
           </section>
+          {outline.needs && (
+            <section aria-labelledby="necesitas">
+              <h2 id="necesitas">Qué necesitas</h2>
+              <p>{outline.needs}</p>
+            </section>
+          )}
+          <CourseIncludes outline={outline} bank={bank} />
           <section aria-labelledby="temario" className="stack">
             <h2 id="temario">Temario</h2>
             <SegmentBand label="Clases por módulo" unit="clases" accent={outline.accent} segments={lessonSegments(outline)} />
@@ -173,10 +188,12 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               </ol>
             )}
           </section>
-          {course && <GuideReferences lessons={course.modules.flatMap((m) => m.lessons)} />}
-          <Simulator questions={mockExam.questions} minutes={mockExam.minutes}>
+          {course && <GuideReferences outline={outline} lessons={course.modules.flatMap((m) => m.lessons)} />}
+          <Simulator questions={mockExam.questions} minutes={mockExam.minutes} name={ownFinal ? 'una evaluación final' : undefined}>
             <p>
-              Ensayas con reloj, como el día del examen, y al terminar ves la explicación de cada pregunta.
+              {ownFinal
+                ? 'Respondes con reloj preguntas de los temas del curso, y al terminar ves la explicación de cada una.'
+                : 'Ensayas con reloj, como el día del examen, y al terminar ves la explicación de cada pregunta.'}
               {bank !== null && ` Aparte del simulador, el curso incluye ${bankPhrase(bank)} por tema.`}
             </p>
           </Simulator>
@@ -214,25 +231,19 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             <li>
               <strong>{rhythmText(outline)}</strong>
             </li>
-            <li>{sessionsText(outline)}</li>
-            <li>{studyText(outline)}</li>
-            <li>{paceText(outline)}, a tu ritmo</li>
             {course?.personalPlan && <li>Tu propio calendario: eliges los días y el tiempo</li>}
-            <li>{plural(lessonCount(outline), 'clase', 'clases')} y {outline.quizzes}</li>
-            <li>Simulador de {mockExam.questions} preguntas</li>
-            {bank !== null && (
-              <>
-                <li>{capitalize(bankPhrase(bank))}</li>
-                <li>Flashcards y panel de avance</li>
-              </>
-            )}
-            <li>Clases y material para siempre</li>
             {outline.certificationId && <li>Pruebas de práctica por {PRACTICE_DAYS} días desde el pago</li>}
-            {course && <li>{course.certificateType}</li>}
           </ul>
           {outline.certificationId && (
             <p className={common.small}>
               <Link to={`/certificaciones/${outline.certificationId}`}>Quiero solo las pruebas de práctica</Link>
+            </p>
+          )}
+          {outline.practiceSold && (
+            <p className={common.small}>
+              <Link to={`/certificaciones/${outline.practiceSold}`}>
+                Pruebas de práctica {getCertification(outline.practiceSold)?.code}: se compran aparte
+              </Link>
             </p>
           )}
           {course?.contentNotice && <p className={`muted ${common.small}`}>{course.contentNotice}</p>}
@@ -243,12 +254,30 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
 }
 
 const GUIDES = [
-  { field: 'pmbok8', name: 'el PMBOK 8', note: 'de la edición en inglés. El libro no se incluye' },
-  { field: 'scrumGuide', name: 'la Guía de Scrum', note: 'de la versión en español de 2020, que es gratuita' },
-  { field: 'references', name: 'la bibliografía oficial', note: '(PMBOK 8 en inglés, los demás documentos en español). Los libros no se incluyen' },
+  { field: 'pmbok8', name: 'el PMBOK 8', note: 'con la sección y la página exactas de la edición en inglés. El libro no se incluye' },
+  { field: 'scrumGuide', name: 'la Guía de Scrum', note: 'con la sección y la página exactas de la versión en español de 2020, que es gratuita' },
+  {
+    field: 'references',
+    name: 'la bibliografía oficial',
+    note: 'con la sección y la página exactas (PMBOK 8 en inglés, los demás documentos en español). Los libros no se incluyen',
+  },
 ] as const
 
+/** The documents of AWS are public web pages, most of them without page numbers. */
+const AWS_GUIDE = {
+  field: 'references',
+  name: 'la guía del examen y la documentación de AWS',
+  note: 'con enlaces a páginas gratuitas de AWS',
+} as const
+
+const IA_GUIDE = {
+  field: 'references',
+  name: 'la documentación oficial',
+  note: 'con enlaces a las páginas públicas de cada herramienta',
+} as const
+
 const DOCUMENTS: Record<string, string> = {
+  'guia-saa-c03': 'Guía del examen SAA-C03',
   'temario-2023': 'Temario CAPM',
   'pmbok7-estandar': 'PMBOK 7, El Estándar',
   'pmbok7-guia': 'PMBOK 7, La Guía',
@@ -257,20 +286,25 @@ const DOCUMENTS: Record<string, string> = {
   'guia-practica-agil-2017': 'Guía práctica de Ágil',
 }
 
-/** The PMBOK numbers its appendixes X1, X2…, and the Agile guide its annexes A1, A2… */
-const sectionKind = (section: string) => (/^\d/.test(section) ? 'sección' : section.startsWith('X') ? 'apéndice' : 'anexo')
+/** The PMBOK numbers its appendixes X1, X2…, the Agile guide its annexes A1, A2…, and the guides of AWS their tasks. */
+function sectionText(section: string, document?: string): string {
+  if (/^\d/.test(section)) return `${document?.startsWith('guia-saa') ? 'tarea' : 'sección'} ${section}`
+  if (/^[XA]\d/.test(section)) return `${section.startsWith('X') ? 'apéndice' : 'anexo'} ${section}`
+  return section
+}
 
 function referenceText({ name, part, document, section, page }: GuideReference): string {
+  if (document === 'Documentación oficial' && !section) return name
   const book = document ? (DOCUMENTS[document] ?? document) : part && (part === 'guia' ? 'La Guía' : 'El Estándar')
   // The sections of the exam outline are its domains and tasks, and the Scrum Guide has no numbers: the name may say it already.
-  const place = !section || section === name || document?.startsWith('temario') ? '' : !book ? section : `${sectionKind(section)} ${section}`
+  const place = !section || section === name || document?.startsWith('temario') ? '' : !book ? section : sectionText(section, document)
   const where = [book, place, page && `p. ${page}`].filter(Boolean).join(', ')
   return where ? `${name}: ${where}` : name
 }
 
 /** The course says where the official guide covers each topic: the total, and those of one topic as an example. */
-function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
-  const guide = GUIDES.find((g) => lessons.some((l) => l[g.field]?.length))
+function GuideReferences({ outline, lessons }: { outline: CourseOutline; lessons: readonly Lesson[] }) {
+  const guide = (outline.accent === 'aws' ? [AWS_GUIDE] : outline.accent === 'ia' ? [IA_GUIDE] : GUIDES).find((g) => lessons.some((l) => l[g.field]?.length))
   if (!guide) return null
   const lesson = lessons.find((l) => l[guide.field]?.length)
   const references = lesson?.[guide.field] ?? []
@@ -279,8 +313,7 @@ function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
     <section aria-labelledby="referencias">
       <h2 id="referencias">Sabes dónde profundizar en {guide.name}</h2>
       <p>
-        Las clases traen {plural(total, 'referencia', 'referencias')} con la sección y la página exactas {guide.note}. Así se ve un
-        tema de la clase «{lessonTitle(lesson?.title ?? '')}»:
+        Las clases traen {plural(total, 'referencia', 'referencias')} {guide.note}. Así se ve un tema de la clase «{lessonTitle(lesson?.title ?? '')}»:
       </p>
       <aside className={common.reference} aria-label={`En ${guide.name}`}>
         <p>
@@ -290,7 +323,16 @@ function GuideReferences({ lessons }: { lessons: readonly Lesson[] }) {
           {references
             .filter((r) => r.topic === references[0].topic)
             .map((r) => (
-              <li key={referenceText(r)}>{referenceText(r)}</li>
+              <li key={referenceText(r)}>
+                {r.url?.startsWith('https://') ? (
+                  <a href={r.url} target="_blank" rel="noopener noreferrer">
+                    {referenceText(r)}
+                    <span className="visually-hidden"> (se abre en otra pestaña)</span>
+                  </a>
+                ) : (
+                  referenceText(r)
+                )}
+              </li>
             ))}
         </ul>
       </aside>
@@ -315,6 +357,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
   const access = useAccess()
   const text = certBrochures[cert.id]
   const course = outlines.find((o) => o.certificationId === cert.id)
+  const separate = outlines.find((o) => o.practiceSold === cert.id)
   const product =
     catalog.status === 'ready' ? catalog.data.practice?.find((p) => p.certificationId === cert.id)?.product : undefined
   const questions = cert.exam?.questionCount ?? null
@@ -391,6 +434,11 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
           {course && (
             <p>
               <Link to={`/cursos/${course.courseId}`}>El curso {course.exam} ya incluye estas pruebas</Link>
+            </p>
+          )}
+          {separate && (
+            <p>
+              ¿Prefieres clases? <Link to={`/cursos/${separate.courseId}`}>Conoce el curso {separate.exam}</Link>. Se compra aparte.
             </p>
           )}
         </aside>

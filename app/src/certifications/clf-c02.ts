@@ -1,7 +1,7 @@
 import type { CertificationConfig } from './types'
 
 // Verified against the AWS exam guide on 2026-12-04; see docs/exam-parameters.md.
-// Duration was not found on an official page, so it stays null.
+// Duration read on the AWS certification page on 2026-12-27.
 export const clfC02: CertificationConfig = {
   id: 'clf-c02',
   code: 'CLF-C02',
@@ -16,7 +16,7 @@ export const clfC02: CertificationConfig = {
     { id: 'D3', name: 'Tecnología y servicios en la nube', weightPercent: 34 },
     { id: 'D4', name: 'Facturación, precios y soporte', weightPercent: 12 },
   ],
-  exam: { questionCount: 65, durationMinutes: null, passingScore: 700 },
+  exam: { questionCount: 65, durationMinutes: 90, passingScore: 700 },
   availability: 'en-preparacion',
   // The runtime bank comes from catalog-counts.json (lib/activeBank.ts).
   bankId: null,

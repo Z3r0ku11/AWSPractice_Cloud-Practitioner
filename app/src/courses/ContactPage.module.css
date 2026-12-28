@@ -5,3 +5,7 @@
   height: 1px;
   overflow: hidden;
 }
+
+.privacy.privacy {
+  margin-top: var(--space-3);
+}

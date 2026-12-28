@@ -1,3 +1,4 @@
+import type { CourseOutline } from '../courses/outlines'
 import styles from './SegmentBand.module.css'
 
 interface Props {
@@ -5,7 +6,7 @@ interface Props {
   label: string
   unit: string
   segments: readonly { name: string; value: number }[]
-  accent: 'aws' | 'pmp' | 'scrum'
+  accent: CourseOutline['accent']
 }
 
 /** One bar split in proportion: how an exam is divided by domain, or a course by module. */

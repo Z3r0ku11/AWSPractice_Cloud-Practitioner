@@ -1,0 +1,124 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.filters button {
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filters span {
+  margin-left: var(--space-1);
+  color: var(--color-text-muted);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.filters button:hover {
+  border-color: var(--color-mark);
+}
+
+.filters button[aria-pressed='true'] {
+  background: var(--color-mark);
+  border-color: var(--color-mark);
+  color: var(--color-on-mark);
+}
+
+.filters button[aria-pressed='true'] span {
+  color: inherit;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
+  gap: var(--space-5);
+}
+
+.card.card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* The emblem, or the official logo of the local copy, sits on the lower edge of the picture. */
+.cover {
+  position: relative;
+}
+
+.cover > img:first-child {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.cover > :not(:first-child, .level) {
+  position: absolute;
+  right: var(--space-4);
+  bottom: -1.5rem;
+  width: 4rem;
+  height: 4rem;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: var(--space-4) var(--space-5) var(--space-5);
+}
+
+.level {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+}
+
+.exam {
+  margin: 0 4.5rem var(--space-2) 0;
+  font-weight: 700;
+}
+
+.body h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-2);
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: var(--space-4) 0 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.facts li {
+  display: flex;
+  gap: var(--space-2);
+  line-height: 1.4;
+}
+
+.end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-5);
+}
+
+.end p {
+  margin: 0;
+}

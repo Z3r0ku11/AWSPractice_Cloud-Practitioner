@@ -11,7 +11,12 @@ import { scopeOf, stubBanks } from '../test/data'
 import { makeQuestion } from '../test/fixtures'
 import type { Question } from '../types/question'
 
-const domains = getCertification('clf-c02')!.domains.map((d) => d.id)
+const clf = getCertification('clf-c02')!
+const officialExam = clf.exam!
+const domains = clf.domains.map((d) => d.id)
+
+/** As if the provider did not publish the duration. */
+const withoutDuration = () => Object.assign(clf, { exam: { ...officialExam, durationMinutes: null } })
 
 function bank(perDomain: number): Question[] {
   return domains.flatMap((d) =>
@@ -32,6 +37,7 @@ function renderSim() {
 }
 
 afterEach(() => {
+  Object.assign(clf, { exam: officialExam })
   clearDataCache()
   vi.unstubAllGlobals()
   vi.useRealTimers()
@@ -40,6 +46,7 @@ afterEach(() => {
 
 describe('Simulacro setup', () => {
   it('shows the unverified duration and passing score as Sin datos instead of inventing them', async () => {
+    withoutDuration()
     stub(bank(30))
     renderSim()
     await screen.findByRole('heading', { name: /Parámetros del examen real de CLF-C02/ })
@@ -48,6 +55,20 @@ describe('Simulacro setup', () => {
     expect(screen.getByText('Preguntas', { selector: 'dt' }).nextElementSibling).toHaveTextContent('65')
     expect(screen.getByLabelText(/Duración de práctica en minutos/)).toBeInTheDocument()
     expect(screen.getAllByText(/porcentaje de aciertos, no es una puntuación oficial/).length).toBeGreaterThan(0)
+  })
+
+  it('gives the official time in proportion to the number of questions', async () => {
+    stub(bank(30))
+    const user = userEvent.setup()
+    renderSim()
+    const count = await screen.findByLabelText('Número de preguntas')
+    expect(screen.getByText('Duración oficial').nextElementSibling).toHaveTextContent('90 min')
+    expect(screen.getByText(/Tiempo: 90:00/)).toBeInTheDocument()
+    await user.clear(count)
+    await user.type(count, '13')
+    expect(screen.getByText(/Tiempo: 18:00/)).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: /Comenzar simulacro/ }))
+    expect(await screen.findByRole('timer')).toHaveTextContent(/Tiempo restante 1[78]:\d\d/)
   })
 
   it('shows "banco insuficiente para simulacro" and blocks the start when a domain cannot be filled', async () => {
@@ -86,6 +107,7 @@ describe('Simulacro run', () => {
   }
 
   it('has no feedback while running, shows an elapsed timer when the duration is unknown, and marks for review', async () => {
+    withoutDuration()
     const user = userEvent.setup()
     await begin(user)
     expect(screen.getByRole('timer')).toHaveTextContent(/Tiempo transcurrido \d\d:\d\d/)
@@ -123,7 +145,7 @@ describe('Simulacro run', () => {
     expect(screen.getByText(/Sin responder: 3/)).toBeInTheDocument()
     const exams = loadExams('clf-c02', undefined, scopeOf('clf-c02'))
     expect(exams.history).toHaveLength(1)
-    expect(exams.history[0]).toMatchObject({ total: 4, answered: 1, autoFinished: false, durationSec: null, durationSource: null })
+    expect(exams.history[0]).toMatchObject({ total: 4, answered: 1, autoFinished: false, durationSec: 332, durationSource: 'official' })
     expect(loadProgress('clf-c02', undefined, scopeOf('clf-c02')).history).toHaveLength(1)
     expect(Object.keys(loadProgress('clf-c02', undefined, scopeOf('clf-c02')).stats)).toHaveLength(1)
     await user.click(screen.getByRole('button', { name: 'Nuevo simulacro' }))

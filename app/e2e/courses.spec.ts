@@ -379,20 +379,18 @@ test('mock exam: is handed in when the time is over', async ({ page }) => {
   await expect(page.getByText('50 %', { exact: true })).toBeVisible()
 })
 
-test('accessibility (axe, both themes) and no horizontal scroll at 375px', async ({ page }) => {
+for (const scheme of ['light', 'dark'] as const) test(`accessibility (axe, ${scheme} theme) and no horizontal scroll at 375px`, async ({ page }) => {
   await fakeCoursesApi(page, { enrolled: true })
   await page.setViewportSize({ width: 375, height: 800 })
   await openEnrolled(page, '/#/cursos')
-  for (const scheme of ['light', 'dark'] as const) {
-    await page.emulateMedia({ colorScheme: scheme })
-    for (const route of ['cursos', 'cursos/pmp-201', 'certificaciones/clf-c02', 'contacto', 'ingresar', ...SECTIONS.map((s) => `mi-espacio/${s}`), 'campus/pmp-201', 'campus/pmp-201/leccion/l1', 'campus/pmp-201/evaluacion/final', 'compra/resultado?estado=aborted', 'certificado/PLA-1']) {
-      await page.goto(`/#/${route}`)
-      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-      await expect(page.getByText(/^(Cargando|Buscando)/)).toHaveCount(0)
-      if (route.endsWith('final')) await page.getByRole('button', { name: 'Comenzar' }).click()
-      expect((await new AxeBuilder({ page }).analyze()).violations, `${scheme} ${route}`).toEqual([])
-      expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), route).toBe(true)
-    }
+  await page.emulateMedia({ colorScheme: scheme })
+  for (const route of ['cursos', 'cursos/pmp-201', 'cursos/saa-101', 'certificaciones/clf-c02', 'contacto', 'ingresar', ...SECTIONS.map((s) => `mi-espacio/${s}`), 'campus/pmp-201', 'campus/pmp-201/leccion/l1', 'campus/pmp-201/evaluacion/final', 'compra/resultado?estado=aborted', 'certificado/PLA-1']) {
+    await page.goto(`/#/${route}`)
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    await expect(page.getByText(/^(Cargando|Buscando)/)).toHaveCount(0)
+    if (route.endsWith('final')) await page.getByRole('button', { name: 'Comenzar' }).click()
+    expect((await new AxeBuilder({ page }).analyze()).violations, `${scheme} ${route}`).toEqual([])
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), route).toBe(true)
   }
 })
 
@@ -512,4 +510,20 @@ test('the brochure shows where the official guide covers the course', async ({ p
   await expect(page.getByText(/Contenido revisado en diciembre de 2026.*vigente desde julio de 2026/)).toBeVisible()
   await expect(guide.getByRole('listitem')).toHaveText(['Tema inventado: El Estándar, sección 0.0, p. 7'])
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+})
+
+test('the catalog of the home page is filtered by area and fits a phone', async ({ page }) => {
+  await fakeCoursesApi(page)
+  await page.setViewportSize({ width: 320, height: 800 })
+  await page.goto('/')
+  const filters = page.getByRole('group', { name: 'Filtrar cursos por área' })
+  const cards = page.getByRole('link', { name: /^Ver curso/ })
+  await expect(cards).toHaveCount(9)
+  await filters.getByRole('button', { name: 'Inteligencia artificial' }).click()
+  await expect(cards).toHaveCount(3)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+  await page.getByRole('navigation', { name: 'Áreas' }).getByRole('link', { name: /Nube de AWS/ }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Cursos' })).toBeVisible()
+  await expect(filters.getByRole('button', { name: 'Nube de AWS' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(cards).toHaveCount(3)
 })

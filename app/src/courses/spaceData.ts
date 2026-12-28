@@ -83,7 +83,7 @@ export const daysLeft = (until: string, now: number) => Math.ceil((Date.parse(un
 export const ORDER_STATUS: Record<Order['status'], { label: string; badge: string }> = {
   PAID: { label: 'Pagado', badge: 'badge badge-ok' },
   PENDING: { label: 'Sin confirmar', badge: 'badge badge-warn' },
-  FAILED: { label: 'Rechazado', badge: 'badge' },
+  FAILED: { label: 'Rechazado', badge: 'badge badge-bad' },
   CANCELLED: { label: 'Cancelado', badge: 'badge' },
   REFUNDED: { label: 'Devuelto', badge: 'badge' },
 }

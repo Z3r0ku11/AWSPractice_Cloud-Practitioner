@@ -186,3 +186,7 @@
   font-weight: 600;
   overflow-wrap: anywhere;
 }
+
+.order {
+  white-space: nowrap;
+}

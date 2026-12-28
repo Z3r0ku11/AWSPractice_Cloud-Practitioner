@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { getCertification } from '../certifications'
 import { buildSignInUrl, simulatedSignIn } from './auth'
@@ -8,6 +8,7 @@ import styles from './courses.module.css'
 import { formatDate } from './format'
 import { outlineOf } from './outlines'
 import { safeReturnPath, useToken } from './session'
+import SignInButtons from './SignInButtons'
 import type { VerifyResponse } from './types'
 import { ErrorNotice } from './ui'
 import { useApi } from './useApi'
@@ -17,7 +18,7 @@ export function Cursos() {
   return (
     <div className="stack">
       <h1>Cursos</h1>
-      <p className="lead">Clases con ejemplos y casos para avanzar a tu ritmo, con cuestionarios y un simulador del examen.</p>
+      <p className="lead">Clases con ejemplos y casos para avanzar a tu ritmo, con cuestionarios y una evaluación final. En los cursos de certificación, es un simulador del examen.</p>
       {token && (
         <p>
           <Link className="btn" to="/mi-espacio">
@@ -44,6 +45,13 @@ export function Ingresar() {
   )
   const [busy, setBusy] = useState(false)
 
+  // Back from the provider, the browser may show this page as it was left, with its buttons disabled.
+  useEffect(() => {
+    const restored = (e: PageTransitionEvent) => e.persisted && setBusy(false)
+    window.addEventListener('pageshow', restored)
+    return () => window.removeEventListener('pageshow', restored)
+  }, [])
+
   const run = async (action: () => Promise<void>) => {
     setBusy(true)
     setError(null)
@@ -67,14 +75,10 @@ export function Ingresar() {
       {cognito && (
         <>
           <p>Usa tu cuenta de Google (Gmail) o de Microsoft (Outlook, Hotmail). No necesitas crear otra clave.</p>
-          <button
-            type="button"
-            className="btn btn-primary"
+          <SignInButtons
             disabled={busy}
-            onClick={() => run(async () => window.location.assign(await buildSignInUrl(cognito, returnTo)))}
-          >
-            Continuar con Google o Microsoft
-          </button>
+            onChoose={(provider) => run(async () => window.location.assign(await buildSignInUrl(cognito, returnTo, provider)))}
+          />
         </>
       )}
       {simulatedLogin && (

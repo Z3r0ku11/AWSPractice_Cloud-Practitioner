@@ -66,6 +66,7 @@
       "reason": "spanish-first-original-bank",
       "deactivatedAt": null,
       "questionCount": 236,
+      "servedCount": 235,
       "path": "question-bank/aws/clf-c02/es/1.0.0/bank.json"
     },
     {
@@ -77,6 +78,7 @@
       "reason": "spanish-first-original-bank",
       "deactivatedAt": null,
       "questionCount": 180,
+      "servedCount": 163,
       "path": "question-bank/aws/aif-c01/es/1.0.0/bank.json"
     },
     {
@@ -88,6 +90,7 @@
       "reason": "spanish-first-original-bank",
       "deactivatedAt": null,
       "questionCount": 237,
+      "servedCount": 227,
       "path": "question-bank/aws/saa-c03/es/1.0.0/bank.json"
     },
     {

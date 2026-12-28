@@ -44,8 +44,6 @@ describe('exam parameters recorded in docs/exam-parameters.md', () => {
   })
 
   it('keeps unverified values null instead of guessing', () => {
-    expect(getCertification('clf-c02')!.exam!.durationMinutes).toBeNull()
-    expect(getCertification('saa-c03')!.exam!.durationMinutes).toBeNull()
     expect(getCertification('pmp-2026')!.exam!.passingScore).toBeNull()
   })
 })

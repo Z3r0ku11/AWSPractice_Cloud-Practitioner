@@ -1,6 +1,6 @@
 # Sección Cursos
 
-La sección Cursos muestra tres cursos (PMP, CAPM y Scrum Master) y las pruebas de práctica de cuatro certificaciones, y consume una API externa. El sitio sigue siendo estático.
+La sección Cursos muestra nueve cursos (PMP, CAPM, Scrum Master; Cloud Practitioner, AI Practitioner y Solutions Architect de AWS; y tres de inteligencia artificial, uno por nivel: `ia-n1`, `ia-n2` e `ia-n3`) y las pruebas de práctica de cuatro certificaciones, y consume una API externa. El sitio sigue siendo estático.
 
 ## Qué es público y qué no
 - **En este repositorio, que es público:** títulos de módulos, cantidades y avisos legales (`app/src/courses/outlines.ts`), y 3 preguntas de demostración por curso o certificación (`app/src/content/demoQuestions.ts`).
@@ -18,6 +18,8 @@ El sitio oculta páginas para orientar al usuario, pero el control de acceso rea
 | `VITE_COURSES_API_URL` | Dirección de la API. Solo `https`, o `http` en este equipo. Vacía: temarios visibles e inscripciones cerradas |
 | `VITE_COURSES_SIMULATED_LOGIN` | `1` activa el ingreso simulado. Se ignora si la API no está en este equipo |
 | `VITE_COGNITO_DOMAIN`, `VITE_COGNITO_CLIENT_ID` | Ingreso con Cognito (código de autorización con PKCE, cliente sin secreto) |
+
+`/#/ingresar` tiene un botón por proveedor, que agrega `identity_provider=Google` o `identity_provider=Microsoft` (los nombres de los proveedores en Cognito), y «Ingreso de administración», sin ese dato, que abre la página de Cognito. Los botones siguen las reglas de marca de [Google](https://developers.google.com/identity/branding-guidelines) y [Microsoft](https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps): texto «Iniciar sesión con…», logo oficial sin cambios, colores y fuentes propios, y el mismo tamaño para ambos. No cambies su estilo sin revisar esas páginas.
 
 `app/.env.example` trae los valores para trabajar en local.
 
@@ -48,7 +50,7 @@ Una clase completa se muestra por temas, uno por pantalla, con un índice para s
 - «Ampliar figura» la abre a pantalla completa, para acercarla y recorrerla en el teléfono.
 - El sitio ignora las imágenes de otras direcciones. Si una figura falla, la clase se puede seguir leyendo.
 
-**Referencia a la guía oficial.** Una cita cuya primera línea es solo `> **En el PMBOK 8**` (o `En la Guía de Scrum`, `En la bibliografía oficial`: cualquier etiqueta que empiece con «En el» o «En la»), seguida de una lista, se muestra como recuadro con un libro. Las demás citas no cambian. Cada clase puede traer además `pmbok8: [{ topic, name, part: "estandar" | "guia", section, page }]`, `scrumGuide: [{ topic, name, section, page }]` o `references: [{ topic, name, document, section, page? }]` (CAPM, con los códigos de documento de su `curso.json`), también en el catálogo público: con eso la ficha del curso anuncia cuántas referencias hay y muestra las de un tema.
+**Referencia a la guía oficial.** Una cita cuya primera línea es solo `> **En el PMBOK 8**` (o `En la Guía de Scrum`, `En la bibliografía oficial`: cualquier etiqueta que empiece con «En el» o «En la»), seguida de una lista, se muestra como recuadro con un libro. Las demás citas no cambian. Cada clase puede traer además `pmbok8: [{ topic, name, part: "estandar" | "guia", section, page }]`, `scrumGuide: [{ topic, name, section, page }]` o `references: [{ topic, name, document, section, page?, url? }]` (CAPM y los cursos de AWS, con los códigos o nombres de documento de su `curso.json`; con `url`, la ficha enlaza el documento), también en el catálogo público: con eso la ficha del curso anuncia cuántas referencias hay y muestra las de un tema.
 
 El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.
 
@@ -105,7 +107,7 @@ Todo va en `GET /api/campus/courses/:id`. Cada parte es opcional: sin ella, el s
 - El avance de los cuatro primeros sale de la API: clase completada o intento aprobado. Los demás los marca la persona, quedan en `tickedBlockIds` y no cuentan para el certificado.
 - `blockId` no debe repetirse en el curso ni cambiar entre versiones: planes y marcas se guardan con él.
 - `practice` con `questionIds` abre una práctica solo con esas preguntas. Sin ellas, abre el banco del sitio y la persona elige.
-- El sitio tiene banco para PMP (`certificationId` en `outlines.ts`), y ahí busca las `questionIds`. CAPM y Scrum Master no tienen: sus preguntas llegan en `GET …/blocks/:blockId`, en el orden de `questionIds`. Las respuestas se guardan en el navegador y no dan nota.
+- PMP incluye el banco del sitio (`certificationId` en `outlines.ts`), y ahí busca las `questionIds`. Los cursos de AWS no incluyen las pruebas de práctica: `practiceSold` solo enlaza las que se venden aparte. Si más adelante se incluyen, cambia `practiceSold` por `certificationId` y agrega los enlaces de `practice`. CAPM y Scrum Master no tienen: sus preguntas llegan en `GET …/blocks/:blockId`, en el orden de `questionIds`. Las respuestas se guardan en el navegador y no dan nota.
 - `exercise` tiene su propia pantalla: el archivo de `resourceId` y, con `content: true`, el caso en pasos. Si además trae el `lessonId` de su clase, el sitio no lo usa.
 - `GET /api/campus/courses/:id/blocks/:blockId` responde `{ body?, questions? }` y exige matrícula vigente, igual que una clase.
   - `questions`: solo en `practice` de un curso sin banco en el sitio. Usa el formato de un intento ya entregado, con `answer: null`: `{ questionId, type, stem, domain, answer, explanation, choices: [{ id, text, correct }] }`. `type` es `single`, `multiple` o `truefalse`.

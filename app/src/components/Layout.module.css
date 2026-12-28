@@ -254,8 +254,9 @@
 
 .footerNav {
   display: grid;
-  gap: var(--space-5) var(--space-6);
-  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--space-5) clamp(var(--space-4), 4vw, var(--space-6));
+  /* Two columns from 320 px: with one, the footer takes more than a whole phone screen. */
+  grid-template-columns: repeat(auto-fit, minmax(min(8rem, 45%), 1fr));
   padding-bottom: var(--space-5);
   margin-bottom: var(--space-5);
   border-bottom: 1px solid var(--color-border);
@@ -292,4 +293,8 @@
 
 .signOut.signOut {
   margin-bottom: var(--space-4);
+}
+
+.signOut button {
+  background: transparent;
 }

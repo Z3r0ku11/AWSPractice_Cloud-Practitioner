@@ -29,6 +29,7 @@ Los cuatro bancos originales suman 2.867 preguntas. El catálogo es-419 contiene
 
 ## Qué llega al artefacto público
 
+- Si la API entrega menos preguntas que el banco (por ejemplo, mientras se corrigen), el banco lleva `servedCount` en `lifecycle.json` y el sitio anuncia esa cifra. Para cambiarla: edita el número y ejecuta `python scripts/build_public_bank.py`.
 - `scripts/build_public_bank.py` no publica bancos: escribe `catalog-counts.json` con los conteos de los bancos activos y, por banco, `{bankId, language, version, lifecycle, total}`.
 - Una certificación sin banco activo queda con `total: 0` y `byDomain: {}`.
 - El script borra cualquier copia pública de un banco y la carpeta `i18n/es-419`.

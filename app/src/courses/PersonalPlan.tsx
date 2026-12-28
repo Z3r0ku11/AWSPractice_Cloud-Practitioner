@@ -221,7 +221,7 @@ function PlanForm({ plan, pending, context, onSaved, onCancel, children }: FormP
           </div>
         )}
         {days && pending.some((b) => b.minutes > minutesPerDay) && (
-          <p className="muted">El simulacro se hace de una vez: ese día reserva {minutesText(Math.max(...pending.map((b) => b.minutes)))}.</p>
+          <p className="muted">La evaluación final se hace de una vez: ese día reserva {minutesText(Math.max(...pending.map((b) => b.minutes)))}.</p>
         )}
       </div>
       {error && (

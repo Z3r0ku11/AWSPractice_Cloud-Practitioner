@@ -1,4 +1,26 @@
 # Changelog
+## Unreleased - Portada
+- Portada con imágenes propias por curso, áreas, cifras del sitio, catálogo con filtro, qué trae cada curso, cómo funciona, por cuál empezar y preguntas frecuentes. Las respuestas y textos están en `pages/Inicio.tsx`.
+- El filtro va en la dirección (`/cursos?area=ia`). El nivel de cada curso está en `outlines.ts` (`level`).
+- Se quita `CoursePicker`: lo reemplaza el catálogo.
+
+## Unreleased - Cursos de inteligencia artificial
+- Fichas de «IA en la práctica», niveles 1 a 3 (`ia-n1`, `ia-n2`, `ia-n3`), con emblema, demo de tres preguntas propias y «Qué necesitas» (`needs`). El precio viene de la API.
+- No preparan para una certificación oficial: con `ownFinal` en `outlines.ts`, el sitio dice «evaluación final» en vez de «simulador» o «examen». Dentro del curso, todos dicen «evaluación final».
+
+## Unreleased - Detalles visuales
+- Cada ficha de curso dice qué incluye, con íconos: clases, horas, descargables, cuestionarios, simulador y acceso (`CourseIncludes.tsx`). La cantidad de descargables está en `outlines.ts` (`downloads`) y se cambia a mano.
+- Pie de página en dos columnas en teléfono, códigos internos fuera del panel de PMP, pagos rechazados en rojo, lista de clases sin filas cortadas y separaciones parejas en fichas, plan y contacto.
+
+## Unreleased - Ingreso con Google, Microsoft y administración
+- Un botón para Google y otro para Microsoft, que van directo a cada proveedor, y un enlace aparte para administración.
+
+## Unreleased - Cursos de AWS
+- Tres cursos nuevos en portada, catálogo, fichas, demo y contacto: Cloud Practitioner (`clf-101`), AI Practitioner (`aif-101`) y Solutions Architect (`saa-101`). Las pruebas de práctica de AWS se venden aparte. El precio llega de la API.
+- Las fichas de AWS citan la guía del examen y la documentación, con enlaces.
+- Cifras de práctica según lo que recibe el alumno: CLF-C02 235, AIF-C01 163 y SAA-C03 227 (`servedCount` en `lifecycle.json`).
+- Duración oficial de CLF-C02 (90 minutos) y SAA-C03 (130 minutos): sus simulacros ahora tienen cuenta regresiva.
+
 ## Unreleased - El sitio vende el curso
 - Portada centrada en hacer el curso: temario de cada curso, tamaño de su simulador y demo de 3 preguntas.
 - Ficha de cada curso y certificación: qué se aprende o evalúa, preguntas del simulador, demo y compra. El precio llega de la API solo con sesión.

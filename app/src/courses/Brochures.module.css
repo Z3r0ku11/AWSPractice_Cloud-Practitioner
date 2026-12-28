@@ -30,7 +30,7 @@
 }
 
 .rhythm {
-  margin: var(--space-5) 0 0;
+  margin: var(--space-5) 0 var(--space-2);
   color: var(--color-mark);
   font-family: var(--font-display);
   font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem);
@@ -47,6 +47,21 @@
   margin: 0;
   padding: 0;
   font-size: 1.1rem;
+}
+
+/* What comes with the course: one icon per line, in two columns when they fit. */
+.includes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-3) var(--space-6);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.includes li {
+  display: flex;
+  gap: var(--space-3);
 }
 
 /* A marked bubble for each goal, like an answered sheet. */
@@ -96,6 +111,14 @@
 
 .domains.domains {
   padding: var(--space-2) var(--space-5);
+}
+
+.domains.domains li {
+  flex-wrap: nowrap;
+}
+
+.domains strong {
+  flex-shrink: 0;
 }
 
 .domains li:last-child {
