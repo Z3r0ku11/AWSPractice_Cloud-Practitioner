@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { outlines, rhythmText, studyText } from '../courses/outlines'
+import { finalName, outlines, rhythmText, studyText } from '../courses/outlines'
 import styles from './CoursePicker.module.css'
 import demo from './Demo.module.css'
 import Emblem from './Emblem'
 
-/** The contents of each course at a glance, drawn as an answer sheet: one row per module and the mock exam at the end. */
+/** The contents of each course at a glance, drawn as an answer sheet: one row per module and the mock exam or final test at the end. */
 export default function CoursePicker() {
   const [index, setIndex] = useState(0)
   const course = outlines[index]
@@ -42,7 +42,7 @@ export default function CoursePicker() {
         ))}
         <li className={styles.exam}>
           <span className={styles.bubble} aria-hidden="true" />
-          <strong className={styles.name}>Simulador del examen</strong>
+          <strong className={styles.name}>{course.ownFinal ? finalName(course) : 'Simulador del examen'}</strong>
           <strong>{course.mockExam.questions} preguntas</strong>
         </li>
       </ol>

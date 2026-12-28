@@ -15,7 +15,7 @@ export default function PracticeLinks({ outline }: { outline: CourseOutline }) {
       <h2 id="pruebas">Pruebas de práctica</h2>
       {outline.practice.length === 0 ? (
         <p>
-          Los cuestionarios y el simulador de {outline.exam} están dentro de este curso.
+          Los cuestionarios y {outline.ownFinal ? 'la evaluación final' : `el simulador de ${outline.exam}`} están dentro de este curso.
         </p>
       ) : ended ? (
         <PracticeEnded certId={certId} until={until} />

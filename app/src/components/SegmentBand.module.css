@@ -34,3 +34,7 @@
 .scrum {
   --accent: var(--color-accent-scrum);
 }
+
+.ia {
+  --accent: var(--color-accent-ia);
+}

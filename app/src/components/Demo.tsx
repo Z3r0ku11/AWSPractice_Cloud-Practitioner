@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { demoFor } from '../content/demoQuestions'
+import { outlineOf } from '../courses/outlines'
 import styles from './Demo.module.css'
 
 export interface DemoOffer {
@@ -20,7 +21,7 @@ export default function Demo({ offers, title }: { offers: readonly DemoOffer[]; 
       <div className={styles.top}>
         <h2 id="demo-titulo">{title}</h2>
         {offers.length > 1 && (
-          <div className={styles.switch} role="group" aria-label="Examen de la demo">
+          <div className={styles.switch} role="group" aria-label="Tema de la demo">
             {offers.map((o, i) => (
               <button key={o.id} type="button" aria-pressed={i === index} onClick={() => setIndex(i)}>
                 {o.label}
@@ -45,7 +46,11 @@ function Run({ offer }: { offer: DemoOffer }) {
         <p className={styles.question}>
           Acertaste {hits} de {questions.length}.
         </p>
-        <p>Así son las preguntas del simulador: originales, al estilo del examen y siempre con su explicación.</p>
+        <p>
+          {outlineOf(offer.id)?.ownFinal
+            ? 'Así son las preguntas del curso: situaciones de trabajo, siempre con su explicación.'
+            : 'Así son las preguntas del simulador: originales, al estilo del examen y siempre con su explicación.'}
+        </p>
         <div className="row">
           {offer.next && (
             <Link className="btn btn-primary" to={offer.next.to}>

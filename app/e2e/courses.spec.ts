@@ -512,14 +512,14 @@ test('the brochure shows where the official guide covers the course', async ({ p
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
 })
 
-test('the home page offers the six courses, all in view on a phone', async ({ page }) => {
+test('the home page offers the nine courses, all in view on a phone', async ({ page }) => {
   await fakeCoursesApi(page)
   await page.setViewportSize({ width: 320, height: 800 })
   await page.goto('/')
   const picker = page.getByRole('group', { name: 'Curso', exact: true })
-  await expect(picker.getByRole('button')).toHaveText(['PMP', 'CAPM', 'Scrum Master', 'Cloud Practitioner', 'AI Practitioner', 'Solutions Architect'])
+  await expect(picker.getByRole('button')).toHaveText(['PMP', 'CAPM', 'Scrum Master', 'Cloud Practitioner', 'AI Practitioner', 'Solutions Architect', 'IA 1: Usar', 'IA 2: Crear', 'IA 3: Construir'])
   expect(await picker.evaluate((g) => g.scrollWidth <= g.clientWidth)).toBe(true)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
-  await picker.getByRole('button', { name: 'Solutions Architect' }).click()
-  await expect(page.getByRole('link', { name: 'Conocer el curso Solutions Architect' })).toHaveAttribute('href', '#/cursos/saa-101')
+  await picker.getByRole('button', { name: 'IA 3: Construir' }).click()
+  await expect(page.getByRole('link', { name: 'Conocer el curso IA 3: Construir' })).toHaveAttribute('href', '#/cursos/ia-n3')
 })

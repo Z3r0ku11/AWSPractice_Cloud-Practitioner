@@ -1,6 +1,6 @@
 # Sección Cursos
 
-La sección Cursos muestra seis cursos (PMP, CAPM, Scrum Master, y Cloud Practitioner, AI Practitioner y Solutions Architect de AWS) y las pruebas de práctica de cuatro certificaciones, y consume una API externa. El sitio sigue siendo estático.
+La sección Cursos muestra nueve cursos (PMP, CAPM, Scrum Master; Cloud Practitioner, AI Practitioner y Solutions Architect de AWS; y tres de inteligencia artificial, uno por nivel: `ia-n1`, `ia-n2` e `ia-n3`) y las pruebas de práctica de cuatro certificaciones, y consume una API externa. El sitio sigue siendo estático.
 
 ## Qué es público y qué no
 - **En este repositorio, que es público:** títulos de módulos, cantidades y avisos legales (`app/src/courses/outlines.ts`), y 3 preguntas de demostración por curso o certificación (`app/src/content/demoQuestions.ts`).

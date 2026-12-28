@@ -6,7 +6,21 @@ import { bankPhrase, capitalize } from '../lib/format'
 import { coursesConfig } from './config'
 import styles from './courses.module.css'
 import { formatClp } from './format'
-import { AWS_MARKS, INDEPENDENCE, lessonCount, lessonSegments, outlines, paceText, PMI_MARKS, rhythmText, sessionsText, studyText } from './outlines'
+import {
+  AWS_MARKS,
+  finalName,
+  IA_MARKS,
+  IA_OWN,
+  INDEPENDENCE,
+  lessonCount,
+  lessonSegments,
+  outlines,
+  paceText,
+  PMI_MARKS,
+  rhythmText,
+  sessionsText,
+  studyText,
+} from './outlines'
 import { useToken } from './session'
 import type { CatalogResponse } from './types'
 import { useApi } from './useApi'
@@ -22,7 +36,7 @@ function BankLine({ certId }: { certId: string }) {
   )
 }
 
-/** The certification courses. Titles are public; the price is asked for, and shown, only with a session. */
+/** Every course. Titles are public; the price is asked for, and shown, only with a session. */
 export default function CourseCards() {
   const token = useToken()
   const catalog = useApi<CatalogResponse>(coursesConfig.apiUrl && token ? '/api/catalog' : null)
@@ -51,7 +65,7 @@ export default function CourseCards() {
               </p>
               <p>{paceText(o)}, a tu ritmo.</p>
               <p>
-                <strong>Simulador de {o.mockExam.questions} preguntas</strong>
+                <strong>{finalName(o)} de {o.mockExam.questions} preguntas</strong>
               </p>
               {o.certificationId && <BankLine certId={o.certificationId} />}
               <div className={styles.cardEnd}>
@@ -67,7 +81,7 @@ export default function CourseCards() {
         })}
       </div>
       <p className={`muted ${styles.small} ${styles.marks}`}>
-        {INDEPENDENCE} {PMI_MARKS} {AWS_MARKS}
+        {INDEPENDENCE} {PMI_MARKS} {AWS_MARKS} {IA_OWN} {IA_MARKS}
       </p>
     </>
   )

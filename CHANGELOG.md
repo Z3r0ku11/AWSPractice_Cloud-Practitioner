@@ -1,4 +1,8 @@
 # Changelog
+## Unreleased - Cursos de inteligencia artificial
+- Fichas de «IA en la práctica», niveles 1 a 3 (`ia-n1`, `ia-n2`, `ia-n3`), con emblema, demo de tres preguntas propias y «Qué necesitas» (`needs`). El precio viene de la API.
+- No preparan para una certificación oficial: con `ownFinal` en `outlines.ts`, el sitio dice «evaluación final» en vez de «simulador» o «examen». Dentro del curso, todos dicen «evaluación final».
+
 ## Unreleased - Detalles visuales
 - Cada ficha de curso dice qué incluye, con íconos: clases, horas, descargables, cuestionarios, simulador y acceso (`CourseIncludes.tsx`). La cantidad de descargables está en `outlines.ts` (`downloads`) y se cambia a mano.
 - Pie de página en dos columnas en teléfono, códigos internos fuera del panel de PMP, pagos rechazados en rojo, lista de clases sin filas cortadas y separaciones parejas en fichas, plan y contacto.
