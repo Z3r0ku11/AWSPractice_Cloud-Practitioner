@@ -61,7 +61,13 @@ const FAQ: readonly { question: string; answer: ReactNode }[] = [
   },
   {
     question: '¿El curso incluye el examen de certificación?',
-    answer: 'No. El examen oficial se inscribe y se paga directamente en la entidad que certifica. Aquí te preparas y ensayas con un simulador propio. Los cursos de IA no preparan para una certificación oficial.',
+    answer: (
+      <>
+        No. El examen oficial se inscribe y se paga directamente en la entidad que certifica. Aquí te preparas y ensayas
+        con un simulador propio. Los cursos de IA no preparan para una certificación oficial. También podemos guiarte y
+        ayudarte en todo el proceso: <Link to="/contacto">escríbenos</Link>.
+      </>
+    ),
   },
   {
     question: '¿El certificado es oficial?',
