@@ -1,4 +1,7 @@
 # Changelog
+## Unreleased - Compras sin derecho a retracto
+- Aviso junto al precio y casilla obligatoria antes de pagar en todas las compras, página «Condiciones de compra» en el pie y pregunta frecuente en la portada.
+
 ## Unreleased - Lanzamiento
 - Con `promo` en la API: precio de lanzamiento con su fecha de término y el precio que sigue, 3x2 para comprar cursos juntos en `/paquetes` y pruebas sueltas con su cantidad exacta de preguntas. Mientras dura, no se muestran los paquetes.
 

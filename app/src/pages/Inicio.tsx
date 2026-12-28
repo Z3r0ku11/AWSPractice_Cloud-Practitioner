@@ -11,6 +11,7 @@ import { AREAS, areaOf, lessonCount, outlineOf, outlines, PRACTICE_DAYS } from '
 import { soldCount } from '../courses/practiceCount'
 import type { CatalogResponse } from '../courses/types'
 import { useApi } from '../courses/useApi'
+import { NO_REFUND, NO_WITHDRAWAL, OTHER_RIGHTS } from '../courses/withdrawal'
 import { useCatalogCounts } from '../hooks/useData'
 import { resolveCert } from '../lib/activeBank'
 import { bankFigure } from '../lib/format'
@@ -76,6 +77,15 @@ const FAQ: readonly { question: string; answer: ReactNode }[] = [
   {
     question: '¿El certificado es oficial?',
     answer: 'Es un certificado de este curso. No lo emiten ni lo respaldan PMI, Scrum.org ni AWS, y no acredita horas de formación ante ellos.',
+  },
+  {
+    question: '¿Puedo arrepentirme y pedir la devolución?',
+    answer: (
+      <>
+        No. {NO_WITHDRAWAL} {NO_REFUND} {OTHER_RIGHTS} Antes de comprar puedes revisar el temario y responder tres preguntas
+        gratis. Lee las <Link to="/condiciones">condiciones de compra</Link>.
+      </>
+    ),
   },
   {
     question: '¿Puedo comprar solo las pruebas de práctica?',

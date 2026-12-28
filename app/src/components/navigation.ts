@@ -81,10 +81,13 @@ export function memberGroups(access: Access): NavGroup[] {
   ]
 }
 
+export const CONDITIONS: NavItem = { to: '/condiciones', label: 'Condiciones de compra' }
+
 const SITE = 'Certification Practice Hub'
 const OTHER_PAGES: readonly NavItem[] = [
   { to: '/quiz', label: 'Práctica' },
   { to: '/paquetes', label: 'Paquetes de cursos' },
+  CONDITIONS,
   { to: '/panel', label: 'Mi panel' },
   { to: '/campus', label: 'Mi curso' },
   { to: SPACE, label: 'Mi espacio' },

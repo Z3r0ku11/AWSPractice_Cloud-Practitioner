@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
-import { fakeCoursesApi, type FakeApi } from './courses-api'
+import { acceptTerms, fakeCoursesApi, type FakeApi } from './courses-api'
 
 async function open(page: Page, route: string, init: Partial<FakeApi> = {}, signedIn = true) {
   const api = await fakeCoursesApi(page, { promo: true, ...init })
@@ -36,15 +36,17 @@ test('three courses for the price of two, from the home page to the payment', as
   await expect(box(page)).toContainText('$29.970')
   await expect(box(page)).toContainText('1 curso gratis')
   await expect(box(page)).toContainText('$19.980')
+  await acceptTerms(page)
   await box(page).getByRole('button', { name: 'Comprar 3 cursos' }).click()
   await expect(page.getByText('Tu compra quedó confirmada. Ya puedes empezar tus cursos.')).toBeVisible()
-  expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ courseIds: ['pmp-201', 'sm-101', 'aif-101'], clientAmount: 19980 })
+  expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ courseIds: ['pmp-201', 'sm-101', 'aif-101'], clientAmount: 19980, noWithdrawal: { accepted: true, version: '2026-12-28' } })
 })
 
 test('two courses are paid together without a struck price, and a changed price is said', async ({ page }) => {
   await open(page, '/#/paquetes?cursos=pmp-201,sm-101', { priceChanges: true })
   await expect(box(page)).toContainText('$19.980')
   await expect(box(page).locator('s')).toHaveCount(0)
+  await acceptTerms(page)
   await box(page).getByRole('button', { name: 'Comprar 2 cursos' }).click()
   await expect(page.getByText('El precio cambió. No se cobró nada.')).toBeVisible()
 })
@@ -62,8 +64,8 @@ test('three for two is not offered to who has fewer than three courses left', as
   await expect(main(page)).not.toContainText('Lleva 3')
 })
 
-test('a course without a decided normal price does not announce one', async ({ page }) => {
-  await open(page, '/#/cursos/ia-n1')
+test('a product without a decided normal price does not announce one', async ({ page }) => {
+  await open(page, '/#/certificaciones/aif-c01')
   const enrol = page.getByRole('complementary', { name: 'Inscripción' })
   await expect(enrol).toContainText('Precio de lanzamiento hasta el 2 de febrero.')
   await expect(enrol).not.toContainText('Desde el')
@@ -73,7 +75,7 @@ test('a course shows its launch price, its end and the price that follows, never
   await open(page, '/#/cursos/pmp-201')
   const enrol = page.getByRole('complementary', { name: 'Inscripción' })
   await expect(enrol).toContainText('$9.990')
-  await expect(enrol).toContainText('Precio de lanzamiento hasta el 2 de febrero. Desde el 3 de febrero: $55.990.')
+  await expect(enrol).toContainText('Precio de lanzamiento hasta el 2 de febrero. Desde el 3 de febrero: $19.990.')
   await expect(main(page).locator('s')).toHaveCount(0)
   await enrol.getByRole('link', { name: 'Elegir los otros 2' }).click()
   await expect(page.getByRole('checkbox', { name: /examen PMP/ })).toBeChecked()
@@ -99,9 +101,10 @@ for (const scheme of ['light', 'dark'] as const) test(`launch: accessibility (ax
   await open(page, '/#/cursos', { courses: ['clf-101'] })
   for (const width of [320, 1280]) {
     await page.setViewportSize({ width, height: 800 })
-    for (const route of ['', 'cursos', 'cursos/pmp-201', 'certificaciones/pmp-2026', 'paquetes', 'paquetes?cursos=pmp-201,sm-101,saa-101']) {
+    for (const route of ['', 'cursos', 'cursos/pmp-201', 'certificaciones/pmp-2026', 'condiciones', 'paquetes', 'paquetes?cursos=pmp-201,sm-101,saa-101']) {
       await page.goto(`/#/${route}`)
-      await expect(page.getByText(/\$(9|4)\.990/).first()).toBeVisible()
+      if (route !== 'condiciones') await expect(page.getByText(/\$(9|4)\.990/).first()).toBeVisible()
+      else await expect(page.getByRole('heading', { name: 'Condiciones de compra' })).toBeVisible()
       await expect(page.getByText(/^(Cargando|Calculando|Consultando)/)).toHaveCount(0)
       expect((await new AxeBuilder({ page }).analyze()).violations, `${width} ${route}`).toEqual([])
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `${width} ${route}`).toBe(true)

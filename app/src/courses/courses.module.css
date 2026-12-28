@@ -25,8 +25,26 @@
   padding: var(--space-1) 0 var(--space-1) var(--space-1);
 }
 
-.buy .price {
-  font-size: 2.25rem;
+.buy .price,
+.warning {
+  font-size: 1.625rem;
+}
+
+/* The law asks for this warning next to the price, and not smaller than it. */
+.warning {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.accept {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  padding: var(--space-2) 0;
+  cursor: pointer;
 }
 
 .buy :global(.btn) {

@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
 import type { Order } from '../src/courses/types'
-import { fakeCoursesApi } from './courses-api'
+import { acceptTerms, fakeCoursesApi } from './courses-api'
 import { openFromNav } from './helpers'
 
 const signIn = async (page: Page) => {
@@ -32,10 +32,11 @@ test('buy a course: sign in, pay, enter the campus', async ({ page }) => {
   await page.getByRole('link', { name: 'Inscribirme' }).click()
   await signIn(page)
   await expect(page.getByText('$79.990')).toBeVisible()
+  await acceptTerms(page)
   await page.getByRole('button', { name: 'Comprar curso' }).click()
   await expect(page.getByText('Tu compra quedó confirmada')).toBeVisible()
   await expect(page.getByRole('link', { name: 'Simulacro con reloj' })).toHaveAttribute('href', '#/simulacro?cert=pmp-2026')
-  expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ productId: 'prod-pmp-201', clientAmount: 79990 })
+  expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ productId: 'prod-pmp-201', clientAmount: 79990, noWithdrawal: { accepted: true, version: '2026-12-28' } })
 })
 
 test('the menu grows with the purchase, only with what was paid', async ({ page }) => {
@@ -62,10 +63,11 @@ test('buy only the practice tests, without a course', async ({ page }) => {
   await page.getByRole('link', { name: 'Inscribirme' }).click()
   await signIn(page)
   await expect(page.getByText('$14.990')).toBeVisible()
+  await acceptTerms(page)
   await page.getByRole('button', { name: 'Comprar pruebas' }).click()
   await expect(page.getByText('Tu compra quedó confirmada. Ya puedes practicar.')).toBeVisible()
   await expect(page.getByRole('heading', { level: 1, name: 'CLF-C02: panel' })).toBeVisible()
-  expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ productId: 'prod-practica-clf-c02', clientAmount: 14990 })
+  expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ productId: 'prod-practica-clf-c02', clientAmount: 14990, noWithdrawal: { accepted: true, version: '2026-12-28' } })
   await page.goto('/#/panel/pmp-2026')
   await expect(page.getByText(/no tiene acceso vigente a las pruebas de PMP 2026/)).toBeVisible()
   await page.getByRole('link', { name: 'Mi espacio' }).first().click()
@@ -91,6 +93,7 @@ test('the contact form sends the message and shows no address', async ({ page })
 test('a rejected payment gives no access', async ({ page }) => {
   await fakeCoursesApi(page, { payment: 'rejected' })
   await openEnrolled(page, '/#/cursos/pmp-201')
+  await acceptTerms(page)
   await page.getByRole('button', { name: 'Comprar curso' }).click()
   await expect(page.getByRole('heading', { name: 'El pago fue rechazado' })).toBeVisible()
   // A hand-written success address does not claim a purchase either.

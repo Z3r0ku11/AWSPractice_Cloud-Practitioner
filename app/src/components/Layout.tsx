@@ -10,7 +10,7 @@ import { certifications } from '../certifications'
 import { useTheme } from '../state/theme'
 import { BrandMark } from './Brand'
 import styles from './Layout.module.css'
-import { memberGroups, NAV_LINKS, pageTitle, SPACE, type NavGroup, type NavItem } from './navigation'
+import { CONDITIONS, memberGroups, NAV_LINKS, pageTitle, SPACE, type NavGroup, type NavItem } from './navigation'
 
 const linkClass = ({ isActive }: { isActive: boolean }) => (isActive ? `${styles.link} ${styles.active}` : styles.link)
 
@@ -144,7 +144,7 @@ function Footer() {
   const access = useAccess()
   const token = useToken()
   const groups: NavGroup[] = [
-    { id: 'conocer', label: 'Conocer', items: NAV_LINKS },
+    { id: 'conocer', label: 'Conocer', items: [...NAV_LINKS, CONDITIONS] },
     { id: 'cursos', label: 'Cursos', items: outlines.map((o) => ({ to: `/cursos/${o.courseId}`, label: o.exam })) },
     {
       id: 'pruebas',

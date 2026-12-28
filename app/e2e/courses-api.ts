@@ -53,34 +53,35 @@ const allBlocks = studyPlan.calendar.flatMap((w) => w.sessions).flatMap(sessionB
 
 /** Prices for the tests. The site has none: they come from the API. */
 const PRICES: Record<string, [title: string, priceClp: number]> = {
-  'pmp-201': ['Preparación para el examen PMP', 55990],
-  'capm-101': ['Preparación para el examen CAPM', 34990],
-  'sm-101': ['Scrum Master: fundamentos y práctica', 31490],
-  'clf-101': ['AWS Cloud Practitioner', 20990],
-  'aif-101': ['AWS AI Practitioner', 20990],
-  'saa-101': ['AWS Solutions Architect Associate', 20990],
+  'pmp-201': ['Preparación para el examen PMP', 19990],
+  'capm-101': ['Preparación para el examen CAPM', 14990],
+  'sm-101': ['Scrum Master: fundamentos y práctica', 14990],
+  'clf-101': ['AWS Cloud Practitioner', 14990],
+  'aif-101': ['AWS AI Practitioner', 14990],
+  'saa-101': ['AWS Solutions Architect Associate', 14990],
 }
 const TIERS = [[2, 10], [4, 12]].map(([minCourses, discountPercent]) => ({ minCourses, discountPercent }))
 const PACKAGES = [
-  { packageId: 'ruta-proyectos', name: 'Ruta Gestión de Proyectos', courseIds: ['capm-101', 'sm-101', 'pmp-201'], fixed: 109990 },
-  { packageId: 'ruta-aws', name: 'Ruta AWS', courseIds: ['clf-101', 'aif-101', 'saa-101'], fixed: 55990 },
-  { packageId: 'todos', name: 'Colección completa', courseIds: Object.keys(PRICES), fixed: 159990 },
+  { packageId: 'ruta-proyectos', name: 'Ruta Gestión de Proyectos', courseIds: ['capm-101', 'sm-101', 'pmp-201'] },
+  { packageId: 'ruta-aws', name: 'Ruta AWS', courseIds: ['clf-101', 'aif-101', 'saa-101'] },
+  { packageId: 'todos', name: 'Colección completa', courseIds: Object.keys(PRICES) },
 ]
-/** Sold only during the launch: their normal price is not decided. */
-const LAUNCH_ONLY = { 'ia-n1': 'IA en la práctica, nivel 1', 'ia-n2': 'IA en la práctica, nivel 2', 'ia-n3': 'IA en la práctica, nivel 3' }
+const IA = { 'ia-n1': 'IA en la práctica, nivel 1', 'ia-n2': 'IA en la práctica, nivel 2', 'ia-n3': 'IA en la práctica, nivel 3' }
 const COURSE_CLP = 9990
 /** The launch: one price for every course, and one free of every three. */
 const PROMO = { name: 'Lanzamiento', endsAt: '2027-02-03T03:00:00Z', buy: 3, pay: 2 }
 const promoQuote = (courseIds: string[]) => ({ courseIds, listClp: courseIds.length * COURSE_CLP, totalClp: (courseIds.length - Math.floor(courseIds.length / 3)) * COURSE_CLP })
-/** The rule of the contract: the discount of the scale, down to a price that ends in 90, or the price of the package. */
+/** The rule of the contract: the discount of the scale, down to a price that ends in 90. */
 function quoteOf(courseIds: string[]) {
   const listClp = courseIds.reduce((sum, id) => sum + PRICES[id][1], 0)
   const percent = TIERS.filter((t) => t.minCourses <= courseIds.length).at(-1)?.discountPercent ?? 0
   const exact = Math.floor((listClp * (100 - percent)) / 100)
   const scale = Math.floor((exact + 10) / 100) * 100 - 10
-  const fixed = PACKAGES.find((p) => p.courseIds.length === courseIds.length && p.courseIds.every((id) => courseIds.includes(id)))?.fixed
-  return { courseIds, listClp, totalClp: Math.min(scale, fixed ?? scale) }
+  return { courseIds, listClp, totalClp: scale }
 }
+
+/** Nothing is bought without this. */
+export const acceptTerms = (page: Page) => page.getByRole('checkbox', { name: /no tiene derecho a retracto/ }).check()
 
 export interface FakeApi {
   /** The API has study plans and saves the personal one. */
@@ -185,7 +186,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
         courses: [
           { ...course, product: product('prod-pmp-201', several() ? PRICES[COURSE][1] : 79990) },
           ...(several() ? Object.entries(PRICES).slice(1).map(([courseId, [title, price]]) => ({ ...course, courseId, title, modules: [], product: product(`prod-${courseId}`, price) })) : []),
-          ...(api.promo ? Object.entries(LAUNCH_ONLY).map(([courseId, title]) => ({ ...course, courseId, title, modules: [], product: product(`prod-${courseId}`, undefined) })) : []),
+          ...(api.promo ? Object.entries(IA).map(([courseId, title]) => ({ ...course, courseId, title, modules: [], product: product(`prod-${courseId}`, 14990) })) : []),
         ],
         ...(api.promo && { promo: PROMO, bundles: null }),
         ...(api.bundles && {
@@ -198,8 +199,8 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
           },
         }),
         practice: [
-          { certificationId: 'clf-c02', product: product('prod-practica-clf-c02', 14990, 4990), ...(api.promo && { questionCount: 65 }) },
-          ...(api.promo ? [{ certificationId: 'pmp-2026', product: product('prod-practica-pmp-2026', 24990, 4990), questionCount: 180 }, ...['aif-c01', 'saa-c03'].map((id) => ({ certificationId: id, product: product(`prod-practica-${id}`, 14990, 4990), questionCount: 65 }))] : []),
+          { certificationId: 'clf-c02', product: product('prod-practica-clf-c02', api.promo ? 9990 : 14990, 4990), ...(api.promo && { questionCount: 65 }) },
+          ...(api.promo ? [{ certificationId: 'pmp-2026', product: product('prod-practica-pmp-2026', 9990, 4990), questionCount: 180 }, ...['aif-c01', 'saa-c03'].map((id) => ({ certificationId: id, product: product(`prod-practica-${id}`, id === 'aif-c01' ? undefined : 9990, 4990), questionCount: 65 }))] : []),
         ],
       })
     }
@@ -244,6 +245,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
       return json({ certificationId: certId, contentVersion: '1.0.0', bankId: `${certId}-es-1.0.0`, bankVersion: '1.0.0', language: 'es', lifecycle: 'ACTIVE', count: questions.length, questions })
     }
     if (path === '/api/bundles/quote') return json(quote((new URL(req.url()).searchParams.get('courses') ?? '').split(',')))
+    if (path === '/api/checkout' && !(body as { noWithdrawal?: { accepted: boolean } }).noWithdrawal?.accepted) return fail(422, 'WITHDRAWAL_NOT_ACCEPTED', 'Falta aceptar las condiciones')
     if (path === '/api/checkout' && (body as { courseIds?: string[] }).courseIds) {
       bundle = (body as { courseIds: string[] }).courseIds
       if (api.priceChanges) {

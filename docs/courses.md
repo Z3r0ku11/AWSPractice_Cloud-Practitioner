@@ -60,6 +60,12 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 - Al vencer, la certificación sale de `practice` y pasa a `expiredPractice: [{ certificationId, expiresAt }]`. Con eso el sitio explica qué venció y ofrece comprar de nuevo. Quien tiene el curso puede comprar las pruebas aparte: `/api/checkout` responde `ALREADY_ENROLLED` solo si siguen vigentes.
 - `/api/practice/:id/bank` rechaza las pruebas vencidas. Las rutas del curso no dependen de esa fecha.
 
+## Compras sin derecho a retracto
+Todas las compras muestran junto al precio que no tienen derecho a retracto, con una casilla sin marcar que hay que aceptar. Los textos y su versión están en `app/src/courses/withdrawal.ts`; las condiciones completas, en `/condiciones`.
+
+- `POST /api/checkout` recibe además `noWithdrawal: { accepted, version }`. Sin `accepted: true`, o con una versión que la API no conoce, no se crea el pago.
+- El aviso no puede ser más chico que el precio (Decreto 52 de 2022, artículo 6; Ley 19.496, artículo 3 bis, letra b). Si cambia un texto, cambia también `WITHDRAWAL_VERSION`.
+
 ## Lanzamiento
 Mientras `GET /api/catalog` trae `promo: { name, endsAt, buy, pay }`, el sitio muestra la fecha de término y ofrece el 3x2 en `/paquetes`, y no muestra `bundles`. El sitio no calcula montos.
 
