@@ -199,7 +199,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
         }),
         practice: [
           { certificationId: 'clf-c02', product: product('prod-practica-clf-c02', 14990, 4990), ...(api.promo && { questionCount: 65 }) },
-          ...(api.promo ? [{ certificationId: 'pmp-2026', product: product('prod-practica-pmp-2026', 24990, 4990), questionCount: 180 }] : []),
+          ...(api.promo ? [{ certificationId: 'pmp-2026', product: product('prod-practica-pmp-2026', 24990, 4990), questionCount: 180 }, ...['aif-c01', 'saa-c03'].map((id) => ({ certificationId: id, product: product(`prod-practica-${id}`, 14990, 4990), questionCount: 65 }))] : []),
         ],
       })
     }

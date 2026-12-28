@@ -11,6 +11,8 @@ export interface CourseOutline {
   courseId: string
   title: string
   exam: string
+  /** Level of the course, by the experience that it expects. */
+  level: 'Inicial' | 'Intermedio' | 'Avanzado'
   accent: 'aws' | 'pmp' | 'scrum' | 'ia'
   summary: string
   /** Exam or guide in force that the content follows, checked on its official page. */
@@ -794,6 +796,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'pmp-201',
     title: 'Preparación para el examen PMP',
     exam: 'PMP',
+    level: 'Avanzado',
     accent: 'pmp',
     summary: 'Para quienes ya dirigen proyectos y van a rendir el examen vigente desde julio de 2026.',
     basis: 'el temario del examen PMP vigente desde julio de 2026 y el PMBOK 8',
@@ -837,6 +840,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'capm-101',
     title: 'Preparación para el examen CAPM',
     exam: 'CAPM',
+    level: 'Inicial',
     accent: 'pmp',
     summary: 'Para quienes comienzan en gestión de proyectos y buscan su primera certificación de PMI.',
     basis: 'el temario vigente del examen CAPM, publicado en 2023, con el PMBOK 8 como complemento',
@@ -872,6 +876,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'sm-101',
     title: 'Scrum Master: fundamentos y práctica',
     exam: 'Scrum Master',
+    level: 'Inicial',
     accent: 'scrum',
     summary: 'Para quienes comienzan como Scrum Master o preparan la evaluación PSM I. No exige experiencia previa.',
     basis: 'la versión vigente de la Guía de Scrum, publicada en noviembre de 2020',
@@ -907,6 +912,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'clf-101',
     title: 'Preparación para el examen AWS Certified Cloud Practitioner',
     exam: 'Cloud Practitioner',
+    level: 'Inicial',
     accent: 'aws',
     summary: 'Para quienes comienzan en AWS desde cualquier área, técnica o de negocio. No exige experiencia previa.',
     basis: 'la guía oficial del examen CLF-C02, versión 1.3, de octubre de 2026',
@@ -940,6 +946,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'aif-101',
     title: 'Preparación para el examen AWS Certified AI Practitioner',
     exam: 'AI Practitioner',
+    level: 'Inicial',
     accent: 'aws',
     summary: 'Para quienes usan o evalúan soluciones de inteligencia artificial en AWS, sin necesidad de programar.',
     basis: 'la guía oficial del examen AIF-C01, versión 1.2, de octubre de 2026',
@@ -972,6 +979,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'saa-101',
     title: 'Preparación para el examen AWS Certified Solutions Architect - Associate',
     exam: 'Solutions Architect',
+    level: 'Intermedio',
     accent: 'aws',
     summary: 'Para quienes ya conocen los servicios básicos de AWS y quieren diseñar soluciones completas.',
     basis: 'la guía oficial del examen SAA-C03, versión 1.1, de octubre de 2026',
@@ -1004,6 +1012,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'ia-n1',
     title: 'IA en la práctica 1: Usar',
     exam: 'IA 1: Usar',
+    level: 'Inicial',
     accent: 'ia',
     ownFinal: true,
     summary: 'Para quienes quieren trabajar mejor con asistentes como ChatGPT, Claude o Gemini. No exige experiencia previa.',
@@ -1035,6 +1044,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'ia-n2',
     title: 'IA en la práctica 2: Crear y automatizar',
     exam: 'IA 2: Crear',
+    level: 'Intermedio',
     accent: 'ia',
     ownFinal: true,
     summary: 'Para quienes ya usan un asistente y quieren producir contenido y automatizar tareas. No exige programar.',
@@ -1066,6 +1076,7 @@ export const outlines: readonly CourseOutline[] = [
     courseId: 'ia-n3',
     title: 'IA en la práctica 3: Construir',
     exam: 'IA 3: Construir',
+    level: 'Avanzado',
     accent: 'ia',
     ownFinal: true,
     summary: 'Para quienes quieren crear sus propios asistentes con código y entender cómo se ajusta un modelo.',
@@ -1094,6 +1105,16 @@ export const outlines: readonly CourseOutline[] = [
     practice: [],
   },
 ]
+
+/** Areas of the catalog. `cover`: course whose picture stands for the area. */
+export const AREAS = [
+  { id: 'proyectos', name: 'Gestión de proyectos', cover: 'pmp-201' },
+  { id: 'nube', name: 'Nube de AWS', cover: 'saa-101' },
+  { id: 'ia', name: 'Inteligencia artificial', cover: 'ia-n1' },
+] as const
+
+export const areaOf = ({ accent }: CourseOutline): (typeof AREAS)[number]['id'] =>
+  accent === 'aws' ? 'nube' : accent === 'ia' ? 'ia' : 'proyectos'
 
 export const outlineOf = (courseId: string) => outlines.find((o) => o.courseId === courseId)
 
