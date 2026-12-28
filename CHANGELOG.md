@@ -1,4 +1,7 @@
 # Changelog
+## Unreleased - Comprobante de compra
+- «Ver comprobante» y «Descargar» en cada compra pagada o devuelta de «Compras y pagos». Dice que no es boleta ni factura y marca los pagos simulados.
+
 ## Unreleased - Compras sin derecho a retracto
 - Aviso junto al precio y casilla obligatoria antes de pagar en todas las compras, página «Condiciones de compra» en el pie y pregunta frecuente en la portada.
 

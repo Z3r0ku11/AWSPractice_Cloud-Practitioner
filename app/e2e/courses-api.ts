@@ -220,6 +220,21 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
         certificates: api.certified ? [{ certificateId: 'PLA-1', courseId: COURSE, courseTitle: course.title, approvedAt: '2026-12-24T12:00:00Z', status: 'VALID' }] : [],
       })
     }
+    const receiptOf = /^\/api\/me\/orders\/([^/]+)\/receipt$/.exec(path)
+    if (receiptOf) {
+      const order = api.orders.find((o) => o.orderId === receiptOf[1] && ['PAID', 'REFUNDED'].includes(o.status))
+      if (!order) return fail(404, 'RECEIPT_NOT_FOUND', 'No encontramos ese comprobante')
+      if (new URL(req.url()).searchParams.get('formato') === 'html') return route.fulfill({ headers, contentType: 'text/html', body: `<p>${order.buyOrder}</p>` })
+      const names = order.courseIds?.map((id) => ({ ...IA, 'pmp-201': PRICES[COURSE][0], 'sm-101': PRICES['sm-101'][0] })[id] ?? id) ?? ['Pruebas de práctica CLF-C02']
+      return json({
+        orderId: order.orderId, buyOrder: order.buyOrder, status: order.status, paidAt: order.createdAt,
+        buyer: { name: 'Persona Ejemplo', email: 'persona@example.com' },
+        items: names.map((name) => ({ name, paidClp: order.totalClp / names.length, access: order.courseIds ? 'Para siempre' : 'Hasta el 28 de diciembre de 2027' })),
+        listClp: order.listClp ?? order.totalClp, totalClp: order.totalClp,
+        payment: { simulated: true, cardLast4: '6623', installments: 0, authorizationCode: '1213' },
+        noWithdrawal: { version: '2026-12-28', acceptedAt: order.createdAt, text: 'Esta compra no tiene derecho a retracto.' }, links: {},
+      })
+    }
     if (path === '/api/me/access') {
       return json({
         courses: owned().map((courseId) => ({ courseId, title: PRICES[courseId]?.[0] ?? courseId, expiresAt: null })),

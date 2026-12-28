@@ -1,37 +1,18 @@
 import { useId, useState } from 'react'
-import { requestBlob } from './http'
 import styles from './CourseIndex.module.css'
 import type { CourseResource } from './types'
-
-function useDownload(courseId: string) {
-  const [error, setError] = useState<string | null>(null)
-  const download = async ({ resourceId, downloadName }: CourseResource) => {
-    setError(null)
-    try {
-      const blob = await requestBlob(
-        `/api/campus/courses/${encodeURIComponent(courseId)}/resources/${encodeURIComponent(resourceId)}`,
-      )
-      const url = URL.createObjectURL(blob)
-      const a = document.createElement('a')
-      a.href = url
-      a.download = downloadName
-      a.click()
-      setTimeout(() => URL.revokeObjectURL(url), 10_000)
-    } catch (e) {
-      setError(e instanceof Error ? e.message : 'No se pudo descargar el material.')
-    }
-  }
-  return { error, download }
-}
+import { useDownload } from './useDownload'
 
 export function ResourceList({ courseId, resources }: { courseId: string; resources: readonly CourseResource[] }) {
-  const { error, download } = useDownload(courseId)
+  const { error, download } = useDownload()
+  const save = ({ resourceId, downloadName }: CourseResource) =>
+    download(`/api/campus/courses/${encodeURIComponent(courseId)}/resources/${encodeURIComponent(resourceId)}`, downloadName)
   return (
     <>
       <ul className={styles.files}>
         {resources.map((r) => (
           <li key={r.resourceId}>
-            <button type="button" className={styles.file} onClick={() => download(r)}>
+            <button type="button" className={styles.file} onClick={() => save(r)}>
               <span className="visually-hidden">Descargar </span>
               {r.title} <span className="muted">({r.format})</span>
             </button>

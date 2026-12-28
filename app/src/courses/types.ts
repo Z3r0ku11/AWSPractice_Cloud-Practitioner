@@ -169,6 +169,22 @@ export interface Order {
   createdAt: string
 }
 
+/** `GET /api/me/orders/:orderId/receipt`. Not a tax document. */
+export interface ReceiptResponse {
+  orderId: string
+  buyOrder: string
+  status: 'PAID' | 'REFUNDED'
+  paidAt: string
+  buyer: { name: string; email: string }
+  /** `access` says for how long, ready to show. */
+  items: { name: string; listClp?: number; paidClp: number; access: string }[]
+  listClp: number
+  totalClp: number
+  payment: { simulated: boolean; cardLast4?: string; installments?: number; authorizationCode?: string }
+  /** Missing in purchases made before the warning existed. */
+  noWithdrawal?: { version: string; acceptedAt: string; text: string }
+}
+
 /** `GET /api/me`: only for its owner. */
 export interface MeResponse {
   user: { name: string; email: string; createdAt: string }

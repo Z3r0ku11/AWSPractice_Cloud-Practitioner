@@ -91,7 +91,7 @@ export const ORDER_STATUS: Record<Order['status'], { label: string; badge: strin
 
 export function orderName({ productName, courseId, courseIds, certificationId, productId }: Order): string {
   if (productName) return productName
-  if (courseIds && courseIds.length > 0) return `Paquete: ${listText(courseIds.map((id) => outlineOf(id)?.exam ?? id))}`
+  if (courseIds && courseIds.length > 0) return `${courseIds.length} cursos: ${listText(courseIds.map((id) => outlineOf(id)?.exam ?? id))}`
   if (certificationId) return `Pruebas de práctica ${getCertification(certificationId)?.code ?? certificationId}`
   return outlineOf(courseId)?.title ?? (courseId || productId)
 }
@@ -99,5 +99,9 @@ export function orderName({ productName, courseId, courseIds, certificationId, p
 /** Unconfirmed purchases of the last day. An older one is a payment that somebody left halfway. */
 export const recentPending = (orders: readonly Order[], now: number) =>
   orders.filter((o) => o.status === 'PENDING' && now - Date.parse(o.createdAt) < DAY)
+
+/** Only what was charged has a receipt. */
+export const hasReceipt = ({ status }: Order) => status === 'PAID' || status === 'REFUNDED'
+export const ORDERS = '/mi-espacio/compras'
 
 export const newestFirst = (orders: readonly Order[]) => [...orders].sort((a, b) => b.createdAt.localeCompare(a.createdAt))

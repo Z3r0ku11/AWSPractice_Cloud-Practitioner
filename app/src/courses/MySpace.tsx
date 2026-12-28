@@ -41,14 +41,16 @@ function MySpace() {
   const board = useApi<DashboardResponse>('/api/campus/dashboard')
   const grades = useApi<GradesResponse>('/api/me/grades')
   const heading = useRef<HTMLHeadingElement>(null)
-  const shown = useRef(section)
+  const receipt = params.get('comprobante')
+  const view = `${section}/${receipt ?? ''}`
+  const shown = useRef(view)
 
-  // The menu stays in place, so the change of section is announced by moving the focus to its title.
+  // The menu stays in place, so a change of section, or a receipt, is announced by moving the focus to its title.
   useEffect(() => {
-    if (shown.current === section) return
-    shown.current = section
+    if (shown.current === view) return
+    shown.current = view
     heading.current?.focus({ preventScroll: true })
-  }, [section])
+  }, [view])
 
   const page = SPACE_PAGES.find((p) => p.section === section)
   if (!page) return <Navigate to={SPACE} replace />

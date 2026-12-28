@@ -35,7 +35,7 @@ test('from the home page to one payment for a package, signing in on the way', a
   await expect(page.getByText('Tu compra quedó confirmada. Ya puedes empezar tus cursos.')).toBeVisible()
   expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ courseIds: ['pmp-201', 'capm-101', 'sm-101'], clientAmount: 44890, noWithdrawal: { accepted: true, version: '2026-12-28' } })
   await page.getByRole('link', { name: 'Compras y pagos' }).click()
-  await expect(page.getByText('Paquete: PMP, CAPM y Scrum Master')).toBeVisible()
+  await expect(page.getByText('3 cursos: PMP, CAPM y Scrum Master')).toBeVisible()
   await expect(page.getByText('Por separado $49.970: ahorraste $5.080')).toBeVisible()
 })
 

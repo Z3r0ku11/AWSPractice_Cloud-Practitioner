@@ -1,8 +1,9 @@
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import ThemeField from '../components/ThemeField'
 import { coursesConfig } from './config'
 import { formatClp, formatDate } from './format'
 import space from './MySpace.module.css'
+import { Receipt, ReceiptActions } from './Receipt'
 import { newestFirst, ORDER_STATUS, orderName, type SpaceData } from './spaceData'
 import { ErrorNotice } from './ui'
 
@@ -29,6 +30,9 @@ export function Certificates({ me }: Pick<SpaceData, 'me'>) {
 }
 
 export function Orders({ me }: Pick<SpaceData, 'me'>) {
+  const [params] = useSearchParams()
+  const receipt = params.get('comprobante')
+  if (receipt) return <Receipt orderId={receipt} />
   if (me.status === 'error') return <ErrorNotice error={me.error} onRetry={me.retry} />
   if (me.status !== 'ready') return <p role="status">Cargando tus compras…</p>
   const { orders } = me.data
@@ -51,6 +55,7 @@ export function Orders({ me }: Pick<SpaceData, 'me'>) {
             </div>
             <span className={ORDER_STATUS[o.status]?.badge ?? 'badge'}>{ORDER_STATUS[o.status]?.label ?? o.status}</span>
             <strong className={space.figure}>{formatClp(o.totalClp)}</strong>
+            <ReceiptActions order={o} />
           </li>
         ))}
       </ul>
