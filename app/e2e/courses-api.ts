@@ -66,6 +66,10 @@ const PACKAGES = [
   { packageId: 'ruta-aws', name: 'Ruta AWS', courseIds: ['clf-101', 'aif-101', 'saa-101'], fixed: 55990 },
   { packageId: 'todos', name: 'Colección completa', courseIds: Object.keys(PRICES), fixed: 159990 },
 ]
+const COURSE_CLP = 9990
+/** The launch: one price for every course, and one free of every three. */
+const PROMO = { name: 'Lanzamiento', endsAt: '2027-02-03T03:00:00Z', buy: 3, pay: 2 }
+const promoQuote = (courseIds: string[]) => ({ courseIds, listClp: courseIds.length * COURSE_CLP, totalClp: (courseIds.length - Math.floor(courseIds.length / 3)) * COURSE_CLP })
 /** The rule of the contract: the discount of the scale, down to a price that ends in 90, or the price of the package. */
 function quoteOf(courseIds: string[]) {
   const listClp = courseIds.reduce((sum, id) => sum + PRICES[id][1], 0)
@@ -85,6 +89,8 @@ export interface FakeApi {
   enrolled: boolean
   /** The API sells bundles, and the six courses. */
   bundles: boolean
+  /** The launch promotion is on: it takes the place of the bundles. */
+  promo: boolean
   /** Other courses that the person has. */
   courses: string[]
   /** The price is another one when the person pays. */
@@ -105,7 +111,7 @@ export interface FakeApi {
 }
 
 export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): Promise<FakeApi> {
-  const api: FakeApi = { plans: false, fullClass: false, plan: null, enrolled: false, bundles: false, courses: [], priceChanges: false, practice: [], practiceOver: false, payment: 'approved', orders: [], certified: false, broken: [], failNextAnswer: false, timeLimit: null, calls: [], ...init }
+  const api: FakeApi = { plans: false, fullClass: false, plan: null, enrolled: false, bundles: false, promo: false, courses: [], priceChanges: false, practice: [], practiceOver: false, payment: 'approved', orders: [], certified: false, broken: [], failNextAnswer: false, timeLimit: null, calls: [], ...init }
   const answers = new Map<string, { choiceIds: string[]; flagged: boolean }>()
   const completed = new Set<string>()
   const ticked = new Set<string>()
@@ -114,6 +120,9 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
   let buying = ''
   let bundle: string[] = []
   const owned = () => [...(api.enrolled ? [COURSE] : []), ...api.courses]
+
+  const several = () => api.bundles || api.promo
+  const quote = (ids: string[]) => (api.promo ? promoQuote(ids) : quoteOf(ids))
 
   const attempt = () => {
     const correct = questions.filter((q) => [...(answers.get(q.questionId)?.choiceIds ?? [])].sort().join() === q.right.join()).length
@@ -144,7 +153,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
       const cert = /^prod-practica-(.+)$/.exec(buying)?.[1]
       const approved = api.payment === 'approved'
       if (bundle.length > 0) {
-        api.orders.push({ orderId: 'b1', buyOrder: 'ORDEN-B1', productId: '', courseId: '', ...quoteOf(bundle), status: approved ? 'PAID' : 'FAILED', createdAt: '2026-12-28T12:00:00Z' })
+        api.orders.push({ orderId: 'b1', buyOrder: 'ORDEN-B1', productId: '', courseId: '', ...quote(bundle), status: approved ? 'PAID' : 'FAILED', createdAt: '2026-12-28T12:00:00Z' })
         if (approved) {
           api.enrolled ||= bundle.includes(COURSE)
           api.courses.push(...bundle.filter((id) => id !== COURSE))
@@ -165,13 +174,17 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     api.calls.push({ method, path, body, auth })
     const signedIn = auth === `Bearer ${TOKEN}`
     if (path === '/api/catalog') {
-      const product = (productId: string, priceClp: number) => ({ productId, active: true, ...(signedIn ? { priceClp } : {}) })
+      const product = (productId: string, normal: number, launch = COURSE_CLP) => ({
+        productId, active: true,
+        ...(signedIn && (api.promo ? { priceClp: launch, afterPromoClp: normal } : { priceClp: normal })),
+      })
       return json({
         categories: [],
         courses: [
-          { ...course, product: product('prod-pmp-201', api.bundles ? PRICES[COURSE][1] : 79990) },
-          ...(api.bundles ? Object.entries(PRICES).slice(1).map(([courseId, [title, price]]) => ({ ...course, courseId, title, modules: [], product: product(`prod-${courseId}`, price) })) : []),
+          { ...course, product: product('prod-pmp-201', several() ? PRICES[COURSE][1] : 79990) },
+          ...(several() ? Object.entries(PRICES).slice(1).map(([courseId, [title, price]]) => ({ ...course, courseId, title, modules: [], product: product(`prod-${courseId}`, price) })) : []),
         ],
+        ...(api.promo && { promo: PROMO, bundles: null }),
         ...(api.bundles && {
           bundles: {
             tiers: TIERS,
@@ -181,7 +194,10 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
             }),
           },
         }),
-        practice: [{ certificationId: 'clf-c02', product: product('prod-practica-clf-c02', 14990) }],
+        practice: [
+          { certificationId: 'clf-c02', product: product('prod-practica-clf-c02', 14990, 4990), ...(api.promo && { questionCount: 65 }) },
+          ...(api.promo ? [{ certificationId: 'pmp-2026', product: product('prod-practica-pmp-2026', 24990, 4990), questionCount: 180 }] : []),
+        ],
       })
     }
     if (path === '/api/contact') return json({ ok: true })
@@ -224,7 +240,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
       const questions = mockQuestions(certId as CertId, 20)
       return json({ certificationId: certId, contentVersion: '1.0.0', bankId: `${certId}-es-1.0.0`, bankVersion: '1.0.0', language: 'es', lifecycle: 'ACTIVE', count: questions.length, questions })
     }
-    if (path === '/api/bundles/quote') return json(quoteOf((new URL(req.url()).searchParams.get('courses') ?? '').split(',')))
+    if (path === '/api/bundles/quote') return json(quote((new URL(req.url()).searchParams.get('courses') ?? '').split(',')))
     if (path === '/api/checkout' && (body as { courseIds?: string[] }).courseIds) {
       bundle = (body as { courseIds: string[] }).courseIds
       if (api.priceChanges) {

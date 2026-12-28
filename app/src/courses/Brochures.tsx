@@ -36,8 +36,11 @@ import {
   studyText,
   type CourseOutline,
 } from './outlines'
+import { limitedCount, soldCount } from './practiceCount'
+import { PromoHint } from './PromoCards'
 import type { CatalogResponse, GuideReference, Lesson } from './types'
 import { useApi } from './useApi'
+import { useAvailable } from './useAvailable'
 
 interface Fact {
   value: number | string
@@ -207,6 +210,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
           <EnrolBox
             catalog={catalog}
             product={course?.product}
+            promo={catalog.status === 'ready' ? catalog.data.promo : null}
             page={`/cursos/${courseId}`}
             home={`/campus/${courseId}`}
             owned={owned}
@@ -214,7 +218,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             ownedText="Ya estás inscrito en este curso."
             term={`El curso queda disponible para siempre${outline.certificationId ? `. Sus pruebas de práctica, ${PRACTICE_DAYS} días desde el pago` : ''}.`}
           />
-          {!owned && course?.product?.active && <PackageHint sale={catalog.status === 'ready' ? catalog.data.bundles : null} courseId={courseId} />}
+          {!owned && course?.product?.active && catalog.status === 'ready' && <TogetherHint catalog={catalog.data} courseId={courseId} />}
           <ul className={common.small}>
             <li>
               <strong>{rhythmText(outline)}</strong>
@@ -238,6 +242,16 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
         </aside>
       </div>
     </div>
+  )
+}
+
+/** What this person saves by buying the course with others. */
+function TogetherHint({ catalog, courseId }: { catalog: CatalogResponse; courseId: string }) {
+  const available = useAvailable(catalog).length
+  return catalog.promo ? (
+    <PromoHint promo={catalog.promo} courseId={courseId} available={available} />
+  ) : (
+    <PackageHint sale={catalog.bundles} courseId={courseId} />
   )
 }
 
@@ -333,8 +347,10 @@ const PRACTICE_NOTICES = {
 } as const
 
 function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
-  const bank = useBankTotal(cert.id)
+  const total = useBankTotal(cert.id)
   const catalog = useCatalog(true)
+  const bank = soldCount(catalog, cert.id, total)
+  const limited = limitedCount(catalog, cert.id) !== undefined
   const access = useAccess()
   const text = certBrochures[cert.id]
   const course = outlines.find((o) => o.certificationId === cert.id)
@@ -397,6 +413,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
           <EnrolBox
             catalog={catalog}
             product={product}
+            promo={catalog.status === 'ready' ? catalog.data.promo : null}
             page={`/certificaciones/${cert.id}`}
             home={`/panel/${cert.id}`}
             owned={owned}
@@ -405,7 +422,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
             term={`Disponibles por ${PRACTICE_DAYS} días desde el pago.`}
           />
           <ul className={common.small}>
-            {bank !== null && <li>{capitalize(bankPhrase(bank))}</li>}
+            {bank !== null && <li>{limited ? `${bank} preguntas en total, las mismas en la práctica y el simulador` : capitalize(bankPhrase(bank))}</li>}
             <li>Práctica por dominio con explicación</li>
             <li>Simulador{questions === null ? '' : ` de ${questions} preguntas`}</li>
             <li>Resúmenes y flashcards</li>
@@ -414,7 +431,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
           </ul>
           {course && (
             <p>
-              <Link to={`/cursos/${course.courseId}`}>El curso {course.exam} ya incluye estas pruebas</Link>
+              <Link to={`/cursos/${course.courseId}`}>{limited ? `El curso ${course.exam} incluye el banco completo` : `El curso ${course.exam} ya incluye estas pruebas`}</Link>
             </p>
           )}
           {separate && (

@@ -55,6 +55,7 @@ export function stubBanks(banks: Record<string, Question[]>, opts: BankStubOptio
       const practice = (access ?? []).map((certificationId) => ({ certificationId, expiresAt: null }))
       return { ok: true, status: 200, json: async () => ({ courses: [], practice }) }
     }
+    if (url.endsWith('/api/catalog')) return { ok: true, status: 200, json: async () => ({ courses: [] }) }
     if (url.endsWith('catalog-counts.json')) {
       const status = opts.countsStatus ?? 200
       return { ok: status === 200, status, json: async () => countsFor(banks, opts.extraBanks) }

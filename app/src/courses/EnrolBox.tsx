@@ -4,8 +4,9 @@ import BuyButton from './BuyButton'
 import { coursesConfig } from './config'
 import styles from './courses.module.css'
 import { formatClp } from './format'
+import { PriceTerm } from './PromoCards'
 import { useToken } from './session'
-import type { Product } from './types'
+import type { Product, Promo } from './types'
 import { ErrorNotice, SignInLink } from './ui'
 import type { ApiState } from './useApi'
 
@@ -13,6 +14,7 @@ interface Props {
   /** The catalog request the product comes from. */
   catalog: ApiState<unknown> & { retry: () => void }
   product: Product | null | undefined
+  promo: Promo | null | undefined
   /** Address of this page, to come back to it after signing in. */
   page: string
   /** Where the purchase opens. */
@@ -25,7 +27,7 @@ interface Props {
 }
 
 /** Price and purchase. The price needs a session: without one the API does not send it, and if it did it is not shown. */
-export default function EnrolBox({ catalog, product, page, home, owned, buyLabel, ownedText, term }: Props) {
+export default function EnrolBox({ catalog, product, promo, page, home, owned, buyLabel, ownedText, term }: Props) {
   const token = useToken()
   const [changed, setChanged] = useState<string | null>(null)
   if (owned) {
@@ -61,6 +63,7 @@ export default function EnrolBox({ catalog, product, page, home, owned, buyLabel
         </p>
       )}
       <p className={styles.price}>{formatClp(product.priceClp)}</p>
+      <PriceTerm promo={promo} product={product} />
       <p>{term}</p>
       <BuyButton
         purchase={{ productId: product.productId, clientAmount: product.priceClp }}

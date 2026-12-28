@@ -45,6 +45,18 @@ export interface Product {
   active: boolean
   /** Only sent to a signed-in visitor. */
   priceClp?: number
+  /** Price once the promotion ends. Only with a session, and only if it is decided. */
+  afterPromoClp?: number
+}
+
+/** Every course at one price for some days, and some free when buying several together. */
+export interface Promo {
+  name: string
+  /** First moment without the promotion. */
+  endsAt: string
+  /** Of every `buy` courses in one payment, `pay` are charged. */
+  buy: number
+  pay: number
 }
 
 /** Discount for buying that many courses, or more, in one payment. */
@@ -91,7 +103,14 @@ export interface Course {
 export interface CatalogResponse {
   courses: (Course & { product: Product | null })[]
   /** Practice tests sold without a course. */
-  practice?: { certificationId: string; product: Product | null }[]
+  practice?: {
+    certificationId: string
+    product: Product | null
+    /** Questions in the purchase, when it is not the whole bank. */
+    questionCount?: number
+  }[]
+  /** While it lasts, it takes the place of the bundles. */
+  promo?: Promo | null
   /** Missing or null: this API does not sell bundles, and the site does not mention them. */
   bundles?: { tiers: BundleTier[]; packages: BundlePackage[] } | null
 }

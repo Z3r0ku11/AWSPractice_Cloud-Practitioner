@@ -11,31 +11,38 @@ import { coursesConfig } from './config'
 import common from './courses.module.css'
 import { formatClp } from './format'
 import { outlineOf, PRACTICE_DAYS } from './outlines'
+import { freeCourses, lastDay, toNextFree } from './promo'
 import { useToken } from './session'
-import type { BundleQuote, CatalogResponse } from './types'
+import type { BundleQuote, CatalogResponse, Promo } from './types'
 import { ErrorNotice, SignInLink } from './ui'
 import { useApi } from './useApi'
+
+const NO_BUNDLES: BundleSale = { tiers: [], packages: [] }
 
 export function Paquetes() {
   const catalog = useApi<CatalogResponse>(coursesConfig.apiUrl ? '/api/catalog' : null)
   const sale = catalog.status === 'ready' ? catalog.data.bundles : undefined
-  const closed = !coursesConfig.apiUrl || (catalog.status === 'ready' && !sale?.tiers.length)
+  const promo = catalog.status === 'ready' ? catalog.data.promo : undefined
+  const closed = !coursesConfig.apiUrl || (catalog.status === 'ready' && !promo && !sale?.tiers.length)
   return (
     <div className="stack">
-      <PagePanel title="Paquetes de cursos" back={{ to: '/cursos', label: 'Todos los cursos' }}>
-        <p className="lead">Elige los cursos que quieres y págalos juntos, por menos. Cada curso queda contigo para siempre.</p>
+      <PagePanel title={promo ? `Lleva ${promo.buy} cursos y paga ${promo.pay}` : 'Paquetes de cursos'} back={{ to: '/cursos', label: 'Todos los cursos' }}>
+        <p className="lead">
+          {promo ? `${promo.name} hasta el ${lastDay(promo)}. Elige los cursos que quieres y págalos juntos.` : 'Elige los cursos que quieres y págalos juntos, por menos.'} Cada
+          curso queda contigo para siempre.
+        </p>
       </PagePanel>
       {catalog.status === 'loading' && <p role="status">Cargando los paquetes…</p>}
       {catalog.status === 'error' && <ErrorNotice error={catalog.error} onRetry={catalog.retry} />}
       {closed && <p className="notice">Los paquetes aún no están disponibles.</p>}
-      {catalog.status === 'ready' && sale && !closed && <Builder catalog={catalog.data} sale={sale} />}
+      {catalog.status === 'ready' && !closed && <Builder catalog={catalog.data} promo={promo} sale={promo || !sale ? NO_BUNDLES : sale} />}
     </div>
   )
 }
 
 const plural = (n: number) => `${n} ${n === 1 ? 'curso' : 'cursos'}`
 
-function Builder({ catalog, sale }: { catalog: CatalogResponse; sale: BundleSale }) {
+function Builder({ catalog, promo, sale }: { catalog: CatalogResponse; promo: Promo | null | undefined; sale: BundleSale }) {
   const [params, setParams] = useSearchParams()
   const access = useAccess()
   const box = useRef<HTMLHeadingElement>(null)
@@ -52,6 +59,7 @@ function Builder({ catalog, sale }: { catalog: CatalogResponse; sale: BundleSale
     setPicked(address)
   }
   const chosen = parseCourses(picked, free)
+  const boxTitle = promo ? 'Tu compra' : 'Tu paquete'
   const [arrivedReady] = useState(chosen.length >= minCourses(sale.tiers))
 
   const choose = (courseIds: readonly string[]) => {
@@ -75,8 +83,8 @@ function Builder({ catalog, sale }: { catalog: CatalogResponse; sale: BundleSale
           </section>
         )}
         <section aria-labelledby="armar">
-          <h2 id="armar">Arma tu paquete</h2>
-          <p>{[...sale.tiers].sort((a, b) => a.minCourses - b.minCourses).map((t) => `Desde ${plural(t.minCourses)}: ${t.discountPercent}\u00a0%`).join(' · ')}</p>
+          <h2 id="armar">{promo ? 'Elige tus cursos' : 'Arma tu paquete'}</h2>
+          <p>{promo ? `De cada ${promo.buy} cursos que llevas, uno es gratis.` : [...sale.tiers].sort((a, b) => a.minCourses - b.minCourses).map((t) => `Desde ${plural(t.minCourses)}: ${t.discountPercent}\u00a0%`).join(' · ')}</p>
           <fieldset className="field">
             <legend>Cursos</legend>
             {onSale.map(({ courseId, title, product }) => {
@@ -103,35 +111,67 @@ function Builder({ catalog, sale }: { catalog: CatalogResponse; sale: BundleSale
           <ul>
             <li>Los cursos completos, para siempre, con un solo pago. Puedes empezar por el que quieras.</li>
             <li>El curso PMP trae sus pruebas de práctica por {PRACTICE_DAYS} días desde el pago. Las de AWS se compran aparte.</li>
-            <li>El descuento depende de los cursos que compras juntos. Los que ya tienes no se cobran ni se cuentan.</li>
+            {promo ? (
+              <>
+                <li>
+                  Precio de lanzamiento y {promo.buy}x{promo.pay} hasta el {lastDay(promo)}, hora de Chile.
+                </li>
+                <li>
+                  El {promo.buy}x{promo.pay} vale para cursos completos en una misma compra. Los que ya tienes no se cobran ni se cuentan.
+                </li>
+              </>
+            ) : (
+              <li>El descuento depende de los cursos que compras juntos. Los que ya tienes no se cobran ni se cuentan.</li>
+            )}
             <li>No se suma a otras ofertas ni rebaja compras anteriores.</li>
           </ul>
         </section>
       </div>
-      <aside className={`card ${common.buy} ${styles.box} ${arrivedReady ? styles.first : ''}`} aria-label="Tu paquete">
+      <aside className={`card ${common.buy} ${styles.box} ${arrivedReady ? styles.first : ''}`} aria-label={boxTitle}>
         <h2 ref={box} tabIndex={-1} className={styles.title}>
-          Tu paquete
+          {boxTitle}
         </h2>
-        <Total key={chosen.join()} sale={sale} chosen={chosen} available={free.length} />
+        <Total key={chosen.join()} promo={promo} sale={sale} chosen={chosen} available={free.length} />
       </aside>
     </div>
   )
 }
 
-function Total({ sale, chosen, available }: { sale: BundleSale; chosen: readonly string[]; available: number }) {
+/** What is missing for the next free course. */
+function promoText(promo: Promo, count: number, available: number) {
+  const missing = toNextFree(promo, count, available)
+  if (missing === undefined) return 'Agrega otro curso para pagarlos juntos.'
+  return missing === 1 ? 'Agrega 1 curso más y te sale gratis.' : `Con ${plural(missing)} más, ${freeCourses(promo, count) > 0 ? 'otro' : 'uno'} te sale gratis.`
+}
+
+interface TotalProps {
+  promo: Promo | null | undefined
+  sale: BundleSale
+  chosen: readonly string[]
+  available: number
+}
+
+function Total({ promo, sale, chosen, available }: TotalProps) {
   const token = useToken()
   const least = minCourses(sale.tiers)
   const enough = chosen.length >= least
   const quote = useApi<BundleQuote>(enough && token ? `/api/bundles/quote?courses=${chosen.map(encodeURIComponent).join(',')}` : null)
+  const free = promo ? freeCourses(promo, chosen.length) : 0
   const next = nextTier(sale.tiers, chosen.length, available)
   const [changed, setChanged] = useState<string | null>(null)
 
-  if (available < least) return <p>Ya tienes casi todos los cursos. No quedan suficientes para un paquete.</p>
+  if (available < least) return <p>Ya tienes casi todos los cursos. {promo ? 'No quedan más para comprar juntos.' : 'No quedan suficientes para un paquete.'}</p>
   if (!enough) {
     return (
       <>
         <p role="status">
-          {chosen.length === 0 ? `Elige al menos ${plural(least)}.` : `Agrega ${plural(least - chosen.length)} más para tener ${discountFor(sale.tiers, least)} % de descuento.`}
+          {promo
+            ? chosen.length === 0
+              ? 'Elige tus cursos de la lista.'
+              : promoText(promo, chosen.length, available)
+            : chosen.length === 0
+              ? `Elige al menos ${plural(least)}.`
+              : `Agrega ${plural(least - chosen.length)} más para tener ${discountFor(sale.tiers, least)} % de descuento.`}
         </p>
         {chosen.length === 1 && <Link to={`/cursos/${chosen[0]}`}>Comprar solo el curso {outlineOf(chosen[0])?.exam}</Link>}
       </>
@@ -147,7 +187,10 @@ function Total({ sale, chosen, available }: { sale: BundleSale; chosen: readonly
       {!token && (
         <>
           <p>
-            {plural(chosen.length)} con {discountFor(sale.tiers, chosen.length)} % de descuento. Ingresa con tu cuenta para ver el precio.
+            {promo
+              ? `${plural(chosen.length)}${free > 0 ? `, ${free} gratis` : ''}.`
+              : `${plural(chosen.length)} con ${discountFor(sale.tiers, chosen.length)} % de descuento.`}{' '}
+            Ingresa con tu cuenta para ver el precio.
           </p>
           <SignInLink returnTo={bundlePath(chosen)}>Ver precio e inscribirme</SignInLink>
         </>
@@ -161,18 +204,20 @@ function Total({ sale, chosen, available }: { sale: BundleSale; chosen: readonly
       {quote.status === 'error' && <ErrorNotice error={quote.error} onRetry={quote.retry} />}
       {quote.status === 'ready' && (
         <div role="status">
-          <dl className={styles.sum}>
-            <div>
-              <dt>Por separado</dt>
-              <dd>
-                <s>{formatClp(quote.data.listClp)}</s>
-              </dd>
-            </div>
-            <div>
-              <dt>Ahorras</dt>
-              <dd>{formatClp(quote.data.listClp - quote.data.totalClp)}</dd>
-            </div>
-          </dl>
+          {quote.data.listClp > quote.data.totalClp && (
+            <dl className={styles.sum}>
+              <div>
+                <dt>Por separado</dt>
+                <dd>
+                  <s>{formatClp(quote.data.listClp)}</s>
+                </dd>
+              </div>
+              <div>
+                <dt>{free > 0 ? `${plural(free)} gratis` : 'Ahorras'}</dt>
+                <dd>{free > 0 && '−'}{formatClp(quote.data.listClp - quote.data.totalClp)}</dd>
+              </div>
+            </dl>
+          )}
           <p className={common.price}>{formatClp(quote.data.totalClp)}</p>
         </div>
       )}
@@ -187,6 +232,7 @@ function Total({ sale, chosen, available }: { sale: BundleSale; chosen: readonly
           }}
         />
       )}
+      {promo && toNextFree(promo, chosen.length, available) !== undefined && <p className={styles.saving}>{promoText(promo, chosen.length, available)}</p>}
       {next && (
         <p>
           Con {plural(next.missing)} más, el descuento sube a {next.discountPercent} %.
