@@ -196,6 +196,7 @@ describe('AWS courses', () => {
     expect(await screen.findByRole('link', { name: /Tema de ejemplo: Guía del examen SAA-C03, tarea 1\.1/ })).toHaveAttribute('href', reference.url)
     expect(screen.getAllByText(/15 sesiones de hasta 2 horas, más un simulador de 130 minutos/).length).toBeGreaterThan(0)
     expect(screen.getByRole('heading', { name: /simulador de 65 preguntas en 130 minutos/ })).toBeInTheDocument()
+    expect(screen.getByRole('region', { name: 'Este curso incluye' })).toHaveTextContent(/15 clases de 28 a 41 minutos.*17 recursos descargables.*Simulador de 65 preguntas.*Certificado del curso \(no oficial\)/)
     expect(screen.getByRole('link', { name: 'Pruebas de práctica SAA-C03: se compran aparte' })).toHaveAttribute('href', '/certificaciones/saa-c03')
     expect(screen.queryByText(/365 días|preguntas para practicar/)).toBeNull()
     expect(screen.queryByText(/PMBOK/)).toBeNull()

@@ -13,6 +13,7 @@ import { useAccess } from './access'
 import styles from './Brochures.module.css'
 import { coursesConfig } from './config'
 import { lessonNumbers, lessonTitle, moduleMinutes } from './courseItems'
+import CourseIncludes from './CourseIncludes'
 import common from './courses.module.css'
 import EnrolBox from './EnrolBox'
 import { formatDate } from './format'
@@ -127,6 +128,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               ))}
             </ul>
           </section>
+          <CourseIncludes outline={outline} bank={bank} />
           <section aria-labelledby="temario" className="stack">
             <h2 id="temario">Temario</h2>
             <SegmentBand label="Clases por módulo" unit="clases" accent={outline.accent} segments={lessonSegments(outline)} />
@@ -214,21 +216,8 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             <li>
               <strong>{rhythmText(outline)}</strong>
             </li>
-            <li>{sessionsText(outline)}</li>
-            <li>{studyText(outline)}</li>
-            <li>{paceText(outline)}, a tu ritmo</li>
             {course?.personalPlan && <li>Tu propio calendario: eliges los días y el tiempo</li>}
-            <li>{plural(lessonCount(outline), 'clase', 'clases')} y {outline.quizzes}</li>
-            <li>Simulador de {mockExam.questions} preguntas</li>
-            {bank !== null && (
-              <>
-                <li>{capitalize(bankPhrase(bank))}</li>
-                <li>Flashcards y panel de avance</li>
-              </>
-            )}
-            <li>Clases y material para siempre</li>
             {outline.certificationId && <li>Pruebas de práctica por {PRACTICE_DAYS} días desde el pago</li>}
-            {course && <li>{course.certificateType}</li>}
           </ul>
           {outline.certificationId && (
             <p className={common.small}>

@@ -30,6 +30,8 @@ export interface CourseOutline {
   /** Suggested plan. A session takes up to two hours, or `sessionLength`, but for a longer mock exam. */
   plan: { sessions: number; weeks: number; perWeek: number | string; sessionLength?: string }
   mockExam: { questions: number; minutes: number }
+  /** Files that the student can download: `recursos.json` of the course. */
+  downloads: number
   notices: readonly string[]
   /** Certification of this site whose question bank comes with the course, if any. */
   certificationId?: string
@@ -634,6 +636,7 @@ export const outlines: readonly CourseOutline[] = [
     lessonMinutes: [31, 51],
     plan: { sessions: 15, weeks: 5, perWeek: 3 },
     mockExam: { questions: 180, minutes: 240 },
+    downloads: 81,
     notices: [
       'Curso independiente: no está afiliado a PMI ni cuenta con su aprobación o patrocinio.',
       PMI_MARKS,
@@ -675,6 +678,7 @@ export const outlines: readonly CourseOutline[] = [
     lessonMinutes: [29, 40],
     plan: { sessions: 12, weeks: 4, perWeek: 3 },
     mockExam: { questions: 150, minutes: 180 },
+    downloads: 29,
     notices: [
       'Curso independiente: no está afiliado a PMI ni cuenta con su aprobación.',
       PMI_MARKS,
@@ -710,6 +714,7 @@ export const outlines: readonly CourseOutline[] = [
     lessonMinutes: [28, 38],
     plan: { sessions: 10, weeks: 5, perWeek: 2, sessionLength: 'menos de 1 hora' },
     mockExam: { questions: 80, minutes: 60 },
+    downloads: 15,
     notices: [
       'Curso independiente. This training is not affiliated with Advanced Development Methods d/b/a Scrum.org (ADM) and does not constitute an endorsement of any product, service or point of view by ADM.',
       'Scrum.org™, Professional Scrum Master® and PSM I are trademarks and/or registered trademarks of Advanced Development Methods, Inc., d/b/a Scrum.org.',
@@ -745,6 +750,7 @@ export const outlines: readonly CourseOutline[] = [
     lessonMinutes: [18, 30],
     plan: { sessions: 14, weeks: 7, perWeek: 2, sessionLength: 'menos de 1 hora' },
     mockExam: { questions: 65, minutes: 90 },
+    downloads: 17,
     notices: AWS_NOTICES,
     practice: [],
     practiceSold: 'clf-c02',
@@ -776,6 +782,7 @@ export const outlines: readonly CourseOutline[] = [
     lessonMinutes: [22, 30],
     plan: { sessions: 13, weeks: 4, perWeek: '3 o 4', sessionLength: 'menos de 1 hora' },
     mockExam: { questions: 65, minutes: 90 },
+    downloads: 15,
     notices: AWS_NOTICES,
     practice: [],
     practiceSold: 'aif-c01',
@@ -807,6 +814,7 @@ export const outlines: readonly CourseOutline[] = [
     lessonMinutes: [28, 41],
     plan: { sessions: 15, weeks: 5, perWeek: 3 },
     mockExam: { questions: 65, minutes: 130 },
+    downloads: 17,
     notices: AWS_NOTICES,
     practice: [],
     practiceSold: 'saa-c03',

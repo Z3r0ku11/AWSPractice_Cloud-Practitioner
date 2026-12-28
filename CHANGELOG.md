@@ -1,5 +1,6 @@
 # Changelog
 ## Unreleased - Detalles visuales
+- Cada ficha de curso dice qué incluye, con íconos: clases, horas, descargables, cuestionarios, simulador y acceso (`CourseIncludes.tsx`). La cantidad de descargables está en `outlines.ts` (`downloads`) y se cambia a mano.
 - Pie de página en dos columnas en teléfono, códigos internos fuera del panel de PMP, pagos rechazados en rojo, lista de clases sin filas cortadas y separaciones parejas en fichas, plan y contacto.
 
 ## Unreleased - Ingreso con Google, Microsoft y administración

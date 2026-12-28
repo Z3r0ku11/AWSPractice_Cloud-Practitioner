@@ -49,6 +49,33 @@
   font-size: 1.1rem;
 }
 
+/* What comes with the course: one icon per line, in two columns when they fit. */
+.includes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-3) var(--space-6);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.includes li {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.includes svg {
+  flex-shrink: 0;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-top: 0.1rem;
+  fill: none;
+  stroke: var(--color-info-fg);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 /* A marked bubble for each goal, like an answered sheet. */
 .learn li {
   position: relative;
