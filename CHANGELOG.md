@@ -1,8 +1,15 @@
 # Changelog
+## Unreleased - Lanzamiento
+- Con `promo` en la API: precio de lanzamiento con su fecha de término y el precio que sigue, 3x2 para comprar cursos juntos en `/paquetes` y pruebas sueltas con su cantidad exacta de preguntas. Mientras dura, no se muestran los paquetes.
+
 ## Unreleased - Paquetes de cursos
 - Varios cursos en un solo pago y con descuento: paquetes con nombre y «Arma tu paquete» en `/paquetes`, sección en portada y Cursos, y aviso en la ficha de cada curso. Los porcentajes y precios llegan de la API; sin ellos, el sitio no muestra nada de esto.
 - Los cursos que la persona ya tiene no se cobran ni cuentan para el descuento.
 - Si el precio cambia antes de pagar, el sitio lo dice y muestra el nuevo.
+
+## Unreleased - Cursos de inteligencia artificial
+- Fichas de «IA en la práctica», niveles 1 a 3 (`ia-n1`, `ia-n2`, `ia-n3`), con emblema, demo de tres preguntas propias y «Qué necesitas» (`needs`). El precio viene de la API.
+- No preparan para una certificación oficial: con `ownFinal` en `outlines.ts`, el sitio dice «evaluación final» en vez de «simulador» o «examen». Dentro del curso, todos dicen «evaluación final».
 
 ## Unreleased - Detalles visuales
 - Cada ficha de curso dice qué incluye, con íconos: clases, horas, descargables, cuestionarios, simulador y acceso (`CourseIncludes.tsx`). La cantidad de descargables está en `outlines.ts` (`downloads`) y se cambia a mano.

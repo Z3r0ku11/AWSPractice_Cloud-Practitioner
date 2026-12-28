@@ -20,7 +20,7 @@
   outline: none;
 }
 
-/* Six courses in rows of the same size. The lines between them are the background showing through. */
+/* Nine courses in rows of the same size. The lines between them are the background showing through. */
 .switch {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -41,9 +41,18 @@
   cursor: pointer;
 }
 
+/* An odd number of courses leaves no gap at the end. */
+.switch button:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 @media (min-width: 30rem) {
   .switch {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .switch button:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 }
 

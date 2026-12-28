@@ -22,8 +22,8 @@ const STEPS = [
     text: 'Trabajas casos y respondes cuestionarios. Cada respuesta trae su explicación.',
   },
   {
-    title: 'Ensaya con el simulador',
-    text: 'Respondes con reloj la misma cantidad de preguntas que tu examen, y revisas dónde te falta reforzar.',
+    title: 'Ponte a prueba al final',
+    text: 'En los cursos de certificación, un simulador con reloj y tantas preguntas como tu examen. En los de IA, una evaluación final.',
   },
 ]
 
@@ -41,8 +41,9 @@ export default function Inicio() {
           <div>
             <h1>El curso que te prepara para certificarte</h1>
             <p className={styles.heroText}>
-              PMP, CAPM, Scrum Master y AWS en español, clase a clase y a tu ritmo. Cada curso termina con un simulador
-              para que llegues al examen con práctica.
+              PMP, CAPM, Scrum Master y AWS en español, clase a clase y a tu ritmo, con un simulador al final
+              para que llegues al examen con práctica. Y si quieres usar la inteligencia artificial en tu trabajo, hay un
+              curso para cada nivel.
             </p>
             <div className="row">
               <Link className="btn btn-primary" to="/cursos">
@@ -58,8 +59,8 @@ export default function Inicio() {
       </section>
 
       <section aria-labelledby="cursos" className={`${styles.wrap} ${styles.section}`}>
-        <h2 id="cursos">Cursos de preparación</h2>
-        <p className="lead">Clases, casos, cuestionarios y simulador, todo en un mismo curso.</p>
+        <h2 id="cursos">Cursos</h2>
+        <p className="lead">Seis para preparar una certificación y tres de inteligencia artificial, uno por nivel.</p>
         <CourseCards />
       </section>
 

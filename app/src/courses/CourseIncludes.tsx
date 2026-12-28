@@ -1,6 +1,6 @@
 import { bankPhrase, capitalize } from '../lib/format'
 import styles from './Brochures.module.css'
-import { lessonCount, paceText, studyText, type CourseOutline } from './outlines'
+import { finalName, lessonCount, paceText, studyText, type CourseOutline } from './outlines'
 
 const ICONS = {
   classes: 'M5 2.5h7l4 4v11H5ZM12 2.5v4h4M8 10h5M8 13.5h5',
@@ -21,7 +21,7 @@ export default function CourseIncludes({ outline, bank }: { outline: CourseOutli
     ['time', studyText(outline)],
     ['files', `${outline.downloads} recursos descargables`],
     ['quizzes', capitalize(outline.quizzes)],
-    ['mockExam', `Simulador de ${outline.mockExam.questions} preguntas`],
+    ['mockExam', `${finalName(outline)} de ${outline.mockExam.questions} preguntas`],
     ...(bank === null ? [] : [['practice', capitalize(bankPhrase(bank))] as [keyof typeof ICONS, string]]),
     ['devices', 'Acceso en celular, tableta y computador'],
     ['forever', 'Clases y material para siempre'],

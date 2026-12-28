@@ -1,6 +1,6 @@
 # Sección Cursos
 
-La sección Cursos muestra seis cursos (PMP, CAPM, Scrum Master, y Cloud Practitioner, AI Practitioner y Solutions Architect de AWS) y las pruebas de práctica de cuatro certificaciones, y consume una API externa. El sitio sigue siendo estático.
+La sección Cursos muestra nueve cursos (PMP, CAPM, Scrum Master; Cloud Practitioner, AI Practitioner y Solutions Architect de AWS; y tres de inteligencia artificial, uno por nivel: `ia-n1`, `ia-n2` e `ia-n3`) y las pruebas de práctica de cuatro certificaciones, y consume una API externa. El sitio sigue siendo estático.
 
 ## Qué es público y qué no
 - **En este repositorio, que es público:** títulos de módulos, cantidades y avisos legales (`app/src/courses/outlines.ts`), y 3 preguntas de demostración por curso o certificación (`app/src/content/demoQuestions.ts`).
@@ -59,6 +59,13 @@ El paso donde quedó cada persona se guarda en su navegador. La clase completada
 - **Pruebas de práctica (`practice`):** 365 días desde el pago, compradas solas o incluidas en un curso. El texto usa `PRACTICE_DAYS` de `outlines.ts`; la fecha llega en `/api/me/access`, en `practice[].expiresAt`.
 - Al vencer, la certificación sale de `practice` y pasa a `expiredPractice: [{ certificationId, expiresAt }]`. Con eso el sitio explica qué venció y ofrece comprar de nuevo. Quien tiene el curso puede comprar las pruebas aparte: `/api/checkout` responde `ALREADY_ENROLLED` solo si siguen vigentes.
 - `/api/practice/:id/bank` rechaza las pruebas vencidas. Las rutas del curso no dependen de esa fecha.
+
+## Lanzamiento
+Mientras `GET /api/catalog` trae `promo: { name, endsAt, buy, pay }`, el sitio muestra la fecha de término y ofrece el 3x2 en `/paquetes`, y no muestra `bundles`. El sitio no calcula montos.
+
+- `product.priceClp` es lo que se cobra hoy y `product.afterPromoClp`, el precio desde `endsAt`. Los dos llegan solo con sesión. Sin `afterPromoClp`, el sitio no anuncia un precio posterior. Nunca se muestra tachado.
+- `practice[].questionCount` es la cantidad exacta de preguntas de una prueba suelta limitada. Con `promo` y sin ese dato, el sitio no dice cuántas son.
+- La cotización y el pago de varios cursos son los de «Paquetes de cursos», desde 2 cursos.
 
 ## Paquetes de cursos
 Varios cursos completos en un solo pago. Todo es opcional: si `GET /api/catalog` no trae `bundles`, el sitio no los menciona. Porcentajes, paquetes y precios se configuran en la API; el sitio no calcula ningún monto.

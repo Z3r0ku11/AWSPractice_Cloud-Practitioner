@@ -61,7 +61,14 @@ function Facts({ facts }: { facts: readonly Fact[] }) {
   )
 }
 
-function Simulator({ questions, minutes, children }: { questions: number; minutes: number | null; children: ReactNode }) {
+interface SimulatorProps {
+  questions: number
+  minutes: number | null
+  name?: string
+  children: ReactNode
+}
+
+function Simulator({ questions, minutes, name = 'un simulador', children }: SimulatorProps) {
   return (
     <section aria-labelledby="simulador" className={`ink ${styles.simulator}`}>
       <p className={styles.big} aria-hidden="true">
@@ -69,7 +76,7 @@ function Simulator({ questions, minutes, children }: { questions: number; minute
       </p>
       <div>
         <h2 id="simulador">
-          Incluye un simulador de {questions} preguntas{minutes === null ? '' : ` en ${minutes} minutos`}
+          Incluye {name} de {questions} preguntas{minutes === null ? '' : ` en ${minutes} minutos`}
         </h2>
         {children}
       </div>
@@ -96,7 +103,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const catalog = useCatalog(true)
   const access = useAccess()
   const bank = useBankTotal(outline.certificationId)
-  const { courseId, mockExam } = outline
+  const { courseId, mockExam, ownFinal } = outline
   const owned = access.status === 'ready' && access.courses.some((c) => c.courseId === courseId)
   const course = catalog.status === 'ready' ? catalog.data.courses.find((c) => c.courseId === courseId) : undefined
   const sample = course?.modules.flatMap((m) => m.lessons).find((l) => l.isSample && l.body)
@@ -104,7 +111,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
   const facts: Fact[] = [
     { value: outline.plan.sessions, label: 'sesiones' },
     { value: lessonCount(outline), label: 'clases' },
-    { value: mockExam.questions, label: 'preguntas en el simulador' },
+    { value: mockExam.questions, label: `preguntas en ${ownFinal ? 'la evaluación final' : 'el simulador'}` },
     ...(bank ? [{ value: bankFigure(bank), label: 'preguntas para practicar' }] : []),
   ]
 
@@ -133,6 +140,12 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               ))}
             </ul>
           </section>
+          {outline.needs && (
+            <section aria-labelledby="necesitas">
+              <h2 id="necesitas">Qué necesitas</h2>
+              <p>{outline.needs}</p>
+            </section>
+          )}
           <CourseIncludes outline={outline} bank={bank} />
           <section aria-labelledby="temario" className="stack">
             <h2 id="temario">Temario</h2>
@@ -181,9 +194,11 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             )}
           </section>
           {course && <GuideReferences outline={outline} lessons={course.modules.flatMap((m) => m.lessons)} />}
-          <Simulator questions={mockExam.questions} minutes={mockExam.minutes}>
+          <Simulator questions={mockExam.questions} minutes={mockExam.minutes} name={ownFinal ? 'una evaluación final' : undefined}>
             <p>
-              Ensayas con reloj, como el día del examen, y al terminar ves la explicación de cada pregunta.
+              {ownFinal
+                ? 'Respondes con reloj preguntas de los temas del curso, y al terminar ves la explicación de cada una.'
+                : 'Ensayas con reloj, como el día del examen, y al terminar ves la explicación de cada pregunta.'}
               {bank !== null && ` Aparte del simulador, el curso incluye ${bankPhrase(bank)} por tema.`}
             </p>
           </Simulator>
@@ -272,6 +287,12 @@ const AWS_GUIDE = {
   note: 'con enlaces a páginas gratuitas de AWS',
 } as const
 
+const IA_GUIDE = {
+  field: 'references',
+  name: 'la documentación oficial',
+  note: 'con enlaces a las páginas públicas de cada herramienta',
+} as const
+
 const DOCUMENTS: Record<string, string> = {
   'guia-saa-c03': 'Guía del examen SAA-C03',
   'temario-2023': 'Temario CAPM',
@@ -290,6 +311,7 @@ function sectionText(section: string, document?: string): string {
 }
 
 function referenceText({ name, part, document, section, page }: GuideReference): string {
+  if (document === 'Documentación oficial' && !section) return name
   const book = document ? (DOCUMENTS[document] ?? document) : part && (part === 'guia' ? 'La Guía' : 'El Estándar')
   // The sections of the exam outline are its domains and tasks, and the Scrum Guide has no numbers: the name may say it already.
   const place = !section || section === name || document?.startsWith('temario') ? '' : !book ? section : sectionText(section, document)
@@ -299,7 +321,7 @@ function referenceText({ name, part, document, section, page }: GuideReference):
 
 /** The course says where the official guide covers each topic: the total, and those of one topic as an example. */
 function GuideReferences({ outline, lessons }: { outline: CourseOutline; lessons: readonly Lesson[] }) {
-  const guide = (outline.accent === 'aws' ? [AWS_GUIDE] : GUIDES).find((g) => lessons.some((l) => l[g.field]?.length))
+  const guide = (outline.accent === 'aws' ? [AWS_GUIDE] : outline.accent === 'ia' ? [IA_GUIDE] : GUIDES).find((g) => lessons.some((l) => l[g.field]?.length))
   if (!guide) return null
   const lesson = lessons.find((l) => l[guide.field]?.length)
   const references = lesson?.[guide.field] ?? []
@@ -361,8 +383,8 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
   const owned = access.status === 'ready' && access.practice.includes(cert.id)
   const until = access.status === 'ready' ? access.practiceUntil[cert.id] : undefined
   const facts: Fact[] = [
-    ...(bank ? [{ value: bankFigure(bank), label: 'preguntas para practicar' }] : []),
-    ...(questions ? [{ value: questions, label: 'preguntas en el simulador' }] : []),
+    ...(bank ? [{ value: bankFigure(bank), label: limited ? 'preguntas en total' : 'preguntas para practicar' }] : []),
+    ...(questions && !limited ? [{ value: questions, label: 'preguntas en el simulador' }] : []),
     { value: cert.domains.length, label: 'dominios del examen' },
   ]
   return (

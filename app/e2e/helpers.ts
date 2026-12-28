@@ -94,6 +94,7 @@ export async function signInWithPractice(page: Page, certs: readonly string[], b
       json: { courses: [], practice: certs.map((certificationId) => ({ certificationId, expiresAt: null })) },
     }),
   )
+  await page.route('**/api/catalog', (route) => route.fulfill({ headers: CORS, json: { courses: [] } }))
   await page.route('**/api/practice/*/bank', (route) => {
     const certId = new URL(route.request().url()).pathname.split('/').at(-2)!
     const json = certs.includes(certId) ? bankOf(certId) : null

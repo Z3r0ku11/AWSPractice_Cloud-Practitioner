@@ -52,10 +52,21 @@ test('two courses are paid together without a struck price, and a changed price 
 test('courses that the person has do not count for the free one', async ({ page }) => {
   await open(page, '/#/paquetes?cursos=capm-101,pmp-201,sm-101', { courses: ['capm-101', 'clf-101', 'aif-101', 'saa-101'] })
   await expect(box(page).getByRole('listitem')).toHaveText(['PMP', 'Scrum Master'])
-  await expect(box(page)).not.toContainText('gratis')
-  await page.goto('/#/cursos')
+  await expect(box(page)).toContainText('Agrega 1 curso más y te sale gratis.')
+  await expect(box(page)).not.toContainText('1 curso gratis')
+})
+
+test('three for two is not offered to who has fewer than three courses left', async ({ page }) => {
+  await open(page, '/#/cursos', { enrolled: true, courses: ['capm-101', 'sm-101', 'clf-101', 'aif-101', 'saa-101', 'ia-n1'] })
   await expect(page.getByRole('complementary', { name: 'Lanzamiento' })).toContainText('Precio de lanzamiento')
   await expect(main(page)).not.toContainText('Lleva 3')
+})
+
+test('a course without a decided normal price does not announce one', async ({ page }) => {
+  await open(page, '/#/cursos/ia-n1')
+  const enrol = page.getByRole('complementary', { name: 'Inscripción' })
+  await expect(enrol).toContainText('Precio de lanzamiento hasta el 2 de febrero.')
+  await expect(enrol).not.toContainText('Desde el')
 })
 
 test('a course shows its launch price, its end and the price that follows, never as a struck one', async ({ page }) => {

@@ -66,6 +66,8 @@ const PACKAGES = [
   { packageId: 'ruta-aws', name: 'Ruta AWS', courseIds: ['clf-101', 'aif-101', 'saa-101'], fixed: 55990 },
   { packageId: 'todos', name: 'Colección completa', courseIds: Object.keys(PRICES), fixed: 159990 },
 ]
+/** Sold only during the launch: their normal price is not decided. */
+const LAUNCH_ONLY = { 'ia-n1': 'IA en la práctica, nivel 1', 'ia-n2': 'IA en la práctica, nivel 2', 'ia-n3': 'IA en la práctica, nivel 3' }
 const COURSE_CLP = 9990
 /** The launch: one price for every course, and one free of every three. */
 const PROMO = { name: 'Lanzamiento', endsAt: '2027-02-03T03:00:00Z', buy: 3, pay: 2 }
@@ -174,7 +176,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     api.calls.push({ method, path, body, auth })
     const signedIn = auth === `Bearer ${TOKEN}`
     if (path === '/api/catalog') {
-      const product = (productId: string, normal: number, launch = COURSE_CLP) => ({
+      const product = (productId: string, normal: number | undefined, launch = COURSE_CLP) => ({
         productId, active: true,
         ...(signedIn && (api.promo ? { priceClp: launch, afterPromoClp: normal } : { priceClp: normal })),
       })
@@ -183,6 +185,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
         courses: [
           { ...course, product: product('prod-pmp-201', several() ? PRICES[COURSE][1] : 79990) },
           ...(several() ? Object.entries(PRICES).slice(1).map(([courseId, [title, price]]) => ({ ...course, courseId, title, modules: [], product: product(`prod-${courseId}`, price) })) : []),
+          ...(api.promo ? Object.entries(LAUNCH_ONLY).map(([courseId, title]) => ({ ...course, courseId, title, modules: [], product: product(`prod-${courseId}`, undefined) })) : []),
         ],
         ...(api.promo && { promo: PROMO, bundles: null }),
         ...(api.bundles && {
@@ -218,7 +221,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     if (path === '/api/me/access') {
       return json({
-        courses: owned().map((courseId) => ({ courseId, title: PRICES[courseId][0], expiresAt: null })),
+        courses: owned().map((courseId) => ({ courseId, title: PRICES[courseId]?.[0] ?? courseId, expiresAt: null })),
         practice: [...api.practice, ...(api.enrolled && !api.practiceOver ? ['pmp-2026'] : [])].map((certificationId) => ({ certificationId, expiresAt: '2027-12-24T12:00:00Z' })),
         expiredPractice: api.practiceOver ? [{ certificationId: 'pmp-2026', expiresAt: '2025-12-24T12:00:00Z' }] : [],
       })
@@ -257,7 +260,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     const progress = { total: 2, completed: completed.size, ratio: completed.size / 2, completedIds: [...completed], lastLessonId: visited }
     if (path === '/api/campus/dashboard') {
-      return json({ courses: owned().map((courseId) => ({ courseId, title: PRICES[courseId][0], enrollment: { expiresAt: null, daysLeft: null, expiringSoon: false }, progress, continue: null, certificateId: null })) })
+      return json({ courses: owned().map((courseId) => ({ courseId, title: PRICES[courseId]?.[0] ?? courseId, enrollment: { expiresAt: null, daysLeft: null, expiringSoon: false }, progress, continue: null, certificateId: null })) })
     }
     if (!api.enrolled) return fail(403, 'NO_ACCESS', 'No tienes una matrícula vigente en este curso')
     // A course without a question bank in the site: its practice questions come with the block.

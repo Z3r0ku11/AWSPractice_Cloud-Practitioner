@@ -10,7 +10,7 @@ export function Grades({ grades: state }: Pick<SpaceData, 'grades'>) {
   if (state.status === 'error') return <ErrorNotice error={state.error} onRetry={state.retry} />
   if (state.status !== 'ready') return <p role="status">Cargando tus calificaciones…</p>
   const { grades } = state.data
-  if (grades.length === 0) return <p>Aquí verás tus cuestionarios y simuladores cuando entregues el primero.</p>
+  if (grades.length === 0) return <p>Aquí verás tus cuestionarios y evaluaciones cuando entregues el primero.</p>
   const topics = weakTopics(grades)
   const review = toReview(grades)
   const courses = [...new Map(grades.map((g) => [g.courseId, g.courseTitle]))]

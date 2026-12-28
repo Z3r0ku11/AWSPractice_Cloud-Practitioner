@@ -10,7 +10,7 @@ export function Certificates({ me }: Pick<SpaceData, 'me'>) {
   if (me.status === 'error') return <ErrorNotice error={me.error} onRetry={me.retry} />
   if (me.status !== 'ready') return <p role="status">Cargando tus certificados…</p>
   const valid = me.data.certificates.filter((c) => c.status === 'VALID')
-  if (valid.length === 0) return <p>Aquí quedará el certificado de cada curso cuando apruebes su simulador final.</p>
+  if (valid.length === 0) return <p>Aquí quedará el certificado de cada curso cuando apruebes su evaluación final.</p>
   return (
     <ul className={space.records}>
       {valid.map((c) => (

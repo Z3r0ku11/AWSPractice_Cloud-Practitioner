@@ -78,6 +78,37 @@ const DRAWINGS: Record<string, Shape> = {
     ],
     filled: [23, 17.5, 7.5],
   },
+  // A question to an assistant.
+  'ia-n1': {
+    lines: 'M18 13H46A7 7 0 0 1 53 20V37A7 7 0 0 1 46 44H31L21 52.5V44H18A7 7 0 0 1 11 37V20A7 7 0 0 1 18 13Z',
+    open: [
+      [20, 28.5, 3],
+      [30, 28.5, 3],
+    ],
+    filled: [42, 28.5, 5.5],
+  },
+  // One wheel that moves the rest of the work.
+  'ia-n2': {
+    lines: 'M32 24.5V19M32 39.5V45M25.5 28.3 20.8 25.5M38.5 35.7 43.2 38.5M38.5 28.3 43.2 25.5M25.5 35.7 20.8 38.5',
+    open: [
+      [32, 14.5, 4.5],
+      [32, 49.5, 4.5],
+      [16.8, 23.2, 4.5],
+      [47.2, 23.2, 4.5],
+      [16.8, 40.8, 4.5],
+      [47.2, 40.8, 4.5],
+    ],
+    filled: [32, 32, 7.5],
+  },
+  // Code around the pieces of a system.
+  'ia-n3': {
+    lines: 'M20 18 9.5 32 20 46M44 18 54.5 32 44 46M32 20.5V24.5M32 39.5V43.5',
+    open: [
+      [32, 15, 5.5],
+      [32, 49, 5.5],
+    ],
+    filled: [32, 32, 7.5],
+  },
 }
 
 /** A certification and its course share the emblem. */

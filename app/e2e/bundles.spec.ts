@@ -97,7 +97,7 @@ test('a changed price is shown before paying, and a rejected payment keeps the c
 
 test('without bundles in the API the site does not mention them', async ({ page }) => {
   await open(page, '/', { bundles: false })
-  await expect(page.getByRole('heading', { name: 'Cursos de preparación' })).toBeVisible()
+  await expect(page.getByRole('main').getByRole('heading', { name: 'Cursos', exact: true })).toBeVisible()
   await expect(page.getByText('$79.990')).toBeVisible()
   expect(await plain(page)).not.toMatch(/paquete/i)
   await page.goto('/#/cursos/pmp-201')

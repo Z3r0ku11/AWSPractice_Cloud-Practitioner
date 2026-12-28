@@ -39,6 +39,7 @@
   --color-accent-aws: #0a7285;
   --color-accent-pmp: #8c2f63;
   --color-accent-scrum: #8a5300;
+  --color-accent-ia: #5a47ab;
   --color-bar: #0a7285;
   --color-bar-track: #d5e0e3;
   --color-ok-bg: #d9f0df;
@@ -73,6 +74,7 @@
   --color-accent-aws: #6ccbdb;
   --color-accent-pmp: #f0a3ca;
   --color-accent-scrum: #f2b95f;
+  --color-accent-ia: #bcaef7;
   --color-bar: #6ccbdb;
   --color-bar-track: #2b454c;
   --color-ok-bg: #133a22;
@@ -107,6 +109,7 @@
     --color-accent-aws: #6ccbdb;
     --color-accent-pmp: #f0a3ca;
     --color-accent-scrum: #f2b95f;
+    --color-accent-ia: #bcaef7;
     --color-bar: #6ccbdb;
     --color-bar-track: #2b454c;
     --color-ok-bg: #133a22;

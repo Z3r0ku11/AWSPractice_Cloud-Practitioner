@@ -204,6 +204,21 @@ describe('AWS courses', () => {
   })
 })
 
+describe('artificial intelligence courses', () => {
+  it('say what they include and never call their final test an exam', async () => {
+    stubBanks({}, { access: null })
+    renderAt('/cursos/ia-n3')
+    expect(await screen.findByRole('heading', { level: 1, name: 'IA en la práctica 3: Construir' })).toBeInTheDocument()
+    expect(screen.getByRole('region', { name: 'Este curso incluye' })).toHaveTextContent(
+      /9 clases de 26 a 35 minutos.*Unas 6 horas.*12 recursos descargables.*Evaluación final de 20 preguntas.*Certificado del curso \(no oficial\)/,
+    )
+    expect(screen.getByText(/9 sesiones de menos de 1 hora, más una evaluación final de 30 minutos/)).toBeInTheDocument()
+    expect(screen.getByRole('region', { name: 'Qué necesitas' })).toHaveTextContent(/Python/)
+    expect(screen.getByText(/no preparan para una certificación oficial/)).toBeInTheDocument()
+    expect(screen.getByRole('main')).not.toHaveTextContent(/simulador|examen|\$/i)
+  })
+})
+
 describe('a question with two right answers', () => {
   const question = {
     questionId: 'q', type: 'multiple' as const, stem: '¿Qué números son pares? (Elige dos)', domain: 'General', answer: null, explanation: 'Explicación inventada.',

@@ -11,10 +11,12 @@ export interface CourseOutline {
   courseId: string
   title: string
   exam: string
-  accent: 'aws' | 'pmp' | 'scrum'
+  accent: 'aws' | 'pmp' | 'scrum' | 'ia'
   summary: string
   /** Exam or guide in force that the content follows, checked on its official page. */
   basis: string
+  /** What to know or have before starting, if anything. */
+  needs?: string
   /** What the person will be able to do, in a few lines. */
   learn: readonly string[]
   modules: readonly { title: string; lessons: number; minutes: number }[]
@@ -30,6 +32,8 @@ export interface CourseOutline {
   /** Suggested plan. A session takes up to two hours, or `sessionLength`, but for a longer mock exam. */
   plan: { sessions: number; weeks: number; perWeek: number | string; sessionLength?: string }
   mockExam: { questions: number; minutes: number }
+  /** The course prepares for no outside exam: `mockExam` is its own final test, and the site does not call it an exam simulator. */
+  ownFinal?: boolean
   /** Files that the student can download: `recursos.json` of the course. */
   downloads: number
   notices: readonly string[]
@@ -608,6 +612,183 @@ const AWS_NOTICES: CourseOutline['notices'] = [
   'La duración es una estimación de estudio.',
 ]
 
+const IA1_TOPICS: CourseOutline['topics'] = {
+  'ia-101-c01': [
+    'Una familia, no una sola cosa',
+    'Aprender y después trabajar',
+    'Cómo llegamos hasta aquí',
+    'Un becario brillante y sin memoria',
+    'Tu primer encargo',
+  ],
+  'ia-101-c02': [
+    'Tokens: las piezas del texto',
+    'Contexto: lo que cabe sobre la mesa',
+    'De completar frases a conversar',
+    'Por qué inventa y cuándo razona',
+  ],
+  'ia-101-c03': [
+    'Modelo, producto y plan',
+    'Quién es quién',
+    'Elegir con una prueba y no con una opinión',
+    '¿Pagar o no pagar?',
+    'Antes de escribir: cinco ajustes',
+  ],
+  'ia-101-c04': [
+    'Las seis piezas',
+    'Contexto en su punto',
+    'Ordenar la entrada y la salida',
+    'Corregir es parte del encargo',
+  ],
+  'ia-101-c05': [
+    'Con ejemplos o sin ellos',
+    'Pensar por pasos',
+    'Explorar caminos',
+    'Criticar, mejorar y ordenar',
+    'Instrucciones que escriben instrucciones',
+  ],
+  'ia-101-c06': [
+    'Cazar respuestas inventadas',
+    'Sesgos: lo que el modelo da por normal',
+    'Datos personales y secretos',
+    '¿De quién es lo que creó la IA?',
+    'Cuánto revisar',
+  ],
+  'ia-101-c07': [
+    'Tres maneras de buscar',
+    'Encargar una investigación',
+    'Preguntar a tus documentos',
+    'Estudiar de verdad',
+  ],
+  'ia-101-c08': [
+    'Elegir las tareas',
+    'Correo y reuniones',
+    'Planificar y decidir',
+    'Tu biblioteca de instrucciones',
+    '¿Ganaste tiempo?',
+  ],
+}
+const IA2_TOPICS: CourseOutline['topics'] = {
+  'ia-201-c01': [
+    'Cómo nace una imagen',
+    'Describir como quien dirige una foto',
+    'Editar en vez de rezar',
+    'Elegir herramienta y leer la licencia',
+    'Una herramienta que ya no está',
+  ],
+  'ia-201-c02': [
+    'Pensar en tomas',
+    'Dirigir el movimiento',
+    'Voz, música y subtítulos',
+    '¿Generar o grabar?',
+  ],
+  'ia-201-c03': [
+    'El brief: una página que ahorra veinte',
+    'Una voz reconocible',
+    'Una idea, varios canales',
+    'Probar, revisar y publicar',
+  ],
+  'ia-201-c04': [
+    'Primero, una planilla sana',
+    'Fórmulas en español corriente',
+    'IA dentro de las celdas',
+    'De la pregunta a la respuesta',
+  ],
+  'ia-201-c05': [
+    'Tres capas que no se mezclan',
+    'La plantilla',
+    'Asistentes dentro del documento',
+    'El control antes de enviar',
+  ],
+  'ia-201-c06': [
+    'Qué cambió en diciembre de 2026',
+    'Anatomía de una habilidad',
+    'Crearla y probarla',
+    'Compartir con cuidado',
+  ],
+  'ia-201-c07': [
+    'El proceso antes que la herramienta',
+    'Zapier y Make',
+    'APIs y webhooks, sin miedo',
+    'Que no se te escape de las manos',
+  ],
+  'ia-201-c08': [
+    'Qué es un agente',
+    'Diseñar el encargo',
+    'Autonomía por etapas',
+    'Cuando el texto trae una trampa',
+    '¿Está haciendo un buen trabajo?',
+  ],
+}
+const IA3_TOPICS: CourseOutline['topics'] = {
+  'ia-301-c01': [
+    'Tres maneras de trabajar',
+    'Crear y modificar',
+    'Depurar, probar y documentar',
+    'Git: volver atrás sin drama',
+    'Lo que revisas antes de confiar',
+  ],
+  'ia-301-c02': [
+    'Antes de escribir código',
+    'La primera llamada',
+    'Respuestas que un programa entiende',
+    'Cuando algo falla',
+  ],
+  'ia-301-c03': [
+    'La idea',
+    'Fragmentos y vectores',
+    'Buscar bien',
+    'Responder con las fuentes',
+    'Dónde se rompe',
+  ],
+  'ia-301-c04': [
+    'Qué resuelve una biblioteca',
+    'Herramientas',
+    'Memoria',
+    'El caso completo',
+  ],
+  'ia-301-c05': [
+    'Dibujar un asistente',
+    'El final de Flowise',
+    'Preguntas de prueba',
+    'Quién pone la nota',
+    'Publicar sin sustos',
+  ],
+  'ia-301-c06': [
+    'Memoria en una secuencia',
+    'Práctica: inventar nombres',
+    'Dos redes en competencia',
+    'Qué las reemplazó',
+  ],
+  'ia-301-c07': [
+    'Cuándo conviene',
+    'Los ejemplos mandan',
+    'LoRA y QLoRA',
+    'Antes y después',
+  ],
+  'ia-301-c08': [
+    'De completar a ayudar',
+    'El modelo que aprende a puntuar',
+    'DPO: ir directo a los pares',
+    'Recompensas con reglas',
+  ],
+  'ia-301-c09': [
+    'Qué ofrecer',
+    'Diagnosticar y proponer',
+    'Precio y piloto',
+    'Acuerdos y boletas',
+    'Tu proyecto final',
+  ],
+}
+export const IA_MARKS = 'ChatGPT, Claude, Gemini y los demás nombres de productos son marcas de sus dueños, que no patrocinan ni respaldan los cursos.'
+export const IA_OWN = 'Los cursos de IA no preparan para una certificación oficial.'
+const IA_NOTICES = [
+  `Curso independiente. ${IA_MARKS}`,
+  `${IA_OWN} El certificado es del curso.`,
+  'Las herramientas de IA cambian varias veces al año y algunas tienen planes de pago, que no están incluidos.',
+  'Textos, casos, figuras y preguntas originales.',
+  'La duración es una estimación de estudio.',
+]
+
 export const outlines: readonly CourseOutline[] = [
   {
     courseId: 'pmp-201',
@@ -819,6 +1000,99 @@ export const outlines: readonly CourseOutline[] = [
     practice: [],
     practiceSold: 'saa-c03',
   },
+  {
+    courseId: 'ia-n1',
+    title: 'IA en la práctica 1: Usar',
+    exam: 'IA 1: Usar',
+    accent: 'ia',
+    ownFinal: true,
+    summary: 'Para quienes quieren trabajar mejor con asistentes como ChatGPT, Claude o Gemini. No exige experiencia previa.',
+    basis: 'un temario propio, con las herramientas comprobadas en sus páginas oficiales',
+    needs: 'Un computador o teléfono con internet y una cuenta gratuita en un asistente. Todas las actividades se pueden hacer sin pagar un plan.',
+    learn: [
+      'Explicar con palabras simples cómo funciona un asistente y por qué se equivoca.',
+      'Elegir una herramienta y un plan según tu tarea.',
+      'Escribir instrucciones claras y corregir hasta obtener lo que necesitas.',
+      'Comprobar respuestas y cuidar datos personales y derechos.',
+      'Investigar, estudiar y organizar tu día con IA.',
+    ],
+    modules: [
+      { title: 'Conocer la herramienta', lessons: 4, minutes: 91 },
+      { title: 'Trabajar con criterio', lessons: 4, minutes: 97 },
+    ],
+    topics: IA1_TOPICS,
+    method: 'Cada clase explica sus temas con ejemplos, figuras y actividades. Dos sesiones suman un caso. Al final están los cuestionarios y la evaluación final.',
+    quizzes: 'cuestionarios al final del curso',
+    hours: 4.2,
+    lessonMinutes: [21, 25],
+    plan: { sessions: 8, weeks: 4, perWeek: 2, sessionLength: 'menos de 1 hora' },
+    mockExam: { questions: 20, minutes: 30 },
+    downloads: 10,
+    notices: IA_NOTICES,
+    practice: [],
+  },
+  {
+    courseId: 'ia-n2',
+    title: 'IA en la práctica 2: Crear y automatizar',
+    exam: 'IA 2: Crear',
+    accent: 'ia',
+    ownFinal: true,
+    summary: 'Para quienes ya usan un asistente y quieren producir contenido y automatizar tareas. No exige programar.',
+    basis: 'un temario propio, con las herramientas comprobadas en sus páginas oficiales',
+    needs: 'Haber hecho el nivel 1 o usar un asistente con soltura. Las actividades principales se hacen con planes gratuitos, y las que piden un plan de pago traen una alternativa.',
+    learn: [
+      'Crear imágenes, video y voz con intención, y con los permisos en regla.',
+      'Preparar una campaña completa a partir de un brief.',
+      'Analizar planillas y armar informes sin copiar cifras a mano.',
+      'Crear un asistente a medida y probarlo antes de compartirlo.',
+      'Automatizar un proceso y poner límites a un agente.',
+    ],
+    modules: [
+      { title: 'Crear', lessons: 4, minutes: 112 },
+      { title: 'Automatizar', lessons: 4, minutes: 111 },
+    ],
+    topics: IA2_TOPICS,
+    method: 'Cada clase explica sus temas con ejemplos, figuras y actividades. Dos sesiones suman un caso. Al final están los cuestionarios y la evaluación final.',
+    quizzes: 'cuestionarios al final del curso',
+    hours: 4.8,
+    lessonMinutes: [24, 31],
+    plan: { sessions: 8, weeks: 4, perWeek: 2, sessionLength: 'menos de 1 hora' },
+    mockExam: { questions: 20, minutes: 30 },
+    downloads: 10,
+    notices: IA_NOTICES,
+    practice: [],
+  },
+  {
+    courseId: 'ia-n3',
+    title: 'IA en la práctica 3: Construir',
+    exam: 'IA 3: Construir',
+    accent: 'ia',
+    ownFinal: true,
+    summary: 'Para quienes quieren crear sus propios asistentes con código y entender cómo se ajusta un modelo.',
+    basis: 'un temario propio, con las herramientas comprobadas en sus páginas oficiales',
+    needs: 'Haber hecho los niveles 1 y 2, o una experiencia equivalente, y saber qué es una variable y una función. Un computador con Python o un cuaderno en la nube. Algunas prácticas usan una API de pago por uso, que no está incluida.',
+    learn: [
+      'Programar con ayuda de un copiloto y revisar lo que escribe.',
+      'Conectar un programa a un modelo de lenguaje.',
+      'Crear un chatbot que responde con tus documentos.',
+      'Medir la calidad de un asistente antes de publicarlo.',
+      'Entender las RNN, las GAN y el ajuste de modelos con prácticas pequeñas.',
+    ],
+    modules: [
+      { title: 'Construir asistentes', lessons: 5, minutes: 159 },
+      { title: 'Modelos propios y oficio', lessons: 4, minutes: 119 },
+    ],
+    topics: IA3_TOPICS,
+    method: 'Cada clase explica sus temas con ejemplos, figuras y actividades. Dos sesiones suman un caso. Al final están los cuestionarios y la evaluación final.',
+    quizzes: 'cuestionarios al final del curso',
+    hours: 5.8,
+    lessonMinutes: [26, 35],
+    plan: { sessions: 9, weeks: 4, perWeek: '2 o 3', sessionLength: 'menos de 1 hora' },
+    mockExam: { questions: 20, minutes: 30 },
+    downloads: 12,
+    notices: IA_NOTICES,
+    practice: [],
+  },
 ]
 
 export const outlineOf = (courseId: string) => outlines.find((o) => o.courseId === courseId)
@@ -837,9 +1111,12 @@ export const rhythmText = ({ plan }: CourseOutline) => `${plan.weeks} semanas, $
 const hoursText = (minutes: number) =>
   minutes % 60 ? `${minutes} minutos` : `${minutes / 60} ${minutes === 60 ? 'hora' : 'horas'}`
 
+/** "Simulador", or "Evaluación final" when the course prepares for no outside exam. */
+export const finalName = ({ ownFinal }: CourseOutline) => (ownFinal ? 'Evaluación final' : 'Simulador')
+
 /** "15 sesiones de hasta 2 horas, más un simulador de 4 horas" */
-export const sessionsText = ({ plan, mockExam }: CourseOutline) =>
-  `${plan.sessions} sesiones de ${plan.sessionLength ?? 'hasta 2 horas'}${plan.sessionLength || mockExam.minutes > 120 ? `, más un simulador de ${hoursText(mockExam.minutes)}` : ''}`
+export const sessionsText = ({ plan, mockExam, ownFinal }: CourseOutline) =>
+  `${plan.sessions} sesiones de ${plan.sessionLength ?? 'hasta 2 horas'}${plan.sessionLength || mockExam.minutes > 120 ? `, más ${ownFinal ? 'una evaluación final' : 'un simulador'} de ${hoursText(mockExam.minutes)}` : ''}`
 
 /** "Clases de 4 a 8 minutos" */
 export const paceText = (o: CourseOutline) => `Clases de ${o.lessonMinutes[0]} a ${o.lessonMinutes[1]} minutos`
