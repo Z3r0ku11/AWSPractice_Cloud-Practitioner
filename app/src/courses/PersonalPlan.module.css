@@ -10,6 +10,10 @@
   margin: 0;
 }
 
+.form h3 {
+  margin-bottom: var(--space-2);
+}
+
 .form > :global(.field) {
   align-items: flex-start;
   margin: 0;

@@ -381,6 +381,11 @@ progress::-moz-progress-bar {
   color: var(--color-ok-fg);
 }
 
+.badge-bad {
+  background: var(--color-bad-bg);
+  color: var(--color-bad-fg);
+}
+
 .badge-warn {
   background: var(--color-warn-bg);
   color: var(--color-warn-fg);

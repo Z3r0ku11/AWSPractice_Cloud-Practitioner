@@ -30,7 +30,7 @@
 }
 
 .rhythm {
-  margin: var(--space-5) 0 0;
+  margin: var(--space-5) 0 var(--space-2);
   color: var(--color-mark);
   font-family: var(--font-display);
   font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem);
@@ -96,6 +96,14 @@
 
 .domains.domains {
   padding: var(--space-2) var(--space-5);
+}
+
+.domains.domains li {
+  flex-wrap: nowrap;
+}
+
+.domains strong {
+  flex-shrink: 0;
 }
 
 .domains li:last-child {

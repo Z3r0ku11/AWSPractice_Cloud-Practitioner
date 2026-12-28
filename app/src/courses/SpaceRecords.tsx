@@ -43,7 +43,7 @@ export function Orders({ me }: Pick<SpaceData, 'me'>) {
             <div>
               <p className={space.name}>{orderName(o)}</p>
               <p className="muted">
-                {formatDate(o.createdAt)} · Orden {o.buyOrder}
+                {formatDate(o.createdAt)} · Orden <span className={space.order}>{o.buyOrder}</span>
               </p>
             </div>
             <span className={ORDER_STATUS[o.status]?.badge ?? 'badge'}>{ORDER_STATUS[o.status]?.label ?? o.status}</span>

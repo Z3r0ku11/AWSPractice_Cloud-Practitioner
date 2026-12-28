@@ -67,8 +67,12 @@ function SideIndex({ lessonId, children }: { lessonId: string; children: ReactNo
   useEffect(() => {
     const item = side.current?.querySelector('[aria-current="page"]')
     if (!side.current || !item) return
-    const offset = item.getBoundingClientRect().top - side.current.getBoundingClientRect().top
-    side.current.scrollTop += offset - side.current.clientHeight / 3
+    const topOf = (e: Element) => e.getBoundingClientRect().top - side.current!.getBoundingClientRect().top
+    const target = topOf(item) - side.current.clientHeight / 3
+    // Stops where a row starts, so that nothing shows half cut under the heading.
+    const heading = side.current.querySelector('h2')?.getBoundingClientRect().height ?? 0
+    const starts = [...side.current.querySelectorAll('summary, li')].filter((e) => e.clientHeight > 0).map((e) => topOf(e) - heading)
+    side.current.scrollTop += Math.max(...starts.filter((y) => y <= target), -side.current.scrollTop)
   }, [lessonId])
   return (
     <aside ref={side} className={styles.side} aria-labelledby="contenido">

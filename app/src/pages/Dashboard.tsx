@@ -201,7 +201,9 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
               {domains.map((d) => (
                 <tr key={d.domainId}>
                   <th scope="row">
-                    {d.domainId === d.name ? d.name : `${d.domainId} · ${d.name}`}
+                    {/* AWS numbers its domains (D1); the PMP ones only have an internal id. */}
+                    {/^D\d/.test(d.domainId) && d.domainId !== d.name && `${d.domainId} · `}
+                    {d.name}
                     {d.weightPercent !== null && <span className="muted"> (peso {d.weightPercent} %)</span>}
                   </th>
                   <td>{d.metrics.total}</td>

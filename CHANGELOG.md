@@ -1,4 +1,7 @@
 # Changelog
+## Unreleased - Detalles visuales
+- Pie de página en dos columnas en teléfono, códigos internos fuera del panel de PMP, pagos rechazados en rojo, lista de clases sin filas cortadas y separaciones parejas en fichas, plan y contacto.
+
 ## Unreleased - Ingreso con Google, Microsoft y administración
 - Un botón para Google y otro para Microsoft, que van directo a cada proveedor, y un enlace aparte para administración.
 

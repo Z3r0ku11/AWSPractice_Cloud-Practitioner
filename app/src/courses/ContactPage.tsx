@@ -98,7 +98,7 @@ export default function ContactPage() {
           <button type="submit" className="btn btn-primary" disabled={state === 'sending'}>
             {state === 'sending' ? 'Enviando…' : 'Enviar mensaje'}
           </button>
-          <p className="muted">Usamos tus datos solo para responder este mensaje.</p>
+          <p className={`muted ${styles.privacy}`}>Usamos tus datos solo para responder este mensaje.</p>
         </form>
       ) : (
         <p className="notice">El formulario aún no está disponible.</p>
