@@ -49,7 +49,7 @@ export function Receipt({ orderId }: { orderId: string }) {
       {state.status === 'error' &&
         (state.error.code === 'RECEIPT_NOT_FOUND' ? (
           <p className="notice notice-info">
-            No encontramos ese comprobante en tu cuenta. Solo las compras pagadas tienen uno. Si pagaste y no aparece, <Link to="/contacto">escríbenos</Link>.
+            No encontramos ese comprobante en tu cuenta. Solo las inscripciones pagadas tienen uno. Si pagaste y no aparece, <Link to="/contacto">escríbenos</Link>.
           </p>
         ) : (
           <ErrorNotice error={state.error} onRetry={state.retry} />
@@ -68,7 +68,7 @@ function Details({ receipt }: { receipt: ReceiptResponse }) {
   const facts: [string, string | undefined][] = [
     ['Orden', buyOrder],
     ['Fecha de pago', formatDate(paidAt)],
-    ['Comprador', buyer.name],
+    ['Titular', buyer.name],
     ['Correo', buyer.email],
     ['Medio de pago', card.join(' · ')],
     ['Código de autorización', payment.authorizationCode],
@@ -76,7 +76,7 @@ function Details({ receipt }: { receipt: ReceiptResponse }) {
   return (
     <section className="card" aria-labelledby="comprobante">
       <div className={space.receiptHead}>
-        <h2 id="comprobante">Comprobante de compra</h2>
+        <h2 id="comprobante">Comprobante de inscripción</h2>
         <span className={ORDER_STATUS[status].badge}>{ORDER_STATUS[status].label}</span>
       </div>
       {(payment.simulated || coursesConfig.simulatedLogin) && <p className="notice notice-info">Pago simulado: no se cobró dinero.</p>}
@@ -91,7 +91,7 @@ function Details({ receipt }: { receipt: ReceiptResponse }) {
             ),
         )}
       </dl>
-      <h3>Lo que compraste</h3>
+      <h3>Lo que incluye</h3>
       <ul className={space.lines}>
         {items.map((item) => (
           <li key={item.name}>
@@ -114,7 +114,7 @@ function Details({ receipt }: { receipt: ReceiptResponse }) {
       )}
       {noWithdrawal && (
         <p>
-          {noWithdrawal.text} Lo aceptaste el {formatDate(noWithdrawal.acceptedAt)}. <Link to="/condiciones">Condiciones de compra</Link>
+          {noWithdrawal.text} Lo aceptaste el {formatDate(noWithdrawal.acceptedAt)}. <Link to="/condiciones">Condiciones de inscripción</Link>
         </p>
       )}
       <p>

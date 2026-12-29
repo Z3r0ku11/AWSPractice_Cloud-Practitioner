@@ -2,9 +2,9 @@ import { expect, test } from '@playwright/test'
 import { acceptTerms, fakeCoursesApi } from './courses-api'
 
 for (const [what, route, button] of [
-  ['one course', 'cursos/pmp-201', 'Comprar curso'],
-  ['several courses', 'paquetes?cursos=pmp-201,sm-101,ia-n1', 'Comprar 3 cursos'],
-  ['practice tests', 'certificaciones/clf-c02', 'Comprar pruebas'],
+  ['one course', 'cursos/pmp-201', 'Inscribirme en el curso'],
+  ['several courses', 'paquetes?cursos=pmp-201,sm-101,ia-n1', 'Inscribirme en 3 cursos'],
+  ['practice tests', 'certificaciones/clf-c02', 'Inscribirme en las pruebas'],
 ]) test(`${what}: nothing is paid until the buyer accepts that there is no right of withdrawal`, async ({ page }) => {
   const api = await fakeCoursesApi(page, { promo: true })
   await page.goto('/')
@@ -33,8 +33,8 @@ for (const [what, route, button] of [
 test('the conditions of purchase are in the footer and in the questions of the home page', async ({ page }) => {
   await page.goto('/')
   await page.getByText('¿Puedo arrepentirme y pedir la devolución?').click()
-  await page.getByRole('main').getByRole('link', { name: 'condiciones de compra' }).click()
+  await page.getByRole('main').getByRole('link', { name: 'condiciones de inscripción' }).click()
   await expect(page.getByRole('heading', { name: 'Sin derecho a retracto' })).toBeVisible()
-  await expect(page).toHaveTitle(/Condiciones de compra/)
-  await expect(page.getByRole('navigation', { name: 'Pie de página' }).getByRole('link', { name: 'Condiciones de compra' })).toBeVisible()
+  await expect(page).toHaveTitle(/Condiciones de inscripción/)
+  await expect(page.getByRole('navigation', { name: 'Pie de página' }).getByRole('link', { name: 'Condiciones de inscripción' })).toBeVisible()
 })

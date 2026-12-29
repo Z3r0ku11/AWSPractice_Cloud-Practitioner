@@ -61,7 +61,7 @@ export default function BuyButton({ purchase, home, label, onPriceChanged }: Pro
     <>
       <p className={styles.warning}>{NO_WITHDRAWAL}</p>
       <p className={styles.small}>
-        {NO_REFUND} {OTHER_RIGHTS} <Link to="/condiciones">Condiciones de compra</Link>
+        {NO_REFUND} {OTHER_RIGHTS} <Link to="/condiciones">Condiciones de inscripción</Link>
       </p>
       <label className={styles.accept}>
         <input

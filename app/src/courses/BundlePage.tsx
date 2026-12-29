@@ -59,7 +59,7 @@ function Builder({ catalog, promo, sale }: { catalog: CatalogResponse; promo: Pr
     setPicked(address)
   }
   const chosen = parseCourses(picked, free)
-  const boxTitle = promo ? 'Tu compra' : 'Tu paquete'
+  const boxTitle = promo ? 'Tu selección' : 'Tu paquete'
   const [arrivedReady] = useState(chosen.length >= minCourses(sale.tiers))
 
   const choose = (courseIds: readonly string[]) => {
@@ -84,7 +84,7 @@ function Builder({ catalog, promo, sale }: { catalog: CatalogResponse; promo: Pr
         )}
         <section aria-labelledby="armar">
           <h2 id="armar">{promo ? 'Elige tus cursos' : 'Arma tu paquete'}</h2>
-          <p>{promo ? `De cada ${promo.buy} cursos que llevas, uno es gratis.` : [...sale.tiers].sort((a, b) => a.minCourses - b.minCourses).map((t) => `Desde ${plural(t.minCourses)}: ${t.discountPercent}\u00a0%`).join(' · ')}</p>
+          <p>{promo ? `De cada ${promo.buy} cursos que llevas, uno va sin costo.` : [...sale.tiers].sort((a, b) => a.minCourses - b.minCourses).map((t) => `Desde ${plural(t.minCourses)}: ${t.discountPercent}\u00a0%`).join(' · ')}</p>
           <fieldset className="field">
             <legend>Cursos</legend>
             {onSale.map(({ courseId, title, product }) => {
@@ -109,21 +109,21 @@ function Builder({ catalog, promo, sale }: { catalog: CatalogResponse; promo: Pr
         <section aria-labelledby="reglas">
           <h2 id="reglas">Qué incluye</h2>
           <ul>
-            <li>Los cursos completos, para siempre, con un solo pago. Puedes empezar por el que quieras.</li>
-            <li>El curso PMP trae sus pruebas de práctica por {PRACTICE_DAYS} días desde el pago. Las de AWS se compran aparte.</li>
+            <li>Los cursos completos, para siempre, en una sola inscripción. Puedes empezar por el que quieras.</li>
+            <li>El curso PMP trae sus pruebas de práctica por {PRACTICE_DAYS} días desde tu inscripción. Las de AWS van aparte.</li>
             {promo ? (
               <>
                 <li>
-                  Precio de lanzamiento y {promo.buy}x{promo.pay} hasta el {lastDay(promo)}, hora de Chile.
+                  Valor de lanzamiento y {promo.buy}x{promo.pay} hasta el {lastDay(promo)}, hora de Chile.
                 </li>
                 <li>
-                  El {promo.buy}x{promo.pay} vale para cursos completos en una misma compra. Los que ya tienes no se cobran ni se cuentan.
+                  El {promo.buy}x{promo.pay} vale para cursos completos en una misma inscripción. Los que ya tienes no se cobran ni se cuentan.
                 </li>
               </>
             ) : (
-              <li>El descuento depende de los cursos que compras juntos. Los que ya tienes no se cobran ni se cuentan.</li>
+              <li>El descuento depende de los cursos que eliges juntos. Los que ya tienes no se cobran ni se cuentan.</li>
             )}
-            <li>No se suma a otras ofertas ni rebaja compras anteriores.</li>
+            <li>No se suma a otras ofertas ni rebaja inscripciones anteriores.</li>
           </ul>
         </section>
       </div>
@@ -140,8 +140,8 @@ function Builder({ catalog, promo, sale }: { catalog: CatalogResponse; promo: Pr
 /** What is missing for the next free course. */
 function promoText(promo: Promo, count: number, available: number) {
   const missing = toNextFree(promo, count, available)
-  if (missing === undefined) return 'Agrega otro curso para pagarlos juntos.'
-  return missing === 1 ? 'Agrega 1 curso más y te sale gratis.' : `Con ${plural(missing)} más, ${freeCourses(promo, count) > 0 ? 'otro' : 'uno'} te sale gratis.`
+  if (missing === undefined) return 'Agrega otro curso para inscribirte en ambos a la vez.'
+  return missing === 1 ? 'Agrega 1 curso más sin costo.' : `Con ${plural(missing)} más, ${freeCourses(promo, count) > 0 ? 'otro' : 'uno'} va sin costo.`
 }
 
 interface TotalProps {
@@ -160,7 +160,7 @@ function Total({ promo, sale, chosen, available }: TotalProps) {
   const next = nextTier(sale.tiers, chosen.length, available)
   const [changed, setChanged] = useState<string | null>(null)
 
-  if (available < least) return <p>Ya tienes casi todos los cursos. {promo ? 'No quedan más para comprar juntos.' : 'No quedan suficientes para un paquete.'}</p>
+  if (available < least) return <p>Ya tienes casi todos los cursos. {promo ? 'No quedan más para elegir juntos.' : 'No quedan suficientes para un paquete.'}</p>
   if (!enough) {
     return (
       <>
@@ -173,7 +173,7 @@ function Total({ promo, sale, chosen, available }: TotalProps) {
               ? `Elige al menos ${plural(least)}.`
               : `Agrega ${plural(least - chosen.length)} más para tener ${discountFor(sale.tiers, least)} % de descuento.`}
         </p>
-        {chosen.length === 1 && <Link to={`/cursos/${chosen[0]}`}>Comprar solo el curso {outlineOf(chosen[0])?.exam}</Link>}
+        {chosen.length === 1 && <Link to={`/cursos/${chosen[0]}`}>Inscribirme solo en el curso {outlineOf(chosen[0])?.exam}</Link>}
       </>
     )
   }
@@ -188,11 +188,11 @@ function Total({ promo, sale, chosen, available }: TotalProps) {
         <>
           <p>
             {promo
-              ? `${plural(chosen.length)}${free > 0 ? `, ${free} gratis` : ''}.`
+              ? `${plural(chosen.length)}${free > 0 ? `, ${free} sin costo` : ''}.`
               : `${plural(chosen.length)} con ${discountFor(sale.tiers, chosen.length)} % de descuento.`}{' '}
-            Ingresa con tu cuenta para ver el precio.
+            Ingresa con tu cuenta para ver el valor.
           </p>
-          <SignInLink returnTo={bundlePath(chosen)}>Ver precio e inscribirme</SignInLink>
+          <SignInLink returnTo={bundlePath(chosen)}>Ver valor e inscribirme</SignInLink>
         </>
       )}
       {changed && (
@@ -200,7 +200,7 @@ function Total({ promo, sale, chosen, available }: TotalProps) {
           {changed}
         </p>
       )}
-      {quote.status === 'loading' && <p role="status">Calculando el precio…</p>}
+      {quote.status === 'loading' && <p role="status">Calculando el valor…</p>}
       {quote.status === 'error' && <ErrorNotice error={quote.error} onRetry={quote.retry} />}
       {quote.status === 'ready' && (
         <div role="status">
@@ -213,7 +213,7 @@ function Total({ promo, sale, chosen, available }: TotalProps) {
                 </dd>
               </div>
               <div>
-                <dt>{free > 0 ? `${plural(free)} gratis` : 'Ahorras'}</dt>
+                <dt>{free > 0 ? `${plural(free)} sin costo` : 'Ahorras'}</dt>
                 <dd>{free > 0 && '−'}{formatClp(quote.data.listClp - quote.data.totalClp)}</dd>
               </div>
             </dl>
@@ -225,7 +225,7 @@ function Total({ promo, sale, chosen, available }: TotalProps) {
         <BuyButton
           purchase={{ courseIds: chosen, clientAmount: quote.data.totalClp }}
           home="/mi-espacio/cursos"
-          label={`Comprar ${plural(chosen.length)}`}
+          label={`Inscribirme en ${plural(chosen.length)}`}
           onPriceChanged={(message) => {
             setChanged(message)
             quote.retry()

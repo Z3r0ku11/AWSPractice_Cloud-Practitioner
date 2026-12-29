@@ -82,8 +82,8 @@ const FAQ: readonly { question: string; answer: ReactNode }[] = [
     question: '¿Puedo arrepentirme y pedir la devolución?',
     answer: (
       <>
-        No. {NO_WITHDRAWAL} {NO_REFUND} {OTHER_RIGHTS} Antes de comprar puedes revisar el temario y responder tres preguntas
-        gratis. Lee las <Link to="/condiciones">condiciones de compra</Link>.
+        No. {NO_WITHDRAWAL} {NO_REFUND} {OTHER_RIGHTS} Antes de inscribirte puedes revisar el temario y responder tres preguntas
+        de muestra. Lee las <Link to="/condiciones">condiciones de inscripción</Link>.
       </>
     ),
   },

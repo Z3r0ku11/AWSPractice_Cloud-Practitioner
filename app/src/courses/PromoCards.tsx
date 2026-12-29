@@ -14,9 +14,9 @@ export function PromoStrip({ promo, available }: { promo: Promo; available: numb
   return (
     <aside className={`card ${styles.strip}`} aria-label={promo.name}>
       <div>
-        <p className={styles.stripTitle}>{reachable ? paid(promo) : 'Precio de lanzamiento'}</p>
+        <p className={styles.stripTitle}>{reachable ? paid(promo) : 'Valor de lanzamiento'}</p>
         <p>
-          {promo.name} hasta el {lastDay(promo)}.{reachable && ' Eliges los que quieras y los pagas juntos.'}
+          {promo.name} hasta el {lastDay(promo)}.{reachable && ' Eliges los que quieras en una sola inscripción.'}
         </p>
       </div>
       {reachable && (
@@ -33,7 +33,7 @@ export function PriceTerm({ promo, product }: { promo: Promo | null | undefined;
   if (!promo) return null
   return (
     <p className={`muted ${common.small} ${styles.after}`}>
-      Precio de lanzamiento hasta el {lastDay(promo)}.
+      Valor de lanzamiento hasta el {lastDay(promo)}.
       {product.afterPromoClp !== undefined && ` Desde el ${nextDay(promo)}: ${formatClp(product.afterPromoClp)}.`}
     </p>
   )
@@ -45,7 +45,7 @@ export function PromoHint({ promo, courseId, available }: { promo: Promo; course
   return (
     <section className="notice notice-info" aria-label={paid(promo)}>
       <p>
-        <strong>{paid(promo)}.</strong> Suma otros {promo.buy - 1} a este y uno te sale gratis.
+        <strong>{paid(promo)}.</strong> Suma otros {promo.buy - 1} a este y uno va sin costo.
       </p>
       <p>
         <Link to={bundlePath([courseId])}>Elegir los otros {promo.buy - 1}</Link>

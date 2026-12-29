@@ -81,7 +81,7 @@ export function memberGroups(access: Access): NavGroup[] {
   ]
 }
 
-export const CONDITIONS: NavItem = { to: '/condiciones', label: 'Condiciones de compra' }
+export const CONDITIONS: NavItem = { to: '/condiciones', label: 'Condiciones de inscripción' }
 
 const SITE = 'Certification Practice Hub'
 const OTHER_PAGES: readonly NavItem[] = [

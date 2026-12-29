@@ -231,7 +231,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             page={`/cursos/${courseId}`}
             home={`/campus/${courseId}`}
             owned={owned}
-            buyLabel="Comprar curso"
+            buyLabel="Inscribirme en el curso"
             ownedText="Ya estás inscrito en este curso."
             term={`El curso queda disponible para siempre${outline.certificationId ? `. Sus pruebas de práctica, ${PRACTICE_DAYS} días desde tu inscripción` : ''}.`}
           />
@@ -441,7 +441,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
             page={`/certificaciones/${cert.id}`}
             home={`/panel/${cert.id}`}
             owned={owned}
-            buyLabel="Comprar pruebas"
+            buyLabel="Inscribirme en las pruebas"
             ownedText={`Ya tienes acceso a estas pruebas${until ? ` hasta el ${formatDate(until)}` : ''}.`}
             term={`Disponibles por ${PRACTICE_DAYS} días desde tu inscripción.`}
           />

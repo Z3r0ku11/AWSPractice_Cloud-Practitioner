@@ -131,7 +131,7 @@ const PAYMENT_STATES: Record<string, { title: string; text: string; retry: boole
   },
   pending_confirmation: {
     title: 'Estamos confirmando tu pago',
-    text: 'No pagues de nuevo. Revisa Mi espacio en unos minutos: tu compra aparecerá ahí cuando el pago quede aprobado.',
+    text: 'No pagues de nuevo. Revisa Mi espacio en unos minutos: tu inscripción aparecerá ahí cuando el pago quede aprobado.',
     retry: false,
   },
 }

@@ -125,7 +125,7 @@ describe('without an API', () => {
     renderAt('/cursos/sm-101')
     expect(await screen.findByRole('heading', { level: 1, name: 'Scrum Master: fundamentos y práctica' })).toBeInTheDocument()
     expect(screen.getByText('Inscripciones aún no abiertas.')).toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: /Comprar/ })).toBeNull()
+    expect(screen.queryByRole('button', { name: /^Inscribirme/ })).toBeNull()
     expect(screen.getByRole('heading', { name: 'Incluye un simulador de 80 preguntas en 60 minutos' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'Prueba 3 preguntas' })).toBeInTheDocument()
     expect(screen.getByText(/not affiliated with Advanced Development Methods/)).toBeInTheDocument()
@@ -179,7 +179,7 @@ describe('prices', () => {
     stubCatalog()
     renderAt('/certificaciones/clf-c02')
     expect(await screen.findByText(/12\.345/)).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Comprar pruebas' })).toBeEnabled()
+    expect(screen.getByRole('button', { name: 'Inscribirme en las pruebas' })).toBeEnabled()
   })
 })
 
