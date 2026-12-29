@@ -4,7 +4,7 @@ Sirven para Claude, Kiro, ChatGPT (Codex) y cualquier otro. Responde a Daniel en
 
 ## Antes de empezar
 - **Este repositorio es público.** No subas lecciones, preguntas ni respuestas de los cursos, precios, logos oficiales, secretos ni datos personales.
-- `main` y `develop` conservan el sitio original en Jekyll y no tienen la aplicación. La versión más completa es `claude/project-thread-2faotg`; la publicada en Stage, `feature/question-bank-engine`. Comprueba el último commit con `git fetch` antes de crear tu rama.
+- `main` y `develop` conservan el sitio original en Jekyll y no tienen la aplicación. La versión más completa es `claude/project-thread-5jb0z5`; la publicada en Stage, `feature/question-bank-engine`. Comprueba el último commit con `git fetch` antes de crear tu rama.
 - El estado del proyecto, las decisiones y los pendientes están en `TRASPASO.md`, un documento privado que tiene Daniel. Si no lo ves, pídeselo.
 
 ## Qué hay aquí
