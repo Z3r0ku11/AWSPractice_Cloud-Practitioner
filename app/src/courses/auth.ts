@@ -6,7 +6,7 @@ import { safeReturnPath, setToken } from './session'
 const PENDING_KEY = 'cph:v1:courses:signin'
 
 /** Names of the identity providers in the Cognito user pool. */
-export type IdentityProvider = 'Google' | 'Microsoft'
+export type IdentityProvider = 'Google'
 
 interface Pending {
   state: string

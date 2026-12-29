@@ -19,7 +19,7 @@ El sitio oculta páginas para orientar al usuario, pero el control de acceso rea
 | `VITE_COURSES_SIMULATED_LOGIN` | `1` activa el ingreso simulado. Se ignora si la API no está en este equipo |
 | `VITE_COGNITO_DOMAIN`, `VITE_COGNITO_CLIENT_ID` | Ingreso con Cognito (código de autorización con PKCE, cliente sin secreto) |
 
-`/#/ingresar` tiene un botón por proveedor, que agrega `identity_provider=Google` o `identity_provider=Microsoft` (los nombres de los proveedores en Cognito), y «Ingreso de administración», sin ese dato, que abre la página de Cognito. Los botones siguen las reglas de marca de [Google](https://developers.google.com/identity/branding-guidelines) y [Microsoft](https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps): texto «Iniciar sesión con…», logo oficial sin cambios, colores y fuentes propios, y el mismo tamaño para ambos. No cambies su estilo sin revisar esas páginas.
+`/#/ingresar` tiene un botón de Google, que agrega `identity_provider=Google` (el nombre del proveedor en Cognito), y «Ingreso de administración», sin ese dato, que abre la página de Cognito. El botón sigue las [reglas de marca de Google](https://developers.google.com/identity/branding-guidelines): texto «Iniciar sesión con Google», logo oficial sin cambios, colores y fuente propios. No cambies su estilo sin revisar esa página.
 
 `app/.env.example` trae los valores para trabajar en local.
 

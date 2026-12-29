@@ -36,7 +36,7 @@ const INCLUDES: readonly { icon: CourseIconName; title: string; text: string }[]
 
 const STEPS = [
   { title: 'Elige tu curso', text: 'Revisa el temario, lo que incluye y responde tres preguntas de muestra.' },
-  { title: 'Inscríbete', text: 'Ingresas con tu cuenta de Google o Microsoft y completas tu inscripción.' },
+  { title: 'Inscríbete', text: 'Ingresas con tu cuenta de Google y completas tu inscripción.' },
   { title: 'Avanza clase a clase', text: 'Entras cuando puedes, sin horarios. Tu avance queda guardado y sigues donde quedaste.' },
   { title: 'Ponte a prueba', text: 'Respondes la prueba final, revisas dónde reforzar y recibes tu certificado al aprobar.' },
 ]

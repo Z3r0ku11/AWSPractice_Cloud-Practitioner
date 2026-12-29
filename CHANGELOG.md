@@ -26,8 +26,8 @@
 - Cada ficha de curso dice qué incluye, con íconos: clases, horas, descargables, cuestionarios, simulador y acceso (`CourseIncludes.tsx`). La cantidad de descargables está en `outlines.ts` (`downloads`) y se cambia a mano.
 - Pie de página en dos columnas en teléfono, códigos internos fuera del panel de PMP, pagos rechazados en rojo, lista de clases sin filas cortadas y separaciones parejas en fichas, plan y contacto.
 
-## Unreleased - Ingreso con Google, Microsoft y administración
-- Un botón para Google y otro para Microsoft, que van directo a cada proveedor, y un enlace aparte para administración.
+## Unreleased - Ingreso con Google y administración
+- Un botón para Google, que va directo al proveedor, y un enlace aparte para administración.
 
 ## Unreleased - Cursos de AWS
 - Tres cursos nuevos en portada, catálogo, fichas, demo y contacto: Cloud Practitioner (`clf-101`), AI Practitioner (`aif-101`) y Solutions Architect (`saa-101`). Las pruebas de práctica de AWS se venden aparte. El precio llega de la API.

@@ -75,7 +75,7 @@ export function Ingresar() {
       )}
       {cognito && (
         <>
-          <p>Usa tu cuenta de Google (Gmail) o de Microsoft (Outlook, Hotmail). No necesitas crear otra clave.</p>
+          <p>Usa tu cuenta de Google (Gmail). No necesitas crear otra clave.</p>
           <SignInButtons
             disabled={busy}
             onChoose={(provider) => run(async () => window.location.assign(await buildSignInUrl(cognito, returnTo, provider)))}

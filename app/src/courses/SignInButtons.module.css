@@ -1,4 +1,4 @@
-/* Sizes, colors and fonts come from the brand rules of each provider (docs/courses.md), so they do not follow the theme. */
+/* Sizes, colors and fonts come from the brand rules of Google (docs/courses.md), so they do not follow the theme. */
 .providers {
   display: grid;
   gap: var(--space-3);
@@ -33,13 +33,6 @@
   border-color: #747775;
   color: #1f1f1f;
   font: 500 0.875rem / 1.25rem 'Google Sans', sans-serif;
-}
-
-.microsoft {
-  gap: 0.75rem;
-  border-color: #8c8c8c;
-  color: #5e5e5e;
-  font: 600 0.9375rem / 1.25rem 'Segoe UI', 'Segoe UI Web', system-ui, sans-serif;
 }
 
 .provider img {

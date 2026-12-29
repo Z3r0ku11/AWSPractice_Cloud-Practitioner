@@ -47,7 +47,7 @@ export default function EnrolBox({ catalog, product, promo, page, home, owned, b
   if (!token) {
     return (
       <>
-        <p>Ingresa con tu cuenta de Google o Microsoft para continuar.</p>
+        <p>Ingresa con tu cuenta de Google para continuar.</p>
         <SignInLink returnTo={page}>Inscribirme</SignInLink>
       </>
     )

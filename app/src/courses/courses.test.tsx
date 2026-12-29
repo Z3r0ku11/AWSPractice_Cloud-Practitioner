@@ -71,7 +71,6 @@ describe('Cognito sign-in', () => {
   })
   it.each([
     ['Iniciar sesión con Google', 'Google'],
-    ['Iniciar sesión con Microsoft', 'Microsoft'],
     ['Ingreso de administración', null],
   ])('"%s" opens the page of %s', async (name, provider) => {
     const before = coursesConfig.cognito
@@ -86,6 +85,7 @@ describe('Cognito sign-in', () => {
     } finally {
       coursesConfig.cognito = before
     }
+    expect(screen.queryByText(/microsoft|outlook/i)).toBeNull()
     const url = new URL(assign.mock.calls[0][0] as string)
     expect(url.origin + url.pathname).toBe('https://login.example.com/oauth2/authorize')
     expect(url.searchParams.get('identity_provider')).toBe(provider)
