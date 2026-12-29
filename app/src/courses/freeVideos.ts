@@ -1,6 +1,5 @@
 /**
- * Free class on YouTube, shown on the public page of its course. Only free classes: YouTube does not allow charging
- * to watch its embedded player, so the paid ones never go here.
+ * First class of a course on YouTube, shown on the public page of the course. Only classes open to everyone.
  * The ids are build-time values (`VITE_COURSE_VIDEOS=pmp-201:<id>,capm-101:<id>`), because this repository is public
  * and the link of an unlisted video opens it.
  */
