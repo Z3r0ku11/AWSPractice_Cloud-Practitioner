@@ -47,7 +47,26 @@ const questions = [
   { questionId: 'q2', type: 'multiple', stem: '¿Qué números son pares?', right: ['a', 'c'], choices: [['a', 'Dos'], ['b', 'Tres'], ['c', 'Seis']] },
 ]
 
-const FULL_CLASS = '# Clase 2. Segunda lección\n\n## Resultados de aprendizaje\n\nTexto inventado.\n\n---\n\n## 2. Primer tema\n\n> **En el PMBOK 8**\n>\n> - Tema inventado: La Guía, sección 0.0, p. 0\n\n> **Definición. Ejemplo:** texto inventado.\n\n![Figura 2.1. Dibujo](figuras/figura-1.svg)\n\n*Figura 2.1. Dibujo*\n\n---\n\n### Actividad 1\n\nTarea inventada.\n\n---\n\n**Pauta.** Respuesta inventada.\n\n---\n\n## 3. Segundo tema\n\nFin inventado.'
+/** One second of silence, as a WAV that every browser plays. */
+function silence(): Buffer {
+  const data = Buffer.alloc(8000, 128)
+  const head = Buffer.alloc(44)
+  head.write('RIFF', 0)
+  head.writeUInt32LE(36 + data.length, 4)
+  head.write('WAVEfmt ', 8)
+  head.writeUInt32LE(16, 16)
+  head.writeUInt16LE(1, 20)
+  head.writeUInt16LE(1, 22)
+  head.writeUInt32LE(8000, 24)
+  head.writeUInt32LE(8000, 28)
+  head.writeUInt16LE(1, 32)
+  head.writeUInt16LE(8, 34)
+  head.write('data', 36)
+  head.writeUInt32LE(data.length, 40)
+  return Buffer.concat([head, data])
+}
+
+const FULL_CLASS = '# Clase 2. Segunda lección\n\n## Resultados de aprendizaje\n\nTexto inventado.\n\n---\n\n## 2. Primer tema\n\n> **En el PMBOK 8**\n>\n> - Tema inventado: La Guía, sección 0.0, p. 0\n\n> **Definición. Ejemplo:** texto inventado.\n\n![Figura 2.1. Dibujo](figuras/figura-1.svg)\n\n*Figura 2.1. Dibujo*\n\n---\n\n### Parte narrada\n\nTexto inventado.\n\n### Actividad 1\n\nTarea inventada.\n\n---\n\n**Pauta.** Respuesta inventada.\n\n---\n\n## 3. Segundo tema\n\nFin inventado.'
 
 const allBlocks = studyPlan.calendar.flatMap((w) => w.sessions).flatMap(sessionBlocks)
 
@@ -310,6 +329,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     if (path === `${base}/figures/figura-1.svg`) return route.fulfill({ headers, contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 100"><rect width="720" height="100" fill="#fff"/><text x="20" y="50">Figura inventada</text></svg>' })
     if (path === `${base}/resources/r1`) return route.fulfill({ headers, contentType: 'application/octet-stream', body: 'x' })
+    if (path === `${base}/audio/audio-1`) return route.fulfill({ headers, contentType: 'audio/mpeg', body: silence() })
     const lesson = /\/lessons\/([^/]+)(\/activity)?$/.exec(path)
     if (lesson?.[2]) {
       visited = lesson[1]
@@ -318,7 +338,7 @@ export async function fakeCoursesApi(page: Page, init: Partial<FakeApi> = {}): P
     }
     if (lesson) {
       const l = lessons.find((x) => x.lessonId === lesson[1])!
-      return json({ courseId: COURSE, module: { moduleId: 'm1', title: 'Módulo de ejemplo' }, lesson: { ...l, body: api.fullClass ? FULL_CLASS : l.body || 'Contenido inventado de la segunda lección.\n\n---\n\n## Segundo paso\n\nMás texto inventado.\n\n---\n\n## Tercer paso\n\nFin inventado.' } })
+      return json({ courseId: COURSE, module: { moduleId: 'm1', title: 'Módulo de ejemplo' }, lesson: { ...l, body: api.fullClass ? FULL_CLASS : l.body || 'Contenido inventado de la segunda lección.\n\n---\n\n## Segundo paso\n\nMás texto inventado.\n\n---\n\n## Tercer paso\n\nFin inventado.' }, ...(api.fullClass ? { audio: [{ audioId: 'audio-1', title: 'Audio inventado', section: 'Parte narrada', seconds: 61 }] } : {}) })
     }
     if (path.endsWith('/eligibility')) return json({ config: config('final', 'final', { timeLimitSeconds: api.timeLimit }), attemptsUsed: 0, openAttemptId: null, canStart: true, reasons: [], availableAt: null, progress: 0 })
     if (path.endsWith('/attempts')) return json(attempt(), 201)

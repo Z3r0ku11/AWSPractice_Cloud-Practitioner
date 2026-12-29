@@ -122,7 +122,7 @@ function LessonPage({ courseId, lessonId, data, alreadyDone, onFinished }: Lesso
         <h1 className={styles.title}>{title}</h1>
       </header>
       {resources.length > 0 && <LessonResources courseId={courseId} lessonTitle={title} resources={resources} />}
-      <StepReader courseId={courseId} id={lessonId} body={lesson.data.lesson.body}>
+      <StepReader courseId={courseId} id={lessonId} body={lesson.data.lesson.body} audio={lesson.data.audio}>
         {(isLast) => (
           <End
             path={`${path}/activity`}
