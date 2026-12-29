@@ -33,7 +33,7 @@ export const SPACE_PAGES: readonly SpacePage[] = [
   ['pruebas', 'Pruebas de práctica'],
   ['calificaciones', 'Mis calificaciones'],
   ['certificados', 'Mis certificados'],
-  ['compras', 'Compras y pagos'],
+  ['compras', 'Mis inscripciones'],
   ['cuenta', 'Mi cuenta'],
 ].map(([section, label]) => ({ section, label, to: section ? `${SPACE}/${section}` : SPACE }))
 
@@ -92,7 +92,7 @@ const OTHER_PAGES: readonly NavItem[] = [
   { to: '/campus', label: 'Mi curso' },
   { to: SPACE, label: 'Mi espacio' },
   { to: '/ingresar', label: 'Iniciar sesión' },
-  { to: '/compra', label: 'Resultado de la compra' },
+  { to: '/compra', label: 'Resultado de la inscripción' },
   { to: '/certificado', label: 'Certificado del curso' },
 ]
 

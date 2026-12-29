@@ -28,7 +28,7 @@ const SECTIONS: Record<string, { lead: string; content: (data: SpaceData) => Rea
   pruebas: { lead: 'Práctica y simulacros de tus certificaciones.', content: (d) => <PracticeList {...d} /> },
   calificaciones: { lead: 'Tus cuestionarios y evaluaciones entregados en los cursos.', content: (d) => <Grades {...d} /> },
   certificados: { lead: 'Uno por cada curso que apruebas.', content: (d) => <Certificates {...d} /> },
-  compras: { lead: 'Fecha, monto y estado de cada pago.', content: (d) => <Orders {...d} /> },
+  compras: { lead: 'Fecha, monto y estado de cada inscripción.', content: (d) => <Orders {...d} /> },
   cuenta: { lead: 'Tus datos y el aspecto del sitio.', content: (d) => <Account {...d} /> },
 }
 
@@ -72,7 +72,7 @@ function MySpace() {
         </header>
         {bought && (
           <p role="status" className="notice notice-ok">
-            Tu compra quedó confirmada. Ya puedes empezar tus cursos.
+            Tu inscripción quedó confirmada. Ya puedes empezar tus cursos.
           </p>
         )}
         {content({ access, me, board, grades })}
@@ -91,7 +91,7 @@ function Summary({ access, me, board, grades }: SpaceData) {
       {empty && noTests && (
         <section>
           <h2>Empieza por un curso</h2>
-          <p>Todavía no tienes cursos ni pruebas. Si acabas de pagar, espera unos minutos y actualiza esta página.</p>
+          <p>Todavía no tienes cursos ni pruebas. Si acabas de inscribirte, espera unos minutos y actualiza esta página.</p>
           <Link className="btn btn-primary" to="/cursos">
             Ver cursos disponibles
           </Link>
@@ -118,7 +118,7 @@ function Glance({ access, me, grades }: Pick<SpaceData, 'access' | 'me' | 'grade
   if (access.status === 'ready' && Object.keys(access.practiceUntil).length > 0) {
     const open = access.practice.length
     const until = access.practice.map((id) => access.practiceUntil[id]).filter(Boolean).sort()[0]
-    tiles.push({ section: 'pruebas', value: open === 0 ? 'Vencidas' : `${open} ${open === 1 ? 'disponible' : 'disponibles'}`, detail: until ? `Hasta el ${formatDate(until)}` : 'Puedes comprarlas otra vez' })
+    tiles.push({ section: 'pruebas', value: open === 0 ? 'Vencidas' : `${open} ${open === 1 ? 'disponible' : 'disponibles'}`, detail: until ? `Hasta el ${formatDate(until)}` : 'Puedes renovarlas' })
   }
   if (grades.status === 'error') tiles.push({ section: 'calificaciones', ...FAILED })
   if (grades.status === 'ready' && grades.data.grades.length > 0) {
@@ -168,7 +168,7 @@ function Notices({ access, me, now }: Pick<SpaceData, 'access' | 'me'> & { now: 
       <ul>
         {pending.map((o) => (
           <li key={o.orderId}>
-            Tu compra de {orderName(o)} sigue sin confirmar. Si terminaste el pago, espera unos minutos antes de pagar otra vez.
+            Tu inscripción en {orderName(o)} sigue sin confirmar. Si terminaste el pago, espera unos minutos antes de pagar otra vez.
           </li>
         ))}
         {ending.map(({ id, until }) => (

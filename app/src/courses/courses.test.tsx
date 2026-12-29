@@ -127,7 +127,7 @@ describe('without an API', () => {
     expect(screen.getByText('Inscripciones aún no abiertas.')).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Comprar/ })).toBeNull()
     expect(screen.getByRole('heading', { name: 'Incluye un simulador de 80 preguntas en 60 minutos' })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Prueba 3 preguntas gratis' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Prueba 3 preguntas' })).toBeInTheDocument()
     expect(screen.getByText(/not affiliated with Advanced Development Methods/)).toBeInTheDocument()
   })
   it('practice stays closed and the contact form says it is not available', async () => {
@@ -197,7 +197,7 @@ describe('AWS courses', () => {
     expect(screen.getAllByText(/15 sesiones de hasta 2 horas, más un simulador de 130 minutos/).length).toBeGreaterThan(0)
     expect(screen.getByRole('heading', { name: /simulador de 65 preguntas en 130 minutos/ })).toBeInTheDocument()
     expect(screen.getByRole('region', { name: 'Este curso incluye' })).toHaveTextContent(/15 clases de 28 a 41 minutos.*17 recursos descargables.*Simulador de 65 preguntas.*Certificado del curso \(no oficial\)/)
-    expect(screen.getByRole('link', { name: 'Pruebas de práctica SAA-C03: se compran aparte' })).toHaveAttribute('href', '/certificaciones/saa-c03')
+    expect(screen.getByRole('link', { name: 'Pruebas de práctica SAA-C03: van aparte' })).toHaveAttribute('href', '/certificaciones/saa-c03')
     expect(screen.queryByText(/365 días|preguntas para practicar/)).toBeNull()
     expect(screen.queryByText(/PMBOK/)).toBeNull()
     expect(screen.queryByText(/\$/)).toBeNull()

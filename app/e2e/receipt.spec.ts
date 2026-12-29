@@ -39,7 +39,7 @@ test('a paid purchase has a receipt to read and to download', async ({ page }) =
   await receipt.getByRole('button', { name: /^Descargar/ }).click()
   expect((await download).suggestedFilename()).toBe('comprobante-ORDEN-1.html')
 
-  await page.getByRole('link', { name: 'Volver a mis compras' }).click()
+  await page.getByRole('link', { name: 'Volver a mis inscripciones' }).click()
   await expect(page.getByRole('link', { name: /^Ver comprobante/ })).toHaveCount(2)
   await expect(page.getByRole('heading', { level: 1 })).toBeFocused()
 })
@@ -47,7 +47,7 @@ test('a paid purchase has a receipt to read and to download', async ({ page }) =
 test('an address of a receipt that is not there says so', async ({ page }) => {
   await open(page, 'compras?comprobante=o3')
   await expect(page.getByText(/No encontramos ese comprobante en tu cuenta/)).toBeVisible()
-  await page.getByRole('link', { name: 'Volver a mis compras' }).click()
+  await page.getByRole('link', { name: 'Volver a mis inscripciones' }).click()
   await expect(page.getByText(/ORDEN-3/)).toBeVisible()
 })
 

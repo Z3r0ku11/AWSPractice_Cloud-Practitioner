@@ -108,8 +108,8 @@ test.describe('catalog and navigation', () => {
 
   test('the free demo has three questions and ends in the course', async ({ page }) => {
     await page.goto('/')
-    await page.getByRole('button', { name: 'Probar 3 preguntas gratis' }).click()
-    const demo = page.getByRole('region', { name: 'Prueba 3 preguntas gratis' })
+    await page.getByRole('button', { name: 'Probar 3 preguntas' }).click()
+    const demo = page.getByRole('region', { name: 'Prueba 3 preguntas' })
     await expect(demo).toBeFocused()
     await demo.getByRole('button', { name: 'CAPM', exact: true }).click()
     for (const [answer, next] of [[/La construcción es un proyecto/, 'Siguiente pregunta'], [/Se atrasa 2 días/, 'Siguiente pregunta'], [/Un taller/, 'Ver mi resultado']] as const) {

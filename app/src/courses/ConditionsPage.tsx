@@ -38,7 +38,7 @@ export function Condiciones() {
       <section aria-labelledby="ayuda">
         <h2 id="ayuda">¿Un problema con tu compra?</h2>
         <p>
-          <Link to="/contacto">Escríbenos</Link> con el número de orden, que está en «Compras y pagos» de Mi espacio.
+          <Link to="/contacto">Escríbenos</Link> con el número de orden, que está en «Mis inscripciones» de Mi espacio.
         </p>
       </section>
       <p className="muted">Condiciones vigentes desde el {formatDate(WITHDRAWAL_VERSION)}.</p>

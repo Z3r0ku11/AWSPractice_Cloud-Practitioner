@@ -40,7 +40,7 @@ export default function RequirePractice({ only, children }: { only?: string; chi
   if (access.status !== 'ready') {
     return (
       <Closed>
-        <p>La práctica, el simulacro y tu avance se abren al inscribirte en un curso o al comprar las pruebas.</p>
+        <p>La práctica, el simulacro y tu avance se abren al inscribirte en un curso o en las pruebas.</p>
         {access.status === 'signed-out' && (
           <p className="row">
             <SignInLink returnTo={pathname + search}>Ya estoy inscrito: ingresar</SignInLink>

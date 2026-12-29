@@ -38,7 +38,7 @@ test('three courses for the price of two, from the home page to the payment', as
   await expect(box(page)).toContainText('$19.980')
   await acceptTerms(page)
   await box(page).getByRole('button', { name: 'Comprar 3 cursos' }).click()
-  await expect(page.getByText('Tu compra quedó confirmada. Ya puedes empezar tus cursos.')).toBeVisible()
+  await expect(page.getByText('Tu inscripción quedó confirmada. Ya puedes empezar tus cursos.')).toBeVisible()
   expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ courseIds: ['pmp-201', 'sm-101', 'aif-101'], clientAmount: 19980, noWithdrawal: { accepted: true, version: '2026-12-28' } })
 })
 

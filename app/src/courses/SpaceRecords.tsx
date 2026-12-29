@@ -34,9 +34,9 @@ export function Orders({ me }: Pick<SpaceData, 'me'>) {
   const receipt = params.get('comprobante')
   if (receipt) return <Receipt orderId={receipt} />
   if (me.status === 'error') return <ErrorNotice error={me.error} onRetry={me.retry} />
-  if (me.status !== 'ready') return <p role="status">Cargando tus compras…</p>
+  if (me.status !== 'ready') return <p role="status">Cargando tus inscripciones…</p>
   const { orders } = me.data
-  if (orders.length === 0) return <p>Todavía no tienes compras. Aquí verás la fecha, el monto y el estado de cada pago.</p>
+  if (orders.length === 0) return <p>Todavía no tienes inscripciones. Aquí verás la fecha, el monto y el estado de cada una.</p>
   const simulated = coursesConfig.simulatedLogin || orders.some((o) => o.simulated)
   return (
     <>

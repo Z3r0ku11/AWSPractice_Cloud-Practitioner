@@ -43,7 +43,7 @@ export function Receipt({ orderId }: { orderId: string }) {
   return (
     <>
       <p>
-        <Link to={ORDERS}>Volver a mis compras</Link>
+        <Link to={ORDERS}>Volver a mis inscripciones</Link>
       </p>
       {state.status === 'loading' && <p role="status">Cargando el comprobante…</p>}
       {state.status === 'error' &&

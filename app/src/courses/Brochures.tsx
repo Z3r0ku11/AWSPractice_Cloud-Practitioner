@@ -219,7 +219,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               </details>
             </section>
           )}
-          <Demo title="Prueba 3 preguntas gratis" offers={[{ id: courseId, label: outline.exam }]} />
+          <Demo title="Prueba 3 preguntas" offers={[{ id: courseId, label: outline.exam }]} />
           <Notices notices={outline.notices} />
         </div>
         <aside className={`card ${common.buy} ${styles.enrol}`} aria-label="Inscripción">
@@ -233,7 +233,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
             owned={owned}
             buyLabel="Comprar curso"
             ownedText="Ya estás inscrito en este curso."
-            term={`El curso queda disponible para siempre${outline.certificationId ? `. Sus pruebas de práctica, ${PRACTICE_DAYS} días desde el pago` : ''}.`}
+            term={`El curso queda disponible para siempre${outline.certificationId ? `. Sus pruebas de práctica, ${PRACTICE_DAYS} días desde tu inscripción` : ''}.`}
           />
           {!owned && course?.product?.active && catalog.status === 'ready' && <TogetherHint catalog={catalog.data} courseId={courseId} />}
           <ul className={common.small}>
@@ -241,7 +241,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
               <strong>{rhythmText(outline)}</strong>
             </li>
             {course?.personalPlan && <li>Tu propio calendario: eliges los días y el tiempo</li>}
-            {outline.certificationId && <li>Pruebas de práctica por {PRACTICE_DAYS} días desde el pago</li>}
+            {outline.certificationId && <li>Pruebas de práctica por {PRACTICE_DAYS} días desde tu inscripción</li>}
           </ul>
           {outline.certificationId && (
             <p className={common.small}>
@@ -251,7 +251,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
           {outline.practiceSold && (
             <p className={common.small}>
               <Link to={`/certificaciones/${outline.practiceSold}`}>
-                Pruebas de práctica {getCertification(outline.practiceSold)?.code}: se compran aparte
+                Pruebas de práctica {getCertification(outline.practiceSold)?.code}: van aparte
               </Link>
             </p>
           )}
@@ -426,14 +426,14 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
               <p>Reparte las preguntas según el peso real de cada dominio. Al terminar revisas cada error con su explicación.</p>
             </Simulator>
           )}
-          <Demo title="Prueba 3 preguntas gratis" offers={[{ id: cert.id, label: cert.code }]} />
+          <Demo title="Prueba 3 preguntas" offers={[{ id: cert.id, label: cert.code }]} />
           <Notices
             notices={[...PRACTICE_NOTICES[cert.vendor], 'Preguntas originales al estilo del examen. No provienen del examen real.']}
           />
         </div>
         <aside className={`card ${common.buy} ${styles.enrol}`} aria-label="Inscripción">
-          <h2>Compra solo las pruebas</h2>
-          {!owned && until && <p>Tu acceso a estas pruebas venció el {formatDate(until)}. Puedes comprarlas otra vez.</p>}
+          <h2>Inscríbete solo en las pruebas</h2>
+          {!owned && until && <p>Tu acceso a estas pruebas venció el {formatDate(until)}. Puedes renovarlo.</p>}
           <EnrolBox
             catalog={catalog}
             product={product}
@@ -443,7 +443,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
             owned={owned}
             buyLabel="Comprar pruebas"
             ownedText={`Ya tienes acceso a estas pruebas${until ? ` hasta el ${formatDate(until)}` : ''}.`}
-            term={`Disponibles por ${PRACTICE_DAYS} días desde el pago.`}
+            term={`Disponibles por ${PRACTICE_DAYS} días desde tu inscripción.`}
           />
           <ul className={common.small}>
             {bank !== null && <li>{limited ? `${bank} preguntas en total, las mismas en la práctica y el simulador` : capitalize(bankPhrase(bank))}</li>}
@@ -451,7 +451,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
             <li>Simulador{questions === null ? '' : ` de ${questions} preguntas`}</li>
             <li>Resúmenes y flashcards</li>
             <li>Panel con tu avance por dominio</li>
-            <li>Disponibles por {PRACTICE_DAYS} días desde el pago</li>
+            <li>Disponibles por {PRACTICE_DAYS} días desde tu inscripción</li>
           </ul>
           {course && (
             <p>
@@ -460,7 +460,7 @@ function PracticeBrochure({ cert }: { cert: CertificationConfig }) {
           )}
           {separate && (
             <p>
-              ¿Prefieres clases? <Link to={`/cursos/${separate.courseId}`}>Conoce el curso {separate.exam}</Link>. Se compra aparte.
+              ¿Prefieres clases? <Link to={`/cursos/${separate.courseId}`}>Conoce el curso {separate.exam}</Link>. Va aparte.
             </p>
           )}
         </aside>

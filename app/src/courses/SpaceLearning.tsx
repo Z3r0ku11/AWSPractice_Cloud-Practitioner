@@ -25,7 +25,7 @@ export function CourseList({ board, grades, brief }: Pick<SpaceData, 'board' | '
   if (board.data.courses.length === 0) {
     return (
       <>
-        <p>Todavía no tienes cursos. Si acabas de pagar, espera unos minutos y actualiza esta página.</p>
+        <p>Todavía no tienes cursos. Si acabas de inscribirte, espera unos minutos y actualiza esta página.</p>
         <Link className="btn btn-primary" to="/cursos">
           Ver cursos disponibles
         </Link>
@@ -49,7 +49,7 @@ export function PracticeList({ access }: Pick<SpaceData, 'access'>) {
   if (practice.length + ended.length === 0) {
     return (
       <>
-        <p>Todavía no tienes pruebas de práctica. Vienen con algunos cursos y también se compran solas.</p>
+        <p>Todavía no tienes pruebas de práctica. Vienen con algunos cursos y también puedes inscribirte solo en ellas.</p>
         <Link className="btn btn-primary" to="/certificaciones">
           Ver certificaciones
         </Link>
@@ -212,7 +212,7 @@ function EndedCard({ id, until }: { id: string; until: string }) {
       <p className="muted">Vencieron el {formatDate(until)}</p>
       <div className="row">
         <Link className="btn" to={`/certificaciones/${id}`}>
-          Volver a comprar<span className="visually-hidden"> {code}</span>
+          Renovar<span className="visually-hidden"> {code}</span>
         </Link>
       </div>
     </article>

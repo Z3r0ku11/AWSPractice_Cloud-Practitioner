@@ -108,7 +108,7 @@ function CertDashboard({ cert }: { cert: ResolvedCert }) {
     <div className="stack">
       {params.get('compra') === 'ok' && (
         <p role="status" className="notice notice-ok">
-          Tu compra quedó confirmada. Ya puedes practicar.
+          Tu inscripción quedó confirmada. Ya puedes practicar.
         </p>
       )}
       <PagePanel

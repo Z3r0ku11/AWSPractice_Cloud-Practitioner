@@ -59,7 +59,7 @@ export function CourseGate({ courseId, error, onRetry }: { courseId: string; err
   return (
     <>
       <h1>No tienes acceso a este curso</h1>
-      <p>El acceso se abre cuando el pago queda aprobado y no vence.</p>
+      <p>El acceso se abre cuando tu inscripción queda confirmada y no vence.</p>
       <Link className="btn btn-primary" to={`/cursos/${courseId}`}>
         Ver el curso
       </Link>

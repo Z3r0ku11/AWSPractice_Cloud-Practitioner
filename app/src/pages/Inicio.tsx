@@ -35,8 +35,8 @@ const INCLUDES: readonly { icon: CourseIconName; title: string; text: string }[]
 ]
 
 const STEPS = [
-  { title: 'Elige tu curso', text: 'Revisa el temario, lo que incluye y responde tres preguntas gratis.' },
-  { title: 'Inscríbete', text: 'Ingresas con tu cuenta de Google o Microsoft y pagas en Webpay.' },
+  { title: 'Elige tu curso', text: 'Revisa el temario, lo que incluye y responde tres preguntas de muestra.' },
+  { title: 'Inscríbete', text: 'Ingresas con tu cuenta de Google o Microsoft y completas tu inscripción.' },
   { title: 'Avanza clase a clase', text: 'Entras cuando puedes, sin horarios. Tu avance queda guardado y sigues donde quedaste.' },
   { title: 'Ponte a prueba', text: 'Respondes la prueba final, revisas dónde reforzar y recibes tu certificado al aprobar.' },
 ]
@@ -62,7 +62,7 @@ const FAQ: readonly { question: string; answer: ReactNode }[] = [
   },
   {
     question: '¿Por cuánto tiempo tengo acceso?',
-    answer: `El curso queda disponible para siempre. Las pruebas de práctica, solas o incluidas en un curso, duran ${PRACTICE_DAYS} días desde el pago.`,
+    answer: `El curso queda disponible para siempre. Las pruebas de práctica, solas o incluidas en un curso, duran ${PRACTICE_DAYS} días desde tu inscripción.`,
   },
   {
     question: '¿El curso incluye el examen de certificación?',
@@ -88,8 +88,8 @@ const FAQ: readonly { question: string; answer: ReactNode }[] = [
     ),
   },
   {
-    question: '¿Puedo comprar solo las pruebas de práctica?',
-    answer: 'Sí, para las certificaciones de AWS y PMP. El curso PMP ya las incluye; en los cursos de AWS se compran aparte.',
+    question: '¿Puedo tomar solo las pruebas de práctica?',
+    answer: 'Sí, para las certificaciones de AWS y PMP. El curso PMP ya las incluye; en los cursos de AWS van aparte.',
   },
 ]
 
@@ -142,7 +142,7 @@ export default function Inicio() {
                 Elegir mi curso
               </button>
               <button type="button" className="btn" onClick={() => goTo('demo')}>
-                Probar 3 preguntas gratis
+                Probar 3 preguntas
               </button>
             </div>
           </div>
@@ -220,13 +220,13 @@ export default function Inicio() {
       </section>
 
       <div className={`${styles.wrap} ${styles.section} ${styles.demo}`}>
-        <Demo title="Prueba 3 preguntas gratis" offers={DEMOS} />
+        <Demo title="Prueba 3 preguntas" offers={DEMOS} />
       </div>
 
       <section aria-labelledby="pruebas" className={styles.band}>
         <div className={`${styles.wrap} ${styles.section}`}>
           <h2 id="pruebas">¿Solo quieres practicar?</h2>
-          <p className="lead">Las pruebas de práctica también se compran sin curso, para AWS y PMP.</p>
+          <p className="lead">Las pruebas de práctica también están disponibles sin curso, para AWS y PMP.</p>
           <Catalog />
         </div>
       </section>

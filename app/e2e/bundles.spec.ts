@@ -32,9 +32,9 @@ test('from the home page to one payment for a package, signing in on the way', a
   await expect(box(page)).toContainText('$5.080')
   await acceptTerms(page)
   await box(page).getByRole('button', { name: 'Comprar 3 cursos' }).click()
-  await expect(page.getByText('Tu compra quedó confirmada. Ya puedes empezar tus cursos.')).toBeVisible()
+  await expect(page.getByText('Tu inscripción quedó confirmada. Ya puedes empezar tus cursos.')).toBeVisible()
   expect(api.calls.find((c) => c.path === '/api/checkout')?.body).toEqual({ courseIds: ['pmp-201', 'capm-101', 'sm-101'], clientAmount: 44890, noWithdrawal: { accepted: true, version: '2026-12-28' } })
-  await page.getByRole('link', { name: 'Compras y pagos' }).click()
+  await page.getByRole('link', { name: 'Mis inscripciones' }).click()
   await expect(page.getByText('3 cursos: PMP, CAPM y Scrum Master')).toBeVisible()
   await expect(page.getByText('Por separado $49.970: ahorraste $5.080')).toBeVisible()
 })
@@ -95,7 +95,7 @@ test('a changed price is shown before paying, and a rejected payment keeps the c
   // A hand-written address does not claim a purchase.
   await page.goto('/#/mi-espacio/cursos?compra=ok')
   await expect(page.getByText('Todavía no tienes cursos.')).toBeVisible()
-  await expect(page.getByText('Tu compra quedó confirmada')).toHaveCount(0)
+  await expect(page.getByText('Tu inscripción quedó confirmada')).toHaveCount(0)
 })
 
 test('without bundles in the API the site does not mention them', async ({ page }) => {

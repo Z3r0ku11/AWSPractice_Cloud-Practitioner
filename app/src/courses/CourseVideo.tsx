@@ -12,8 +12,8 @@ export default function CourseVideo({ courseId, courseTitle }: { courseId: strin
   const videoId = courseVideo(courseId)
   if (!videoId) return null
   return (
-    <section aria-labelledby="video-gratis">
-      <h2 id="video-gratis">Mira la primera clase gratis</h2>
+    <section aria-labelledby="primera-clase">
+      <h2 id="primera-clase">Mira la primera clase</h2>
       <div className={`ink ${styles.frame}`}>
         {playing ? (
           <iframe

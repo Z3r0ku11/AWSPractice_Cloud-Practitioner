@@ -12,7 +12,7 @@ export default function PracticeEnded({ certId, until }: { certId: string; until
         El curso sigue disponible: clases, casos, cuestionarios y simulador.
       </p>
       <p>
-        <Link to={`/certificaciones/${certId}`}>Volver a comprar las pruebas</Link>
+        <Link to={`/certificaciones/${certId}`}>Renovar las pruebas</Link>
       </p>
     </div>
   )
