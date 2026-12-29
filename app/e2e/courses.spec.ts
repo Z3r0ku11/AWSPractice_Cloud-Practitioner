@@ -318,6 +318,30 @@ test('a full class shows a topic per screen, its figures and the answer when ask
   await expect(page.getByRole('link', { name: 'Sigue con: Cuestionario de ejemplo' })).toBeVisible()
 })
 
+test('a class is heard where its narration belongs, and only when asked', async ({ page }) => {
+  const file = '/api/campus/courses/pmp-201/audio/audio-1'
+  const api = await fakeCoursesApi(page, { enrolled: true, fullClass: true, broken: [file] })
+  await openEnrolled(page, '/#/campus/pmp-201')
+  await expect(page.getByRole('link', { name: 'Cuestionario de cierre' })).toBeVisible()
+  await page.goto('/#/campus/pmp-201/leccion/l2')
+  await expect(page.getByText('Tema 1 de 3')).toBeVisible()
+  await expect(page.getByRole('group', { name: /^Audio/ })).toHaveCount(0)
+  await page.getByRole('button', { name: 'Primer tema' }).click()
+  const player = page.getByRole('group', { name: 'Audio: Audio inventado' })
+  await expect(player).toContainText('1 min 1 s, voz generada con IA')
+  await expect(page.getByRole('heading', { name: 'Parte narrada' }).locator('+ [role=group]')).toHaveCount(1)
+  expect(api.calls.some((c) => c.path === file)).toBe(false)
+  await player.getByRole('button', { name: 'Escuchar' }).click()
+  await expect(player.getByRole('alert')).toHaveText('No se pudo cargar el audio. Puedes seguir leyendo la clase.')
+  api.broken = []
+  await player.getByRole('button', { name: 'Reintentar' }).click()
+  const audio = player.locator('audio')
+  await expect(audio).toBeVisible()
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.duration)).toBeCloseTo(1, 1)
+  expect(api.calls.find((c) => c.path === file)?.auth).toBe('Bearer test-token')
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+})
+
 test('practice tests that are over do not close the course', async ({ page }) => {
   await fakeCoursesApi(page, { enrolled: true, plans: true, practiceOver: true })
   await openEnrolled(page, '/#/mi-espacio')

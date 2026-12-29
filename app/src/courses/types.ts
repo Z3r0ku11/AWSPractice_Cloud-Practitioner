@@ -296,9 +296,19 @@ export interface CampusCourseResponse {
   tickedBlockIds?: string[]
 }
 
+export interface LessonAudio {
+  audioId: string
+  title: string
+  /** Heading of the class, as its text writes it, under which the player goes. */
+  section: string
+  seconds: number
+}
+
 export interface LessonResponse {
   module: { moduleId: string; title: string }
   lesson: Lesson
+  /** Narrations of the class. Only with a current purchase. */
+  audio?: LessonAudio[]
 }
 
 export interface ActivityResponse {

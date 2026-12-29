@@ -1,21 +1,25 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { courseAudio, LessonAudios } from './audio'
 import { courseFigures, FigureFolder } from './figures'
 import { readPlace, savePlace } from './lessonPlace'
 import { lessonScreens } from './lessonSteps'
 import styles from './LessonPage.module.css'
 import LessonText from './LessonText'
+import type { LessonAudio } from './types'
 
 interface Props {
   courseId: string
   /** The class or block: the step where it was left is saved with it. */
   id: string
   body: string
+  audio?: readonly LessonAudio[]
   /** Always mounted, below the steps. */
   children: (isLast: boolean) => ReactNode
 }
 
 /** A text of the course: a full class one topic per screen, a short one step by step. */
-export default function StepReader({ courseId, id, body, children }: Props) {
+export default function StepReader({ courseId, id, body, audio, children }: Props) {
+  const audios = useMemo(() => (audio?.length ? { folder: courseAudio(courseId), items: audio } : null), [courseId, audio])
   const { screens, byTopic } = lessonScreens(body)
   const total = screens.length
   const [resumedAt] = useState(() => readPlace(courseId, id, total))
@@ -70,7 +74,9 @@ export default function StepReader({ courseId, id, body, children }: Props) {
       )}
       <section ref={content} tabIndex={-1} aria-label={place} className={`card ${styles.step}`}>
         <FigureFolder value={courseFigures(courseId)}>
-          <LessonText key={step} parts={screens[step].parts} />
+          <LessonAudios value={audios}>
+            <LessonText key={step} parts={screens[step].parts} />
+          </LessonAudios>
         </FigureFolder>
       </section>
       {total > 1 && (

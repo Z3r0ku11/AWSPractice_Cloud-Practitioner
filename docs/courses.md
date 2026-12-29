@@ -50,6 +50,13 @@ Una clase completa se muestra por temas, uno por pantalla, con un índice para s
 - «Ampliar figura» la abre a pantalla completa, para acercarla y recorrerla en el teléfono.
 - El sitio ignora las imágenes de otras direcciones. Si una figura falla, la clase se puede seguir leyendo.
 
+**Audios.** Narración de partes de una clase. Son contenido pagado: no van en este repositorio.
+- `GET /api/campus/courses/:id/lessons/:leccion` agrega `audio: [{ audioId, title, section, seconds }]` solo con matrícula vigente. Nunca en la clase de muestra. Sin `audio`, la clase se ve igual que antes.
+- `section` es el texto exacto de un título de nivel 3 de la clase (`### La definición de proyecto`): el reproductor va justo debajo. Si el título no existe, ese audio no se muestra.
+- `GET /api/campus/courses/:id/audio/:audioId` entrega `audio/mpeg` con matrícula vigente y el mismo encabezado `Authorization`. Puede responder con una redirección a una URL firmada.
+- El archivo se pide al pulsar «Escuchar», no al abrir la clase. Si falla, la clase se puede seguir leyendo.
+- El reproductor dice «voz generada con IA». No lo quites mientras la voz sea sintética.
+
 **Referencia a la guía oficial.** Una cita cuya primera línea es solo `> **En el PMBOK 8**` (o `En la Guía de Scrum`, `En la bibliografía oficial`: cualquier etiqueta que empiece con «En el» o «En la»), seguida de una lista, se muestra como recuadro con un libro. Las demás citas no cambian. Cada clase puede traer además `pmbok8: [{ topic, name, part: "estandar" | "guia", section, page }]`, `scrumGuide: [{ topic, name, section, page }]` o `references: [{ topic, name, document, section, page?, url? }]` (CAPM y los cursos de AWS, con los códigos o nombres de documento de su `curso.json`; con `url`, la ficha enlaza el documento), también en el catálogo público: con eso la ficha del curso anuncia cuántas referencias hay y muestra las de un tema.
 
 El paso donde quedó cada persona se guarda en su navegador. La clase completada la decide la API.

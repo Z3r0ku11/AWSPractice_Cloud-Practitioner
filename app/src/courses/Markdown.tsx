@@ -1,5 +1,6 @@
 import ReactMarkdown, { type Components, type ExtraProps } from 'react-markdown'
 import remarkGfm from 'remark-gfm'
+import AudioPlayer from './AudioPlayer'
 import styles from './courses.module.css'
 import Figure from './Figure'
 
@@ -17,11 +18,20 @@ function referenceLabel(quote: HastNode | undefined): string | null {
   return text?.type === 'text' && /^En (el|la) /.test(text.value) ? text.value : null
 }
 
+/** The words of a heading, without its bold or italics. */
+const textOf = (node: HastNode['children'][number]): string =>
+  node.type === 'text' ? node.value : node.type === 'element' ? node.children.map(textOf).join('') : ''
+
 // The page already has its h1, so lesson headings move one level down. Raw HTML in the source is not rendered.
 const components: Components = {
   h1: ({ children }) => <h2>{children}</h2>,
   h2: ({ children }) => <h2>{children}</h2>,
-  h3: ({ children }) => <h3>{children}</h3>,
+  h3: ({ node, children }) => (
+    <>
+      <h3>{children}</h3>
+      {node && <AudioPlayer section={textOf(node)} />}
+    </>
+  ),
   table: ({ children }) => (
     <div className="table-wrap" tabIndex={0} role="region" aria-label="Tabla de la clase">
       <table>{children}</table>
