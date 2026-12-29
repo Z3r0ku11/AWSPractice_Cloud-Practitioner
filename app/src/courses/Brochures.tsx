@@ -15,6 +15,7 @@ import { PackageHint } from './BundleCards'
 import { coursesConfig } from './config'
 import { lessonNumbers, lessonTitle, moduleMinutes } from './courseItems'
 import CourseIncludes from './CourseIncludes'
+import CourseVideo from './CourseVideo'
 import common from './courses.module.css'
 import EnrolBox from './EnrolBox'
 import { formatDate } from './format'
@@ -132,6 +133,7 @@ function CourseBrochure({ outline }: { outline: CourseOutline }) {
       </PagePanel>
       <div className={common.layout}>
         <div className={`stack ${styles.body}`}>
+          <CourseVideo courseId={courseId} courseTitle={outline.title} />
           <section aria-labelledby="aprender">
             <h2 id="aprender">Qué aprenderás</h2>
             <ul className={styles.learn}>
